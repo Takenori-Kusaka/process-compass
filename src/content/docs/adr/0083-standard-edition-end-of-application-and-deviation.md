@@ -19,6 +19,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0225](/process-compass/adr/0225-credential-departure-split-seats-and-natural-persons/)の決定1): 決定7 の表の行「認証情報を席ごとに分けられない構成」(第3章 3.5.3)を、兼務を禁止した組の席どうしの共有と、別の自然人どうしの共有の2行に分けました。本文は書き換えません。
 
+一部置き換え(→ [ADR-0278](/process-compass/adr/0278-line-of-standard-scope-implementation-example-and-per-section-claim-evidence/) の決定6): 決定5 の第1段落(標準の境を、準拠テンプレートの構成が設定済みになった最初のコミットで定める部分)を、ADR-0278 の決定6 が置き換えました(2026-11-29)。理由(書き換えられる記録を境にしない)は、標準の境の文に残ります。第2段落(記録が無ければ欠落)は、条件つきの箇条として残ります。本文は書き換えません。
+
 ## コンテキスト
 
 [#313](https://github.com/Takenori-Kusaka/process-compass/issues/313) は、本標準の版・適用の終了・逸脱と適合の主張の関係を問いました。指摘をそのまま条項にせず、調査(内部1本・外部1本)、会議体(起草・現場・品質保証と監査・規格・擁護の5つの立場)、突合の順で扱いました。記録は `research/313-deliberation/`(`survey-313-1-internal.md`、`survey-313-2-external.md`、`council-01`〜`05`、`decision.md` の Q-1〜Q-6、`implementation.md`)にあります。
