@@ -4416,6 +4416,11 @@ sections:
     category: explanation
     reason: 本標準の記述が値の扱いを示す語の決まり(起草の規則)。本標準の記述にだけ掛かり、実行主体の挙動を制約しない。「初期値」の語の検出は規定の表現形式の検査(check-provisions)が行う。値ごとの記録の検出は各条項の節のマークで追う(G-1 の IMPL-0371 など)
     issue: 419
+  - key: phase4-process-design/overview#1.7 記述の原則 > 1.7.8 本標準が定めるものと、定めないもの
+    status: none
+    category: explanation
+    reason: 本標準の条項に置く事項の線と、実装の例の位置の説明(起草の規則。本標準の記述にだけ掛かり、実行主体の挙動を制約しない。各条項の適用を狭めない)。線を当てる問いは ADR-0278 の決定1 に置く。値の扱いは 1.7.7 が追う
+    issue: 474
   - key: "phase4-process-design/overview#1.8 関連するフェーズ"
     status: marked
     ids:
@@ -4472,6 +4477,7 @@ sections:
       - IMPL-0308
       - IMPL-0430
       - IMPL-0573
+      - IMPL-1095
     note: 述べられる名の導出は IMPL-0308。担い手の名義の未申告の数え方は IMPL-0430。表明の様式の出力は undelivered(IMPL-0120)。例外承認の件数の併記は undelivered(IMPL-0573。#353)
     issue: 313
   - key: phase4-process-design/overview#1.10 適用の開始と適合の主張 > 1.10.2 適用の表明と適合の主張 > 逸脱の閉じた列挙
