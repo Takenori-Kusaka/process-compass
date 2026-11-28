@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-13)。[ADR-0027](/process-compass/adr/0027-process-name-pit-in/)の「影響」の文(適合の主張は、ゲート判定の記録とテーラリングの宣言による)を、条項として具体化します。[ADR-0028](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/)・[ADR-0050](/process-compass/adr/0050-enforcement-layer-is-not-staged/)・[ADR-0057](/process-compass/adr/0057-organizational-quality-assurance/)を置き換えません。決定1・決定2・決定4 を、[ADR-0083](/process-compass/adr/0083-standard-edition-end-of-application-and-deviation/)が補います(2026-10-24)。決定1 の境は、構成が設定済みになった最初のコミットと読みます。決定2 の「未達または記録の欠落」には、逸脱と列挙に無い離脱が表示の区分として加わります。決定4 の表には、従う本標準の版・逸脱・列挙に無い離脱と、逸脱を伴う適合の主張が加わります。適用の終了は同 ADR の決定2 によります。「影響」の、`check-process-rules` が常駐の規則の節(見出しと本文)を確かめるという記述は、[ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/)の決定2 で規則の単位の照合へ改めました(2026-10-24)。決定7 のうち、「確かめた事実と定めだけを書く」と、持ち込みの要求事項を標準に置かない扱いを、[ADR-0085](/process-compass/adr/0085-adoption-into-existing-repositories/)の決定1 で置き換えました(2026-10-24)。持ち込みの要求事項は第1章 1.10.1 にあり、手順の全体を標準に置かないことは維持します。
 
+一部置き換え(→ [ADR-0278](/process-compass/adr/0278-line-of-standard-scope-implementation-example-and-per-section-claim-evidence/) の決定6): 決定1 のうち、準拠テンプレートの構成の初期化を適用の開始に当てる2文を、ADR-0278 の決定6 が置き換えました(2026-11-29)。2文は、「準拠テンプレートでは、構成の初期化がこれに当たります。」と「準拠テンプレートでは、境は履歴の1コミットで決まり、後から動かせません。」です。本文は書き換えません。
+
 ## コンテキスト
 
 [#306](https://github.com/Takenori-Kusaka/process-compass/issues/306) は、既にコードと履歴があるリポジトリへ本標準を後から入れる場合の扱いを問いました。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/302-310-deliberation/`(`survey-306.md`、`council-B-01`〜`05`、`decision.md` の B-1〜B-4)にあります。
