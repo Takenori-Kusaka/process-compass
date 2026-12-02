@@ -17,6 +17,8 @@ sidebar:
 
 置き換えない決定は次のとおりです。[ADR-0085](/process-compass/adr/0085-adoption-into-existing-repositories/) 決定3(道具に依らない語で書く)は、この書き換えで満たされます。ADR-0200 の決定2〜4・6 と [ADR-0217](/process-compass/adr/0217-b20-exception-use-display-and-record-checks/) は保ちます。2026-11-16 の所有者の方針は ADR ではないため、ステータスの相互の記載はありません。所在と置き換える範囲を、コンテキストと決定2 に書きます。
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定9): 決定8 の表の IMPL-1074 の行は、対象を失ったので外しました(2026-12-02)。
+
 ## コンテキスト
 
 - [#474](https://github.com/Takenori-Kusaka/process-compass/issues/474) は、準拠テンプレートの実装の都合が、標準の条項の形を決めている疑いを問うた。第1章 1.10.1 は適用の開始を実装の構成の最初のコミットで定義し、ADR-0200 決定1 は安全関連部の範囲を構成の鍵で宣言させていた。標準は、起票者の提案をそのまま条項にしない。調査・会議体(5 委員を3巡)・突合を経て、確定の裁定(`30-ruling.md`、2026-11-28)を出した。本 ADR は、その進め方の段1(線を本文に置く。何も壊さない段)の決定である

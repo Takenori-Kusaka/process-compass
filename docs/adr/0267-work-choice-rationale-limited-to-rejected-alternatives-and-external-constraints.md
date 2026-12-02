@@ -17,6 +17,8 @@ sidebar:
 | [ADR-0101](/process-compass/adr/0101-review-scope-depth-and-decision-detection/) | 従う(設計上の選択は 2.6、作業上の選択は 5.5.1 と境を書く) |
 | [ADR-0126](/process-compass/adr/0126-instruction-asset-checks-write-scope-and-agent-records/) | 従う(会話の保存を課さない範囲を、開発の道具に限って明記する) |
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定1): 決定6 の実行の記録の保持(IMPL-0512)は、5.8.2 の要求でなくなりました(2026-12-02)。
+
 ## コンテキスト
 
 - [#457](https://github.com/Takenori-Kusaka/process-compass/issues/457): 第三者の意見。5.5.1 は作業上の選択を記録させるが、理由を求めない。準拠テンプレートの PR 様式だけが「何を・なぜ」を求めていた。決裁者の問い「後から誰が説明できるか」に、通常の変更で答えられない

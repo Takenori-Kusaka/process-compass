@@ -18,6 +18,8 @@ sidebar:
 
 旧 ADR-0054(2026-09-23、process-compass #283)は、マージされなかった未成立の提案です。置き換えの対象にしません(番号は、その後に採用した別の ADR-0054 が使っています)。
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定5): 決定3 の再審の条件 (a) は、「実行基盤が書き込みと通信の既定の拒否を持つこと」と読みます。準拠テンプレートが持つことは条件にしません(2026-12-02)。
+
 ## コンテキスト
 
 [#401](https://github.com/Takenori-Kusaka/process-compass/issues/401) は、2026-09-23 のオーナーの依頼に対して作られた 3 本の Draft PR(process-compass #283、pit-in-template #50・#51)を取り込めないため、審議し直すものです。旧案は、TypeSafe の分類器 Jev で利用者の発話から実行の段階などを推定し、人へ戻す側にだけ働く助言として、既定無効でテンプレートへ同梱する案でした。オーナーは同日に「条件付きで採用」を選びましたが、条件の記録は無く、PR はマージされていません。調査(`research/401-deliberation/survey-401-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/401-deliberation/`)を経ました。弁護の委員は旧案の側に立ちました。

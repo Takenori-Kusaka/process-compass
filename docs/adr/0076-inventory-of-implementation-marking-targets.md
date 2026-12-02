@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-23)。採用済みの ADR の決定を置き換えません。[ADR-0041](/process-compass/adr/0041-scope-is-not-exhaustive/)・[ADR-0048](/process-compass/adr/0048-gate-criteria-source-of-truth/)・[ADR-0057](/process-compass/adr/0057-organizational-quality-assurance/)・[ADR-0061](/process-compass/adr/0061-check-means-on-implementation-marks/)・[ADR-0064](/process-compass/adr/0064-skill-provisions-trace-to-standard/)の決定と突き合わせ、いずれも延長であって矛盾しないことを確かめました(後掲「既存の決定との関係」)。[ADR-0075](/process-compass/adr/0075-acceptance-criteria-coverage-premises-and-ai-findings/) 決定9 の事実の誤りを、同 ADR の本文で直しました(未公開の新 ADR のため)。
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定1): 5.8.2 のマークと、準拠テンプレートがモデルの版を要求として書く扱いは、変更ごとには求めない形になりました(2026-12-02)。
+
 ## コンテキスト
 
 [#292](https://github.com/Takenori-Kusaka/process-compass/issues/292) は、実装マークを足すべき条項を特定する手続を求めました。[実装マークの規約](/process-compass/community/implementation-marking/)は、マークを付けた規定についてだけ降ろし先を追跡します。付け忘れた規定は台帳に現れず、規約の「限界」は「網羅性を機械的に確かめる手段は現時点でありません」と書くだけでした。
