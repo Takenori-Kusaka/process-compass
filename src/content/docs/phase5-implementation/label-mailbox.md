@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-本ページは参考(手引き)です。受信箱のラベルによる引き渡しの要求事項の正本は、[第3章 3.5.5](/process-compass/phase4-process-design/roles-responsibilities/)「受信箱のラベルによる引き渡し」です。ラベルの語彙、状態の遷移、統制の弱化を検知したときの引き渡しも、同節にあります。エスカレーションの段階とラベルの対応は[第7章 7.6](/process-compass/phase4-process-design/exception-escalation/)、受信箱の確認を自分のロールに限ることは[第3章 3.5.3](/process-compass/phase4-process-design/roles-responsibilities/)によります。本ページは、GitHub の上での実装の形を示します。適合の条件には数えません([第1章 1.8](/process-compass/phase4-process-design/overview/))。
+本ページは参考(手引き)です。受信箱のラベルによる引き渡しの要求事項の正本は、[第3章 3.5.5](/process-compass/phase4-process-design/roles-responsibilities/)「受信箱のラベルによる引き渡し」です。統制の弱化を検知したときの引き渡しも、同節にあります。ラベルの語彙と状態の遷移は、本ページの実装の例です。エスカレーションの段階とラベルの対応は[第7章 7.6](/process-compass/phase4-process-design/exception-escalation/)、受信箱の確認を自分のロールに限ることは[第3章 3.5.3](/process-compass/phase4-process-design/roles-responsibilities/)によります。本ページは、GitHub の上での実装の形を示します。適合の条件には数えません([第1章 1.8](/process-compass/phase4-process-design/overview/))。
 
 ## 設計の背景: 割り込み崩壊の防止
 
@@ -130,6 +130,66 @@ for l in needs-dev dev-done qm-blocked ready-to-merge needs-audit needs-platform
   echo "issue=$(gh issue list --label "state:$l" --state open --json number --jq 'length') pr=$(gh pr list --label "state:$l" --state open --json number --jq 'length')"
 done
 ```
+
+## ラベルの語彙と状態の遷移の例
+
+次の語彙と遷移は、GitHub のラベルで引き渡しを実装する一例です。本標準は、状態の名と道具を定めません(第3章 3.5.5)。
+
+| ラベル | 状態 | 付ける席 | 次に動く席 |
+| --- | --- | --- | --- |
+| `state:needs-dev` | 価値責任者・技術判断者・事業決裁者が、判断の後に開発者へ着手を渡した | 価値責任者・技術判断者・事業決裁者 | 開発者 |
+| `state:dev-done` | 開発者が実装と自動検証を終え、確認へ渡した。または、出荷判定者が判定記録の無い作業単位を独立レビュアへ戻した | 開発者・AI維持管理者・出荷判定者 | 独立レビュア(G-6 が省略・未達の構成では出荷判定者) |
+| `state:qm-blocked` | 独立レビュアが G-6 で、または出荷判定者が記録の突合で、差し戻した | 独立レビュア・出荷判定者 | 開発者 |
+| `state:ready-to-merge` | 独立レビュアが G-6 の判定記録を作成し、取り込みを待つ | 独立レビュア | 出荷判定者 |
+| `state:needs-audit` | 監査を依頼した | 価値責任者 | 監査担当 |
+| `state:needs-platform` | 検査・試験の装置、エージェントの指示資産(強制層)の変更を依頼した | 価値責任者・開発者・独立レビュア・出荷判定者 | AI維持管理者 |
+| `state:needs-po` | 価値の判断が必要 | 誰でも | 価値責任者 |
+| `state:needs-tech` | 技術設計の判断(G-3)が必要 | 誰でも | 技術判断者 |
+| `state:needs-owner` | 事業決裁者の決裁または追認が必要 | 誰でも | 事業決裁者 |
+
+| 現在の状態 | 席 | 遷移の契機 | 遷移先 |
+| --- | --- | --- | --- |
+| `state:needs-dev` | 開発者 | 実装と自動検証を終え、確認へ渡す | `state:dev-done` |
+| `state:needs-dev` | 開発者 | 実装中に価値・事業の判断が要ると分かった | `state:needs-po` または `state:needs-owner` |
+| `state:dev-done` | 独立レビュア | G-6 で差し戻しを判定記録へ書く | `state:qm-blocked` |
+| `state:dev-done` | 独立レビュア | G-6 の判定記録を作成し、承認する | `state:ready-to-merge` |
+| `state:dev-done` | 出荷判定者(G-6 が省略・未達の構成) | 記録の突合で差し戻す | `state:qm-blocked` |
+| `state:dev-done` | 出荷判定者(G-6 が省略・未達の構成) | G-6 の省略・未達を開示して取り込む | (完了。ラベルは残してよい) |
+| `state:qm-blocked` | 開発者 | 差し戻しへの対応を終え、自動検証が通った | `state:dev-done` |
+| `state:ready-to-merge` | 出荷判定者 | G-6 の判定記録が無く、着手せずに判定者へ差し戻す | `state:dev-done` |
+| `state:ready-to-merge` | 出荷判定者 | 記録の突合で差し戻す | `state:qm-blocked` |
+| `state:ready-to-merge` | 出荷判定者 | 取り込む | (完了。ラベルは残してよい) |
+| `state:needs-po` | 価値責任者 | 判断を記録に残す | 次に動く席のラベル |
+| `state:needs-tech` | 技術判断者 | G-3 の判定記録を作成し、採否と却下の理由を ADR に残す | 次に動く席のラベル。差し戻しは `state:needs-po` |
+| `state:needs-owner` | 事業決裁者 | 決裁を記録に残す | 次に動く席のラベル |
+| `state:needs-audit` | 監査担当 | 監査の判定を終える | `state:needs-po`(理由を添える) |
+| `state:needs-platform` | AI維持管理者 | 装置・指示資産の変更を終える | `state:dev-done`(自分の変更を自分で承認しない) |
+
+統制の弱化を検知したときは、`state:needs-platform` で渡します。取り消せない操作に当たる場合と、ガード・検証のゲート・重要なテストを削除する場合は、`state:needs-owner` を併記します。価値責任者へは `state:needs-po` で渡します。
+
+## 作業領域の分け方の例
+
+兼務を禁じた役割の作業を分けた文脈で行うために([第3章 3.5.1](/process-compass/phase4-process-design/roles-responsibilities/))、役割ごとに作業ディレクトリ(git clone または git worktree)を分ける構成の例を示します。
+
+```
+<作業ルート>/
+ ├── <リポジトリ名>-po       (価値責任者: 受入基準・PO判断)
+ ├── <リポジトリ名>-dev      (開発者: 実装・単体テスト)
+ ├── <リポジトリ名>-review   (独立レビュア: 独立レビュー)
+ ├── <リポジトリ名>-ship     (出荷判定者: 出荷判定・マージ)
+ ├── <リポジトリ名>-owner    (事業決裁者: 決裁)
+ ├── <リポジトリ名>-audit    (監査担当: 適合性監査)
+ └── <リポジトリ名>-platform (AI維持管理: 検査・CI/CD基盤)
+```
+
+分ける理由は3つです。
+
+- **「作成者 ≠ 承認者」の強制**: ディレクトリの分離に加えて、兼務を禁止した組の役割どうしで認証情報(GitHub トークンなど)を分けると、開発のセッションの AI はマージ権限へ物理的に届きません。全ロールが同一の認証情報を共有する構成では、この強制は成立しません
+- **AI コンテキストの汚染とインデックスの破損の防止**: 単一の作業コピーを複数のエージェントが同時に変更すると、`.git/index` のロック競合や破損が起き、前段の未確定な途中状態が他の役割の判断を歪める
+- **非同期協調**: ロール間のやり取りが、文書・コミット・PR・ラベルなどの検証可能な証跡を経由する。口頭やチャットの非公式な合意を排除し、トレーサビリティを保つ
+
+同じ役割の中で複数の実行主体を並行して走らせる場合は、実行主体ごとに作業ツリーを分けると、ファイルの上書きと索引の破損を避けられます。
+
 
 ## 関連するページ
 
