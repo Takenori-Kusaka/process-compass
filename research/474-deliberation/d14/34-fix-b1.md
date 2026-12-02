@@ -29,3 +29,7 @@
 
 ## 検査
 textlint(変えた md)・lint:impl・evidence・scope・provisions・dekimasu・tone・citations・check-template-drift・test:fields は通った。lint:refs は test-failure-projection(CRLF)だけで落ちる。template の試験は model-adoption 32・trial-checklist 28・next-records 159 が通った。
+
+## 2 巡目(`35-check-b2.md`。高 0・中 4・低 5)の扱い(議長)
+
+9 件とも「直した文」のとおりに反映した。N2 の EV-0356 は、対象を残した定めに合わせて第8章へ戻した。突合は 2 巡で閉じる。

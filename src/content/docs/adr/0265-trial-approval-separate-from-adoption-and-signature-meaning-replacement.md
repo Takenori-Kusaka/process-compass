@@ -15,7 +15,7 @@ sidebar:
 
 次の決定は置き換えません。ADR-0116 決定1・4・6、[ADR-0057](/process-compass/adr/0057-organizational-quality-assurance/)、[ADR-0013](/process-compass/adr/0013-enablement-by-bounded-trial/)、[ADR-0175](/process-compass/adr/0175-assign-445-450-undelivered-to-adopter-or-template/)、[ADR-0264](/process-compass/adr/0264-gate-record-by-property-and-reference-attribution/)。
 
-一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定3(免除の期限の後も、期限内の署名は署名の時点の文書で読むこと)と、決定5・7 のうち、試行前チェックリストの全項目の確認と、チェックリストの行の存在を `presence` とすること。決定2・6 は残る。
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定3(免除の期限の後も、期限内の署名は署名の時点の文書で読むこと)と、決定5 のうち、試行前チェックリストの全項目の確認。決定1・2・4・6・7 は残る。
 
 ## コンテキスト
 
