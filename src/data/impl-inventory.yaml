@@ -2279,8 +2279,7 @@ sections:
       - IMPL-0476
       - IMPL-0477
       - IMPL-0478
-      - IMPL-0479
-    note: "対象を製品のすべてのスタックとし宣言の外のスタックを通さないこと・表示の語は IMPL-0476(第1段)、除外の行の欄と区分と基準7 に効かないことは IMPL-0477、除外の一覧の同時変更と変更の承認は IMPL-0478、複数のアダプタ(第2段)は IMPL-0479(降りていない。実機の確認を条件に #361 へ寄せた)"
+    note: "対象を製品のすべてのスタックとし宣言の外のスタックを通さないこと・表示の語は IMPL-0476、除外の行の欄と区分と基準7 に効かないことは IMPL-0477、除外の一覧の同時変更と変更の承認は IMPL-0478"
     issue: 363
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > 判定のコードの読み元
     status: marked
@@ -2555,7 +2554,6 @@ sections:
       - IMPL-1071
       - IMPL-1072
       - IMPL-1073
-      - IMPL-1074
       - IMPL-1075
       - IMPL-1076
       - IMPL-1077
@@ -2592,7 +2590,7 @@ sections:
         status: marked
         ids:
           - IMPL-1073
-    note: 範囲の判定・範囲の外の識別・使う構成の条件・配備の検出は fixture の試験(IMPL-1069〜1071)。実機は IMPL-1072、累積の差分の組は IMPL-1074、workflows の外の配備は IMPL-1075、読んだ中身の質は IMPL-1077。記録の独立性は IMPL-1068(同じ G-6 の節の足し手の条件)。委任との分離と区分の確定の時点は IMPL-0062(3.8.1)
+    note: 範囲の判定・範囲の外の識別・使う構成の条件・配備の検出は fixture の試験(IMPL-1069〜1071)。実機は IMPL-1072、workflows の外の配備は IMPL-1075、読んだ中身の質は IMPL-1077。記録の独立性は IMPL-1068(同じ G-6 の節の足し手の条件)。委任との分離と区分の確定の時点は IMPL-0062(3.8.1)
     issue: 466
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-6 独立レビュー(独立レビュア・応答1営業日 / 判定2営業日) > 未達のまま出荷する場合の例外承認
     status: marked
@@ -3792,7 +3790,6 @@ sections:
       - IMPL-0203
       - IMPL-0204
       - IMPL-0486
-      - IMPL-0487
       - IMPL-0488
       - IMPL-0489
       - IMPL-0490
@@ -4467,7 +4464,6 @@ sections:
       - IMPL-0315
       - IMPL-0316
       - IMPL-0317
-      - IMPL-0324
       - IMPL-0081
       - IMPL-0076
     issue: 316
