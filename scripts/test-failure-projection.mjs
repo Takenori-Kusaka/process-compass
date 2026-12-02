@@ -1,75 +1,96 @@
-// 困りごと起点の投影表の検査(check-failure-projection.mjs)の変異試験(Issue #456 / ADR-0266)
+// 困りごと起点の投影表の検査(check-failure-projection.mjs)の変異試験(ADR-0266 / ADR-0280)
 //
-// 検査が既知の違反で落ちることを確かめる。実物の表を1か所ずつ壊し、条件 (a)〜(g) のそれぞれが検出されることと、
-// 適合する実物が通ることを確かめる。
-// 注意: 試験は実物の表の文字列を前提に壊す。行を改めるときは、本試験の前提の文字列も直す。審議中の行の試験は、実物の行11 から作った土台(deliberatingBase)で行う
+// 検査が既知の違反で落ちること(陽性)と、適合する形が通ること(陰性)を、条件 (a)〜(g) ごとに対で確かめる。
+// 実物の表の文に依らないよう、小さい見本の文書で試す。実物の表は、対照として1回だけ通す。
 //
 //   node scripts/test-failure-projection.mjs
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkProjection, loadMarks, markSources, readMarks, splitParts, TARGET } from './check-failure-projection.mjs';
+import { checkProjection, END, HEADER, readH1Kinds, rowRefs, START, TARGET } from './check-failure-projection.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const text = fs.readFileSync(path.join(ROOT, 'src/content/docs', TARGET), 'utf8');
-const marks = loadMarks();
+const real = fs.readFileSync(path.join(ROOT, 'src/content/docs', TARGET), 'utf8');
 
 let passed = 0;
 function test(name, fn) { fn(); passed += 1; console.log(`  ok ${name}`); }
-const run = (t = text, m = marks) => checkProjection(t, m);
-const detects = (problems, re) => assert.ok(problems.some((p) => re.test(p)), `検出されない: ${re}\n${problems.join('\n')}`);
-/** 表の中だけの置換(1回) */
-function mutateIn(base, from, to) {
-  const s = base.indexOf('<!-- failure-projection:start -->'); const e = base.indexOf('<!-- failure-projection:end -->');
-  const table = base.slice(s, e);
-  assert.ok(table.includes(from), `試験の前提: 表に「${from}」がある`);
-  return base.slice(0, s) + table.replace(from, to) + base.slice(e);
-}
-const mutate = (from, to) => mutateIn(text, from, to);
-// 審議中の行の試験の土台。実物の表に審議中の行が無い間も (g) を試せるように、行11(仕様そのものが誤っている)を正しい形の審議中の行にする
-const DELIB = '審議中(#455、2026-11-27 時点)';
-const deliberatingBase = mutateIn(mutate('| 無い | 開示 | 開示:', '| 無い | 審議中 / 開示 | 開示:'), '| H.2、H.11 | — |', `| H.2、H.11 | ${DELIB} |`);
-const mutateDelib = (to) => mutateIn(deliberatingBase, DELIB, to);
-const withMark = (id, over) => new Map([...marks, [id, { ...marks.get(id), ...over }]]);
 
-test('対照: 実物の表は通る', () => assert.deepEqual(run(), []));
-test('マークの読み: state と check を読む', () => {
-  const m = readMarks(['<!-- impl IMPL-9999 target=x state=undelivered check=manual plan=adopter note="a" -->']);
-  assert.deepEqual(m.get('IMPL-9999'), { state: 'undelivered', check: 'manual' });
+const row = (cells) => `| ${cells.join(' | ')} |`;
+const H1 = [
+  '#### 従来の担保と、AI の作り手で変わる点', '',
+  '| # | 種別 | 従来 |', '| --- | --- | --- |',
+  '| 1 | 崩れた | a |', '| 2 | 表に出た | b |', '| 3 | 同じ | c |', '',
+  '#### 保証の根拠', '', '| 9 | 同じ | 対比の表の外 |', '',
+].join('\n');
+const GOOD = ['困りごと', '**人でも弱かった**。読みが緩んだ(H.1 行2)。', '定める。', '道具。', '証跡: 項目1。条項: G-5'];
+const doc = ({ header = HEADER, rows = [GOOD] } = {}) => [H1, START, row(header), row(header.map(() => '---')), ...rows.map(row), END, ''].join('\n');
+/** 見本の行の1つのセルだけを替える */
+const withCell = (i, v) => doc({ rows: [GOOD.map((c, j) => (j === i ? v : c))] });
+const conventional = (v) => withCell(1, v);
+const passes = (t) => assert.deepEqual(checkProjection(t), []);
+/** 狙った条件だけで落ちること(別の条件で落ちて通ったことにしない) */
+const fails = (t, cond) => {
+  const p = checkProjection(t);
+  assert.ok(p.length > 0 && p.every((x) => x.startsWith(cond)), `「${cond}」だけで落ちること: ${JSON.stringify(p)}`);
+};
+
+test('対照: 実物の表は通る', () => passes(real));
+test('対照: 実物の H.1 の対比の表を読む', () => assert.equal(readH1Kinds(real).size > 0, true));
+test('対照: 見本は通る(改行が CRLF でも通る)', () => { passes(doc()); passes(doc().replace(/\n/g, '\r\n')); });
+test('囲みが無い・2組あると落ちる', () => {
+  fails(doc().replace(END, ''), '表の囲み');
+  fails(doc() + START + END, '表の囲み');
 });
-test('区分の分割: 括弧の中の「/」で分けない', () => assert.deepEqual(splitParts('人(a/b)/ 開示'), ['人(a/b)', '開示']));
-test('囲みが無ければ落ちる', () => detects(run(text.replace('<!-- failure-projection:end -->', '')), /囲み/));
-test('(a) 見出しの列が違えば落ちる', () => detects(run(mutate('| 困りごと | 止める場所 |', '| 困りごと | 止める所 |')), /\(a\)/));
-test('(a) 列の数が違えば落ちる', () => detects(run(mutate('| AI の作業量を、人が確かめきれない |', '| 余分 | AI の作業量を、人が確かめきれない |')), /7個/));
-test('(b) 実在しない IMPL を引くと落ちる', () => detects(run(mutate('IMPL-0682', 'IMPL-9998')), /\(b\).*IMPL-9998/));
-test('(c) 語彙の外の区分は落ちる', () => detects(run(mutate('/ 人(G-6 基準1・2)/ 開示', '/ 半自動(G-6 基準1・2)/ 開示')), /\(c\)/));
-test('(d) 未達の升に state=delivered の IMPL があると落ちる', () => detects(run(text, withMark('IMPL-1061', { state: 'delivered' })), /\(d\).*IMPL-1061/));
-test('(d) 区分の外に state=undelivered の IMPL があると落ちる', () => detects(run(text, withMark('IMPL-0682', { state: 'undelivered' })), /\(d\).*IMPL-0682/));
-test('(e) 機械が止める に check=machine の IMPL が無いと落ちる', () => detects(run(text, withMark('IMPL-0142', { check: 'manual' })), /\(e\)/));
-test('(e) 機械が止める に state=delivered の IMPL が無いと落ちる', () => detects(run(text, withMark('IMPL-0474', { state: 'undelivered' })), /\(e\)/));
-test('(f) 最も弱い止め方が導かれる値と違えば落ちる', () => detects(run(mutate('開示: 人のレビューが全行を', '人: 人のレビューが全行を')), /\(f\) 行1/));
-test('(f) 最も弱い止め方の先頭の値が無ければ落ちる', () => detects(run(mutate('人: 機械検査で確かめられない', '機械検査で確かめられない')), /\(f\) 行2/));
-test('(c) 値の前方一致(人工知能が止める)は落ちる', () => detects(run(mutate('/ 人(G-6 基準1・2)/ 開示', '/ 人工知能が止める(G-6 基準1・2)/ 開示')), /\(c\)/));
-test('(d) 未達の部分に IMPL が無いと落ちる', () => detects(run(mutate('未達(IMPL-1061。複数コミットを1つにまとめるマージで、途中のコミットの Agent-Run・Agent-Assets が既定ブランチに残らないと読める。EV-0367)', '未達(複数コミットのスカッシュ)')), /\(d\).*IMPL が無い/));
-test('(b) 仮番号の IMPL は落ちる', () => detects(run(mutate('IMPL-1061。複数コミットを1つにまとめるマージで', 'IMPL-TBD-457-1。複数コミットを1つにまとめるマージで')), /\(b\).*仮番号/));
-test('(g) 土台: 正しい形の審議中の行は通る', () => assert.deepEqual(run(deliberatingBase), []));
-test('(g) 審議中の表示が定めた形でないと落ちる', () => detects(run(mutateDelib('審議中(#455、2026-11-27 時点 参考)')), /\(g\) 行11/));
-test('マークの読み: 囲みのコードの中の例を読まない', () => {
-  const m = readMarks(['```\n<!-- impl IMPL-9997 target=x state=delivered note="a" -->\n```']);
-  assert.equal(m.has('IMPL-9997'), false);
+test('H.1 の対比の表を読めないと落ちる', () => fails(doc().replace('#### 従来の担保', '#### 旧い担保'), 'H.1 の対比の表'));
+test('H.1 の読み: 対比の表の外の行を読まない', () => assert.deepEqual([...readH1Kinds(H1)], [[1, '崩れた'], [2, '表に出た'], [3, '同じ']]));
+test('行の参照の読み: 1つ・並べた形', () => {
+  assert.deepEqual(rowRefs('(H.1 行2)。(H.1 行3・5)(H.1 行1、行7)'), [2, 3, 5, 1, 7]);
+  assert.deepEqual(rowRefs('H.1 の表、行2'), []);
 });
-test('マークの読み: 規約と台帳を読むファイルから除く', () => {
-  const sep = path.sep;
-  const files = [`a${sep}x.md`, `a${sep}community${sep}implementation-marking.md`, `a${sep}community${sep}implementation-ledger.md`];
-  assert.deepEqual(markSources(files), [`a${sep}x.md`]);
+test('(a) 見出しの語・並びが違うと落ちる', () => {
+  fails(doc({ header: ['困りごと', '区分', ...HEADER.slice(2)] }), '(a)');
+  fails(doc({ header: [HEADER[0], HEADER[2], HEADER[1], HEADER[3], HEADER[4]] }), '(a)');
 });
-test('(b) 仮番号の別の形(小文字・全角ハイフン・下線・3桁・5桁)は落ちる', () => {
-  for (const w of ['impl-tbd-1', 'IMPL‐TBD', 'IMPL_TBD', 'IMPL-045', 'IMPL-04870'])
-    detects(run(mutate('EV-0367)/ 開示', `EV-0367。${w})/ 開示`)), /\(b\)/);
+test('(a) 行の列の数が違うと落ちる', () => fails(doc({ rows: [[...GOOD, '余分']] }), '(a)'));
+test('(b) 行が無いと落ちる。1行あれば通る', () => { fails(doc({ rows: [] }), '(b)'); passes(doc({ rows: [GOOD] })); });
+test('(c) 空・「—」だけのセルは落ちる。文の中の「—」は通る', () => {
+  for (const v of ['', '—', '-']) for (const i of [0, 2, 3, 4]) fails(withCell(i, v), '(c)');
+  passes(withCell(3, '道具 — 値'));
 });
-test('(g) 審議中の表示の日付が実在しないと落ちる', () => detects(run(mutateDelib('審議中(#455、2026-13-45 時点)')), /\(g\) 行11/));
-test('(g) 審議中の行に日付が無いと落ちる', () => detects(run(mutateDelib('審議中(#455)')), /\(g\) 行11/));
-test('(g) 審議中の行に番号が無いと落ちる', () => detects(run(mutateDelib('審議中(2026-11-27 時点)')), /\(g\) 行11/));
-test('(g) 審議中でない行の表示が「—」でないと落ちる', () => detects(run(mutate('| G-5 基準1〜8、G-6 基準1・2、', '| G-5 基準1〜8、G-6 基準1・2、').replace(/(H\.9 問2・6 \| )—/, '$1審議中(#454、2026-11-27 時点)')), /\(g\) 行1/));
+test('(d) 5つの語は通る', () => {
+  passes(conventional('**いまも効く**。別の人が見た(H.1 行3)。'));
+  passes(conventional('**人でも弱かった**。緩んだ(H.1 行2)。'));
+  passes(conventional('**AI では崩れた**。説明できた(H.1 行1)。'));
+  passes(conventional('**従来も防げていない**。防ぐ手段が無かった。'));
+  passes(conventional('**根拠を言えない**。行が無い。'));
+});
+test('(d) 5つの外の語・語の無い文・語の前方一致は落ちる', () => {
+  for (const v of ['**防げた**。(H.1 行3)', '人が見た(H.1 行2)。', '**いまも効くはず**。(H.1 行3)', '**いまも効く** (H.1 行3)', '**toString**。']) fails(conventional(v), '(d)');
+});
+test('(e) 実在しない H.1 の行を引くと落ちる(従来の列・ほかの列)', () => {
+  fails(conventional('**人でも弱かった**。(H.1 行2・9)'), '(e)');
+  fails(withCell(4, '条項: H.1 行99'), '(e)');
+  passes(withCell(4, '条項: H.1 行3'));
+});
+test('(f) 種別が語と合わないと落ちる。合う行が1つあれば、ほかの行を添えても通る', () => {
+  fails(conventional('**いまも効く**。(H.1 行1)'), '(f)');
+  fails(conventional('**AI では崩れた**。(H.1 行2)'), '(f)');
+  fails(conventional('**人でも弱かった**。(H.1 行3)'), '(f)');
+  passes(conventional('**人でも弱かった**。別の人が見た(H.1 行3)。緩んだ(H.1 行2)。'));
+});
+test('(f) 行を引かない語: 「変えていない統制」と書いた「いまも効く」だけが通る', () => {
+  passes(conventional('**いまも効く**。変えていない統制である。'));
+  fails(conventional('**いまも効く**。前から要る。'), '(f)');
+  fails(conventional('**人でも弱かった**。変えていない統制である。'), '(f)');
+});
+test('(f) 「根拠を言えない」が行を引くと落ちる。「従来も防げていない」は引いても通る', () => {
+  fails(conventional('**根拠を言えない**。(H.1 行2)'), '(f)');
+  passes(conventional('**従来も防げていない**。(H.1 行3)'));
+});
+test('(g) 実装マークの番号があると落ちる(表記の揺れを含む)。表の外と、別の語は通る', () => {
+  for (const w of ['IMPL-0142', 'impl-tbd-1', 'IMPL_0142', 'IMPL‐TBD']) fails(withCell(2, `定める(${w})。`), '(g)');
+  passes(`${doc()}\nIMPL-0142\n`);
+  passes(withCell(3, 'implementation の例。'));
+});
 console.log(`${passed} 件の試験が通りました`);
