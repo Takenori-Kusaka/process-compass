@@ -329,7 +329,7 @@ function renderLedger(rows, sections, entries) {
   out.push(`| ${MACHINE_UNDELIVERED} | 決定可能な条件で書けるが、試験を持たない。いま機械が確かめているのではない | ${counts.machineUndelivered} |`);
   out.push(`| ${CHECKS.presence} | 機械が確かめるのは、規則を運ぶ単位(欄・キー・行・ファイル)の有無までである | ${counts.presence} |`);
   out.push(`| ${CHECKS.judge} | 基準が書けて、読んで当てはめる確認。**判定が動いている件数ではない**。置いていない間は、注記の確かめる者が読む。当たるかは別で、測るまでは未測定である | ${counts.judge} |`);
-  out.push(`| ${CHECKS.manual} | 人にしか決められない規定。確かめる者と時点は注記に書く | ${counts.manual} |`);
+  out.push(`| ${CHECKS.manual} | 人にしか決められない規定と、まだ分け直していない規定(下の段落)。確かめる者と時点は注記に書く | ${counts.manual} |`);
   out.push('');
   out.push(
     `「${CHECKS.machine}」について検査が確かめるのは、試験(全件の表の試験の列)が違反の入力で検出する場面(落ちる、または件数・一覧・警告に出る)と適合の入力で通る場面の対を別の行の目印で持つこと、必須の集約から結線の不備なく実行されることまでです。` +

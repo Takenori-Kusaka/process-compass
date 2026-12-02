@@ -11,11 +11,14 @@ sidebar:
 
 | 置き換える対象 | 範囲 | 本 ADR の決定 |
 | --- | --- | --- |
-| [ADR-0061](/process-compass/adr/0061-check-means-on-implementation-marks/) 決定1 | `check` の値(`machine`・`presence`・`manual`)を 3 値とする部分。`state` を 2 値に保つこと、`check` を独立に書くことは残る | 決定1・決定2 |
+| [ADR-0061](/process-compass/adr/0061-check-means-on-implementation-marks/) 決定1 | `check` の値(`machine`・`presence`・`manual`)を 3 値とする部分と、`manual` の意味(「機械は確かめない」を「人にしか決められない。または未分類」へ)。`state` を 2 値に保つこと、`check` を独立に書くことは残る | 決定1・決定2 |
 | [ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/) 決定1 | `check=machine` に試験を名指させる部分のうち、`state=undelivered` の `machine`。`delivered` の `machine` の要件は残る | 決定2 |
-| [ADR-0266](/process-compass/adr/0266-failure-projection-in-appendix-h-with-hand-written-stop-categories/) 決定3・決定4・決定5 | 止め方の区分(6 値)・「最も弱い止め方」・審議中の列・区分に関わる機械の検査 (d)〜(g) | 決定4 |
+| [ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/) 決定1 | 「迷ったら弱い値を書く」。規約は、実行して確かめられる正しさは `machine`、基準が書けないものと決められないものは `manual` とする | 決定1・決定2 |
+| [ADR-0266](/process-compass/adr/0266-failure-projection-in-appendix-h-with-hand-written-stop-categories/) 決定3・決定4・決定5 | 止め方の区分(6 値)・「最も弱い止め方」・審議中の列・区分に関わる機械の検査 (b)〜(g)(IMPL の実在・区分の語彙を含む) | 決定4 |
 | ADR-0266「採らなかった案」 | 「未達を H.11・I.9 の一般論へ送ること」「審議中の Issue 番号を本文に書かない」「区分を実装台帳の『検査の手段』から導く」の 3 行 | 決定4・決定5 |
 | [ADR-0268](/process-compass/adr/0268-failure-projection-row-provenance-disclosed-without-occurrence-evidence-column/) 決定8 | 機械の検査(`scripts/check-failure-projection.mjs`)を変えないこと | 決定4 |
+| [ADR-0268](/process-compass/adr/0268-failure-projection-row-provenance-disclosed-without-occurrence-evidence-column/) 決定5 | 13 行目の区分を `機械が止める` とし、止まらない部分を「最も弱い止め方」の欄に書くこと。行を置くことと出所の分類は残る | 決定4 |
+| [ADR-0269](/process-compass/adr/0269-trace-start-at-pr-body-and-research-record-scope-unchanged/) 決定1 | H.3 の「何をしたか」「なぜそう作ったか」の 2 行を分けた理由(止め方の区分が違う)。2 行を保つ理由は、従来の担保と、残す記録が違うことである | 決定4 |
 
 従う決定は次のとおりです。[ADR-0277](/process-compass/adr/0277-ai-review-intake-range-written-by-team-in-prep-document-with-sampling-audit/)(AI のレビューを、人の判定と承認のどちらにも数えない)、[ADR-0054](/process-compass/adr/0054-seat-accountable-performer/)(責任を負う担い手は人)、[ADR-0026](/process-compass/adr/0026-evidence-level-marking/)(根拠水準のマーク)。
 
@@ -34,7 +37,7 @@ sidebar:
 - 区分は、いま道具があるか、組織が置いているかで切らない。区分に入ることは、判定に数えること・人の確認を減らすこと・道具を置くことのどれも意味しない
 - 実行して確かめられる正しさは、判定に入れずテストで確かめる。基準が書けないもの、人が必ず決める範囲(第8章の下限)とゲートの判定・承認は、基準が書けても人に置く
 - 判定は外れる。外れ方(誤りを見逃す側へ寄る測定が多く、正しいものを落とす測定もある。実行なしの正誤は当てにならない。同系統の誤りは相関する。狭い照合は揃いやすい)を H.4 に書く。数字は本文に出さない。「テストの代わりにならない」は本標準の判断として書く
-- **新しい義務にしない**。抜き取りを要するのは、既存どおり、検出の層に数えるとき・取り込みの材料に数えるときだけである。数えない助言に抜き取りは要らない
+- **新しい義務にしない**。当たり外れは、別の人が抜き取って原資料で確かめれば分かる(区分の性質の説明)。何を要するかは既存の定めのままで、検出の層に数える条件は H.4 の5条件、取り込みの材料に数える条件は第8章(抜き取りの監査を含む)による。数えない助言には、どちらも要らない
 
 ### 2. 実装マークに `check=judge` を足す
 
@@ -86,7 +89,7 @@ sidebar:
 
 ## 影響
 
-- 採用者への新しい義務は課さない。抜き取りを要する場面は、既存の H.4 の 5 条件のままである
+- 採用者への新しい義務は課さない。抜き取りを要するのは、準備物に AI のレビューで取り込む行を書いたときのままである。検出の層に数える条件は、既存の H.4 の5条件のままである
 - 台帳の `judge` は、判定が動いていることを意味しない。誤読は、件数の表の意味の欄と規約で受ける。3 区分の範囲は、`manual` の分け直しまで台帳に完全には現れない
 - H.3 の表が実装の例の挙動を書かなくなるため、機械が止めると書く行に試験つきの実装があることの検査は無くなる。実装の例の状態は実装台帳が持つ
 - 2 委員はいずれも AI で同じ系統である。出典の測定は、開発の成果物の 1 件ごとの合否を測ったものではない

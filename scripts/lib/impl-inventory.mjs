@@ -413,13 +413,15 @@ export const OVERDUE_PREFIX = '見直しの年月を過ぎた計画(予定): ';
 export const CHECK_VALUES = ['machine', 'presence', 'judge', 'manual'];
 /** presence の注記に書く、規則を運ぶ単位(ADR-0084 決定1)。より粗い単位(節の見出し)の確認は manual とする */
 export const PRESENCE_UNIT_RE = /単位:\s*(欄|キー|行|ファイル)/;
+/** 語の後に、空でない値(次の語ではないもの)を求める */
+const VAL = '\\s*(?!基準[::]|確かめる者[::]|決定可能な条件[::])[^\\s。、]';
 /** manual の注記に書く、確かめる者(ADR-0061 決定1・ADR-0084 決定1。#314 の突合 X-6) */
-export const MANUAL_WHO_RE = /確かめる者[::]|人が確かめるのは/;
+export const MANUAL_WHO_RE = new RegExp(`確かめる者[::]${VAL}|人が確かめるのは[、,]?${VAL}`);
 /** judge の注記に書く、照らす基準と、当たり外れを抜き取りで見る者(ADR-0280) */
-export const JUDGE_BASIS_RE = /基準[::]/;
-export const JUDGE_WHO_RE = /確かめる者[::]/;
+export const JUDGE_BASIS_RE = new RegExp(`基準[::]${VAL}`);
+export const JUDGE_WHO_RE = new RegExp(`確かめる者[::]${VAL}`);
 /** state=undelivered の machine の注記に書く、決定可能な条件(ADR-0280) */
-export const DECIDABLE_RE = /決定可能な条件[::]/;
+export const DECIDABLE_RE = new RegExp(`決定可能な条件[::]${VAL}`);
 /** 降りていない規定の計画(ADR-0084 決定4)。state は 2 値のまま、別の属性で持つ */
 export const PLANS = { scheduled: '予定', adopter: '採用者が実装する' };
 
@@ -435,7 +437,10 @@ export function markAttrProblems(attrs, { noAdopter = false } = {}) {
     if (attrs.state !== 'undelivered') {
       out.push('check=machine に test= がありません。違反と適合の対を持つ試験のファイルを名指してください。試験が無ければ presence・judge・manual へ下げます(state=undelivered に限り、試験の無い machine を受けます)');
     } else if (!DECIDABLE_RE.test(attrs.note ?? '')) {
-      out.push('state=undelivered の check=machine(試験なし)の注記に、決定可能な条件(「決定可能な条件: 」。値の一致・存在・構文)がありません。書けなければ judge か manual です');
+      out.push('state=undelivered の check=machine(試験なし)の注記に、決定可能な条件(「決定可能な条件: 」に続く値。値の一致・存在・構文)がありません。書けなければ judge か manual です');
+    }
+    if (attrs.state === 'undelivered' && !JUDGE_WHO_RE.test(attrs.note ?? '')) {
+      out.push('state=undelivered の check=machine(試験なし)の注記に、確かめる者(「確かめる者: 」に続く値)がありません。試験が無い間に読む者を書きます');
     }
   }
   if (attrs.test && attrs.check !== 'machine') out.push(`test= は check=machine のマークだけに書きます(check=${attrs.check ?? 'なし'})`);
