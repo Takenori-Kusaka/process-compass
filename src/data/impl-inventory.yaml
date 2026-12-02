@@ -2943,7 +2943,7 @@ sections:
   - key: phase4-process-design/gate-criteria#タスクの分割基準 > この基準の見直し
     status: none
     category: explanation
-    reason: 本標準の基準の見直しの契機と手続(2027-08 の棚卸し、基準の変更は本文を直接書き換えず ADR を起票する)。本標準の改訂の手続であり、案件の実行主体の挙動を縛る文ではない(起草・保守の規則。第1章 1.7.7 の先例)。能力依存の定数の再評価の契機は第3章 3.12.12 側で追う
+    reason: 本標準の基準の見直しの契機と手続(2027-08 の棚卸し、基準の変更は本文を直接書き換えず ADR を起票する)。本標準の改訂の手続であり、案件の実行主体の挙動を縛る文ではない(起草・保守の規則。第1章 1.7.7 の先例)
     issue: 324
   - key: phase4-process-design/gate-criteria#レビュー SLA と滞留の措置
     status: none

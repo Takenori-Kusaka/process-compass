@@ -51,7 +51,7 @@ graph LR
 | --- | --- |
 | T-0 | [Git 戦略](/process-compass/phase5-implementation/git-strategy/)、[PR 運用](/process-compass/phase5-implementation/pr-workflow/)、[CI/CD ゲート](/process-compass/phase5-implementation/ci-gates/) |
 | T-1 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/)、[コンテキスト基盤](/process-compass/phase5-implementation/context-base/) |
-| T-2 | [スタック型 PR](/process-compass/phase5-implementation/stacked-pr/)、[事前レビュー期間の自動化](/process-compass/phase5-implementation/pre-review-automation/) |
+| T-2 | [スタック型 PR](/process-compass/phase5-implementation/stacked-pr/)、[意見を集める場の自動化](/process-compass/phase5-implementation/pre-review-automation/) |
 | T-3 | [統合検証(非機能)](/process-compass/phase5-implementation/nonfunctional-verify/)、[コンピューティング戦略](/process-compass/phase5-implementation/compute-strategy/) |
 
 ## 実装リファレンス一覧
@@ -76,7 +76,7 @@ graph LR
 | [CI/CD ゲート](/process-compass/phase5-implementation/ci-gates/) | 必須チェック(gate-g5)・エビデンス自動集約 | G-5 / G-7 |
 | [統合検証(非機能)](/process-compass/phase5-implementation/nonfunctional-verify/) | 性能・セキュリティ・運用シナリオの検証手順 | G-7 の入力 |
 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/) | 権限設定(allow/deny/hooks)と実行形態 E1〜E3 | AI 協調ループ全体 |
-| [事前レビュー期間の自動化](/process-compass/phase5-implementation/pre-review-automation/) | 意見を聞く担当の導出と、応答の揃いの確認の例 | B-1〜B-4 の運用 |
+| [意見を集める場の自動化](/process-compass/phase5-implementation/pre-review-automation/) | 意見を聞く担当の導出と、応答の揃いの確認の例 | B-1〜B-4 の運用 |
 | [コンピューティング戦略](/process-compass/phase5-implementation/compute-strategy/) | CI リソースの確保と多段検査 | G-5 の運用コスト |
 | [コンテキスト基盤](/process-compass/phase5-implementation/context-base/) | 恒久層・案件層の配置、CODEOWNERS、書き戻し | 文脈品質の維持 |
 | [会社の決まりと AI の道具の当て方](/process-compass/phase5-implementation/company-rules-and-tools/) | 会社の決まりや AI の道具が合うかを見る手引き | 会議・担当の交代・導入の手順・AI の評価 |

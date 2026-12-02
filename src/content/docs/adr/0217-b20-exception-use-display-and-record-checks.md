@@ -11,6 +11,8 @@ sidebar:
 
 [ADR-0200](/process-compass/adr/0200-b18-first-group-adopter-record-conventions/) の決定2・決定5(a) と [ADR-0153](/process-compass/adr/0153-safety-judgment-and-ship-prohibitions-outside-exception-approval/) 決定2 を前提とする。審議の記録は `research/448-deliberation/b20-decision-light.md`(1 節から 4 節)にある。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定13(基準集合の正解を確定した者と導入を承認した者の同一を、単一障害点の項目として出すこと)。正解の確定を 3.12.3 が求めなくなったので、対象を失う。ほかは残る。
+
 ## コンテキスト
 
 - #355 は3つの未達を挙げた。第7章の例外の行使を集約が見ていないこと。期限の延長と類似検知の超過が欠落にならないこと。開示の表示が試験で固定されていないこと

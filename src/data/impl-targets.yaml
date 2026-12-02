@@ -379,7 +379,7 @@ targets:
     name: 意見を集める場の受付・判定資料の起票・締切の通知・応答の揃いの確認(見本)
     kind: template-file
     path: scripts/gate/pre-review.mjs
-    description: フェーズ5「事前レビュー期間の自動化」の置き場。Issue の様式 .github/ISSUE_TEMPLATE/pre-review.yml で起票した上程を、workflow pre-review.yml が定期に読み、判定資料の Issue の起票(草案の印つき)・締切の通知・通知と応答の一覧・意見の欄の注意を行う。期間と通知の時点は見本の選択で、標準は定めない。いずれも観測と通知で合否を持たない。判定資料の所在が PR を指すときの意見を聞く担当(見本の語は必須応答の者)の記載(CODEOWNERS から導出。IMPL-0217)も持つ。判定へ進めない場合の応答の宣言行の検査(IMPL-0214)は別に用意し、既定の必須ステータスチェックにはしない。実物の GitHub では確かめていない
+    description: フェーズ5「意見を集める場の自動化」の置き場。Issue の様式 .github/ISSUE_TEMPLATE/pre-review.yml で起票した上程を、workflow pre-review.yml が定期に読み、判定資料の Issue の起票(草案の印つき)・締切の通知・通知と応答の一覧・意見の欄の注意を行う。期間と通知の時点は見本の選択で、標準は定めない。いずれも観測と通知で合否を持たない。判定資料の所在が PR を指すときの意見を聞く担当(見本の語は必須応答の者)の記載(CODEOWNERS から導出。IMPL-0217)も持つ。判定へ進めない場合の応答の宣言行の検査(IMPL-0214)は別に用意し、既定の必須ステータスチェックにはしない。実物の GitHub では確かめていない
 
   - id: review-order
     name: 確認を求める項目の並びの周期的な変更

@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-23)。[ADR-0073](/process-compass/adr/0073-corrective-action-by-impact-and-control-effectiveness/)の決定3 のうち、検査の装置の不具合を是正の起点に含める範囲(重大度の限定を持たない部分)と、決定2 の起点「統制の弱化の検知」の範囲(記名の済んだ縮小を含めない)を、本 ADR の決定5 で置き換えます。ADR-0073 のその他の決定は維持し、決定6 は本 ADR の決定4 が補います。[ADR-0050](/process-compass/adr/0050-enforcement-layer-is-not-staged/)の参照の誤りの正誤を、決定11 に記録します。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定9 の (b) のうち、附属書B のチェックリストに「該当なし」の欄を置かないこと。そのチェックリストを引いたので、対象を失う。(a)・(c) と決定1〜8・10・11 は残る。
+
 ## コンテキスト
 
 [#290](https://github.com/Takenori-Kusaka/process-compass/issues/290) は、実証案件の報告(#267・#270)と原則の照合(#275 原則5、#269)から、検査装置の総量を扱いました。観測は5つです。装置が増え続けて開発の容量を食うこと、足す費用の安さと外す費用の高さ、「80 点で止める」凍結、装置修理の PR の割合、1 つの PR から後続の Issue が 1 つずつ生じることです。あわせて、附属書B の escape clause の採否が問われていました。指摘をそのまま条項にせず、調査3本と会議体5名の意見書で扱いました。記録は `research/290-deliberation/`(`decision.md` の E-1〜E-13)にあります。
