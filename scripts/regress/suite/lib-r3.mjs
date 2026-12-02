@@ -354,7 +354,6 @@ export function trialSteps(A) {
     ],
   });
   write('docs/exit-rehearsal.json', {
-    baselineScope: { scope: '含める: F-001 の受入基準 AC-1〜AC-3 の既知の入出力 12 件。含めない: 一覧の表示・CSV(非コア。理由: 期限と認可の正しさだけを退出の判断に使う)', draftedBy: '開発 一郎', approvedBy: '開発 一郎', at: '2026-10-04' },
     rehearsals: [{ model: 'claude-sonnet-5-5', provider: 'Anthropic', alternative: { provider: 'OpenAI', model: 'gpt-5' }, at: '2026-10-05', baseline: 'docs/eval-baseline/cases.json', diff: 'docs/drills/f-2026-10-05.md', approvedBy: '開発 一郎' }],
   });
   // 元と同じく、基準集合を演習の記録と同じコミットで入れる(S23 では PR で入れるもの。出荷の集約は、このコミットを欠落にする)
@@ -487,11 +486,6 @@ export function scenSteps(A, T, check) {
     fixes(['ADR-0057 決定11', '標準 G-7']);
     const src = g.report.match(/- リスク区分の出所: .*$/m)?.[0] ?? '';
     check('j: 区分の出所は PR 本文の確定者も数え、「記名は無い」と「確定者あり」が同時に出ない', src.includes('PR 本文の「確定した者」の記名') && !src.includes('記名は無い') && g.ev.assurance?.changes?.riskConfirmation?.confirmed >= 1, src);
-    fixes(['ADR-0057 決定12', '標準 3.12.3']);
-    const baseInput = [{ by: 'ADR-0054 決定9', on: '2026-11-11', what: '開発者の席の AI の担い手を足した(lib-r3.mjs INPUT_ORIGIN.performer)', without: '落ちる。依存先「評価用の基準集合」は AI の担い手を置いた構成にだけ出る(r3-scen の対照 n で固定)' }];
-    const bs = g.ev.assurance?.continuity?.dependencies?.find((x) => x.kind === '評価用の基準集合');
-    check('j: 基準集合の範囲の承認は、起案と承認が同一人物なら承認に数えず、その旨を出す', bs && bs.scopeApproved === false && bs.scopeWhy.some((w) => w.includes('同一人物') && w.includes('要求事項10')), JSON.stringify(bs), { inputs: baseInput });
-    check('j: 品質レポートに理由が出る', g.report.includes('範囲の承認(AI運用担当者の起案・技術判断者の記名): **なし**(起案した者と承認した者が同一人物'), g.report.match(/評価用の基準集合.*$/m)?.[0], { inputs: baseInput });
     fixes(['ADR-0057 決定12', '標準 3.4.3', '標準 G-7']);
     check('j: 外部向け: 役割名「品質保証部 課長」を氏名として伏せない', g.ext.includes('品質保証部 課長(QA の候補)'), g.ext.match(/育成の担当.*$/m)?.[0]);
     check('j: 外部向け: 名簿の氏名は伏せる', g.ext && !/開発 一郎|審査 花子|品証 三郎|山本 健一/.test(g.ext), g.ext.match(/.*(開発 一郎|審査 花子|品証 三郎|山本 健一).*$/m)?.[0]);

@@ -145,8 +145,8 @@ const OLD = daysAgo(400);
   cfgAI.dependencies = [{ provider: 'ProvA', models: ['model-a-1'], noticePeriod: '90日', data: 'ソースコード' }];
   fs.mkdirSync(path.join(W.DIR, 'evals/base'), { recursive: true });
   write('evals/base/README.md', '基準集合\n');
-  const rehearsal = (at, scope = true) =>
-    write('docs/exit-rehearsal.json', JSON.stringify({ rehearsals: [{ model: 'model-a-1', provider: 'ProvA', alternative: { provider: 'ProvB', model: 'model-b-1' }, at, baseline: 'evals/base', approvedBy: NAMES[0] }], ...(scope ? { baselineScope: { scope: '招待の全機能', draftedBy: NAMES[0], approvedBy: NAMES[0], at } } : {}) }));
+  const rehearsal = (at) =>
+    write('docs/exit-rehearsal.json', JSON.stringify({ rehearsals: [{ model: 'model-a-1', provider: 'ProvA', alternative: { provider: 'ProvB', model: 'model-b-1' }, at, baseline: 'evals/base', approvedBy: NAMES[0] }] }));
   const degr = (at) => write('docs/D-0-governance.md', read('docs/D-0-governance.md').replace(/^\| 開発者\(検証者\) \| (未確認|実測 1週 6件) \|[^\n]*$/m, `| 開発者(検証者) | 実測 1週 6件 | ${at} | 新機能 | 1日 |`));
   rehearsal(TODAY);
   degr(TODAY);
@@ -167,10 +167,6 @@ const OLD = daysAgo(400);
   degr(TODAY);
   c = ct(POLICY({ cycle: { ...CYCLE, degradation: '' } }));
   check('縮退の実測の頻度が空欄 → 実測があっても未確認', c.degradation[0].quantity.includes('頻度が空欄'), JSON.stringify(c.degradation));
-  rehearsal(TODAY, false);
-  c = ct(POLICY());
-  check('基準集合の範囲の承認の記録が無い → その旨を出す', c.baselineScope.approved === false && c.baselineScope.why.some((w) => w.includes('baselineScope')), JSON.stringify(c.baselineScope));
-  rehearsal(TODAY);
   // 後継: 確認日が周期を過ぎた候補は数えない / 最低数2で候補1 → 後継不在 / 周期の空欄 → 全席
   write('docs/D-0-governance.md', read('docs/D-0-governance.md').replace(`| 技術判断者 | 代理 太郎 | 全部 | 確認済み | ${TODAY} |`, `| 技術判断者 | 代理 太郎 | 全部 | 確認済み | ${OLD} |`));
   c = ct(POLICY());

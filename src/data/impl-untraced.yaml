@@ -34,7 +34,7 @@ files:
     why: check-g1(降ろし先 g1-check)が使う企画書の閾値の行の判定。規定は G-1 の IMPL-0371 で追う
   - path: scripts/gate/model-adoption.mjs
     reason: library
-    why: org-assurance.mjs(出荷の証跡の集約の依存先の一覧)が使う、モデルの導入の記録・正解の目録・AI の採点者の較正の記録の判定。規定は 3.12.3 の IMPL-0405〜0407 と 3.12.13 の IMPL-0410・0411 で追う(process-compass #426)
+    why: org-assurance.mjs(出荷の証跡の集約の依存先の一覧)が使う、モデルの導入の記録の判定。規定は 3.12.3 の IMPL-0405 で追う
   - path: scripts/gate/material-attribution.mjs
     reason: library
     why: check-pr.mjs(PR の時点の検査)と aggregate-evidence.mjs(出荷の証跡の集約)が使う、判定の材料とする記録(例外承認の台帳の行・停止の解除の記録)の帰属の照合。規定は第4章「判定記録を基底ブランチへ入れる操作」の IMPL-0413・0414・0416 で追う(process-compass #380)
@@ -66,12 +66,6 @@ files:
   - path: scripts/gate/period-needed.mjs
     reason: infra
     why: 期間ごとの保証の開示のワークフロー(降ろし先 assurance-period-workflow)が、開示の要否を判定する補助
-  - path: scripts/gate/recalibration-registry.json
-    reason: library
-    why: 能力依存の定数の再評価の登録簿。recalibration.mjs が読む
-  - path: scripts/gate/recalibration.mjs
-    reason: library
-    why: 再評価待ちの判定。next・aggregate-evidence が使う
   - path: scripts/gate/verification-trace.mjs
     reason: library
     why: 受入基準とタスク・テストの対応の読み取り。spec-lint・next・aggregate-evidence が使う

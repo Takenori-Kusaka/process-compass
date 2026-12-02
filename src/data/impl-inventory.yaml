@@ -2920,10 +2920,8 @@ sections:
   - key: phase4-process-design/gate-criteria#タスクの分割基準 > 上限を自組織の実測で較正する > 較正の歯止め
     status: none
     issue: 316
-    category: elsewhere
-    reason: 較正の判断の手続(人の判断・根拠・周期・場の分離)。実行主体が値を自動で変えないことは第3章 3.12.12 の IMPL-0103 で追う
-    location:
-      - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.12 能力依存の定数の再評価
+    category: explanation
+    reason: 較正の判断の手続(人の判断・根拠・周期・場の分離)。人の判断の手続の説明で、実行主体の挙動を制約しない
   - key: phase4-process-design/gate-criteria#タスクの分割基準 > 分割しすぎない
     status: marked
     ids:
@@ -4259,9 +4257,10 @@ sections:
     reason: "根拠水準のマークを本標準を適用する者の文書に課さないことの表明(付け忘れを記録で検出する手段が無い)。導入前の検証の結果の根拠の水準の開示は 1.10.1 の節が扱い、この節の範囲の外"
     issue: 324
   - key: phase4-process-design/overview#1.7 記述の原則 > 1.7.7 値の扱い
-    status: none
-    category: explanation
-    reason: 本標準の記述が値の扱いを示す語の決まり(起草の規則)。本標準の記述にだけ掛かり、実行主体の挙動を制約しない。「初期値」の語の検出は規定の表現形式の検査(check-provisions)が行う。値ごとの記録の検出は各条項の節のマークで追う(G-1 の IMPL-0371 など)
+    status: marked
+    ids:
+      - IMPL-0976
+    note: モデルが新しくなったことだけを理由に、人が読む量・力量の確認の周期・監査の数・AI の自律を上げる前と下げる前に見る期間を緩めないことは IMPL-0976(降りていない。採用者の運用)。それ以外は、本標準の記述が値の扱いを示す語の決まり(起草の規則)で、本標準の記述にだけ掛かり、実行主体の挙動を制約しない。「初期値」の語の検出は規定の表現形式の検査(check-provisions)が行う。値ごとの記録の検出は各条項の節のマークで追う(G-1 の IMPL-0371 など)
     issue: 419
   - key: phase4-process-design/overview#1.7 記述の原則 > 1.7.8 本標準が定めるものと、定めないもの
     status: none
@@ -4534,7 +4533,7 @@ sections:
         status: marked
         ids:
           - IMPL-0641
-    note: "任命の語を AI に用いない理由と、担い手の名義を識別に含めない理由は説明(名義は 3.5.3 の節のマークで追う)。3.12.3 を通過していないモデルを確認の対象にしない規定は IMPL-0643(降りていない)。確認に用いる事例の件数と合格の基準を本標準が定めないことは課さない明記。適合性確認は AI の判断が正しいことの保証でないという文は説明。条件2 のうち機械が確かめるのは確認日の前後までで、使い回しでないことは承認する席の責任者が読む(人の確認)"
+    note: "任命の語を AI に用いない理由と、担い手の名義を識別に含めない理由は説明(名義は 3.5.3 の節のマークで追う)。3.12.3 で決めていないモデルを確認の対象にしない規定は IMPL-0643(降りていない)。確認に用いる事例の件数と合格の基準を本標準が定めないことは課さない明記。適合性確認は AI の判断が正しいことの保証でないという文は説明。条件2 のうち機械が確かめるのは確認日の前後までで、使い回しでないことは承認する席の責任者が読む(人の確認)"
     issue: 324
   - key: phase4-process-design/roles-responsibilities#3.4 任命基準 > 3.4.3 判断を担う席の力量の維持と後継
     status: marked
@@ -5204,104 +5203,21 @@ sections:
       - IMPL-0568
     note: 直接接続の禁止と経路の限定は R2(降ろし先は予定の ai-runtime-connection。議長の裁定 T1・T2)。手元の記録の日次の複製を課さないことは課さない明記(ADR-0078)。表(方向と内容)は説明
     issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.3 モデルの適合性評価
+  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.3 用いる AI を替えるとき
     status: marked
     ids:
       - IMPL-0405
-      - IMPL-0406
-      - IMPL-0407
       - IMPL-0404
       - IMPL-0054
       - IMPL-0063
-      - IMPL-0708
-      - IMPL-0709
-      - IMPL-0710
-      - IMPL-0711
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0405
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0405
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0405
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0405
-      要求事項5:
-        status: none
-        category: elsewhere
-        reason: 基準集合・指示資産が自組織の管理するリポジトリに無い依存先は、IMPL-0055 の note(単一障害点の一覧の「自組織に無い資産」)で引ける
-        location:
-          - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.11 依存先の一覧と単一障害点
-      要求事項6:
-        status: marked
-        ids:
-          - IMPL-0708
-      要求事項7:
-        status: marked
-        ids:
-          - IMPL-0054
-      要求事項8:
-        status: marked
-        ids:
-          - IMPL-0054
-        location:
-          - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.11 依存先の一覧と単一障害点
-      要求事項9:
-        status: marked
-        ids:
-          - IMPL-0063
-      要求事項10:
-        status: marked
-        ids:
-          - IMPL-0063
-          - IMPL-0709
-      要求事項11:
-        status: marked
-        ids:
-          - IMPL-0406
-          - IMPL-0404
-      要求事項12:
-        status: marked
-        ids:
-          - IMPL-0406
-          - IMPL-0710
-      要求事項13:
-        status: marked
-        ids:
-          - IMPL-0406
-          - IMPL-0711
-      要求事項14:
-        status: marked
-        ids:
-          - IMPL-0406
-      要求事項15:
-        status: marked
-        ids:
-          - IMPL-0407
-          - IMPL-0404
-      要求事項16:
-        status: marked
-        ids:
-          - IMPL-0407
-          - IMPL-0404
-    note: 表の後の「承認されていないモデルを開発組織で用いてはなりません」は IMPL-0405(依存先の一覧に承認なし・導入の記録なしを出す)。要求事項7 は複数の提供者の常時の並行運用を求めない明記を含む。要求事項11〜16 の後の箇条のうち、正解の確定が誤りの無さの保証でないこと・正解の出所の優先・採点のモデルの系統・二人での確定や抜き取りの比率や件数や一致の値の下限を課さないことは、説明と課さない明記
-    issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.4 可用性と品質を分けて監視する
+    note: 「試し方は組織が決める」は課さない明記。試した記録と決めた記録は IMPL-0405、AI どうしの一致を正解にしないことは IMPL-0404、退出を試していないことの開示と間隔による戻しは IMPL-0054・IMPL-0063。資産を自組織が管理する所に置くことは、依存先の一覧に載せて確かめる(IMPL-0055)
+    issue: 474
+  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.4 応答が正常でも、質が落ちることがある
     status: marked
     ids:
-      - IMPL-0408
       - IMPL-0712
-      - IMPL-0713
-    note: 2025年の事後分析の引用は説明。品質の監視の基準値の固定は IMPL-0408(採用者。ADR-0104)。監視の実施は IMPL-0712、採点者の識別の変更と正解の改めの後の扱いは IMPL-0713(降りていない)
-    issue: 324
+    note: 質の低下を見つける方法は組織が決める(本標準は頻度・基準値・記録の形を定めない。課さないと決めたもの)。採用者の AI 実行基盤に属し、準拠テンプレートは持たない(IMPL-0712)
+    issue: 474
   - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.5 障害と切り替え
     status: marked
     ids:
@@ -5532,94 +5448,16 @@ sections:
           - IMPL-0055
     note: 表の後の2つの段落のうち、依存先は人と資産を含むこと・束ねた一覧は生成とすることは IMPL-0055。正規の経路を迂回した利用は一覧に載らず網羅は接続経路の統制が前提という文は、網羅の限界の開示
     issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.12 能力依存の定数の再評価
-    status: marked
-    ids:
-      - IMPL-0103
-      - IMPL-0372
-      - IMPL-0976
-      - IMPL-0980
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0103
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0103
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0103
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0103
-          - IMPL-0976
-      要求事項5:
-        status: marked
-        ids:
-          - IMPL-0103
-          - IMPL-0976
-          - IMPL-0980
-    note: "要求事項4(能力が上がったことを理由に短縮・緩和しない)は、再評価待ちの件数の表示と値を自動で変えないことと、再評価の記録(残す・外す・移す)を記名で置くこと(IMPL-0103)で追う。要求事項5(外すときは移した先の保証を示す)は、判断「移す」の行に移した先の保証が無いと所見に出ることまで IMPL-0976(列「移した先の保証」)が追い、判断「外す」の行に移した先の保証を求めないことは IMPL-0980(undelivered)として表示する(束 D 突合 2巡目 D2-03)。IMPL-0372 は要求事項5 と無関係のため、行から外した(束 D 突合 D-O08)。実績や手段の変化の十分性は人の判断"
-    issue: 316
-  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.13 AI の採点者の較正
-    status: marked
-    ids:
-      - IMPL-0409
-      - IMPL-0410
-      - IMPL-0411
-      - IMPL-0412
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0410
-          - IMPL-0411
-          - IMPL-0412
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0410
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0410
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0409
-          - IMPL-0410
-      要求事項5:
-        status: marked
-        ids:
-          - IMPL-0409
-          - IMPL-0412
-      要求事項6:
-        status: marked
-        ids:
-          - IMPL-0410
-      要求事項7:
-        status: marked
-        ids:
-          - IMPL-0409
-          - IMPL-0410
-      要求事項8:
-        status: marked
-        ids:
-          - IMPL-0410
-          - IMPL-0412
-      要求事項9:
-        status: marked
-        ids:
-          - IMPL-0412
-      要求事項10:
-        status: marked
-        ids:
-          - IMPL-0412
-    issue: 427
+  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.12 欠番
+    status: none
+    category: not-imposed
+    reason: 欠番。能力依存の定数の再評価の手続を、本標準は定めない
+    issue: 474
+  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.13 欠番
+    status: none
+    category: not-imposed
+    reason: 欠番。AI の採点者の較正の手続を、本標準は定めない
+    issue: 474
   - key: phase4-process-design/roles-responsibilities#3.13 体制の変化点
     status: marked
     ids:

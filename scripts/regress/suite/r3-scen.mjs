@@ -89,7 +89,7 @@ fixes(['ADR-0057 決定11', '標準 5.6.2', 'ADR-0054 決定9']);
   const g = N.agg('n(対照): 出荷の集約', N.product);
   check('n(対照・AI の担い手なし): AI の層は「未測定(AI の担い手の宣言なし)」', String(g.ev.assurance?.detection?.ai ?? '').includes('AI の担い手の宣言なし'), String(g.ev.assurance?.detection?.ai) + g.out.slice(-800));
   fixes(['ADR-0057 決定12', '標準 3.12.3', 'ADR-0054 決定9']);
-  check('n(対照・AI の担い手なし): 依存先「評価用の基準集合」は出ない', Array.isArray(g.ev.assurance?.continuity?.dependencies) && !g.ev.assurance.continuity.dependencies.some((x) => x.kind === '評価用の基準集合'), JSON.stringify(g.ev.assurance?.continuity?.dependencies));
+  check('n(対照・AI の担い手なし): 依存先「試すための材料」は出ない', Array.isArray(g.ev.assurance?.continuity?.dependencies) && !g.ev.assurance.continuity.dependencies.some((x) => x.kind === '試すための材料'), JSON.stringify(g.ev.assurance?.continuity?.dependencies));
 }
 
 done();
