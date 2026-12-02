@@ -2547,7 +2547,6 @@ sections:
       - IMPL-1069
       - IMPL-1070
       - IMPL-1071
-      - IMPL-1072
       - IMPL-1073
       - IMPL-1075
       - IMPL-1076
@@ -2585,7 +2584,7 @@ sections:
         status: marked
         ids:
           - IMPL-1073
-    note: 範囲の判定・範囲の外の識別・使う構成の条件・配備の検出は fixture の試験(IMPL-1069〜1071)。実機は IMPL-1072、workflows の外の配備は IMPL-1075、読んだ中身の質は IMPL-1077。記録の独立性は IMPL-1068(同じ G-6 の節の足し手の条件)。委任との分離と区分の確定の時点は IMPL-0062(3.8.1)
+    note: 範囲の判定・範囲の外の識別・使う構成の条件・配備の検出は fixture の試験(IMPL-1069〜1071)。workflows の外の配備は IMPL-1075、読んだ中身の質は IMPL-1077。記録の独立性は IMPL-1068(同じ G-6 の節の足し手の条件)。委任との分離と区分の確定の時点は IMPL-0062(3.8.1)
     issue: 466
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-6 独立レビュー(独立レビュア・応答1営業日 / 判定2営業日) > 未達のまま出荷する場合の例外承認
     status: marked
@@ -2763,7 +2762,7 @@ sections:
       - IMPL-0559
     note: 数値の十分性を G-7 で見直さず、数値そのものを合格の根拠として書かないことは V1
     issue: 324
-  - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > テストの中身に対する検査を G-5 へ置く
+  - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > テストの中身に対する検査を G-7 の前に置く
     status: marked
     ids:
       - IMPL-0560
@@ -2901,7 +2900,6 @@ sections:
     ids:
       - IMPL-0270
       - IMPL-0271
-      - IMPL-0099
       - IMPL-0100
       - IMPL-0101
       - IMPL-0102
@@ -2910,46 +2908,44 @@ sections:
     note: 規模の観測の内訳と倍率は IMPL-0270、文書の置き場の反転は IMPL-0271。ファイル数だけの超過の軽減と /pit の注記は課さない明記
     rows:
       要求事項1:
-        status: marked
-        ids:
-          - IMPL-0099
+        status: none
+        category: elsewhere
+        reason: IMPL-0049 が、基準値の超過を失敗にせず size:over を出して区分の下限を R2 へ引き上げると名指す
+        location:
+          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
       要求事項2:
-        status: marked
-        ids:
-          - IMPL-0099
+        status: none
+        category: elsewhere
+        reason: 読み切れない変更を分割して対処せず差し戻すことは IMPL-0578・0136 が追う
+        location:
+          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
       要求事項3:
         status: marked
         ids:
-          - IMPL-0099
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0099
           - IMPL-0101
           - IMPL-0102
           - IMPL-0494
+      要求事項4:
+        status: none
+        category: elsewhere
+        reason: ファイル数の基準値の超過を同じ扱いにすることは IMPL-0049(基準値の超過の扱い)が追う
+        location:
+          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
       要求事項5:
         status: marked
         ids:
-          - IMPL-0099
+          - IMPL-0281
       要求事項6:
-        status: marked
-        ids:
-          - IMPL-0099
+        status: none
+        category: elsewhere
+        reason: 基底の構成が未設定の初回の判定は IMPL-0049 の検査が行う
+        location:
+          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
       要求事項7:
         status: marked
         ids:
-          - IMPL-0099
-          - IMPL-0281
+          - IMPL-0270
       要求事項8:
-        status: marked
-        ids:
-          - IMPL-0099
-      要求事項9:
-        status: marked
-        ids:
-          - IMPL-0099
-      要求事項10:
         status: marked
         ids:
           - IMPL-0271
@@ -3016,16 +3012,10 @@ sections:
       - IMPL-0681
     note: 催促・通知・自動的な再割り当てを第一の手段にしないことは IMPL-0681(降りていない。予定の降ろし先 review-queue-control)。判定完了時間の超過で適用する第7章 7.5 の措置は 7.5 の節(pending)の側
     issue: 324
-  - key: phase4-process-design/gate-criteria#レビュー SLA と滞留の措置 > 偏りの監視
-    status: marked
-    ids:
-      - IMPL-0584
-    issue: 324
   - key: phase4-process-design/gate-criteria#レビュー SLA と滞留の措置 > 流入を絞る
     status: marked
     ids:
       - IMPL-0682
-      - IMPL-1067
     note: 制御1・2 は IMPL-0682(降りていない。予定の降ろし先 review-queue-control)
     issue: 324
     rows:
@@ -3077,7 +3067,6 @@ sections:
     ids:
       - IMPL-0392
       - IMPL-0393
-      - IMPL-0394
     issue: 413
   - key: phase4-process-design/gate-criteria#欠陥トリアージ基準 > 定量指標の設定義務
     status: marked
@@ -4172,7 +4161,7 @@ sections:
       - IMPL-0894
     note: "優先順位を入れ替えないことは IMPL-0894(降りていない)。"
     issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.5 H-2 書き戻し完了 > 機械検査"
+  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.5 H-2 書き戻し完了 > H-1 の記録に書くこと"
     status: marked
     ids:
       - IMPL-0895
@@ -4183,29 +4172,28 @@ sections:
     ids:
       - IMPL-0896
     rows:
-      課題1:
+      確かめる事柄1:
         status: marked
         ids:
           - IMPL-0896
-      課題2:
+      確かめる事柄2:
         status: marked
         ids:
           - IMPL-0896
-      課題3:
+      確かめる事柄3:
         status: marked
         ids:
           - IMPL-0896
-      課題4:
+      確かめる事柄4:
         status: marked
         ids:
           - IMPL-0896
-    note: "H-3 の4課題と評価者の限定は IMPL-0896(降りていない)。"
+    note: "H-3 の4つの確かめる事柄と評価者の限定は IMPL-0896(降りていない)。"
     issue: 324
   - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.7 準備段階における AI の利用"
-    status: marked
-    ids:
-      - IMPL-0897
-    note: "受動的な委譲を認めないことは IMPL-0897(降りていない)。"
+    status: none
+    category: explanation
+    reason: 準備段階での AI の利用の仕方を勧める説明。要求事項ではないと本文が述べる
     issue: 324
   - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.8 H-3 が期限内に合格しない場合"
     status: marked
@@ -6241,7 +6229,7 @@ sections:
     ids:
       - IMPL-0931
     location:
-      - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > テストの中身に対する検査を G-5 へ置く
+      - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > テストの中身に対する検査を G-7 の前に置く
     note: IMPL-0560 の note が「生存した変異の一覧は G-7 のエビデンスへ集約する」を名指す。閾値の値を本標準が定めないことは課さない明記(組織が定める)。
     issue: 324
   - key: phase4-process-design/safety-verification#F.6 ミューテーション試験 > 既知の限界を補う
