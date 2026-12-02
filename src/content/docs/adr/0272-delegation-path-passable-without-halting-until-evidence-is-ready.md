@@ -25,6 +25,8 @@ sidebar:
 | [ADR-0028](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/) | 従う。「検知は働いていない」の表示を消さない |
 | [ADR-0126](/process-compass/adr/0126-instruction-asset-checks-write-scope-and-agent-records/) | 先例。値が未設定のときの表示の形を借りる |
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定6 の同時保有数は、確認が追い付いていないと見る条件の例と読みます(2026-12-02)。
+
 ## コンテキスト
 
 - [#466](https://github.com/Takenori-Kusaka/process-compass/issues/466): 人がボトルネックになる既定の構成への所有者の懸念。5.5.4 の委任(R3 の登録した種類を、取り込んだ後に別の人が確かめる)は、準拠テンプレートでは動かない経路が多かった(判定不能・基準値の未設定・差し戻し率 0% の母数・タスクの記録を持たない変更)。止まった種類は協働に落ち、人が 1 件ずつ事前に読む

@@ -16,6 +16,8 @@ sidebar:
 | [第7章 7.7.8](/process-compass/phase4-process-design/exception-escalation/)(AI の利用の評価と総費用) | 要求事項3 の例示を広げ、要求事項11〜13 を足す |
 | [ADR-0091](/process-compass/adr/0091-customer-voice-without-new-seats/) 決定2(AI が生成した顧客の声を観測に数えない) | 同じ型の規範を、品質の活動の証拠に置く |
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定7 の IMPL-0159 は引いたため、未達の表示の対象ではありません(2026-12-02)。
+
 ## コンテキスト
 
 [#408](https://github.com/Takenori-Kusaka/process-compass/issues/408) で、所有者は次のように提起しました。AI が無かった頃は、人が処理しきれない細部で顧客への影響の小さいところが「絶対やったほうがいいけれど、やれないところ」として処理されてきた(設計の細部までのドキュメント化、ドキュメントや実装の細かいレビュー)。同じ予算の規模でも、AI との協働でここをフォローアップできている。その成果を示す必要がある。

@@ -19,6 +19,8 @@ sidebar:
 | [ADR-0067](/process-compass/adr/0067-purpose-of-two-approvers/) 決定3 | 同じ理由(見ていないことを記録で確かめられない)で、レビュアが AI の指摘を読む時点を課さない |
 | [ADR-0071](/process-compass/adr/0071-structure-of-principles-decisions-and-gate-records/) | 維持し、延長する。可逆性と同じく、「設計上の選択を含まない」の申告で判断記録の要否を外さない |
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定3 のトレーラ `ADR` は、変更から判断記録を特定できる参照の例と読みます(2026-12-02)。
+
 ## コンテキスト
 
 [#422](https://github.com/Takenori-Kusaka/process-compass/issues/422) は、所有者の提起です。approve とマージを形だけ行っても意味がない。PR の様式などで本質的なレビューの論点と長期的な決定を切り出し、人の承認をそこへ絞り、残りを AI のレビューで補う運用が Anthropic で行われていると聞いた。これを調べて取り込みたい、というものです。調査(`research/422-deliberation/survey-422-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/422-deliberation/`)を経ました。

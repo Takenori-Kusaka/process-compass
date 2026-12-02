@@ -17,6 +17,8 @@ sidebar:
 | [ADR-0111](/process-compass/adr/0111-name-confirmation-in-same-change-point/) 決定2 | 維持する。確認する人の資格(類B)は変化点の前の構成で照らす。採らなかった案(f)の「同じ変化点で足した者が自分たちの資格を作る」経路は、決定2 が対象を既存の記録に限るため開かない |
 | [ADR-0079](/process-compass/adr/0079-coverage-scope-approval-binding-self-heal/) 決定7 | 維持する。氏名の確認は本人以外の記名に限る。AI を示す語を含む名義の記名を数えないことは、#296 の追加の裁定として実装されていたが、本文に無かった。決定1 で本文に書く |
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定1・決定2 の確認待ちは、2 人目が加わって効かなくなった自己申告の確認と読みます(2026-12-02)。
+
 ## コンテキスト
 
 #375 の実装の後に、範囲の外として2つの経路が残りました(`research/375-deliberation/implementation.md`)。内部の調査と実行による確認(`research/434-deliberation/survey-434.md`)で、次のことが分かりました。

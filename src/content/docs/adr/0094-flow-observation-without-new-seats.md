@@ -16,6 +16,8 @@ sidebar:
 | [ADR-0093](/process-compass/adr/0093-estimate-records-and-budget-options/) 決定3(予算の案の差額を AI の効果として示さない) | 補う。禁止を、作業単位の 2 通りの見積りの値とその合計へ広げる |
 | [ADR-0091](/process-compass/adr/0091-customer-voice-without-new-seats/) 決定1(判定を持たない機能を活動の担い手として記名させる) | 一般の基準としては引かない。本件では、務めの主語が無いという本件固有の理由で同じ形を採る |
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定1 の `state:needs-po` は、価値責任者への引き渡しと読みます(2026-12-02)。
+
 ## コンテキスト
 
 [#406](https://github.com/Takenori-Kusaka/process-compass/issues/406) で、所有者は次のように提起しました。スクラムマスターに当たるロールが無く、価値責任者が差配している。チケットの整理とアサインの修正、チケットごとの「人だけ」と「AI 協働」の工数の見積もり、人と AI の工数の実績の整理、スプリントで回せる量(velocity に当たるもの)の調整、間に合わないものへの警告を担う人がいない。

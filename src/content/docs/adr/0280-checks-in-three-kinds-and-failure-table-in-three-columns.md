@@ -22,6 +22,8 @@ sidebar:
 
 従う決定は次のとおりです。[ADR-0277](/process-compass/adr/0277-ai-review-intake-range-written-by-team-in-prep-document-with-sampling-audit/)(AI のレビューを、人の判定と承認のどちらにも数えない)、[ADR-0054](/process-compass/adr/0054-seat-accountable-performer/)(責任を負う担い手は人)、[ADR-0026](/process-compass/adr/0026-evidence-level-marking/)(根拠水準のマーク)。
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定2 の IMPL-1097 は引いたため、対象ではありません(2026-12-02)。
+
 ## コンテキスト
 
 - 所有者は、機械で確かめうる範囲を道具の有無で狭めないよう指示した(`81-owner-machine-scope.md`)。現行の `check` は `machine`・`presence`・`manual` の 3 値で、基準に照らして読めば答えが出る規定は、いま AI の判定を置いていないために `manual`(人が確かめる)へ落ちる。人の決めごとと同じ値になり、AI の判定で確かめうる範囲が台帳に現れない

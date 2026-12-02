@@ -20,6 +20,8 @@ sidebar:
 
 [ADR-0068](/process-compass/adr/0068-start-of-application-and-conformance-claim/)(初期化の PR を本文の要求にしない)、[ADR-0075](/process-compass/adr/0075-acceptance-criteria-coverage-premises-and-ai-findings/)(受入基準の記法は組織が定める)、ADR-0083 の決定(逸脱の定義)、[ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/)(実装マークと常駐の規則。常駐の規則の核から外す列は「止める仕組み」と「例」に限る)は維持します。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定1 で第1章 1.10.3 へ上げた定めのうち、更新の取り込みと、取り込んだ版の識別の記録を引きました(2026-12-02)。
+
 ## コンテキスト
 
 [#316](https://github.com/Takenori-Kusaka/process-compass/issues/316) は、#302〜#310 の規定の表現形式の整理で残った事項を問いました。フェーズ5・6 の頁の種別、文末の「できません」、平叙の「〜します」、参考の附属書の要求に見える文、様式と記入例、禁止事項の番号、「逸脱」の用例です。指摘をそのまま条項にせず、調査(内部1本・外部1本)、会議体(起草・現場・品質保証と監査・規格・擁護の5つの立場)、突合の順で扱いました。記録は `research/316-deliberation/` にあります。議長の裁定は `decision.md` の R-1〜R-7 と 1.5 節です。

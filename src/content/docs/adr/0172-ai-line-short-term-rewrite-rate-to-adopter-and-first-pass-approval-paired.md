@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-17)。[ADR-0137](/process-compass/adr/0137-period-disclosure-approval-pace-and-degradation-metrics/) を補う(IMPL-0268 の行)。ADR-0079・ADR-0081・ADR-0084 決定4 は維持する。軽の審議の結論です(Issue [#441](https://github.com/Takenori-Kusaka/process-compass/issues/441)、`research/441-443-444-deliberation/decision.md` §1)。準拠テンプレートの変更は AI維持管理者の承認待ちです。
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定1 が引く IMPL-0230 は引きました。決定1 の本体は変えていません(2026-12-02)。
+
 ## コンテキスト
 
 - IMPL-0268 は、一発承認率と AI 生成行の短期書き換え率の両方に、観測の窓と最小標本数を掛ける規定(要求事項3)を、1つのマークで追っていた

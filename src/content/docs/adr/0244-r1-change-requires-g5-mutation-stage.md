@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-20)。審議は重です。記録は `research/b28-deliberation/` にあります。一部置き換え: [ADR-0151](/process-compass/adr/0151-unselected-optional-check-not-failure-disclose-duration/) 決定1 の必須の段の集合(ADR-0224 が広げた後のもの)に、R1 の変更の段 mutation を足します。[ADR-0224](/process-compass/adr/0224-g5-mutation-and-regulatory-stages-required-for-safety-and-regulated/) 決定13 の「本 ADR が足すのは、案件ごとの段だけ」を、案件ごとの段に加えて R1 の変更ごとの段を足す形に置き換えます。ADR-0224 の決定1・6・7・9 は保ちます。番号は仮で、取り込みの直前に照らします。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定1・決定3 のうち、R1 の変更に段 mutation と決まった出力の行を求める部分と、決定8 の R2 の週次の実行を引きました。確かめを実施していない R1 の変更を通さないことは維持します(2026-12-02)。
+
 ## コンテキスト
 
 - 附属書H H.1 の表は、R1 の変更で変異試験を「必須。当該範囲を変更するたびに実行する」とする。実装は無く、G-5 の入口に段が無かった(IMPL-1029)

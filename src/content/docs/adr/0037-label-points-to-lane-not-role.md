@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-08-13)。[ADR-0082](/process-compass/adr/0082-seat-combination-boundaries-and-lane-mapping/)が補います(2026-10-23)。決定1〜4 は維持します。第3章 3.5.1 の既定の写像の行(独立レビュアと出荷判定者のレーン、事業決裁者のレーン、文脈オーナーと AI運用担当者の行)は ADR-0082 の決定3 によります。コンテキストの「圧縮それ自体は設計」が ADR-0066 以後は成り立たないこと、本文の「△(避けたい)」を「非推奨」と読むことは、ADR-0082 の決定7 に記録しています。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定1 の `roles[]` への出力と、決定2・決定4 のラベルの名を、実装の例へ移しました。標準は、次に動く席への引き渡しを定めます(2026-12-02)。
+
 ## コンテキスト
 
 案件 P-001 で、**G-3(技術設計判断)へ引き渡すラベルが無い**と判明しました([#225](https://github.com/Takenori-Kusaka/process-compass/issues/225))。

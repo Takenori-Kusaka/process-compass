@@ -20,6 +20,8 @@ sidebar:
 | IMPL-0268(一発承認率と AI 生成行の短期書き換え率の期間の集計。#441 で降ろす計画) | 触れない。3.11.7 の4指標は採用者の実装で、第4章の AI 生成行の短期書き換え率の窓は #441 で別に決める。#441 が準拠テンプレートに行の帰属の集計を入れるなら、本 ADR を置き換える |
 | [ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/) 決定4 | 維持する。降ろす手段の無い規定を `scheduled` と表示し続けない。理由を書けない規定は `adopter` にしない |
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定2 の承認に要した時間と規模の比と、決定4 の 4 指標の継続の計測を、標準の求めから引きました(2026-12-02)。
+
 ## コンテキスト
 
 [#355](https://github.com/Takenori-Kusaka/process-compass/issues/355) 束4 は、実装マーク IMPL-0048・IMPL-0136・IMPL-0159・IMPL-0230 の降りていない部分を扱いました。審議は軽(起案と反対の2委員)で行い、2委員の結論は割れました。議長が裁定し、記録は `research/355-deliberation/` にあります。

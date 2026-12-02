@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-11)。[ADR-0047](/process-compass/adr/0047-limit-is-default-not-cutoff/)の決定1(上限を超える変更は差し戻しを既定とし、超過を通す唯一の経路を例外承認とする)と、決定2 のうち超過レビューを例外承認を経たものに限る部分を置き換えます。ADR-0047 のそれ以外の決定(決定3・4・5)は維持します。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定1 の「規模の確認」の欄と `size:over` の名、決定2 の行数の式、決定4〜7 のうち欄・内訳・指示資産の 200 行に関わる部分を引きました。超過を失敗にしないこと、区分の下限 R2、読み切れない変更の差し戻しは維持します(2026-12-02)。
+
 ## コンテキスト
 
 準拠テンプレートの利用者から、PR の変更規模の上限エラーがほぼ必ず出るという指摘がありました([#295](https://github.com/Takenori-Kusaka/process-compass/issues/295))。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/phase4-standard/295/` にあります。

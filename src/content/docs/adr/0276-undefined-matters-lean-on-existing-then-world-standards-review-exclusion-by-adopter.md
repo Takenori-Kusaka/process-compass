@@ -30,6 +30,8 @@ sidebar:
 | ADR-0261・ADR-0271・ADR-0272・[ADR-0274](/process-compass/adr/0274-human-touch-places-linked-to-business-stage/)・[ADR-0275](/process-compass/adr/0275-medium-change-review-moved-to-before-shipping/) | 整合。新しい欄・様式・ゲートを足さない。何も止めない。決定可能な条件による削減は H.4 条件4 の対象外。S2 の出荷の前の確認でも、規則に当たれば読む対象から外れる(読む時点は変えない) |
 | ADR-0039 | 整合。リスク区分(R)は変更ごと、安全重要度(CL)は案件ごと。本件の範囲の線は、足す側(人へ上げる側)にだけ働く |
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定10 の「製品のコードとは別の変更にする」を引きました。下限 R2、決定者の記名と理由は維持します(2026-12-02)。
+
 ## コンテキスト
 
 - 標準は、受入基準とスコープの内側にある作業上の選択を担い手が決めて記録すると定めていた。仕様が黙っている事項を、どちらへ倒して決めるかは定めていなかった。ADR-0044 は、既存の部品を探す義務を課さず、「なるべく既存のものを使え」を退けていた

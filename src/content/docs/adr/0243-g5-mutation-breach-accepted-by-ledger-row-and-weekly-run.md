@@ -11,6 +11,8 @@ sidebar:
 
 置き換え: [ADR-0222](/process-compass/adr/0222-b20-run-record-isolation-and-provisional-license/) 決定1 の理由の一文「対象が G-5 の判定の行は、常に例外承認として対応づけず欠落になる」を、段 mutation の閾値割れの行について置き換えます(決定6)。[ADR-0217](/process-compass/adr/0217-b20-exception-use-display-and-record-checks/) の影響の節の「止めるのは、7.9.4 の行の欠落(決定2)だけである」を、枠の超過の拒否(IMPL-0630。G-5)について置き換えます(決定7)。ADR-0222 決定1(暫定のライセンスの許可を構成で受け、台帳で受けない)と ADR-0217 の決定は保ちます。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定8 の R2 の週次の定期実行を、標準の求めから引きました。ワークフローは実装の例です(2026-12-02)。
+
 ## コンテキスト
 
 - 附属書F F.6 は、段 mutation が閾値を定めたうえでスコアが閾値に届かないとき、7.3 の例外承認の対象とすると名指す。[ADR-0224](/process-compass/adr/0224-g5-mutation-and-regulatory-stages-required-for-safety-and-regulated/) 決定7 の原文は「段が空、または閾値が未設定のままの通過に、7.3 の例外承認を用いない。ミューテーションの段を実施し、スコアが閾値に届かない場合は、7.3 の例外承認の対象とする。」である。[ADR-0244](/process-compass/adr/0244-r1-change-requires-g5-mutation-stage/) 決定5 は、台帳の行の約束と段が読む機械を本 ADR に予告した

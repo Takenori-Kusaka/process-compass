@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-19)。審議は重です。記録は `research/b22-deliberation/` にあります。一部置き換え: [ADR-0151](/process-compass/adr/0151-unselected-optional-check-not-failure-disclose-duration/) の決定1 のうち「テストの実行と秘匿情報の混入検査は、この扱いを受けない」(必須の段は test・secretScan)の集合を、条件つきで広げます。条件に当たる構成では、ミューテーション試験の段と規制要件の段も、空のコマンドを失敗にします。ADR-0151 の決定3 と決定4 は置き換えません。[ADR-0097](/process-compass/adr/0097-value-types-replace-initial-value/) の値の型の表の「附属書F の R1〜R3 の列」のうち、ミューテーション試験の R1・R2 の欄を、既定値から外します(決定13)。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定13 のうち、附属書H H.1 の R2 の週次の実行と、R1 の手法を変異試験に限る部分を引きました。案件ごとの段は維持します(2026-12-02)。
+
 ## コンテキスト
 
 - 所有者の方針(#445)は、安全・規制業の構成で G-5 の段のコマンドが空なら G-5 を失敗にする、である。現状は、規則 r-e-cl3 と r-c-regulated が注記として持つだけで、G-5 の入口に段が無い(IMPL-0763・0836・0930・0931)

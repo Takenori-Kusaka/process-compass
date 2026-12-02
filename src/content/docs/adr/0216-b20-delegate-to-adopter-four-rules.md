@@ -11,6 +11,8 @@ sidebar:
 
 [ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/) 決定4(no-adopter の登録簿)と [ADR-0159](/process-compass/adr/0159-g7-criteria-3-6-7-8-records-prose-sla-and-degradation-pairing/) 決定5 を前提とする。審議の記録は `research/448-deliberation/b20-decision-light.md`(6 節)
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定3 の条文を保つ部分と、決定5 の IMPL-0584 の表示を引きました。準拠テンプレートが個人単位の集計を出さないことは維持します(2026-12-02)。
+
 ## コンテキスト
 
 - #355 は、4つの規定について準拠テンプレートに降りていないと挙げた
