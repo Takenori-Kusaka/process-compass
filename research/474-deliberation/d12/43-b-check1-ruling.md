@@ -27,8 +27,8 @@
 | --- | --- | --- |
 | 人が確かめる(manual) | 569 | 398 |
 | AI の判定で確かめうる(judge) | 1 | 141 |
-| 機械で確かめうる・降りていない(machine の undelivered) | 2 | 33 |
-| 機械が確かめる(machine の delivered) | 310 | 310 |
+| 機械で確かめうる・降りていない(試験の無い machine。undelivered) | 2 | 33 |
+| 機械が確かめる(試験を持つ machine。delivered 309 と、試験を持つ undelivered の IMPL-0269) | 310 | 310 |
 | 実在だけ確かめる(presence) | 162 | 162 |
 
 移した 171 件の内訳は、judge へ 140 件、machine(降りていない)へ 31 件。
