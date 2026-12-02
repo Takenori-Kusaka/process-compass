@@ -1,0 +1,5 @@
+{"id":"IMPL-0087","check":"manual","reason":"(オ) 変化点の後の状態を担当の席へ届ける出力"}
+{"id":"IMPL-0075","check":"manual","reason":"(オ) 条件2〜5の確認の記録の有無で数える集約"}
+{"id":"IMPL-0157","check":"manual","reason":"(オ) 所在と注入箇所の突き合わせの集計"}
+{"id":"IMPL-0032","check":"manual","reason":"(オ) 保証の開示の投影の出力"}
+{"id":"IMPL-0051","check":"manual","reason":"(オ) 組織継続の側の状態の表示と期限切れの受容"}

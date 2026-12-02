@@ -1,0 +1,6 @@
+{"id":"IMPL-0842","check":"manual","reason":"(イ) 2期連続の違反での切替の停止"}
+{"id":"IMPL-0744","check":"manual","reason":"(オ) CL1以上・規制業での委任の無効化"}
+{"id":"IMPL-0745","check":"manual","reason":"(イ) G-1の判定者がMVPへの切り替えの条件を照らす"}
+{"id":"IMPL-1088","check":"judge","basis":"第8章「準備物に書くこと」の、準備物の置き場と、取り込みの記録に含める入力・指摘・採否・準備物の版","reason":"(ア) 準備物の行と取り込みの記録の中身"}
+{"id":"IMPL-0746","check":"manual","reason":"(オ) 確認者を置けないS0のG-6の未達の表示"}
+{"id":"IMPL-0838","check":"manual","reason":"(イ) 出荷判定の限定的な抜き取り確認の実施"}

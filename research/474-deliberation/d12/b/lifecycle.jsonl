@@ -1,0 +1,32 @@
+{"id":"IMPL-0844","check":"manual","reason":"(イ) SG-0 の基準を増やさない決め方"}
+{"id":"IMPL-0845","check":"manual","reason":"(イ) スタック変更は技術判断者の判断"}
+{"id":"IMPL-0846","check":"manual","reason":"(イ) B-2 による SG の3択の判定と予算の確定"}
+{"id":"IMPL-0953","check":"manual","reason":"(イ) 実証に数えるかの判定。観測の出どころは外の事実"}
+{"id":"IMPL-0847","check":"manual","reason":"(オ) G-4・G-5 の省略を拒む契約検査。delivered"}
+{"id":"IMPL-0879","check":"judge","basis":"第2章 2.6 の、反復の終わりに書き戻す3種の記録と、それぞれの該当の条件","reason":"(ウ) 反復の差分に対する ADR・負債台帳・恒久層への書き戻し"}
+{"id":"IMPL-0880","check":"manual","reason":"(カ) 独立レビューが単独で完結できる大きさか"}
+{"id":"IMPL-0881","check":"manual","reason":"(オ) 必須チェックの失敗でマージを止める。delivered"}
+{"id":"IMPL-0848","check":"judge","basis":"第2章 2.6「判断記録の範囲」の、対象となる設計上の選択と、原則・規約を置かない定め、可逆性の欄","reason":"(ア) 判断記録に書くもの・書かないものと可逆性の欄"}
+{"id":"IMPL-0952","check":"judge","basis":"第2章 2.6「判断記録の範囲」の、対象の一覧と、可逆であることを理由に省かない定め","reason":"(ア) 判断記録の対象3種と、可逆を理由に省かないこと"}
+{"id":"IMPL-0252","check":"judge","basis":"第2章 2.6 の、確認した事項に挙げる探索の記録と、確認していない技術的な問いの移し先","reason":"(ア) SG-0 の記録の探索の記録の所在と、問いの移し先"}
+{"id":"IMPL-0882","check":"manual","reason":"(イ) 移管元の確認・相違の解消・A の指名を含む移管の完了"}
+{"id":"IMPL-0850","check":"manual","reason":"(オ) D-0 の次回レビュー超過の検出。delivered"}
+{"id":"IMPL-0951","check":"manual","reason":"(イ) 期日超過の案件で SG の判定を始めない"}
+{"id":"IMPL-0885","check":"manual","reason":"(イ) A・文脈オーナーの交代に移管ゲートを適用する"}
+{"id":"IMPL-0886","check":"manual","reason":"(カ) 後任者が問い合わせずに判断できる状態か"}
+{"id":"IMPL-0887","check":"manual","reason":"(イ) H-1〜H-3 の判定者と判定の時期"}
+{"id":"IMPL-0888","check":"manual","reason":"(カ) 通知日が本人へ通知された日かは外の事実"}
+{"id":"IMPL-0889","check":"manual","reason":"(カ) 記録されていない知識の洗い出し。漏れは前任者の頭の中"}
+{"id":"IMPL-0890","check":"manual","reason":"(イ) 理解保持者を交代前に2名以上へ増やす"}
+{"id":"IMPL-0891","check":"judge","basis":"第2章 2.9.4 の、理解保持者に数える人の条件と、確認の記録の3種","reason":"(ア) 保持者の行が、本人以外の日付つきの確認の記録を持つか"}
+{"id":"IMPL-0892","check":"manual","reason":"(イ) 前任者が書き後任者がレビューする順序"}
+{"id":"IMPL-0893","check":"manual","reason":"(イ) 関与の延長の確定と、H-1 を通過させない判定"}
+{"id":"IMPL-0894","check":"manual","reason":"(イ) 前任者が書き戻す類型の優先順位"}
+{"id":"IMPL-0895","check":"judge","basis":"第2章 2.9.5「H-1 の記録に書くこと」の3欄と、関与の延長で確定させる4項目の中身","reason":"(ア) H-1 の記録の通知日・交代日・関与の延長の4項目"}
+{"id":"IMPL-0896","check":"manual","reason":"(カ) 後任者の理解の実証と、評価者の独立"}
+{"id":"IMPL-0898","check":"manual","reason":"(イ) 関与の延長・一時移管、人事評価に用いない"}
+{"id":"IMPL-0375","check":"judge","basis":"第2章 2.10.2 の要求事項4・5 の記録の項目と、2.10.1 の分けていない要求を確約範囲に入れない定め","reason":"(ア) SG の判定記録の規模・実測値・定義と、未分割の要求の層"}
+{"id":"IMPL-0971","check":"manual","reason":"(イ) 見積り精度を根拠に確約範囲の上限を上げる決断"}
+{"id":"IMPL-0851","check":"machine","basis":"SC-M・SC-P・SC-B の作業単位の個数の合計が、計画容量以下(計画容量が実測なしの間は除く)","reason":"(オ) undelivered。SC-P 追加後の個数と計画容量の比較"}
+{"id":"IMPL-0899","check":"manual","reason":"(イ) 価値責任者の見込みの評価と、削る順序の選択"}
+{"id":"IMPL-0852","check":"manual","reason":"(イ) 範囲外の変更の経路の決定と、ループを止めないこと"}

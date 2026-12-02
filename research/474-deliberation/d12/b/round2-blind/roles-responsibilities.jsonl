@@ -1,0 +1,11 @@
+{"id":"IMPL-0061","check":"manual","reason":"(オ) コア機能の理解の保持者を数える集約"}
+{"id":"IMPL-0105","check":"manual","reason":"(ウ) 起案と判定の草案の文脈の分離。記録に残るとは限らない"}
+{"id":"IMPL-0662","check":"manual","reason":"(イ) B-4の決定者と重大変更の判定期限"}
+{"id":"IMPL-0231","check":"manual","reason":"(イ) 意見として扱わないかを決定者が確かめる"}
+{"id":"IMPL-0218","check":"manual","reason":"(イ) 同期の場へ上げ判定を保留にする"}
+{"id":"IMPL-0711","check":"manual","reason":"(イ) 正解の確定と、確定の前に出力を示さない行為"}
+{"id":"IMPL-0827","check":"manual","reason":"(イ) 切り替え後の品質の確認と作業の停止"}
+{"id":"IMPL-0277","check":"machine","basis":"単一タスクの累積の消費が上限の値に達したときに実行が止まること(値の比較)","reason":"(オ) 単一タスクの累積消費の停止"}
+{"id":"IMPL-0976","check":"judge","basis":"第3章 3.12.12 要求事項4・5 の、実績か手段の変化の記録と、移した先の保証を示す定め","reason":"(ア) 再評価の記録の短縮・緩和の理由と移した先"}
+{"id":"IMPL-0412","check":"manual","reason":"(イ) 採点のモデルの導入の承認が混ざる"}
+{"id":"IMPL-0037","check":"manual","reason":"(イ) 出荷判定者の交代などの即時の通知"}

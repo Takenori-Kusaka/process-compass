@@ -1,0 +1,13 @@
+{"id":"IMPL-0535","check":"manual","reason":"(イ) 期限超過を自動承認にしない扱い"}
+{"id":"IMPL-0356","check":"manual","reason":"(オ) 既定ブランチの強制層の構成"}
+{"id":"IMPL-0990","check":"manual","reason":"(カ) 前の判断記録との一致。正当な一致があり判定者が決める"}
+{"id":"IMPL-0239","check":"machine","basis":"対象なしの記録の3項目の存在、基準が1・2・3・5・8であること、実装の開始の後に記録が無いこと","reason":"(オ) 対象なしによる通過の条件と記録"}
+{"id":"IMPL-1055","check":"machine","basis":"ロックファイルの差分の依存と、一覧に出す依存・照会の状態の一致","reason":"(オ) python・goの依存の解析と一覧"}
+{"id":"IMPL-0256","check":"judge","basis":"第4章 G-6 基準6 の、実行した手順・観測した結果・受入基準を満たすと考えた理由の記録","reason":"(ア) 検証の手順・結果・満たすと考えた理由"}
+{"id":"IMPL-0263","check":"manual","reason":"(オ) 承認のコミットとPRの先頭の照合"}
+{"id":"IMPL-0974","check":"manual","reason":"(イ) 承認レビューの本文を承認者本人が書く"}
+{"id":"IMPL-0437","check":"manual","reason":"(オ) 写しの取り出しの衝突の検出と失敗"}
+{"id":"IMPL-0040","check":"manual","reason":"(オ) 計画数・消化数の集約"}
+{"id":"IMPL-0043","check":"judge","basis":"第4章 G-7 基準4 の、監視項目・障害時連絡先・復旧手順の完備","reason":"(ア) 運用引き継ぎ文書の3項目"}
+{"id":"IMPL-0556","check":"manual","reason":"(イ) 出荷判定者の2点の突合と署名の意味"}
+{"id":"IMPL-0237","check":"manual","reason":"(カ) 配備の資格情報と配備先の拒否。外の実環境の事実を要する"}

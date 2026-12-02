@@ -1,0 +1,6 @@
+{"id":"IMPL-0604","check":"manual","reason":"(イ) 3つの経路のどれを使うかの選択"}
+{"id":"IMPL-0608","check":"manual","reason":"(イ) 期日の外部の不可逆性の判定"}
+{"id":"IMPL-1018","check":"manual","reason":"(カ) 予算の超過の見込み。会計の外の事実を要する"}
+{"id":"IMPL-0616","check":"manual","reason":"(イ) 引き渡しだけで済ませず報告する行為"}
+{"id":"IMPL-0666","check":"machine","basis":"解除の記録の前に、同じ範囲の注入の結果が連続2回の検出であることの一致","reason":"(オ) 連続2回の検出による制限の解除"}
+{"id":"IMPL-0670","check":"manual","reason":"(イ) 前提の劣化の受容とSR3以上の例外"}

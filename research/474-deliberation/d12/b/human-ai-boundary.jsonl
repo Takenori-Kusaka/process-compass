@@ -1,0 +1,80 @@
+{"id":"IMPL-0591","check":"manual","reason":"(イ) 結果責任を人が負う"}
+{"id":"IMPL-0592","check":"manual","reason":"(イ) 成果物ごとに結果責任者1名を任命する"}
+{"id":"IMPL-0688","check":"manual","reason":"(イ) 指示した者と別の自然人が確認する"}
+{"id":"IMPL-0593","check":"manual","reason":"(イ) 本番反映の人の記名の承認"}
+{"id":"IMPL-0689","check":"manual","reason":"(イ) 認証・個人データ・契約の変更と適用範囲の人の判断"}
+{"id":"IMPL-1013","check":"judge","basis":"第5章 5.4.5 条件7 の、実行の単位ごとの手段と実装場所か該当なしの理由。文章だけの記載は所在としない","reason":"(ア) テンプレ9 の低減策に書く停止条件の手段と実装場所"}
+{"id":"IMPL-1025","check":"manual","reason":"(イ) 登録の判定者が条件2〜7 を照らす"}
+{"id":"IMPL-0294","check":"judge","basis":"第5章 5.4.6 の、L1 の範囲で検知したときに残す検知の日と、条件1・4 の期間の数え直し","reason":"(ア) L1 で検知したときの、検知と数え直しの記録"}
+{"id":"IMPL-0292","check":"judge","basis":"第5章 5.4.6 の、事後検証の結果を写す3欄(AI 起因、原因の変更、該当する登録した変更種別)","reason":"(ア) 事後検証の結果と台帳の行の AI 起因・原因の変更・種別"}
+{"id":"IMPL-0295","check":"manual","reason":"(カ) 引き下げが不要だったかは点検した人の見立て"}
+{"id":"IMPL-1063","check":"manual","reason":"(オ) 記録用ブランチの読み取りの実機の確かめが残る"}
+{"id":"IMPL-1066","check":"manual","reason":"(イ) 事故の警告を読んで事前の確認へ戻すかの判断"}
+{"id":"IMPL-0518","check":"machine","basis":"閉じた PR の後に同じタスクを指す変更があるタスクの集合と、実装計画の状態がやり直しのタスクの集合の一致","reason":"(オ) undelivered。不採用後の作り直しと計画表のやり直しの照合"}
+{"id":"IMPL-0978","check":"manual","reason":"(イ) AI を用いず実装・調査する機会の実施"}
+{"id":"IMPL-0595","check":"manual","reason":"(イ) ベンチマークだけでレベルを引き上げない決断"}
+{"id":"IMPL-1079","check":"judge","basis":"第5章 5.5.1 の、依る先の段の順、削ってはならないもの、依った先の所在と推測である旨の示し方","reason":"(ウ) 段1〜6 に依った選択・依存の追加・所在の記録が変更に残る"}
+{"id":"IMPL-1083","check":"manual","reason":"(イ) 規則に当たっても G-6 の判定・理解の確認を行う"}
+{"id":"IMPL-1051","check":"judge","basis":"第5章 5.5.1 の、作業上の選択の理由の示し方(所在か退けた案と理由、推測の旨、確定後は追記)","reason":"(ア) 理由に書く退けた案・制約の所在と、確定後の追記"}
+{"id":"IMPL-1052","check":"judge","basis":"第5章 5.5.1 の、作業上の選択の記録に示す理由(所在か退けた案と理由、示せないときは推測の旨)","reason":"(ウ) 担い手が PR 本文に残す作業上の選択の記録"}
+{"id":"IMPL-1085","check":"judge","basis":"第5章 5.5.1「決め事を先に人へ上げる範囲」の、決め事の3種、案に示す項目、R1 で推す案を付けない定め","reason":"(ウ) 決め事の案・人の決定・それに依る実装の順が記録に残る"}
+{"id":"IMPL-1086","check":"judge","basis":"第5章 5.5.1「決め事を先に人へ上げる範囲」の、決め事の3種と、着手の前にまとめて上げる先","reason":"(ウ) 分解で見つけた決め事を ADR の案・未確定事項へ載せる"}
+{"id":"IMPL-0025","check":"manual","reason":"(イ) 席の運用形態の宣言と変更ごとの区分の判定"}
+{"id":"IMPL-0596","check":"manual","reason":"(オ) CL・適合性確認・席の上限で委任を拒む。delivered"}
+{"id":"IMPL-0026","check":"manual","reason":"(オ) 委任に該当する側の判定とマージの実環境の確かめ"}
+{"id":"IMPL-0235","check":"manual","reason":"(オ) delegation.yml の委任のマージの実環境の確かめ"}
+{"id":"IMPL-0690","check":"manual","reason":"(オ) 委任の条件1・3・5・7 の判定の出力。delivered"}
+{"id":"IMPL-0598","check":"manual","reason":"(イ) 機械で決まらない区分・安全の人の確定と停止権"}
+{"id":"IMPL-0691","check":"manual","reason":"(イ) 委任しない席と、適合性確認の人の承認"}
+{"id":"IMPL-0599","check":"judge","basis":"第5章 5.5.6 の表の、席ごとの委任できる範囲・AI が起案できるもの・人に残る判断","reason":"(ア) 委任の規則の文が、席ごとの表の列に収まるか"}
+{"id":"IMPL-0692","check":"manual","reason":"(イ) 検証の記載を書く人と Ready にする人"}
+{"id":"IMPL-0097","check":"manual","reason":"(イ) 委任の決定者と規則の承認者の記名"}
+{"id":"IMPL-0098","check":"manual","reason":"(オ) 層1 が認めない組織で委任の登録を拒む。delivered"}
+{"id":"IMPL-0600","check":"manual","reason":"(イ) CL 上昇時の抜き取り待ちの変更の全件確認"}
+{"id":"IMPL-0693","check":"manual","reason":"(オ) 適合性確認の失効と協働への引き下げ。delivered"}
+{"id":"IMPL-0160","check":"manual","reason":"(イ) 注入の結果を評価・人事に使わない。記録の外の行為"}
+{"id":"IMPL-0991","check":"manual","reason":"(イ) 継続の注入の対象者全員への事前周知"}
+{"id":"IMPL-0162","check":"manual","reason":"(イ) 注入の時期・箇所を知らせない"}
+{"id":"IMPL-1012","check":"manual","reason":"(カ) 秘匿が成り立ったか・面に標識が出たかは外の事実"}
+{"id":"IMPL-0163","check":"manual","reason":"(カ) 見分けやすさの偏り・致命的な影響かの見立て"}
+{"id":"IMPL-0196","check":"judge","basis":"第5章 5.6.2「注入する欠陥の要件」の要件7〜9 の、注入してはならない対象","reason":"(ア) 注入する差分が共有物・依存の追加・本番の経路に当たらないか"}
+{"id":"IMPL-0164","check":"manual","reason":"(カ) 測定として意味のある頻度か"}
+{"id":"IMPL-0165","check":"manual","reason":"(イ) 個人単位の検出率を算出しない"}
+{"id":"IMPL-0197","check":"judge","basis":"第5章 5.6.2「頻度と集計の単位」の、台帳と出力に含めない識別の欄と、実装へ組み込まない判定・措置","reason":"(ア) 注入の台帳・出力・実装の定義に、個人の識別と自動の措置が無い"}
+{"id":"IMPL-0166","check":"manual","reason":"(イ) AI のレビュー層へ同じ条件で注入を当てる"}
+{"id":"IMPL-0167","check":"manual","reason":"(オ) コマンドが検出率と missedTypes を出す。delivered"}
+{"id":"IMPL-0168","check":"judge","basis":"第5章 5.6.2「結果の反映」の、見逃された類型をレビューの観点と自動検査へ反映する定め","reason":"(ア) 見逃した類型ごとの、観点・自動検査への反映の記録"}
+{"id":"IMPL-0387","check":"manual","reason":"(カ) 示した箇所の外の見逃しが増えていないかの測定"}
+{"id":"IMPL-0388","check":"judge","basis":"第5章 5.6.2「示した箇所の内と外」の、示した箇所と欠陥の箇所の関係の3値と空欄の扱い","reason":"(ア) 台帳の示した箇所の欄(内・外・提示なし)と欠陥の箇所"}
+{"id":"IMPL-0169","check":"judge","basis":"第5章 5.6.2「実装上の要求」の、注入した欠陥を後から取り除く設計を採らない定め","reason":"(ア) 演習の設計の記録が除去型に依っていないか"}
+{"id":"IMPL-0190","check":"manual","reason":"(オ) 演習用ブランチの取り込み先。ホスティングの実環境の設定"}
+{"id":"IMPL-0193","check":"machine","basis":"ファストトラック・障害対応・凍結・未回収の期限超過の期間と範囲に、注入の実施の記録が無いこと","reason":"(オ) undelivered。4条件に当たる期間の注入の停止"}
+{"id":"IMPL-0194","check":"manual","reason":"(イ) 条件の外の停止の申請と品質保証の承認"}
+{"id":"IMPL-0195","check":"manual","reason":"(イ) 気づいた者への求め方と、注入した側の突合"}
+{"id":"IMPL-0172","check":"manual","reason":"(イ) R1・例外承認の理由を人が記入する"}
+{"id":"IMPL-0173","check":"manual","reason":"(オ) 記述の実質性の自動判定で承認を決めない。delivered"}
+{"id":"IMPL-0174","check":"manual","reason":"(イ) 判定者以外の人による四半期の抽出の確認"}
+{"id":"IMPL-0572","check":"manual","reason":"(オ) ルールセットが検査と承認を取り込みの条件にする。delivered"}
+{"id":"IMPL-0176","check":"manual","reason":"(カ) トレーラの無い変更に AI が関わったかは外の事実"}
+{"id":"IMPL-0177","check":"manual","reason":"(オ) 集約が共著者を項目7 に出し警告する。delivered"}
+{"id":"IMPL-1061","check":"machine","basis":"PR の各コミットの指示資産の版の値の集合と、取り込んだ後の変更から引ける値の集合の一致","reason":"(オ) undelivered。スカッシュ後へ運ぶ指示資産の版の値"}
+{"id":"IMPL-1062","check":"machine","basis":"PR の AI 関与範囲の欄の値と、コミットのトレーラ(Co-Authored-By・Agent-Run)の値の一致","reason":"(オ) undelivered。AI 関与範囲欄のトレーラからの導出"}
+{"id":"IMPL-0178","check":"manual","reason":"(オ) 集約が指示資産の最終変更コミットを出す。delivered"}
+{"id":"IMPL-0511","check":"machine","basis":"変更ごとの記録に、指示資産のコミットの値と未コミットの変更の有無があり、そのコミットが実在すること","reason":"(オ) undelivered。他の実行基盤での変更ごとの指示資産の版"}
+{"id":"IMPL-0181","check":"manual","reason":"(ウ) 実装とテストの文脈を分けたことが記録に残らない"}
+{"id":"IMPL-0182","check":"manual","reason":"(ウ) テスト生成に実装を渡していないことが残らない"}
+{"id":"IMPL-0183","check":"manual","reason":"(イ) 人の受入基準の定義とテストの十分性の判定"}
+{"id":"IMPL-0490","check":"machine","basis":"落ちることを期待する印に書いた失敗の理由と、試験の実行で出た失敗の理由の一致。不一致は失敗とする","reason":"(オ) undelivered。既知の失敗の印の理由と実際の失敗の照合"}
+{"id":"IMPL-1060","check":"manual","reason":"(イ) G-6 の判定者が2種の一覧の各行を確かめる"}
+{"id":"IMPL-0510","check":"manual","reason":"(オ) シェルからの強制層の書き換えの拒否。delivered"}
+{"id":"IMPL-0199","check":"manual","reason":"(オ) 権限設定の deny・ask・許可リスト。delivered"}
+{"id":"IMPL-0506","check":"manual","reason":"(オ) sandbox の書き込みと宛先の既定の拒否。delivered"}
+{"id":"IMPL-0507","check":"manual","reason":"(オ) Windows・MCP・WebFetch の拒否は実環境で確かめる"}
+{"id":"IMPL-0508","check":"manual","reason":"(オ) 秘匿情報が実行環境から届かないかは実環境の配置"}
+{"id":"IMPL-0403","check":"manual","reason":"(オ) graft の送信を止める環境変数と deny。delivered"}
+{"id":"IMPL-0209","check":"judge","basis":"第5章 5.8.6 要求事項9 の、拒否が0件であることを根拠として記録しない定め","reason":"(ア) 判定記録が拒否0件を安全の根拠に書いていないか"}
+{"id":"IMPL-0464","check":"manual","reason":"(オ) フォークの PR と注入への耐性の実機の確かめ"}
+{"id":"IMPL-0399","check":"manual","reason":"(イ) 注意の喚起を判定や確認の省略の根拠に使わない"}
+{"id":"IMPL-0400","check":"manual","reason":"(イ) 基準集合の正解の確定と閾値の記名の決定"}
+{"id":"IMPL-0401","check":"manual","reason":"(イ) 外部送信の有効化を事業決裁者が記名で決める"}
+{"id":"IMPL-0684","check":"manual","reason":"(イ) 体制の変化点での宣言と委任の範囲の見直し"}

@@ -1,0 +1,101 @@
+{"id":"IMPL-0634","check":"manual","reason":"(イ) 席ごとの責任者を自然人1名に置く割り当て"}
+{"id":"IMPL-0635","check":"manual","reason":"(イ) 成果物ごとの結果責任者を1名に定める決断"}
+{"id":"IMPL-0901","check":"manual","reason":"(イ) 監査担当の要件と充足方法の選択が主"}
+{"id":"IMPL-0636","check":"manual","reason":"(イ) 任命に先立つ充足の確認の実施"}
+{"id":"IMPL-0637","check":"manual","reason":"(イ) 暫定任命の期間を組織が定める"}
+{"id":"IMPL-0639","check":"manual","reason":"(イ) 適合性確認の実施・承認と承認の失効"}
+{"id":"IMPL-0641","check":"manual","reason":"(イ) 委任を続ける責任者の記名と使い回しの見極め"}
+{"id":"IMPL-0082","check":"manual","reason":"(イ) AI を使わない力量の確認を周期で受ける"}
+{"id":"IMPL-0089","check":"manual","reason":"(オ) 名簿の外の確認者を受け付け注記を出す挙動"}
+{"id":"IMPL-0061","check":"manual","reason":"(オ) 理解の保持者を確認日のある行だけ数える集約"}
+{"id":"IMPL-0644","check":"manual","reason":"(オ) 育成の担当が空欄なら受容を更新しない挙動"}
+{"id":"IMPL-0299","check":"judge","basis":"第3章 3.5.1 の、写像の2条件と、写像を空欄や未定にしない定め","reason":"(ア) D-0 に書くロールとレーンの写像"}
+{"id":"IMPL-0647","check":"judge","basis":"第3章 3.5.2 の例外の条件2 と、突合する第4章 G-7 の判定基準の各項目","reason":"(ア) G-7 の判定記録に残す基準ごとの突合"}
+{"id":"IMPL-0831","check":"judge","basis":"第3章 3.5.2「支援と判定の分離」の、兼務の事実と関与した範囲を明記し、独立性の確保と書かない定め","reason":"(ア) 判定記録に書く兼務の事実と支援の範囲"}
+{"id":"IMPL-0900","check":"manual","reason":"(イ) 支援に関与した者を判定者にしない"}
+{"id":"IMPL-0649","check":"manual","reason":"(ウ) 同一の文脈が2役割を担ったかは記録に残らない"}
+{"id":"IMPL-0829","check":"manual","reason":"(カ) 認証情報の共有の有無は外の事実を要する"}
+{"id":"IMPL-0650","check":"manual","reason":"(イ) パス1 の前に注意喚起部を開かない"}
+{"id":"IMPL-0105","check":"manual","reason":"(ウ) 草案を作った文脈の異同は変更の記録に残らない"}
+{"id":"IMPL-0003","check":"manual","reason":"(オ) 起動時に自ロールと引き渡し先を出す挙動"}
+{"id":"IMPL-0824","check":"manual","reason":"(オ) 参照する内容と D-0 の版の一致の検査"}
+{"id":"IMPL-0652","check":"judge","basis":"第3章 3.5.4 の帰結3 の、AI の確認を代償措置として記録し、未達の解消に数えない定め","reason":"(ア) 分離した AI の確認を未達の記録にどう書くか"}
+{"id":"IMPL-0653","check":"manual","reason":"(オ) 承認者の人数を段の計算の入力に使わない"}
+{"id":"IMPL-0975","check":"manual","reason":"(イ) 判定者が検査の結果を自ら確かめる"}
+{"id":"IMPL-0468","check":"manual","reason":"(オ) 実環境での判定記録の読み出しの確かめが残り"}
+{"id":"IMPL-0303","check":"machine","basis":"取り込みが出荷を起動する構成で、取り込みより前に作成された当該の範囲の G-7 の判定記録が存在すること","reason":"(オ) undelivered。判定記録と取り込みの前後"}
+{"id":"IMPL-0654","check":"manual","reason":"(イ) 仕様承認の委譲を文書で行い口頭で行わない"}
+{"id":"IMPL-0655","check":"manual","reason":"(イ) 委譲の後も価値責任者に残る結果責任"}
+{"id":"IMPL-0657","check":"manual","reason":"(イ) 会議体が4値で判定し保留を持ち越さない"}
+{"id":"IMPL-1000","check":"manual","reason":"(イ) ステージ移行ゲートで差し戻しを用いない判定"}
+{"id":"IMPL-1094","check":"manual","reason":"(イ) 次段階の取り込む範囲を継続の判定で確定"}
+{"id":"IMPL-0658","check":"judge","basis":"第3章 3.7.3 の表の、4つの判定ごとに同時に確定させる事項(予算・スコープ・解く条件・期限など)","reason":"(ア) 判定の記録に書く、継続・中止・保留等の確定事項"}
+{"id":"IMPL-0659","check":"manual","reason":"(イ) B-1 の決定者と10営業日の期限内の判定"}
+{"id":"IMPL-0660","check":"manual","reason":"(イ) B-2 の決定者と5営業日の期限内の裁定"}
+{"id":"IMPL-0661","check":"manual","reason":"(イ) B-3 の決定者と審査に限る運営"}
+{"id":"IMPL-0662","check":"manual","reason":"(イ) B-4 の決定者と重大変更の判定"}
+{"id":"IMPL-0663","check":"manual","reason":"(オ) 登録の無い変更種別の規則を拒む挙動"}
+{"id":"IMPL-0823","check":"manual","reason":"(オ) カタログの登録者と検知条件の所在の検査"}
+{"id":"IMPL-0665","check":"manual","reason":"(イ) 会議体が列挙外・報告のみの議題を扱わない運営"}
+{"id":"IMPL-0697","check":"manual","reason":"(オ) 自己記載の件数と未確定の区分を出す集約"}
+{"id":"IMPL-0698","check":"manual","reason":"(イ) 区分の下限を下げる変更の決定者の記名"}
+{"id":"IMPL-0699","check":"manual","reason":"(オ) 登録されていない種別を委任の範囲に入れない挙動"}
+{"id":"IMPL-0701","check":"manual","reason":"(イ) リスクと金額の交点ごとにだれが決裁するか"}
+{"id":"IMPL-0702","check":"judge","basis":"第3章 3.8.3 の、起案・意見(賛否と理由)・決定(1名)を分けて記録し、意見の数で決定を導かない定め","reason":"(ア) 決定の記録に分けて書く起案・意見・決定"}
+{"id":"IMPL-0704","check":"manual","reason":"(オ) 判定期限を上程の受理日から数える計算"}
+{"id":"IMPL-0705","check":"manual","reason":"(イ) 持ち回り決議の記名と R1 に用いない決断"}
+{"id":"IMPL-0707","check":"manual","reason":"(イ) 会議体の滞留・素通しの継続計測の実施"}
+{"id":"IMPL-0210","check":"judge","basis":"第3章 3.10.3 の、判定資料の5つの記載事項(充足状況・論点・高リスク事項・区分と根拠・求める判断)","reason":"(ア) 判定資料に書く5項目の中身"}
+{"id":"IMPL-0231","check":"manual","reason":"(イ) 理由のない反対を意見と扱わないかを決める"}
+{"id":"IMPL-0832","check":"manual","reason":"(イ) 判定当日に解決済みの事項を再度扱わない"}
+{"id":"IMPL-1031","check":"manual","reason":"(カ) 当日に初めて出た論点かは会議の事実を要する"}
+{"id":"IMPL-0217","check":"manual","reason":"(イ) 必須応答ロールの指名と、揃うまで進めないこと"}
+{"id":"IMPL-0218","check":"manual","reason":"(イ) 対立を同期の場へ上げ判定を保留にする"}
+{"id":"IMPL-0999","check":"manual","reason":"(イ) 応答率を個人の評価に使わない人事の行為"}
+{"id":"IMPL-0220","check":"manual","reason":"(イ) 要約だけを読んで判定しないことが主"}
+{"id":"IMPL-0145","check":"manual","reason":"(オ) 保持期間の後も実行の記録を読めるかの観測が残り"}
+{"id":"IMPL-0503","check":"manual","reason":"(イ) 指示資産の矛盾を AI維持管理者が自ら確かめる"}
+{"id":"IMPL-0505","check":"machine","basis":"利用者の範囲の設定にある外部ツールが、版管理下の採用するツールの一覧にすべて存在すること","reason":"(オ) undelivered。利用者の範囲の外部ツールの一覧"}
+{"id":"IMPL-0568","check":"manual","reason":"(イ) 個人契約の経路の利用は機械でも記録でも閉じない"}
+{"id":"IMPL-0054","check":"manual","reason":"(オ) 退出を試していない依存先を出す集約"}
+{"id":"IMPL-0063","check":"manual","reason":"(オ) 予行の間隔を過ぎた依存先を戻す集約"}
+{"id":"IMPL-0708","check":"judge","basis":"第3章 3.12.3 の要求事項6 の、特定の提供者の書式・機能に依存する記述を識別し結果を残す定め","reason":"(ア) 指示資産の提供者依存の記述と識別の結果"}
+{"id":"IMPL-0711","check":"manual","reason":"(イ) 確定の前に対象のモデルの出力を示さない"}
+{"id":"IMPL-0408","check":"machine","basis":"監視の基準値が、導入を承認した評価の結果か、記名・理由・旧い値を持つ改めの記録の新しい値と一致すること","reason":"(オ) undelivered。監視の基準値と承認の記録"}
+{"id":"IMPL-0712","check":"machine","basis":"可用性の監視と品質の監視が別に存在し、品質の試行と基準値との比較の記録が日次以上であること","reason":"(オ) undelivered。可用性と品質の2つの監視"}
+{"id":"IMPL-0713","check":"machine","basis":"比べる監視の結果と基準値の採点者の識別の一致と、正解を改めた日より後の測り直しの記録の存在","reason":"(オ) undelivered。比較する採点者の識別"}
+{"id":"IMPL-0826","check":"machine","basis":"切り替え先が適合性評価を通過したモデルの一覧に在り、切り替えごとに記録と通知が存在すること","reason":"(オ) undelivered。切替先と承認済みの一覧"}
+{"id":"IMPL-0827","check":"manual","reason":"(イ) 切替後の品質を確かめ作業を止める"}
+{"id":"IMPL-0064","check":"manual","reason":"(オ) 縮退の実測が頻度を過ぎた席を未確認で出す集約"}
+{"id":"IMPL-0714","check":"manual","reason":"(オ) モデルの版を固定した構成の値"}
+{"id":"IMPL-0715","check":"manual","reason":"(イ) 廃止予定の棚卸しと影響する案件への通知"}
+{"id":"IMPL-0833","check":"machine","basis":"チームごとに組織が定めた上限の値が存在し、消費の前に累計と照らして合意した扱いが起動すること","reason":"(オ) undelivered。チーム単位の消費の上限"}
+{"id":"IMPL-0902","check":"judge","basis":"第3章 3.12.7 の、組織の上限と提供者の上限のそれぞれに到達した場合の扱いを記録する定め","reason":"(ア) 企画書に書く上限到達時の扱い"}
+{"id":"IMPL-0716","check":"machine","basis":"モデルへの送出の前に検査が実行され、組織が登録した機密の型に一致する入力を検出すること","reason":"(オ) undelivered。送出の前の機密の検査"}
+{"id":"IMPL-0717","check":"manual","reason":"(イ) 提供者との契約の学習利用の有無を確認する"}
+{"id":"IMPL-0718","check":"manual","reason":"(イ) 全社の側が猶予期間を決め予定日を知らせる"}
+{"id":"IMPL-1024","check":"manual","reason":"(イ) 受け手が警告として先に入れ猶予の後に昇格させる"}
+{"id":"IMPL-0519","check":"machine","basis":"テストの実行の連続失敗・無進捗の回数が、案件の定めた停止条件の値に達したら実行が止まること","reason":"(オ) undelivered。自己修正の反復の停止条件"}
+{"id":"IMPL-0279","check":"machine","basis":"指摘と修正の往復の回数が、案件の定めた停止条件の値に達したら実行が止まること","reason":"(オ) undelivered。AI の確認側と作成側の往復の停止"}
+{"id":"IMPL-0274","check":"manual","reason":"(イ) 停止条件の値を案件ごとに定める"}
+{"id":"IMPL-0277","check":"machine","basis":"1タスクの消費の累計が、案件の定めた上限の値に達したら実行が止まること","reason":"(オ) undelivered。単一タスクの累積消費の上限"}
+{"id":"IMPL-0055","check":"manual","reason":"(オ) 依存先と単一障害点の一覧を記録から作る集約"}
+{"id":"IMPL-0065","check":"manual","reason":"(オ) 通知の期間が空欄の依存先を候補に出す集約"}
+{"id":"IMPL-0719","check":"manual","reason":"(イ) 棚卸し・変化点の時に一覧を再生成する"}
+{"id":"IMPL-0720","check":"manual","reason":"(イ) 単一障害点の B-2 への報告と期限つきの受容"}
+{"id":"IMPL-0976","check":"judge","basis":"第3章 3.12.12 の要求事項4・5 の、能力の向上を理由とせず、実績か手段の変化と移した先の保証を示す定め","reason":"(ア) 再評価の記録に書く根拠と移した先の保証"}
+{"id":"IMPL-0412","check":"manual","reason":"(イ) 採点のモデルの導入の承認が混ざる(抜き取りの食い違いで manual へ)"}
+{"id":"IMPL-0721","check":"manual","reason":"(イ) 担当表を最新に保ち空席を作らない保守"}
+{"id":"IMPL-0730","check":"manual","reason":"(オ) 人の減少の有無で緩める向きと未達の発生を分ける挙動"}
+{"id":"IMPL-0036","check":"manual","reason":"(イ) 席の責任者の任免と決定者の交代の記名"}
+{"id":"IMPL-0722","check":"manual","reason":"(オ) 変化点の差分を緩める・厳しくする・発生に分ける挙動"}
+{"id":"IMPL-0723","check":"manual","reason":"(イ) 無効になった確認のやり直しの要否を決める"}
+{"id":"IMPL-0724","check":"manual","reason":"(イ) 抜き取り待ちの委任の変更を全件確認し直す"}
+{"id":"IMPL-0725","check":"manual","reason":"(オ) 前任者が承認した委任の規則を承認待ちへ戻す挙動"}
+{"id":"IMPL-0726","check":"judge","basis":"第3章 3.13.4 の、記録する内容の表(版・再判定の結果・無効になった確認・失効と期日・決定者)と変更なしの記録","reason":"(ア) 変化点の記録に書く項目の中身"}
+{"id":"IMPL-0728","check":"manual","reason":"(オ) D-0 の生成区間と構成の一致の検査"}
+{"id":"IMPL-0034","check":"manual","reason":"(オ) 手続を経ない構成の書き換えの検出"}
+{"id":"IMPL-0524","check":"manual","reason":"(イ) 検出した人数のずれを人が変化点に起票する"}
+{"id":"IMPL-0033","check":"manual","reason":"(オ) 即時通知の通知先・通知日の未記入を欠落にする挙動"}
+{"id":"IMPL-0037","check":"manual","reason":"(イ) 出荷判定者の交代などの即時の通知を行う"}
+{"id":"IMPL-0729","check":"manual","reason":"(オ) 期間中の変化点を保証の開示の項目7 へ出す集約"}

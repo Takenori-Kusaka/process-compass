@@ -1,0 +1,22 @@
+{"id":"IMPL-0905","check":"manual","reason":"(オ) 集約の成立判定が2値で出ること"}
+{"id":"IMPL-0906","check":"manual","reason":"(オ) 集約が継続の側の状態を6条件へ入れない"}
+{"id":"IMPL-0087","check":"manual","reason":"(オ) 次の一手が失効と変化点の状態を注記に出す"}
+{"id":"IMPL-0964","check":"manual","reason":"(イ) 内部監査の実施と観点13・14 の監査者の限定"}
+{"id":"IMPL-1091","check":"manual","reason":"(イ) H.4 の条件2〜5 を抜き取りの監査で確かめる"}
+{"id":"IMPL-0075","check":"manual","reason":"(オ) 集約の条件未確認の表示と数え方"}
+{"id":"IMPL-0907","check":"judge","basis":"附属書H H.4 の、生成と同じセッション・作業領域・認証情報での確認を数えない定め","reason":"(ウ) 同じセッションの確認の記録での数え方"}
+{"id":"IMPL-0493","check":"judge","basis":"附属書H H.4「確認側へ渡した入力の記録」の、入力を列挙できない確認の記録の仕方","reason":"(ア) 文脈を渡していないの記録と入力の列挙"}
+{"id":"IMPL-0157","check":"manual","reason":"(オ) tally が注入箇所と指摘の所在を突き合わせる"}
+{"id":"IMPL-0032","check":"manual","reason":"(オ) 集約が7項目を投影し未達と未測定を出す"}
+{"id":"IMPL-1092","check":"judge","basis":"附属書H H.6 の、項目3 に出す取り込みの件数・抜き取りと見逃しの件数・保持の期間","reason":"(ア) 開示の項目3 の取り込む範囲の行"}
+{"id":"IMPL-0083","check":"manual","reason":"(オ) 集約の人の層の値の失効と読み直し"}
+{"id":"IMPL-0050","check":"manual","reason":"(オ) 集約が6条件の成立判定を出す"}
+{"id":"IMPL-0088","check":"manual","reason":"(オ) 未測定の印を期間に依らず照合する"}
+{"id":"IMPL-0051","check":"manual","reason":"(オ) 集約の継続の側の表示と期限切れの受容"}
+{"id":"IMPL-0913","check":"manual","reason":"(オ) 集約の委任の件数と本人の抜き取りの表示"}
+{"id":"IMPL-0908","check":"manual","reason":"(オ) 集約が独立した人の確認を数える規則"}
+{"id":"IMPL-0912","check":"manual","reason":"(オ) 外向けの開示の出力が氏名を伏せる"}
+{"id":"IMPL-0963","check":"judge","basis":"附属書H H.8 の、使ってよい表現の条件と、使ってはならない表現の表","reason":"(ア) 対外文書の使ってはならない表現"}
+{"id":"IMPL-0965","check":"manual","reason":"(イ) G-8 の記録の後に集約し直す作業"}
+{"id":"IMPL-0909","check":"manual","reason":"(イ) 出荷判定者が値の良否で差し戻さない"}
+{"id":"IMPL-0910","check":"manual","reason":"(イ) 残存リスクの受容は事業決裁者が記名する"}

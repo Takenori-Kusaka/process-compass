@@ -1,0 +1,126 @@
+{"id":"IMPL-0533","check":"manual","reason":"(イ) AS-1 以上の前提の受容の決裁"}
+{"id":"IMPL-0534","check":"manual","reason":"(イ) 前提の崩れで判定を止めない判断"}
+{"id":"IMPL-0535","check":"manual","reason":"(イ) 期限超過を自動承認にせず上げる"}
+{"id":"IMPL-0536","check":"manual","reason":"(イ) 単独判定と非同期のコメント期間"}
+{"id":"IMPL-0008","check":"manual","reason":"(イ) 判定者による判定の成立"}
+{"id":"IMPL-1041","check":"machine","basis":"所在の参照の存在と形、申請の種別と D-0 の対応表の一致、確認者の条件と宣言行の存在","reason":"(オ) 所在の参照の形と確認者・効力の日"}
+{"id":"IMPL-0442","check":"manual","reason":"(オ) 置き場の改行変換の除外と編集拒否"}
+{"id":"IMPL-0355","check":"manual","reason":"(オ) 出荷の PR での複製と一致の検査"}
+{"id":"IMPL-0356","check":"manual","reason":"(オ) 既定ブランチの規則を縮小しない構成"}
+{"id":"IMPL-0124","check":"manual","reason":"(イ) 記録を入れる操作に他者の判定を課さない"}
+{"id":"IMPL-0243","check":"manual","reason":"(カ) 保管期間中の到達は将来の事実"}
+{"id":"IMPL-0350","check":"judge","basis":"第4章「判定の根拠に数える試験の置き場」の、判定の対象と同じ版管理の下に置く要求","reason":"(ウ) PR が挙げた試験が版管理の下にあるか"}
+{"id":"IMPL-0537","check":"manual","reason":"(イ) 基準未達で条件付きで進めるかの判定"}
+{"id":"IMPL-0010","check":"manual","reason":"(イ) 次工程の材料を判定の理由にしない"}
+{"id":"IMPL-0240","check":"manual","reason":"(イ) 確定した版の変更で判定を受け直す"}
+{"id":"IMPL-0679","check":"manual","reason":"(オ) D-0 未承認で失敗する検査の挙動"}
+{"id":"IMPL-1044","check":"manual","reason":"(イ) 帰属の確認者が外部の決裁を照合する"}
+{"id":"IMPL-0258","check":"judge","basis":"第4章 G-2 の判定基準1〜5 と確認方法に挙げた、機能仕様の記載","reason":"(ア) 受入基準・曖昧語・前提・スコープの記載"}
+{"id":"IMPL-0107","check":"judge","basis":"第4章 G-2 の、判定記録の対象に書く機能の ID と確定した版を特定できる識別子","reason":"(ア) 対象の機能 ID と確定した版の識別子"}
+{"id":"IMPL-0242","check":"manual","reason":"(イ) 前提を引き受けるかの判断と差し戻し"}
+{"id":"IMPL-0149","check":"judge","basis":"第4章 G-2 の基準3 の前提の行の ID と、「未確定事項」の3つの閉じ方と判定記録に残す ID","reason":"(ア) 前提の行の ID と未確定事項の閉じた記載"}
+{"id":"IMPL-0539","check":"judge","basis":"第4章 G-3 の、発生確率と影響度の格付けの掛け合わせを判定の根拠にしない定め","reason":"(ア) 格付けの掛け算を判定の根拠に書かない"}
+{"id":"IMPL-0540","check":"judge","basis":"第4章 G-3 の、事業影響を観測可能な事象で書き主観的な深刻さの表現を用いない定め","reason":"(ア) 事業影響を観測可能な事象で書く"}
+{"id":"IMPL-0990","check":"manual","reason":"(カ) 前の判断記録との一致の正当さは基準なし"}
+{"id":"IMPL-0541","check":"manual","reason":"(イ) 受容拒否の差し戻し先を選ぶ"}
+{"id":"IMPL-0542","check":"manual","reason":"(イ) 範囲内外の判定欄を判定者が記入"}
+{"id":"IMPL-0151","check":"manual","reason":"(オ) 対応の無い受入基準は突き合わせで閉じる"}
+{"id":"IMPL-0152","check":"manual","reason":"(イ) 未対応の受入基準の一覧を見て判定"}
+{"id":"IMPL-0543","check":"manual","reason":"(イ) 範囲内外の確定を機械に委ねない"}
+{"id":"IMPL-0544","check":"manual","reason":"(イ) 範囲外の項目の経路を分け作業を続ける"}
+{"id":"IMPL-0232","check":"manual","reason":"(オ) g5-local の出力と証跡を書かない挙動"}
+{"id":"IMPL-0460","check":"manual","reason":"(オ) 別アカウントの承認の実機の受理が残る"}
+{"id":"IMPL-0141","check":"judge","basis":"第4章「是正の起動」の、記録に書く4つ(再発・類似・仕組み・効いたことの確認)","reason":"(ア) ポストモーテムの是正の4項目"}
+{"id":"IMPL-0135","check":"judge","basis":"第4章「是正の起動」の、起点の一覧と記録に書く4つ","reason":"(ア) 見逃しと弱化の検知の是正の記録の4項目"}
+{"id":"IMPL-0545","check":"manual","reason":"(カ) 実効的な偽陽性が無いかは開発者の認め方"}
+{"id":"IMPL-0239","check":"machine","basis":"対象なしの記録に判定の時刻があることと、製品のコードかテストがある版に対象なしが無いこと","reason":"(オ) 対象なしの記録の判定の時刻と実装後の使用"}
+{"id":"IMPL-0234","check":"manual","reason":"(オ) 依存欠落時の各検査器の実環境の終了"}
+{"id":"IMPL-0678","check":"manual","reason":"(オ) gate-g5 のジョブの条件が AI で分岐しない"}
+{"id":"IMPL-1009","check":"judge","basis":"第4章「類似の検知の実施記録」の4つの事項","reason":"(ア) 類似の検知の手段・範囲・実施日・結果"}
+{"id":"IMPL-0548","check":"manual","reason":"(イ) 類似を処理できず持ち越すかの決断が混ざる"}
+{"id":"IMPL-0549","check":"manual","reason":"(イ) 案件の判定者に法的評価を求めない"}
+{"id":"IMPL-0546","check":"manual","reason":"(イ) 秘匿情報の混入を台帳記録で通さない"}
+{"id":"IMPL-0547","check":"manual","reason":"(イ) 資格情報の無効化を先に行う"}
+{"id":"IMPL-0550","check":"manual","reason":"(オ) 依存の追加・更新の一覧の出力"}
+{"id":"IMPL-1055","check":"machine","basis":"基底と変更後の python・go のロックファイルの差と、一覧の行・印の一致","reason":"(オ) python・go の依存の解析と一覧"}
+{"id":"IMPL-0551","check":"manual","reason":"(イ) 依存を追加する必要があるかの確認"}
+{"id":"IMPL-1056","check":"manual","reason":"(イ) 意図した部品かと印の行を読む行為"}
+{"id":"IMPL-0731","check":"manual","reason":"(イ) 許可リストの恒久の追加は法務の所管"}
+{"id":"IMPL-0335","check":"judge","basis":"第4章 G-6 基準6 の、実行した手順・観測した結果・受入基準を満たすと考えた理由","reason":"(ア) 変更の検証の手順・結果・理由の記録"}
+{"id":"IMPL-0256","check":"judge","basis":"第4章 G-6 基準6 の記録の3要素と、第5章 5.8.2 の検証の記録","reason":"(ア) PR の検証方法と結果の3要素の記載"}
+{"id":"IMPL-0077","check":"manual","reason":"(オ) 承認者の数の集約と要求数の開示"}
+{"id":"IMPL-0094","check":"manual","reason":"(オ) 承認時点の名簿への対応づけ"}
+{"id":"IMPL-0263","check":"manual","reason":"(オ) 承認のコミットと PR 先頭の照合"}
+{"id":"IMPL-0265","check":"manual","reason":"(オ) env-check が読むブランチ保護の値"}
+{"id":"IMPL-0096","check":"manual","reason":"(オ) 安全性の評価の置き場を記録に数える"}
+{"id":"IMPL-0385","check":"manual","reason":"(イ) レビュアが差分の全体を確かめる範囲"}
+{"id":"IMPL-0386","check":"manual","reason":"(イ) 逐行に読む箇所を限るときの人の読み方"}
+{"id":"IMPL-0974","check":"manual","reason":"(ウ) 承認の本文の書き手は記録に残らない"}
+{"id":"IMPL-0437","check":"manual","reason":"(オ) 既存の写しとの比較と衝突の記録"}
+{"id":"IMPL-0354","check":"manual","reason":"(オ) マージを契機とする承認の写しの取り出し"}
+{"id":"IMPL-0027","check":"judge","basis":"第4章「委任の変更は判定の時点を事後へ移す」の表の、記録の行","reason":"(ア) 事後へ移した変更を通過と書かず識別する"}
+{"id":"IMPL-0552","check":"manual","reason":"(イ) 事後へ移す条件と別の自然人の抜き取り"}
+{"id":"IMPL-1073","check":"machine","basis":"変更のパスと、登録を止めた委任の種類の規則の範囲の一致","reason":"(オ) 登録を止めた委任の種類の範囲のパス"}
+{"id":"IMPL-1075","check":"manual","reason":"(オ) リポジトリ外の配備の起動は外の事実"}
+{"id":"IMPL-1076","check":"judge","basis":"第4章「出荷の前の確認」の表の、出荷判定までに・区分の確定・読み方の行が定める記録","reason":"(ア) 出荷の前の確認の対象の番号と様式"}
+{"id":"IMPL-1077","check":"manual","reason":"(イ) 出荷の前の確認の中身の内部監査"}
+{"id":"IMPL-0553","check":"manual","reason":"(イ) 未達の R1 の出荷に例外承認を得る"}
+{"id":"IMPL-0040","check":"manual","reason":"(オ) 計画数・消化数の集約の出力"}
+{"id":"IMPL-0041","check":"manual","reason":"(オ) 未解決の欠陥の区分別の件数の出力"}
+{"id":"IMPL-0042","check":"judge","basis":"第4章「基準3・6・7・8 の記録」の、変更の記録にある妥協と技術負債台帳を照らす定め","reason":"(ア) 変更の記録にある妥協と負債台帳の漏れ"}
+{"id":"IMPL-0043","check":"judge","basis":"第4章 G-7 基準4 の、監視項目・障害時連絡先・復旧手順の記載","reason":"(ア) 引き継ぎ文書の監視・連絡先・復旧手順"}
+{"id":"IMPL-0044","check":"judge","basis":"第4章 G-7 基準6 の G-1 の閾値の記録と、「AI 品質指標の扱い」の合否に用いない指標","reason":"(ア) G-1 の閾値の記録と比率を合否に書かない"}
+{"id":"IMPL-0045","check":"manual","reason":"(カ) F.7 の安全の検証の内容の妥当性"}
+{"id":"IMPL-0046","check":"judge","basis":"第4章 G-7 基準8 に挙げた記録と、「類似の検知の実施記録」の4つの事項","reason":"(ア) ライセンスと類似の検知の記録の欠落"}
+{"id":"IMPL-1093","check":"machine","basis":"照らした準備物の版を含む取り込みの記録の存在と、欠落と分けて出す件数の一致","reason":"(オ) AI のレビューで取り込んだ変更の区別と件数"}
+{"id":"IMPL-0555","check":"manual","reason":"(オ) 例外の承認者と指示者を人として比べる集約"}
+{"id":"IMPL-0039","check":"manual","reason":"(オ) 独立確認の無い変更を欠落に数える集約"}
+{"id":"IMPL-0238","check":"manual","reason":"(オ) push を契機に G-5 を実行する定義"}
+{"id":"IMPL-0072","check":"manual","reason":"(オ) QC-NN と受入基準・テストの突合"}
+{"id":"IMPL-0073","check":"manual","reason":"(オ) 未解除の停止の申し立てで集約が失敗"}
+{"id":"IMPL-0461","check":"manual","reason":"(オ) 判定コードの読み元の層の開示の出力"}
+{"id":"IMPL-0685","check":"manual","reason":"(オ) 保証の開示の項目と前回値の集約の出力"}
+{"id":"IMPL-0686","check":"manual","reason":"(オ) 基準9 の記載の欠落を出す集約"}
+{"id":"IMPL-1042","check":"machine","basis":"帰属の4区分ごとの件数と記録の一致、抜き取りの実施日と不一致の件数の存在","reason":"(オ) 帰属の裏づけの4区分と抜き取りの併記"}
+{"id":"IMPL-0556","check":"manual","reason":"(イ) 受容しない条件の突合と差し戻し"}
+{"id":"IMPL-0113","check":"manual","reason":"(オ) 記名者と指示者・承認者の重なりの判定"}
+{"id":"IMPL-0557","check":"judge","basis":"第4章「出荷判定者の署名の意味」の表と、品質の保証として対外文書へ書かない定め","reason":"(ア) 署名を品質の保証と対外文書に書かない"}
+{"id":"IMPL-0558","check":"manual","reason":"(イ) 未消化の書き手と再テストを始めないこと"}
+{"id":"IMPL-0559","check":"judge","basis":"第4章「出荷判定者へ数値の十分性を判定させない」の、G-7 の判定記録に書くものと書かないもの","reason":"(ア) 数値を合格の根拠に書かず検査と記録を書く"}
+{"id":"IMPL-0560","check":"manual","reason":"(イ) 検査結果の読解を出荷判定者に求めない"}
+{"id":"IMPL-0561","check":"judge","basis":"第4章 G-8 の、差し戻し理由に技術品質を挙げない定め","reason":"(ア) G-8 の差し戻し理由に技術品質を書かない"}
+{"id":"IMPL-0985","check":"manual","reason":"(イ) G-8 の後に配備する。後の定義も未決"}
+{"id":"IMPL-0986","check":"manual","reason":"(オ) 資格情報の結び付けは配備先の実環境"}
+{"id":"IMPL-0236","check":"manual","reason":"(オ) 委任のトークンを置く Environment の設定"}
+{"id":"IMPL-0237","check":"manual","reason":"(オ) 配備先が書き込みを拒む実環境の統制"}
+{"id":"IMPL-0562","check":"manual","reason":"(イ) 事業決裁者の残存リスクの受容の記名"}
+{"id":"IMPL-0563","check":"manual","reason":"(イ) 段階を超える受容の上申と記名"}
+{"id":"IMPL-0564","check":"manual","reason":"(イ) 出荷判定者の異議の有無の記載と受容"}
+{"id":"IMPL-0565","check":"manual","reason":"(オ) 異議の欄の空欄を欠落に数える集約"}
+{"id":"IMPL-0566","check":"manual","reason":"(イ) 期間ごとの開示への受容の記名と異議"}
+{"id":"IMPL-0576","check":"manual","reason":"(カ) 判定に耐える負荷で確認できるか"}
+{"id":"IMPL-0577","check":"manual","reason":"(カ) 変換の正しさを検出するテストの信頼性"}
+{"id":"IMPL-0578","check":"manual","reason":"(イ) 読み切れない変更を分割レビューしない"}
+{"id":"IMPL-0579","check":"judge","basis":"第4章「L0 の既定値」の、一括整形やリネームを実質的な変更と別の変更単位に分ける箇条","reason":"(ウ) 一括整形・リネームと実質的な変更の混在"}
+{"id":"IMPL-0100","check":"manual","reason":"(オ) 規模の分布と超過 PR の集約の出力"}
+{"id":"IMPL-0101","check":"manual","reason":"(イ) 担保水準を上げる宣言の決定と記名"}
+{"id":"IMPL-0102","check":"judge","basis":"第4章「レビュー可能性の担保水準」の表の、L2 の条件(機械的な採点の稼働と取り消し可能性)","reason":"(ア) L2 の宣言の根拠が採点と取り消しを示すか"}
+{"id":"IMPL-0580","check":"judge","basis":"第4章「上限を緩和できる手段と、できない手段」の表の、認める・認めないの区分","reason":"(ア) 担保水準の宣言の根拠に挙げた手段"}
+{"id":"IMPL-0581","check":"manual","reason":"(イ) 基準値の較正の実施と更新の決定"}
+{"id":"IMPL-0582","check":"judge","basis":"第4章「分割しすぎない」の2つの箇条(単独で G-5 が通る、利用箇所を同じ変更に含める)","reason":"(ウ) 新しいインタフェースと利用箇所が同じ差分か"}
+{"id":"IMPL-0247","check":"manual","reason":"(オ) gate-g5 の契機を基底で絞らない構成"}
+{"id":"IMPL-0254","check":"manual","reason":"(イ) 中間の層をマージしない人の手順"}
+{"id":"IMPL-0250","check":"manual","reason":"(イ) 合わさった差分の承認を層ごとに数えない"}
+{"id":"IMPL-0583","check":"manual","reason":"(イ) G-6 の応答時間・判定完了時間の順守"}
+{"id":"IMPL-0585","check":"manual","reason":"(イ) 帯域不足で G-6 を省略しない"}
+{"id":"IMPL-0694","check":"manual","reason":"(オ) 判定の時点を移す経路の一本化"}
+{"id":"IMPL-0586","check":"manual","reason":"(オ) AI の事前審査を必須チェックにしない構成"}
+{"id":"IMPL-0396","check":"manual","reason":"(イ) 復旧後の重大度の人の判定とポストモーテム"}
+{"id":"IMPL-0395","check":"manual","reason":"(イ) 報告の見立てと別に人が重大度を確定"}
+{"id":"IMPL-0587","check":"manual","reason":"(イ) 回避策の有無で分ける重大度を人が確定"}
+{"id":"IMPL-0588","check":"manual","reason":"(イ) ステージ別の許容水準での出荷の可否"}
+{"id":"IMPL-0589","check":"judge","basis":"第4章「既知の不具合の要求事項」の、1件ずつ記載する4つと回避策の無い項目の扱い","reason":"(ア) 既知の不具合の現象・影響・回避策・予定"}
+{"id":"IMPL-0590","check":"manual","reason":"(イ) 安定性の閾値の合意と不合格の判定"}
+{"id":"IMPL-0393","check":"manual","reason":"(イ) 欠陥の処分と確定を人が行う"}
+{"id":"IMPL-0977","check":"judge","basis":"第4章「閾値の設定と較正」の要求事項1 の、記録する5つの事項","reason":"(ア) 閾値の値・窓・標本数・決め方・見直し"}
+{"id":"IMPL-1017","check":"manual","reason":"(カ) AI 生成行の帰属が推定で値が定まらない"}

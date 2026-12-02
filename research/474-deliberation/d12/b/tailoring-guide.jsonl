@@ -1,0 +1,53 @@
+{"id":"IMPL-0959","check":"judge","basis":"第8章「調整は宣言を伴う」の要求事項2(外した・簡略化した項目と理由)を提案書に含める定め","reason":"(ア) 提案書の調整の宣言と理由"}
+{"id":"IMPL-0732","check":"manual","reason":"(イ) 担い手の交代を契機に数えるかの判断"}
+{"id":"IMPL-0733","check":"manual","reason":"(イ) 納期だけの変更か緩める変更かの扱いの決定"}
+{"id":"IMPL-0734","check":"manual","reason":"(イ) 緩める向きの記名と厳しくする向きの即時適用"}
+{"id":"IMPL-0735","check":"manual","reason":"(オ) 決定者の欄が AI の名義を拒む"}
+{"id":"IMPL-0736","check":"manual","reason":"(オ) 構成の差分に代償措置の終了の行を出す"}
+{"id":"IMPL-0737","check":"judge","basis":"第8章「調整は宣言を伴う」の要求事項1〜4","reason":"(ア) 再実行後に更新した宣言の4点"}
+{"id":"IMPL-0028","check":"manual","reason":"(オ) process-change の差分・失効・残作業の出力"}
+{"id":"IMPL-0084","check":"manual","reason":"(オ) コア機能の承認者の所属を集約が数える"}
+{"id":"IMPL-0090","check":"manual","reason":"(オ) next.mjs が10名以上の件数を注記に添える"}
+{"id":"IMPL-0740","check":"judge","basis":"第8章「市場・顧客仮説の検証が成立しない場合」の、理由・代償措置・調達先の3点","reason":"(ア) 仮説の検証の未達の宣言の3点"}
+{"id":"IMPL-0773","check":"manual","reason":"(オ) 出荷判定とリリース決裁の席の形態の上限"}
+{"id":"IMPL-0741","check":"manual","reason":"(オ) 委任の規模条件を既定値で縛る判定"}
+{"id":"IMPL-1032","check":"manual","reason":"(イ) 委任から外すパスを登録する者が決める"}
+{"id":"IMPL-0842","check":"manual","reason":"(イ) 2期連続の違反で切替を停止する"}
+{"id":"IMPL-1087","check":"manual","reason":"(イ) 取り込む行の抜き取りの監査の実施"}
+{"id":"IMPL-0742","check":"judge","basis":"第8章「AI の確認を独立した人の確認に数えません」の、通過の語でなく指摘の内容と採否を残す定め","reason":"(ア) AI の確認の記録の指摘と採否"}
+{"id":"IMPL-0835","check":"manual","reason":"(イ) AI の通過を理由に人の確認を減らさない"}
+{"id":"IMPL-0843","check":"manual","reason":"(オ) 集約が代償措置と未達の状態を別に持つ"}
+{"id":"IMPL-0743","check":"manual","reason":"(イ) 監査人が版の不明な実行の出力を外す"}
+{"id":"IMPL-0744","check":"manual","reason":"(オ) CL1 以上・規制業で委任を止める導出"}
+{"id":"IMPL-0841","check":"manual","reason":"(イ) 緊急の修正を委任の種別に登録しない"}
+{"id":"IMPL-0745","check":"manual","reason":"(イ) G-1 の判定者がゲートの復帰とコア指定を照らす"}
+{"id":"IMPL-0997","check":"judge","basis":"第8章 軸B の、G-4 の判定記録に書く G-2 の前提条件1と基準1〜5 の項目番号と結果、層の割り当て","reason":"(ア) 統合した G-4 の判定記録の G-2 の項目"}
+{"id":"IMPL-1064","check":"manual","reason":"(オ) コア機能だけ止める強制層の実環境の動作が残る"}
+{"id":"IMPL-1088","check":"judge","basis":"第8章「準備物に書くこと」の、範囲の行と、取り込みの記録に含める入力・指摘・採否・準備物の版","reason":"(ア) 準備物の範囲の行と取り込みの記録"}
+{"id":"IMPL-1090","check":"judge","basis":"第8章「人の読みを置き換える行の前提」の4項目(テストの効き目の測り方と基準を含む)","reason":"(ア) 準備物のテストの効き目の測り方"}
+{"id":"IMPL-0108","check":"manual","reason":"(カ) S0 の露出が社内と実験参加者に限られる事実"}
+{"id":"IMPL-0746","check":"manual","reason":"(オ) 確認者の無い S0 で G-6 を未達と導く"}
+{"id":"IMPL-0747","check":"manual","reason":"(オ) スタックの未確定を SG-0 の後に未達とする扱い"}
+{"id":"IMPL-0091","check":"manual","reason":"(オ) コア機能の承認者2名を集約が数える"}
+{"id":"IMPL-0092","check":"manual","reason":"(オ) PR の検査がコア機能の承認者の数を警告する"}
+{"id":"IMPL-0748","check":"manual","reason":"(オ) 軸C の高・規制業の規則の導出"}
+{"id":"IMPL-0749","check":"manual","reason":"(イ) コア機能の設計判断を人が行う"}
+{"id":"IMPL-0837","check":"manual","reason":"(カ) 当局ごとに違うエビデンスの形は標準に無い"}
+{"id":"IMPL-0838","check":"manual","reason":"(イ) 品質の高い出荷判定での抜き取りの実施"}
+{"id":"IMPL-0839","check":"judge","basis":"第8章 軸C の、どこを AI が生成し誰が承認したかの追跡(箇所の単位は軸E の説明)","reason":"(ア) 規制業の AI 生成箇所と承認者の記録"}
+{"id":"IMPL-0513","check":"manual","reason":"(イ) 受託の席の任免を任命権者が決め通知する"}
+{"id":"IMPL-0753","check":"manual","reason":"(イ) 発注側に理解の保持者を置くことが混ざる"}
+{"id":"IMPL-0750","check":"judge","basis":"第8章 軸D の、確認の基準を受入基準への適合に限定し生成手段を問わない契約の明記","reason":"(ア) 契約の成果物の確認の基準"}
+{"id":"IMPL-0383","check":"judge","basis":"第8章 軸D「顧客へ示した見積り」の、版ごとに残し、変更を示した版との差で示す定め","reason":"(ア) 見積りの版と変更の差の示し方"}
+{"id":"IMPL-0752","check":"judge","basis":"第8章 軸D の、契約に書く検査の範囲と手段・提出する記録・指摘が出た場合の措置","reason":"(ア) 知財潔白性の検査を特定した契約の文"}
+{"id":"IMPL-0904","check":"judge","basis":"第8章 軸D の、知財潔白性の要求を AI を利用する場合に限って課さない定め","reason":"(ア) 知財潔白性の要求の対象の書き方"}
+{"id":"IMPL-0756","check":"judge","basis":"第8章「強制層をどちらが所有するか」の、確認できない状態を受け入れた事実の契約の記録","reason":"(ア) 兼務禁止を確認できない事実の契約の記載"}
+{"id":"IMPL-0758","check":"manual","reason":"(オ) CL2 が CL1 の調整を包含する導出"}
+{"id":"IMPL-0514","check":"manual","reason":"(カ) 指揮系統・資源・法人の実際の距離"}
+{"id":"IMPL-0760","check":"judge","basis":"第8章 軸E の、どの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態","reason":"(ア) CL1 以上の AI 生成箇所と承認者の記録"}
+{"id":"IMPL-0762","check":"manual","reason":"(オ) CL2・CL3 の自律レベルの上限の導出"}
+{"id":"IMPL-0765","check":"manual","reason":"(オ) CL3 の構成で L2 以上を許さない上限の値"}
+{"id":"IMPL-0768","check":"judge","basis":"第8章「設計で下げられない危害」の4種と、取り消せない時間帯の有無","reason":"(ア) 区分の引き下げの根拠に書いた危害の種類"}
+{"id":"IMPL-0769","check":"manual","reason":"(オ) 1〜2名の CL1 以上を出荷できない状態にする"}
+{"id":"IMPL-0770","check":"manual","reason":"(オ) D-0 の無い G-1 の審議を検査が止める"}
+{"id":"IMPL-1045","check":"judge","basis":"第8章「社会実装の段階の調整」の、試行の前に記録する置き換えた文書(規程の版か適用合意書)","reason":"(ア) 署名の意味を置き換えた文書の記録"}
