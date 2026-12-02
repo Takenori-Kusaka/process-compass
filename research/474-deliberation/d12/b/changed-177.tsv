@@ -1,0 +1,177 @@
+IMPL-0907	assurance-case.md:533	judge	基準: 附属書H H.4 の、生成と同じセッション・作業領域・認証情報での確認を数えない定め。
+IMPL-0493	assurance-case.md:567	judge	基準: 附属書H H.4「確認側へ渡した入力の記録」の、入力を列挙できない確認の記録の仕方。
+IMPL-1092	assurance-case.md:750	judge	基準: 附属書H H.6 の、項目3 に出す取り込みの件数・抜き取りと見逃しの件数・保持の期間。
+IMPL-0963	assurance-case.md:1046	judge	基準: 附属書H H.8 の、使ってよい表現の条件と、使ってはならない表現の表。
+IMPL-0956	deliverable-templates.md:85	judge	基準: 第6章 原則・判断記録・判定記録の関係の、判断記録を証跡に数えず番号と版で引くこと。
+IMPL-0781	deliverable-templates.md:243	judge	基準: 第6章 テンプレ0 の、既定と異なる決定者は自然人1名を書き AI を書かないこと。
+IMPL-0785	deliverable-templates.md:698	judge	基準: 第6章 テンプレ2 置き換えと廃止の、採用後に書き換えてよいのは状態の行だけとすること。
+IMPL-0788	deliverable-templates.md:774	judge	基準: 第6章 テンプレ3 運用ルールの、AI 生成で見つけた妥協・未完了・仮実装を1行1負債で記録すること。
+IMPL-0794	deliverable-templates.md:1212	judge	基準: 第6章 テンプレ6 の、収益で説明しない案件の類型と、金額で算定しない理由の記載。
+IMPL-0798	deliverable-templates.md:1230	judge	基準: 第6章 テンプレ6 の、外部の比率を自組織の補正値として用いないこと。
+IMPL-0856	deliverable-templates.md:1388	judge	基準: 第6章 テンプレ8 の3類型の、品質の比率指標を金銭措置の条件にしないこと。
+IMPL-0857	deliverable-templates.md:1390	judge	基準: 第6章 テンプレ8 の3類型の、金銭措置型を客観的に観測できる量に限ること。
+IMPL-0803	deliverable-templates.md:1558	judge	基準: 第6章 テンプレ8 第2項の、指標ごとの定義・観測窓・母数の下限・閾値。
+IMPL-0804	deliverable-templates.md:1560	judge	基準: 第6章 テンプレ8 第3項の3段階の措置と、第4項の是正計画の5項目。
+IMPL-0805	deliverable-templates.md:1562	judge	基準: 第6章 テンプレ8 第5項の、監査の範囲・事前通知の期間・提示を求める記録。
+IMPL-0957	deliverable-templates.md:1566	judge	基準: 第6章 テンプレ8 第7項の、禁止するライセンス・納品時の記録・指摘が出た場合の措置。
+IMPL-0955	deliverable-templates.md:1574	judge	基準: 第6章 テンプレ8 の、第7項の検査を AI 利用時に限らず、知財補償を省略の根拠にしないこと。
+IMPL-0806	deliverable-templates.md:1590	judge	基準: 第6章 テンプレ8 第9項の、確認行為へ対応づけない場合も対応づけないと書くこと。
+IMPL-0807	deliverable-templates.md:1602	judge	基準: 第6章 テンプレ8 の、G-6 の置き先と確認者の区分の対応、置き先で区分を変えないこと。
+IMPL-0808	deliverable-templates.md:1643	judge	基準: 第6章 テンプレ10 の、台帳は対処を参照だけで書き内容を再掲しないこと。
+IMPL-0809	deliverable-templates.md:1651	judge	基準: 第6章 テンプレ10 の、前提の台帳をリスクの台帳と判断記録に統合しないこと。
+IMPL-0810	deliverable-templates.md:1680	judge	基準: 第6章 テンプレ10 記入時の注意の、何を変えて進むかを書き、注意して進めるを認めないこと。
+IMPL-0811	deliverable-templates.md:1686	judge	基準: 第6章 テンプレ11 の、層1 を案件ごと・出荷ごとに書かず1ページ・5項目に限ること。
+IMPL-0822	deliverable-templates.md:1725	judge	基準: 第6章 テンプレ11 要求事項13 の、層1 の版の更新を各案件の体制の変化点に数えること。
+IMPL-0816	deliverable-templates.md:1843	judge	基準: 第6章 テンプレ12 の、G-3 基準2 の突合先がどれも無い場合にその旨を判定記録へ書くこと。
+IMPL-0818	deliverable-templates.md:1859	judge	基準: 第6章 テンプレ12 の、戦略整合・価値仮説・品質の約束を原則へ再掲しないこと。
+IMPL-0859	deliverable-templates.md:1936	judge	基準: 第6章 安全リスクアセスメントの適用条件の、製品の帰結を下げた記録を本表に書かないこと。
+IMPL-0865	deliverable-templates.md:2017	judge	基準: 第6章 安全リスクアセスメント手順1・3・7 の、限界3種と L・E、判定根拠の文章、受容の記録。
+IMPL-0867	deliverable-templates.md:2052	judge	基準: 第6章 危険源の同定の、用いた公開の分類の名と版の記録。
+IMPL-0868	deliverable-templates.md:2054	judge	基準: 第6章 危険源の同定の、分類外の4類型を同じ表で扱い人間の信頼の悪用を省かないこと。
+IMPL-0869	deliverable-templates.md:2069	judge	基準: 第6章 分析手法の、構成要素の故障だけでなく要素間のやり取りから危害に至る場合を含めること。
+IMPL-0998	deliverable-templates.md:2113	judge	基準: 第6章 リスク低減の3ステップの、RRS1・RRS2 に方策を書かない欄へ適用しない理由を書くこと。
+IMPL-0870	deliverable-templates.md:2117	judge	基準: 第6章 リスク低減の3ステップの、RRS1 を実行環境で強制し実装した場所を書くこと。
+IMPL-0871	deliverable-templates.md:2119	judge	基準: 第6章 リスク低減の3ステップの、低減後 SR の算定に RRS3 を数えないこと。
+IMPL-0873	deliverable-templates.md:2127	judge	基準: 第6章 テンプレ9 の、物理的な危険源を持つ案件は完全版、ほかは軽量版から始めること。
+IMPL-0875	deliverable-templates.md:2183	judge	基準: 第6章 テンプレ9 の、完全版で追加する5項目の表。
+IMPL-1014	deliverable-templates.md:2207	judge	基準: 第6章 テンプレ9 記入時の注意の、実行の単位ごとに停止条件を強制する手段と実装場所。
+IMPL-0877	deliverable-templates.md:2238	judge	基準: 第6章 レビュープロセスの流れの、コメントの不採用に理由を残すこと。
+IMPL-0935	ears-guide.md:32	judge	基準: 附属書B「5つのパターン」の、成り立つ条件と合否を判定できる動作。
+IMPL-0937	ears-guide.md:58	judge	基準: 附属書B「書き方の手順」の、各基準の動作に入れる測定可能な値(時間・件数・率・表示文言)。
+IMPL-0938	ears-guide.md:59	judge	基準: 附属書B「書き方の手順」の、正常の基準ごとの異常の基準(置けないときは事実と理由)。
+IMPL-0941	ears-guide.md:91	judge	基準: 附属書B「チェックリスト」の、測定可能な値・異常系・テスト名への変換の項目。
+IMPL-0942	ears-guide.md:92	judge	基準: 附属書B「チェックリスト」の後の、異常系を書けない場合の事実と理由の記載。
+IMPL-1043	exception-escalation.md:71	machine	決定可能な条件: 例外承認の行の決裁記録の所在の参照と、参照を入れた変更への名簿の人の承認の存在。
+IMPL-0605	exception-escalation.md:127	judge	基準: 第7章 7.3.1 の、事象を送る経路の判断基準を G-1 で記録すること。
+IMPL-0606	exception-escalation.md:159	judge	基準: 第7章 7.3.2 の、未解決事項の内容と判定の外にある理由。
+IMPL-0607	exception-escalation.md:160	judge	基準: 第7章 7.3.2 の、未解決事項の対処の期限と担当。
+IMPL-0609	exception-escalation.md:209	judge	基準: 第7章 7.4 の、ファストトラックの申請書の必須項目4つ。
+IMPL-0615	exception-escalation.md:354	machine	決定可能な条件: 着手決裁前の累計消費の配賦予定額に対する割合と、記録した段階の閾値の比較。
+IMPL-0618	exception-escalation.md:374	judge	基準: 第7章 7.6 の様式の、事業影響への換算と、到達点・費用・期日・残るリスクを書く3案。
+IMPL-0569	exception-escalation.md:409	judge	基準: 第7章 7.7.1 の、消化率の分母を組織の上限とし提供者の上限にしないこと。
+IMPL-0570	exception-escalation.md:410	judge	基準: 第7章 7.7.1 の、上限なし・測れないときは0でなく未測定と報告し開示すること。
+IMPL-0969	exception-escalation.md:416	judge	基準: 第7章 7.7.1 の、事業仮説と価値仮説の検証の費用を期間予算の内訳に明示すること。
+IMPL-0619	exception-escalation.md:434	machine	決定可能な条件: 単位あたり値の分母と、受入基準を満たして統合された変更の件数の一致。
+IMPL-0370	exception-escalation.md:533	machine	決定可能な条件: 7.7.2 の指標の記録値が閾値を超えた期に、表の上程先への判定要求が存在すること。
+IMPL-0376	exception-escalation.md:710	judge	基準: 第7章 7.7.9 要求事項4 の、当初の見積り・実績・差と主な原因。
+IMPL-0627	exception-escalation.md:775	machine	決定可能な条件: 範囲と類型ごとの連続2回か直近3回中2回の見逃し、または意図的な違反の区分と、発動の記録の存在。
+IMPL-0666	exception-escalation.md:799	machine	決定可能な条件: 解除の記録がある範囲に、注入した欠陥の連続2回の検出の記録が存在すること。
+IMPL-0672	exception-escalation.md:919	judge	基準: 第7章 7.10.3 の、劣化を観測された事象で定義し、判定条件を定めない前提を扱わないこと。
+IMPL-0675	exception-escalation.md:937	judge	基準: 第7章 7.10.4 要求事項2 の、受容の有効期限と再評価の契機。
+IMPL-0676	exception-escalation.md:938	judge	基準: 第7章 7.10.4 要求事項3 の、受容の記録を台帳に残すこと。
+IMPL-1041	gate-criteria.md:200	machine	決定可能な条件: 所在の参照の存在と形、申請の種別と D-0 の対応表の一致、確認者の条件と宣言行の存在。
+IMPL-0350	gate-criteria.md:315	judge	基準: 第4章「判定の根拠に数える試験の置き場」の、判定の対象と同じ版管理の下に置く要求。
+IMPL-0258	gate-criteria.md:505	judge	基準: 第4章 G-2 の判定基準1〜5 と確認方法に挙げた、機能仕様の記載。
+IMPL-0107	gate-criteria.md:523	judge	基準: 第4章 G-2 の、判定記録の対象に書く機能の ID と確定した版を特定できる識別子。
+IMPL-0149	gate-criteria.md:628	judge	基準: 第4章 G-2 の基準3 の前提の行の ID と、「未確定事項」の3つの閉じ方と判定記録に残す ID。
+IMPL-0539	gate-criteria.md:660	judge	基準: 第4章 G-3 の、発生確率と影響度の格付けの掛け合わせを判定の根拠にしない定め。
+IMPL-0540	gate-criteria.md:670	judge	基準: 第4章 G-3 の、事業影響を観測可能な事象で書き主観的な深刻さの表現を用いない定め。
+IMPL-0141	gate-criteria.md:954	judge	基準: 第4章「是正の起動」の、記録に書く4つ(再発・類似・仕組み・効いたことの確認)。
+IMPL-0135	gate-criteria.md:956	judge	基準: 第4章「是正の起動」の、起点の一覧と記録に書く4つ。
+IMPL-0239	gate-criteria.md:1061	machine	決定可能な条件: 対象なしの記録に判定の時刻があることと、製品のコードかテストがある版に対象なしが無いこと。
+IMPL-1009	gate-criteria.md:1229	judge	基準: 第4章「類似の検知の実施記録」の4つの事項。
+IMPL-1055	gate-criteria.md:1304	machine	決定可能な条件: 基底と変更後の python・go のロックファイルの差と、一覧の行・印の一致。
+IMPL-0335	gate-criteria.md:1371	judge	基準: 第4章 G-6 基準6 の、実行した手順・観測した結果・受入基準を満たすと考えた理由。
+IMPL-0256	gate-criteria.md:1377	judge	基準: 第4章 G-6 基準6 の記録の3要素と、第5章 5.8.2 の検証の記録。
+IMPL-0027	gate-criteria.md:1598	judge	基準: 第4章「委任の変更は判定の時点を事後へ移す」の表の、記録の行。
+IMPL-1073	gate-criteria.md:1642	machine	決定可能な条件: 変更のパスと、登録を止めた委任の種類の規則の範囲の一致。
+IMPL-1076	gate-criteria.md:1644	judge	基準: 第4章「出荷の前の確認」の表の、出荷判定までに・区分の確定・読み方の行が定める記録。
+IMPL-0042	gate-criteria.md:1717	judge	基準: 第4章「基準3・6・7・8 の記録」の、変更の記録にある妥協と技術負債台帳を照らす定め。
+IMPL-0043	gate-criteria.md:1718	judge	基準: 第4章 G-7 基準4 の、監視項目・障害時連絡先・復旧手順の記載。
+IMPL-0044	gate-criteria.md:1719	judge	基準: 第4章 G-7 基準6 の G-1 の閾値の記録と、「AI 品質指標の扱い」の合否に用いない指標。
+IMPL-0046	gate-criteria.md:1721	judge	基準: 第4章 G-7 基準8 に挙げた記録と、「類似の検知の実施記録」の4つの事項。
+IMPL-1093	gate-criteria.md:1758	machine	決定可能な条件: 照らした準備物の版を含む取り込みの記録の存在と、欠落と分けて出す件数の一致。
+IMPL-1042	gate-criteria.md:1972	machine	決定可能な条件: 帰属の4区分ごとの件数と記録の一致、抜き取りの実施日と不一致の件数の存在。
+IMPL-0557	gate-criteria.md:2043	judge	基準: 第4章「出荷判定者の署名の意味」の表と、品質の保証として対外文書へ書かない定め。
+IMPL-0559	gate-criteria.md:2077	judge	基準: 第4章「出荷判定者へ数値の十分性を判定させない」の、G-7 の判定記録に書くものと書かないもの。
+IMPL-0561	gate-criteria.md:2098	judge	基準: 第4章 G-8 の、差し戻し理由に技術品質を挙げない定め。
+IMPL-0579	gate-criteria.md:2411	judge	基準: 第4章「L0 の既定値」の、一括整形やリネームを実質的な変更と別の変更単位に分ける箇条。
+IMPL-0102	gate-criteria.md:2452	judge	基準: 第4章「レビュー可能性の担保水準」の表の、L2 の条件(機械的な採点の稼働と取り消し可能性)。
+IMPL-0580	gate-criteria.md:2480	judge	基準: 第4章「上限を緩和できる手段と、できない手段」の表の、認める・認めないの区分。
+IMPL-0582	gate-criteria.md:2532	judge	基準: 第4章「分割しすぎない」の2つの箇条(単独で G-5 が通る、利用箇所を同じ変更に含める)。
+IMPL-0589	gate-criteria.md:2738	judge	基準: 第4章「既知の不具合の要求事項」の、1件ずつ記載する4つと回避策の無い項目の扱い。
+IMPL-0977	gate-criteria.md:2834	judge	基準: 第4章「閾値の設定と較正」の要求事項1 の、記録する5つの事項。
+IMPL-1013	human-ai-boundary.md:162	judge	基準: 第5章 5.4.5 条件7 の、実行の単位ごとの手段と実装場所か該当なしの理由。
+IMPL-0294	human-ai-boundary.md:261	judge	基準: 第5章 5.4.6 の、L1 の範囲で検知したときに残す検知の日と、条件1・4 の期間の数え直し。
+IMPL-0292	human-ai-boundary.md:265	judge	基準: 第5章 5.4.6 の、事後検証の結果を写す3欄(AI 起因、原因の変更、該当する登録した変更種別)。
+IMPL-0518	human-ai-boundary.md:366	machine	決定可能な条件: 閉じた PR の後に同じタスクを指す変更があるタスクの集合と、実装計画の状態がやり直しのタスクの集合の一致。
+IMPL-1079	human-ai-boundary.md:506	judge	基準: 第5章 5.5.1 の、依る先の段の順、削ってはならないもの、依った先の所在と推測である旨の示し方。
+IMPL-1051	human-ai-boundary.md:566	judge	基準: 第5章 5.5.1 の、作業上の選択の理由の示し方(所在か退けた案と理由、推測の旨、確定後は追記)。
+IMPL-1052	human-ai-boundary.md:567	judge	基準: 第5章 5.5.1 の、作業上の選択の記録に示す理由(所在か退けた案と理由、示せないときは推測の旨)。
+IMPL-1085	human-ai-boundary.md:623	judge	基準: 第5章 5.5.1「決め事を先に人へ上げる範囲」の、決め事の3種、案に示す項目、R1 で推す案を付けない定め。
+IMPL-1086	human-ai-boundary.md:624	judge	基準: 第5章 5.5.1「決め事を先に人へ上げる範囲」の、決め事の3種と、着手の前にまとめて上げる先。
+IMPL-0599	human-ai-boundary.md:857	judge	基準: 第5章 5.5.6 の表の、席ごとの委任できる範囲・AI が起案できるもの・人に残る判断。
+IMPL-0196	human-ai-boundary.md:998	judge	基準: 第5章 5.6.2「注入する欠陥の要件」の要件7〜9 の、注入してはならない対象。
+IMPL-0197	human-ai-boundary.md:1031	judge	基準: 第5章 5.6.2「頻度と集計の単位」の、台帳と出力に含めない識別の欄と、実装へ組み込まない判定・措置。
+IMPL-0168	human-ai-boundary.md:1048	judge	基準: 第5章 5.6.2「結果の反映」の、見逃された類型をレビューの観点と自動検査へ反映する定め。
+IMPL-0388	human-ai-boundary.md:1062	judge	基準: 第5章 5.6.2「示した箇所の内と外」の、示した箇所と欠陥の箇所の関係の3値と空欄の扱い。
+IMPL-0169	human-ai-boundary.md:1072	judge	基準: 第5章 5.6.2「実装上の要求」の、注入した欠陥を後から取り除く設計を採らない定め。
+IMPL-0193	human-ai-boundary.md:1093	machine	決定可能な条件: ファストトラック・障害対応・凍結・未回収の期限超過の期間と範囲に、注入の実施の記録が無いこと。
+IMPL-1061	human-ai-boundary.md:1322	machine	決定可能な条件: PR の各コミットの指示資産の版の値の集合と、取り込んだ後の変更から引ける値の集合の一致。
+IMPL-1062	human-ai-boundary.md:1332	machine	決定可能な条件: PR の AI 関与範囲の欄の値と、コミットのトレーラ(Co-Authored-By・Agent-Run)の値の一致。
+IMPL-0511	human-ai-boundary.md:1348	machine	決定可能な条件: 変更ごとの記録に、指示資産のコミットの値と未コミットの変更の有無があり、そのコミットが実在すること。
+IMPL-0490	human-ai-boundary.md:1455	machine	決定可能な条件: 落ちることを期待する印に書いた失敗の理由と、試験の実行で出た失敗の理由の一致。
+IMPL-0209	human-ai-boundary.md:1557	judge	基準: 第5章 5.8.6 要求事項9 の、拒否が0件であることを根拠として記録しない定め。
+IMPL-0879	lifecycle.md:160	judge	基準: 第2章 2.6 の、反復の終わりに書き戻す3種の記録と、それぞれの該当の条件。
+IMPL-0848	lifecycle.md:190	judge	基準: 第2章 2.6「判断記録の範囲」の、対象となる設計上の選択と、原則・規約を置かない定め、可逆性の欄。
+IMPL-0952	lifecycle.md:192	judge	基準: 第2章 2.6「判断記録の範囲」の、対象の一覧と、可逆であることを理由に省かない定め。
+IMPL-0252	lifecycle.md:256	judge	基準: 第2章 2.6 の、確認した事項に挙げる探索の記録と、確認していない技術的な問いの移し先。
+IMPL-0891	lifecycle.md:434	judge	基準: 第2章 2.9.4 の、理解保持者に数える人の条件と、確認の記録の3種。
+IMPL-0895	lifecycle.md:499	judge	基準: 第2章 2.9.5「H-1 の記録に書くこと」の3欄と、関与の延長で確定させる4項目の中身。
+IMPL-0375	lifecycle.md:602	judge	基準: 第2章 2.10.2 の要求事項4・5 の記録の項目と、2.10.1 の分けていない要求を確約範囲に入れない定め。
+IMPL-0851	lifecycle.md:667	machine	決定可能な条件: SC-M・SC-P・SC-B の作業単位の個数の合計が、計画容量以下(計画容量が実測なしの間は除く)。
+IMPL-0853	overview.md:519	judge	基準: 第1章 1.8 の、フェーズ5・6 の頁の手段に従ったことだけを適合の根拠に数えない定め。
+IMPL-0854	overview.md:559	judge	基準: 第1章 1.9 の、外部の確認者を置かない1名体制は品質を保証すると主張しない定め。
+IMPL-1096	overview.md:733	machine	決定可能な条件: 表明に併記した未達のゲートの名と構成の未達の一致、記録の欠落の一覧の所在の存在。
+IMPL-1030	overview.md:802	judge	基準: 第1章 1.10.2「列挙に無い離脱」の、禁止した組の席どうしと別の自然人どうしの共有の2行。
+IMPL-0960	proposal-template.md:16	judge	基準: 附属書D 冒頭の、保証の主体を標準でなく適用する組織とする書き方。
+IMPL-0961	proposal-template.md:24	judge	基準: 附属書D「提案の戦略」の、変更は4点と示し、出荷判定の手続は変わらないと書かない定め。
+IMPL-1046	proposal-template.md:25	judge	基準: 附属書D §7 の、事項ごとに要る権限・始められる条件・氏名と押印と日付の欄を置かない定め。
+IMPL-0962	proposal-template.md:143	judge	基準: 附属書D「提案書で使わない表現」の一覧と、附属書H H.8 の表。
+IMPL-0299	roles-responsibilities.md:559	judge	基準: 第3章 3.5.1 の、写像の2条件と、写像を空欄や未定にしない定め。
+IMPL-0647	roles-responsibilities.md:585	judge	基準: 第3章 3.5.2 の例外の条件2 と、突合する第4章 G-7 の判定基準の各項目。
+IMPL-0831	roles-responsibilities.md:603	judge	基準: 第3章 3.5.2「支援と判定の分離」の、兼務の事実と関与した範囲を明記し、独立性の確保と書かない定め。
+IMPL-0652	roles-responsibilities.md:754	judge	基準: 第3章 3.5.4 の帰結3 の、AI の確認を代償措置として記録し、未達の解消に数えない定め。
+IMPL-0303	roles-responsibilities.md:813	machine	決定可能な条件: 取り込みが出荷を起動する構成で、取り込みより前に作成された当該の範囲の G-7 の判定記録が存在すること。
+IMPL-0658	roles-responsibilities.md:931	judge	基準: 第3章 3.7.3 の表の、4つの判定ごとに同時に確定させる事項(予算・スコープ・解く条件・期限など)。
+IMPL-0702	roles-responsibilities.md:1137	judge	基準: 第3章 3.8.3 の、起案・意見(賛否と理由)・決定(1名)を分けて記録し、意見の数で決定を導かない定め。
+IMPL-0210	roles-responsibilities.md:1270	judge	基準: 第3章 3.10.3 の、判定資料の5つの記載事項(充足状況・論点・高リスク事項・区分と根拠・求める判断)。
+IMPL-0505	roles-responsibilities.md:1605	machine	決定可能な条件: 利用者の範囲の設定にある外部ツールが、版管理下の採用するツールの一覧にすべて存在すること。
+IMPL-0708	roles-responsibilities.md:1719	judge	基準: 第3章 3.12.3 の要求事項6 の、特定の提供者の書式・機能に依存する記述を識別し結果を残す定め。
+IMPL-0408	roles-responsibilities.md:1751	machine	決定可能な条件: 監視の基準値が、導入を承認した評価の結果か、記名・理由・旧い値を持つ改めの記録の新しい値と一致すること。
+IMPL-0712	roles-responsibilities.md:1752	machine	決定可能な条件: 可用性の監視と品質の監視が別に存在し、品質の試行と基準値との比較の記録が日次以上であること。
+IMPL-0713	roles-responsibilities.md:1753	machine	決定可能な条件: 比べる監視の結果と基準値の採点者の識別の一致と、正解を改めた日より後の測り直しの記録の存在。
+IMPL-0826	roles-responsibilities.md:1768	machine	決定可能な条件: 切り替え先が適合性評価を通過したモデルの一覧に在り、切り替えごとに記録と通知が存在すること。
+IMPL-0833	roles-responsibilities.md:1827	machine	決定可能な条件: チームごとに組織が定めた上限の値が存在し、消費の前に累計と照らして合意した扱いが起動すること。
+IMPL-0902	roles-responsibilities.md:1829	judge	基準: 第3章 3.12.7 の、組織の上限と提供者の上限のそれぞれに到達した場合の扱いを記録する定め。
+IMPL-0716	roles-responsibilities.md:1845	machine	決定可能な条件: モデルへの送出の前に検査が実行され、組織が登録した機密の型に一致する入力を検出すること。
+IMPL-0519	roles-responsibilities.md:1878	machine	決定可能な条件: テストの実行の連続失敗・無進捗の回数が、案件の定めた停止条件の値に達したら実行が止まること。
+IMPL-0279	roles-responsibilities.md:1879	machine	決定可能な条件: 指摘と修正の往復の回数が、案件の定めた停止条件の値に達したら実行が止まること。
+IMPL-0277	roles-responsibilities.md:1899	machine	決定可能な条件: 1タスクの消費の累計が、案件の定めた上限の値に達したら実行が止まること。
+IMPL-0976	roles-responsibilities.md:1988	judge	基準: 第3章 3.12.12 の要求事項4・5 の、能力の向上を理由とせず、実績か手段の変化と移した先の保証を示す定め。
+IMPL-0726	roles-responsibilities.md:2285	judge	基準: 第3章 3.13.4 の、記録する内容の表(版・再判定の結果・無効になった確認・失効と期日・決定者)と変更なしの記録。
+IMPL-0914	safety-verification.md:30	judge	基準: 附属書F F.1 の、PLr と SIL を並べて書かない定め。
+IMPL-0917	safety-verification.md:99	judge	基準: 附属書F F.2 の、最上位の水準で簡略化された手順を使わず汎用の機能安全規格による定め。
+IMPL-0921	safety-verification.md:129	judge	基準: 附属書F F.3 要求6 の、反復で合格へ転じたことを修正の完了としない定め。
+IMPL-0922	safety-verification.md:139	judge	基準: 附属書F F.3「反復して合格へ至った修正の扱い」の、反復の記録を添えて仕様へ戻す定め。
+IMPL-0923	safety-verification.md:143	judge	基準: 附属書F F.3 の、実行時の不変条件の確認を F.5 の故障挿入試験の対象とする定め。
+IMPL-0924	safety-verification.md:179	judge	基準: 附属書F F.4 の手法の表と、適用しない HR の項目の理由の記録。
+IMPL-0926	safety-verification.md:223	judge	基準: 附属書F F.5「最小限の試験項目」の表の7項目と確認する挙動。
+IMPL-0928	safety-verification.md:238	judge	基準: 附属書F F.5 の、単純な監視の実装の旨と診断能力の限界の記録。
+IMPL-0933	safety-verification.md:319	judge	基準: 附属書F F.7 の記録の表の項目と内容(切り分けの根拠・規格・手法・故障挿入・AI の利用・評価)。
+IMPL-0737	tailoring-guide.md:109	judge	基準: 第8章「調整は宣言を伴う」の要求事項1〜4。
+IMPL-0740	tailoring-guide.md:320	judge	基準: 第8章「市場・顧客仮説の検証が成立しない場合」の、理由・代償措置・調達先の3点。
+IMPL-0742	tailoring-guide.md:524	judge	基準: 第8章「AI の確認を独立した人の確認に数えません」の、通過の語でなく指摘の内容と採否を残す定め。
+IMPL-0997	tailoring-guide.md:596	judge	基準: 第8章 軸B の、G-4 の判定記録に書く G-2 の前提条件1と基準1〜5 の項目番号と結果、層の割り当て。
+IMPL-1088	tailoring-guide.md:691	judge	基準: 第8章「準備物に書くこと」の、範囲の行と、取り込みの記録に含める入力・指摘・採否・準備物の版。
+IMPL-1090	tailoring-guide.md:753	judge	基準: 第8章「人の読みを置き換える行の前提」の4項目(テストの効き目の測り方と基準を含む)。
+IMPL-0750	tailoring-guide.md:973	judge	基準: 第8章 軸D の、確認の基準を受入基準への適合に限定し生成手段を問わない契約の明記。
+IMPL-0383	tailoring-guide.md:985	judge	基準: 第8章 軸D「顧客へ示した見積り」の、版ごとに残し、変更を示した版との差で示す定め。
+IMPL-0752	tailoring-guide.md:1011	judge	基準: 第8章 軸D の、契約に書く検査の範囲と手段・提出する記録・指摘が出た場合の措置。
+IMPL-0904	tailoring-guide.md:1012	judge	基準: 第8章 軸D の、知財潔白性の要求を AI を利用する場合に限って課さない定め。
+IMPL-0756	tailoring-guide.md:1130	judge	基準: 第8章「強制層をどちらが所有するか」の、確認できない状態を受け入れた事実の契約の記録。
+IMPL-0768	tailoring-guide.md:1506	judge	基準: 第8章「設計で下げられない危害」の4種と、取り消せない時間帯の有無。
+IMPL-1045	tailoring-guide.md:1571	judge	基準: 第8章「社会実装の段階の調整」の、試行の前に記録する置き換えた文書(規程の版か適用合意書)。
+IMPL-0959	tailoring-guide.md:33	judge	基準: 第8章「調整は宣言を伴う」の要求事項2(外した・簡略化した項目と理由)を提案書に含める定め。
+IMPL-0839	tailoring-guide.md:935	judge	基準: 第8章 軸C の、どこを AI が生成し誰が承認したかの追跡(箇所の単位は軸E の説明)。
+IMPL-0760	tailoring-guide.md:1442	judge	基準: 第8章 軸E の、どの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態。
