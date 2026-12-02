@@ -1,0 +1,22 @@
+{"id":"IMPL-0905","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0906","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0087","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0964","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-1091","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0075","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0907","check":"judge","basis":"附属書H H.4 の、生成と同じ環境で行った確認を数えない文","reason":"常駐の指示の行を読んで照らす"}
+{"id":"IMPL-0493","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0157","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0032","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-1092","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0083","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0050","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0088","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0051","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0913","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0908","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0912","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0963","check":"judge","basis":"附属書H H.8 の、範囲・根拠・証拠を伴わない保証の表現の禁止","reason":"対外文書を読んで表現を照らす"}
+{"id":"IMPL-0965","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0909","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0910","check":"manual","reason":"人が受け入れ・責任を決める"}

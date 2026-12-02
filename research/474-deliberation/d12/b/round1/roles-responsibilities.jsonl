@@ -1,0 +1,101 @@
+{"id":"IMPL-0634","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0635","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0901","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0636","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0637","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0639","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0641","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0082","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0089","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0061","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0644","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0299","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0647","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0831","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0900","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0649","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0829","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0650","check":"judge","basis":"第3章 3.5.3 入力の分離の注意喚起部を突合の後に開く旨が手引きにあるか","reason":"手引きの項を読んで照らす"}
+{"id":"IMPL-0105","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0003","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0824","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0652","check":"judge","basis":"第3章 3.5.4 の代償措置として記録し解消に数えない旨が手引きにあるか","reason":"手引きの項を読んで照らす"}
+{"id":"IMPL-0653","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0975","check":"judge","basis":"第3章 3.5.5 要求事項8 の事実を自ら確かめる旨が指示資産の行にあるか","reason":"行を読んで趣旨と照らす"}
+{"id":"IMPL-0468","check":"manual","reason":"実環境の事実。降りていない"}
+{"id":"IMPL-0303","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0654","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0655","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0657","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-1000","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-1094","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0658","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0659","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0660","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0661","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0662","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0663","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0823","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0665","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0697","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0698","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0699","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0701","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0702","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0704","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0705","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0707","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0210","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0231","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0832","check":"judge","basis":"第3章 3.10.7 の議題を未解決論点と高リスク事項に限る旨が手引きにあるか","reason":"手引きの項を読んで照らす"}
+{"id":"IMPL-1031","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0217","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0218","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0999","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0220","check":"judge","basis":"第3章 3.10.12 の要約だけで判定せず原資料を根拠に書く旨が手引きにあるか","reason":"手引きの原則を読んで照らす"}
+{"id":"IMPL-0145","check":"manual","reason":"実環境の事実。降りていない"}
+{"id":"IMPL-0503","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0505","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0568","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0054","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0063","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0708","check":"judge","basis":"第3章 3.12.3 要求事項6 の棚卸しの観点と印の付け方の例が手引きにあるか","reason":"手引きの節を読んで照らす"}
+{"id":"IMPL-0711","check":"judge","basis":"第3章 3.12.3 要求事項13 の3点の禁止が指示資産の行に書かれているか","reason":"行を読んで3点と照らす"}
+{"id":"IMPL-0408","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0712","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0713","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0826","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0827","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0064","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0714","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0715","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0833","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0902","check":"judge","basis":"第3章 3.12.7 の上限到達時の扱いの合意を記す行が企画書様式にあるか","reason":"様式の行を読んで照らす"}
+{"id":"IMPL-0716","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0717","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0718","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-1024","check":"judge","basis":"第3章 3.12.9 の受け手の書き方(警告で先に入れ猶予後に必須へ)が手引きの節にあるか","reason":"手引きの節の文を読んで照らす"}
+{"id":"IMPL-0519","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0279","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0274","check":"manual","reason":"人の実施。所在を読む確認"}
+{"id":"IMPL-0277","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0055","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0065","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0719","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0720","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0976","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0412","check":"manual","reason":"採用者が定める。外の事実"}
+{"id":"IMPL-0721","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0730","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0036","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0722","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0723","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0724","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0725","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0726","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0728","check":"manual","reason":"体制図の承認と内部監査(人)"}
+{"id":"IMPL-0034","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0524","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0033","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0037","check":"manual","reason":"人の決定と、実施の照合なし"}
+{"id":"IMPL-0729","check":"manual","reason":"人の決定と、実施の照合なし"}

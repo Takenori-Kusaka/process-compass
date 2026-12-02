@@ -1,0 +1,6 @@
+{"id":"IMPL-0773","check":"manual","reason":"人の席の下限。委任しない席"}
+{"id":"IMPL-0742","check":"judge","basis":"第8章 AI の確認を独立した人の確認に数えない節の、通過と書かず指摘の内容と採否を残す定め","reason":"記録の文を読んで照らす"}
+{"id":"IMPL-0843","check":"manual","reason":"delivered。集約の構造で運ぶ"}
+{"id":"IMPL-1064","check":"manual","reason":"残りは実環境での確認"}
+{"id":"IMPL-0752","check":"judge","basis":"第8章 軸D の、契約に書く検査の範囲と手段・提出する記録・指摘が出た場合の措置","reason":"契約の記載を読んで照らす"}
+{"id":"IMPL-1045","check":"manual","reason":"行の有無と置き換えの中身が混ざる"}

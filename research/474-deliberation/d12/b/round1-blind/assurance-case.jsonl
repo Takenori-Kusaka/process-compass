@@ -1,0 +1,5 @@
+{"id":"IMPL-0493","check":"manual","reason":"実際の入力という外の事実を要する"}
+{"id":"IMPL-0050","check":"manual","reason":"delivered。集約の出力で試験なし"}
+{"id":"IMPL-0913","check":"manual","reason":"delivered。集約の出力で試験なし"}
+{"id":"IMPL-0908","check":"manual","reason":"delivered。承認の数え方。試験なし"}
+{"id":"IMPL-0910","check":"manual","reason":"残存リスクの受容と記名"}

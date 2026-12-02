@@ -1,0 +1,32 @@
+{"id":"IMPL-0844","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0845","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0846","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0953","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0847","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0879","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0880","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0881","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0848","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0952","check":"judge","basis":"第2章 2.6 判断記録の範囲の規則(要否の規則)","reason":"スキルの文を読み範囲の規則と照らす"}
+{"id":"IMPL-0252","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0882","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0850","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0951","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0885","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0886","check":"judge","basis":"第2章 2.9.2 移管の成立条件の定義","reason":"手引きの節を読み成立の定義と照らす"}
+{"id":"IMPL-0887","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0888","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0889","check":"judge","basis":"第2章 2.9.4 の4類型と書き戻し先の表","reason":"手引きの節を読み4類型と表の有無を照らす"}
+{"id":"IMPL-0890","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0891","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0892","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0893","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0894","check":"judge","basis":"第2章 2.9.5 短い予告のときの優先順位の表","reason":"手引きの節を読み順位と入れ替え禁止を照らす"}
+{"id":"IMPL-0895","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0896","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0898","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0375","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0971","check":"judge","basis":"第2章 2.10.2 要求事項3 の、見積り精度を上限の根拠にしない規定","reason":"指示資産の行を読み要求事項3と照らす"}
+{"id":"IMPL-0851","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0899","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0852","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}

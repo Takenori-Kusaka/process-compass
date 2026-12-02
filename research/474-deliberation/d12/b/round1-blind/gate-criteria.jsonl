@@ -1,0 +1,13 @@
+{"id":"IMPL-0355","check":"manual","reason":"承認を伴う運び。実環境の操作"}
+{"id":"IMPL-0124","check":"manual","reason":"判定と承認の範囲の定め"}
+{"id":"IMPL-0141","check":"judge","basis":"第4章 是正の起動の、是正の記録に書く4項目","reason":"ポストモーテムの4項目を読む"}
+{"id":"IMPL-0548","check":"manual","reason":"期限の欄など構造の条件が混ざる"}
+{"id":"IMPL-0437","check":"manual","reason":"delivered。比較の動作で試験なし"}
+{"id":"IMPL-0552","check":"manual","reason":"G-6 の判定の時点と委任の条件"}
+{"id":"IMPL-1077","check":"manual","reason":"人による抜き取りと例外承認の開示"}
+{"id":"IMPL-0041","check":"manual","reason":"delivered。集約の出力で試験なし"}
+{"id":"IMPL-0073","check":"manual","reason":"delivered。出荷の停止。試験なし"}
+{"id":"IMPL-0461","check":"manual","reason":"delivered。出力の文の試験なし"}
+{"id":"IMPL-0685","check":"manual","reason":"delivered。多数の規定が混ざる集約の出力"}
+{"id":"IMPL-0581","check":"judge","basis":"第4章 上限を自組織の実測で較正する、の観測と更新の周期・母集団・自動化しない定め","reason":"手引きの文を読んで照らす"}
+{"id":"IMPL-0977","check":"judge","basis":"第4章 閾値の設定と較正 の要求事項1 の、記録する5つの事項","reason":"企画書の記載を読んで照らす"}

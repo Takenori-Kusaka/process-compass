@@ -1,0 +1,51 @@
+{"id":"IMPL-0011","check":"manual","reason":"条件付き通過は判定者の決定"}
+{"id":"IMPL-1043","check":"manual","reason":"外の記録の裏づけ"}
+{"id":"IMPL-0575","check":"judge","basis":"7.3 例外承認の対象と期限の手順の、失効と対象の限定の文","reason":"手順の文を読んで照らす"}
+{"id":"IMPL-0601","check":"manual","reason":"決定可能だが試験を名指せない"}
+{"id":"IMPL-0602","check":"judge","basis":"7.3 例外承認の対象外と経路の限定の手順の文","reason":"手順の文を読んで照らす"}
+{"id":"IMPL-0603","check":"judge","basis":"7.3 例外承認の対象の限定の手順の文","reason":"手順の文を読んで照らす"}
+{"id":"IMPL-0604","check":"judge","basis":"7.3.1 経路は3つで場の判断で決めない旨の文","reason":"CLAUDE.md の節を読んで照らす"}
+{"id":"IMPL-0605","check":"judge","basis":"7.3.1 事象を送る経路の判断基準を G-1 で記録する定め","reason":"企画書の行を読んで照らす"}
+{"id":"IMPL-0606","check":"judge","basis":"7.3.2 未解決事項の行へ理由・期限を書く定め","reason":"台帳の行の記述を照らす"}
+{"id":"IMPL-0607","check":"manual","reason":"担当の記名は人"}
+{"id":"IMPL-0608","check":"manual","reason":"不可逆性の判定は人"}
+{"id":"IMPL-0609","check":"judge","basis":"7.4 申請書の必須4項目","reason":"台帳の記載と4項目を照らす"}
+{"id":"IMPL-0611","check":"manual","reason":"値の有無で試験を名指せない"}
+{"id":"IMPL-0979","check":"manual","reason":"複数の降ろしが混在"}
+{"id":"IMPL-0613","check":"judge","basis":"7.6 起票者が自分の起票を判定しない等の運用の文","reason":"手引きの文を読んで照らす"}
+{"id":"IMPL-1018","check":"manual","reason":"採用者の会計の入力"}
+{"id":"IMPL-0005","check":"manual","reason":"機械の出力で試験を名指せない"}
+{"id":"IMPL-0615","check":"manual","reason":"採用者の累計消費の測定"}
+{"id":"IMPL-0616","check":"judge","basis":"7.6 引き渡しだけで報告を済ませない旨の文","reason":"手引きの文を読んで照らす"}
+{"id":"IMPL-0617","check":"judge","basis":"7.6 エスカレーションレポートの5項目","reason":"レポートを読んで項目と照らす"}
+{"id":"IMPL-0618","check":"judge","basis":"7.6 レポートの表の書き方と草案の扱いの文","reason":"手引きの文を読んで照らす"}
+{"id":"IMPL-0668","check":"judge","basis":"7.6 決裁後のポートフォリオ調整の欄の内容","reason":"判定記録の欄を読んで照らす"}
+{"id":"IMPL-0569","check":"judge","basis":"7.7.1 消化率の分母を G-1 の上限とする文","reason":"企画書の行を読んで照らす"}
+{"id":"IMPL-0570","check":"judge","basis":"7.7.1 未測定の報告と自動の上程の扱いの文","reason":"企画書の行を読んで照らす"}
+{"id":"IMPL-0969","check":"judge","basis":"7.7.1 検証費用を期間予算の内訳へ明示する定め","reason":"企画書の内訳を読んで照らす"}
+{"id":"IMPL-0619","check":"manual","reason":"採用者の費用計測"}
+{"id":"IMPL-0379","check":"judge","basis":"7.7.3 中止条件の具体化と置き換えの記録の定め","reason":"企画書の中止条件を読んで照らす"}
+{"id":"IMPL-0380","check":"judge","basis":"7.7.3 SG の必達基準2 の扱いと引き継ぎの文","reason":"補助ファイルを読んで照らす"}
+{"id":"IMPL-0499","check":"manual","reason":"採用者の会計の入力"}
+{"id":"IMPL-0620","check":"manual","reason":"中止の運用は判定者"}
+{"id":"IMPL-0370","check":"manual","reason":"採用者の起票の仕組み"}
+{"id":"IMPL-0621","check":"judge","basis":"7.7.5 継続と判定する場合の要求事項1〜3","reason":"判定記録の欄を読んで照らす"}
+{"id":"IMPL-1026","check":"judge","basis":"7.7.5 要求事項4 の必達基準の番号と通算回数の記載","reason":"判定記録の欄を読んで照らす"}
+{"id":"IMPL-1027","check":"manual","reason":"実施者の限定は人"}
+{"id":"IMPL-0623","check":"judge","basis":"7.7.7 中止と判定した場合の要求事項1〜4","reason":"判定記録の表を読んで照らす"}
+{"id":"IMPL-0624","check":"manual","reason":"比較の実施は外の事実"}
+{"id":"IMPL-0633","check":"judge","basis":"7.7.8 利用量の集計を人の評価に使わない文","reason":"層1 の行を読んで照らす"}
+{"id":"IMPL-0376","check":"manual","reason":"試験の名指し先を欄で持てない"}
+{"id":"IMPL-0625","check":"manual","reason":"値の閉集合で試験を名指せない"}
+{"id":"IMPL-0626","check":"manual","reason":"突合の手順は人"}
+{"id":"IMPL-1028","check":"manual","reason":"採用者の保管の期間"}
+{"id":"IMPL-0627","check":"manual","reason":"採用者の発動の記録"}
+{"id":"IMPL-0666","check":"manual","reason":"採用者の解除の記録"}
+{"id":"IMPL-0629","check":"judge","basis":"7.9.5 例外の枠を件数で定め補充しない旨の文","reason":"企画書の行を読んで照らす"}
+{"id":"IMPL-0670","check":"judge","basis":"7.10.1 SR3 以上で劣化を受容しない旨の文","reason":"手引きの文を読んで照らす"}
+{"id":"IMPL-0671","check":"judge","basis":"7.10.2 充足状態の3区分と受容の決裁","reason":"台帳の欄と手引きを照らす"}
+{"id":"IMPL-0672","check":"judge","basis":"7.10.3 劣化を観測事象で定義する定め","reason":"台帳の欄と注意を読んで照らす"}
+{"id":"IMPL-0673","check":"manual","reason":"閾値は責任者が定める"}
+{"id":"IMPL-0674","check":"manual","reason":"決裁者を誰にするか"}
+{"id":"IMPL-0675","check":"judge","basis":"7.10.4 受容の有効期限と再評価の契機","reason":"受容の記録を読んで項目と照らす"}
+{"id":"IMPL-0676","check":"manual","reason":"行の存在で試験を名指せない"}

@@ -1,0 +1,11 @@
+{"id":"IMPL-0468","check":"manual","reason":"残りは実環境での確認"}
+{"id":"IMPL-0823","check":"manual","reason":"登録する者の限定。delivered で試験なし"}
+{"id":"IMPL-0827","check":"manual","reason":"品質の値と停止は実環境の事実"}
+{"id":"IMPL-0714","check":"manual","reason":"実際の版の固定は外の事実"}
+{"id":"IMPL-0715","check":"manual","reason":"棚卸しと通知は外の活動"}
+{"id":"IMPL-1024","check":"judge","basis":"第3章 3.12.9 の、適用の日の予告と猶予期間を置いてから効かせる定め","reason":"手引きの文を読んで照らす"}
+{"id":"IMPL-0279","check":"machine","basis":"作成側と確認側の往復が停止条件の値に達した実行の、停止と失敗の記録の存在","reason":"undelivered。試験の実行で決まる"}
+{"id":"IMPL-0277","check":"machine","basis":"単一タスクの累積消費が上限の値に達した実行の、停止と失敗の記録の存在","reason":"undelivered。値の比較で決まる"}
+{"id":"IMPL-0055","check":"manual","reason":"delivered。集約の出力で試験なし"}
+{"id":"IMPL-0065","check":"manual","reason":"delivered。転記の動作で試験なし"}
+{"id":"IMPL-0524","check":"manual","reason":"出力の動作と起票の有無が混ざる"}

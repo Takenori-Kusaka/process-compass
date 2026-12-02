@@ -1,0 +1,14 @@
+{"id":"IMPL-0914","check":"judge","basis":"附属書F F.1 の、安全度の指標を規格ごとに1つで書き併記しない文","reason":"記録を読んで併記の有無を照らす"}
+{"id":"IMPL-0916","check":"judge","basis":"附属書F F.2 の、安全関連ソフトウェアの区分と完全可変言語への同等措置の注記","reason":"様式の注記を読んで照らす"}
+{"id":"IMPL-0917","check":"judge","basis":"附属書F F.2 の、最上位の水準で簡略化手順を使わない旨の注記","reason":"様式の注記を読んで照らす"}
+{"id":"IMPL-0918","check":"judge","basis":"附属書F F.3 の、AI が安全機能そのものを実現する場合を対象外とする文","reason":"常駐の指示の行を読んで照らす"}
+{"id":"IMPL-0920","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0921","check":"judge","basis":"附属書F F.3 要求3 の、反復で合格へ転じた修正を完了としない手順の文","reason":"手順の文を読んで照らす"}
+{"id":"IMPL-0922","check":"judge","basis":"附属書F F.3 の、反復して合格へ至った修正を仕様へ戻す手順の文","reason":"手順の文を読んで照らす"}
+{"id":"IMPL-0923","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0924","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0926","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0928","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0929","check":"judge","basis":"附属書F F.5 の、AI に試験項目を生成させるときの順序の文","reason":"手順の文を読んで照らす"}
+{"id":"IMPL-0932","check":"judge","basis":"附属書F F.6 の、スコアだけで十分性を判定せず境界値を点検する文","reason":"手順の文を読んで照らす"}
+{"id":"IMPL-0933","check":"manual","reason":"人が受け入れ・責任を決める"}

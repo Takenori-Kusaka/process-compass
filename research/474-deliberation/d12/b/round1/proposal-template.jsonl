@@ -1,0 +1,4 @@
+{"id":"IMPL-0960","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0961","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-1046","check":"manual","reason":"人が受け入れ・責任を決める"}
+{"id":"IMPL-0962","check":"judge","basis":"附属書H H.8 の、範囲・根拠・証拠を伴わない保証の表現の禁止","reason":"提案書を読んで表現を照らす"}

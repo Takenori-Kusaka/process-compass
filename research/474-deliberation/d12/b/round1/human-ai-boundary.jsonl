@@ -1,0 +1,80 @@
+{"id":"IMPL-0591","check":"judge","basis":"第5章 5.2 原則1 の、結果責任は人・AI は実行のみ","reason":"指示資産の行を読み原則1と照らす"}
+{"id":"IMPL-0592","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0688","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0593","check":"judge","basis":"第5章 5.4.3 不変条件2 の、本番反映の承認は人の記名","reason":"指示資産の行を読み不変条件2と照らす"}
+{"id":"IMPL-0689","check":"judge","basis":"第5章 5.4.3 不変条件1・3・4 と 5.8.3 の委譲できない領域","reason":"指示資産の節を読み不変条件と照らす"}
+{"id":"IMPL-1013","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1025","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0294","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0292","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0295","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1063","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1066","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0518","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0978","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0595","check":"judge","basis":"第5章 5.4.8 の、外部の性能指標のみで引き上げない規定","reason":"手引きの箇条を読み 5.4.8 と照らす"}
+{"id":"IMPL-1079","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1083","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1051","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1052","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1085","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1086","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0025","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0596","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0026","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0235","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0690","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0598","check":"judge","basis":"第5章 5.5.5 の、人が確定する判断3・6 と停止権の範囲","reason":"指示資産の行を読み 5.5.5 と照らす"}
+{"id":"IMPL-0691","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0599","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0692","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0097","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0098","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0600","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0693","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0160","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0991","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0162","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1012","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0163","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0196","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0164","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0165","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0197","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0166","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0167","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0168","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0387","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0388","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0169","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0190","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0193","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0194","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0195","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0172","check":"judge","basis":"第5章 5.7.3 の、R1 の決定と例外承認は人が理由を記入する規定","reason":"指示資産の節に当該の文があるか読む"}
+{"id":"IMPL-0173","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0174","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0572","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0176","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0177","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1061","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1062","check":"machine","basis":"PR 本文の AI 関与範囲欄とコミットのトレーラから導く値の一致","reason":"undelivered。導出値の一致"}
+{"id":"IMPL-0178","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0511","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0181","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0182","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0183","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0490","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-1060","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0510","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0199","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0506","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0507","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0508","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0403","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0209","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0464","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0399","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0400","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0401","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}
+{"id":"IMPL-0684","check":"manual","reason":"降ろし先の実機・実運用の確認を要する"}

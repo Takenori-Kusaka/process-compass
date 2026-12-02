@@ -1,0 +1,8 @@
+{"id":"IMPL-0688","check":"manual","reason":"確認の席の責任者。試験も名指せない"}
+{"id":"IMPL-1052","check":"judge","basis":"第5章 5.5.1 の、作業上の選択を変更から到達できる記録へ残す定め","reason":"スキルの文と PR の本文を読む"}
+{"id":"IMPL-0025","check":"manual","reason":"人の確定の下限。運用形態の宣言"}
+{"id":"IMPL-0026","check":"manual","reason":"規定が混ざり、残りは実環境の確認"}
+{"id":"IMPL-0598","check":"manual","reason":"人が必ず確定する判断"}
+{"id":"IMPL-0196","check":"judge","basis":"第5章 5.6.2 の注入する欠陥の要件7〜9(持ち出しうる形・依存・本番へ到達する変更へ注入しない)","reason":"注入の設計の記録を読む"}
+{"id":"IMPL-0172","check":"manual","reason":"R1 の決定と例外承認の理由は人が書く"}
+{"id":"IMPL-0400","check":"manual","reason":"導入の承認と記名、正解の確定"}

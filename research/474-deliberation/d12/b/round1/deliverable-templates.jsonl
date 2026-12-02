@@ -1,0 +1,66 @@
+{"id":"IMPL-0956","check":"judge","basis":"第4章 G-3 の、判定の証跡を判定記録とする文","reason":"G-3 の記述を読んで照らす"}
+{"id":"IMPL-0779","check":"manual","reason":"引き継ぎは席の責任者の運用"}
+{"id":"IMPL-0944","check":"manual","reason":"引き継ぎの運用"}
+{"id":"IMPL-0781","check":"judge","basis":"D-0 表1 の決定欄に記名の自然人1名を置き AI の名義を置かない定め","reason":"D-0 を読んで欄と照らす"}
+{"id":"IMPL-0785","check":"judge","basis":"採用後の判断記録で書き換えてよいのは状態の行だけとする定め","reason":"変更の差分を読んで照らす"}
+{"id":"IMPL-0855","check":"manual","reason":"索引の運用と文が混在"}
+{"id":"IMPL-0786","check":"manual","reason":"決定可能だが試験を名指せない"}
+{"id":"IMPL-0788","check":"manual","reason":"記録漏れは外の事実"}
+{"id":"IMPL-0789","check":"manual","reason":"受容の可否は人の判断"}
+{"id":"IMPL-0794","check":"manual","reason":"類型の選択と文が混在"}
+{"id":"IMPL-0798","check":"judge","basis":"企画書の指標の閾値の節の、外部の比率を自組織の補正値にしない文","reason":"算定根拠を読んで照らす"}
+{"id":"IMPL-0800","check":"manual","reason":"決定可能だが試験を名指せない"}
+{"id":"IMPL-0949","check":"manual","reason":"担い手と合議の取り決め"}
+{"id":"IMPL-0950","check":"manual","reason":"保管と対象の扱いが混在"}
+{"id":"IMPL-0856","check":"manual","reason":"契約の類型は選ぶ"}
+{"id":"IMPL-0857","check":"judge","basis":"AI-SLA の契約への組み込み方の節の、金銭措置型は客観的に観測できる量に限る文","reason":"契約の条件を読んで照らす"}
+{"id":"IMPL-0958","check":"manual","reason":"類型の選択"}
+{"id":"IMPL-0803","check":"manual","reason":"指標の表と記名が混在"}
+{"id":"IMPL-0804","check":"judge","basis":"AI-SLA 第3項・第4項の、措置の3段階と是正計画の記載事項","reason":"様式の項と記載事項を照らす"}
+{"id":"IMPL-0805","check":"judge","basis":"AI-SLA 第5項の、監査の範囲・事前通知・提示を求める記録","reason":"様式の項の中身を照らす"}
+{"id":"IMPL-0957","check":"judge","basis":"AI-SLA 第7項の、禁止するライセンスなど3行と全件検査の注記","reason":"様式の項の中身を照らす"}
+{"id":"IMPL-0955","check":"judge","basis":"AI-SLA の知財の節の、検査を AI の利用の有無で限らない文","reason":"契約の検査の条件を読んで照らす"}
+{"id":"IMPL-0806","check":"manual","reason":"空欄の有無で試験を名指せない"}
+{"id":"IMPL-0807","check":"manual","reason":"確認者の区分は人が決める"}
+{"id":"IMPL-0808","check":"judge","basis":"前提の台帳の節の、対処の内容を書かず参照だけを書く定め","reason":"参照先の欄を読んで照らす"}
+{"id":"IMPL-0809","check":"manual","reason":"統合の判断は人"}
+{"id":"IMPL-0810","check":"judge","basis":"前提の台帳の劣化時の進め方の節の、変える内容を書く定め","reason":"欄の記述を読んで照らす"}
+{"id":"IMPL-0811","check":"manual","reason":"数と分量で試験を名指せない"}
+{"id":"IMPL-0812","check":"manual","reason":"最高位は外の事実"}
+{"id":"IMPL-0946","check":"manual","reason":"時点と記名は人"}
+{"id":"IMPL-0813","check":"manual","reason":"文書を置かないことの確認"}
+{"id":"IMPL-0814","check":"manual","reason":"記名者は人が決める"}
+{"id":"IMPL-0815","check":"manual","reason":"下回るかは人の判断"}
+{"id":"IMPL-0945","check":"manual","reason":"下回るかは人の判断"}
+{"id":"IMPL-0947","check":"manual","reason":"周知は人の行動"}
+{"id":"IMPL-0948","check":"manual","reason":"周知は人の行動"}
+{"id":"IMPL-0822","check":"judge","basis":"D-0 の層1 の版の行の、版の更新を体制の変化点に数える文","reason":"D-0 の文を読んで照らす"}
+{"id":"IMPL-0095","check":"manual","reason":"複数の規定が混在"}
+{"id":"IMPL-0071","check":"manual","reason":"複数の規定が混在"}
+{"id":"IMPL-0058","check":"manual","reason":"複数の降ろしが混在"}
+{"id":"IMPL-0816","check":"judge","basis":"G-3 基準2 の突合先が無いとき備考へ突合先なしと書く定め","reason":"判定記録の備考を読んで照らす"}
+{"id":"IMPL-0817","check":"manual","reason":"ゲートでの扱いは判定者"}
+{"id":"IMPL-0818","check":"judge","basis":"プロダクトの原則の書き方の節の、事業の軸を再掲しない定め","reason":"原則の本文を読んで照らす"}
+{"id":"IMPL-0454","check":"manual","reason":"要否は人の判断"}
+{"id":"IMPL-0858","check":"manual","reason":"更新の契機は人"}
+{"id":"IMPL-0859","check":"judge","basis":"安全リスクアセスメントの記号の節の、引き下げ根拠を本表へ書かない定め","reason":"表の記載を読んで照らす"}
+{"id":"IMPL-0860","check":"manual","reason":"評価者が読む行為"}
+{"id":"IMPL-0861","check":"manual","reason":"再評価は人の判断"}
+{"id":"IMPL-0862","check":"manual","reason":"R1 の決定は人"}
+{"id":"IMPL-0864","check":"manual","reason":"運用開始の判断は人"}
+{"id":"IMPL-0865","check":"manual","reason":"欄の存在で試験を名指せない"}
+{"id":"IMPL-0866","check":"manual","reason":"点検は人の作業"}
+{"id":"IMPL-0867","check":"judge","basis":"安全リスクアセスメントの危険源の同定の節の、分類の名と版を記録する定め","reason":"記録を読んで項目と照らす"}
+{"id":"IMPL-0868","check":"judge","basis":"安全リスクアセスメントの危険源の同定の節の、分類外4類型を含める定め","reason":"表の行を読んで照らす"}
+{"id":"IMPL-0869","check":"manual","reason":"分析の妥当は人の判断"}
+{"id":"IMPL-0998","check":"judge","basis":"安全リスクアセスメントの低減の節の、RRS1・2 を書かない理由の定め","reason":"欄の記述を読んで照らす"}
+{"id":"IMPL-0870","check":"manual","reason":"適用の順は人の作業"}
+{"id":"IMPL-0871","check":"judge","basis":"安全リスクアセスメントの低減の節の、RRS3 を低減後 SR に数えない定め","reason":"算定を読んで照らす"}
+{"id":"IMPL-0873","check":"manual","reason":"版を選ぶのは人"}
+{"id":"IMPL-0875","check":"manual","reason":"項目の存在で試験を名指せない"}
+{"id":"IMPL-1014","check":"manual","reason":"複数の規定が混在"}
+{"id":"IMPL-0863","check":"manual","reason":"比較する者は検出外"}
+{"id":"IMPL-0876","check":"manual","reason":"複数の規定が混在"}
+{"id":"IMPL-0877","check":"manual","reason":"複数の規定が混在"}
+{"id":"IMPL-0819","check":"manual","reason":"順序の遵守は外の事実"}
+{"id":"IMPL-0820","check":"manual","reason":"採否の理由は人が書く"}

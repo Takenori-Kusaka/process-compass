@@ -1,0 +1,6 @@
+{"id":"IMPL-0602","check":"manual","reason":"例外の許可の対象と経路"}
+{"id":"IMPL-0603","check":"manual","reason":"例外の許可の対象の限定"}
+{"id":"IMPL-0570","check":"judge","basis":"第7章 7.7.1 の、AI実行予算の上限が未設定か測れないときに未測定と報告する定め","reason":"企画書の様式の文を読む"}
+{"id":"IMPL-0379","check":"manual","reason":"中止条件の具体化と記名が混ざる"}
+{"id":"IMPL-1027","check":"judge","basis":"第7章 7.7.6 の、点検の実施者の限定と必達基準の項目ごとの合否の記録","reason":"棚卸しの記録を読んで照らす"}
+{"id":"IMPL-0627","check":"machine","basis":"注入の記録の見逃しの回数(連続2回か直近3回のうち2回)または意図的な違反の区分と、制限の記録の存在の対応","reason":"undelivered。回数と記録の存在"}

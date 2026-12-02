@@ -1,0 +1,5 @@
+{"id":"IMPL-0853","check":"judge","basis":"第1章 1.8 の、フェーズ5・6 の手段に従ったことだけを適合の根拠に数えない定め","reason":"主張の根拠の文を読む"}
+{"id":"IMPL-0854","check":"manual","reason":"delivered。成立条件の結果で現れる"}
+{"id":"IMPL-0081","check":"manual","reason":"delivered。実環境の確認を要する"}
+{"id":"IMPL-1095","check":"judge","basis":"第1章 1.10.2 の、節ごとの表示と記録の識別までの所在、機械で確かめた範囲でと添える定め","reason":"主張の文書を読んで照らす"}
+{"id":"IMPL-1003","check":"manual","reason":"注入した者の記録が外にある"}
