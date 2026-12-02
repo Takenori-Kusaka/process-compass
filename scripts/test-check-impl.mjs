@@ -339,6 +339,18 @@ test('check=manual は注記に確かめる者を要する(#314 の突合 X-6)',
   assert.deepEqual(ok({ check: 'manual', note: 'x。人が確かめるのは、技術判断者' }), []);
   assert.deepEqual(ok({ check: 'manual', note: 'x。確かめる者:判定者' }), []);
 });
+test('check=judge は注記に基準と確かめる者を要し、test= を受けない(ADR-0280)', () => {
+  assert(ok({ check: 'judge', note: '確かめる者: x' }).some((x) => /基準/.test(x)));
+  assert(ok({ check: 'judge', note: '基準: x' }).some((x) => /確かめる者/.test(x)));
+  assert.deepEqual(ok({ check: 'judge', note: '基準: 合意の定義。確かめる者: 採用者' }), []);
+  assert(ok({ check: 'judge', note: '基準: x。確かめる者: y', test: 'x.mjs' }).some((x) => /machine のマークだけ/.test(x)));
+});
+test('state=undelivered に限り、試験の無い machine を受ける。注記に決定可能な条件を要する(ADR-0280)', () => {
+  const u = (a) => markAttrProblems({ target: 't', state: 'undelivered', check: 'machine', plan: 'adopter', decision: 'ADR-0280', note: 'n', ...a });
+  assert(u({}).some((x) => /決定可能な条件/.test(x)));
+  assert.deepEqual(u({ note: 'n。決定可能な条件: 値の一致' }), []);
+  assert(ok({ check: 'machine', note: 'n。決定可能な条件: 値の一致' }).some((x) => /test= がありません/.test(x)));
+});
 test('state=undelivered は plan を要し、scheduled は issue と review、adopter は decision を要する', () => {
   const u = (a) => markAttrProblems({ target: 't', state: 'undelivered', check: 'manual', note: 'n。確かめる者: x', ...a });
   assert(u({}).some((x) => /plan がありません/.test(x)));

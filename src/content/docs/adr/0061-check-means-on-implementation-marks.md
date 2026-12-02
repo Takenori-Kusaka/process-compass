@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-13)。一部置き換え(→ ADR-0084 の決定1): 決定2(`check` を欠くマークを検査で落とさない)と、決定1 の表の「(書いていない) 未分類」の行、`presence` の定義(記録・欄・ファイル・キーの有無まで)を、[ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/)の決定1 が置き換えました(2026-10-24)。以後 `check` を欠くマークを検査で落とし、`presence` は規則を運ぶ単位(欄・キー・行・ファイル)の有無までに限ります。決定3(既存のマークの棚卸しを今回行わない)は時点の決定であり、ADR-0084 が棚卸しを終えたことで補われます。決定1 のうち、`state` を2値に保つこと、`check` を独立に書くこと、`machine` と `manual` の意味は維持します。降りていない規定には計画の属性 `plan` が加わります。
 
+一部置き換え(→ [ADR-0280](/process-compass/adr/0280-checks-in-three-kinds-and-failure-table-in-three-columns/) の決定1・決定2): 決定1 の `check` の値を 3 値とする部分に、`judge`(AI の判定で確かめうる)を足しました(2026-12-02)。
+
 ## コンテキスト
 
 [#308](https://github.com/Takenori-Kusaka/process-compass/issues/308) の調査で、実装マークが「降りている」と表示する規定の中に、機械が規定の中身を確かめていないものがあると分かりました。記録は `research/302-310-deliberation/`(`survey-308.md`、`council-C-01`〜`05`、`decision.md` の C-5)にあります。

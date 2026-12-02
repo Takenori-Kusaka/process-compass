@@ -410,11 +410,16 @@ export const OVERDUE_PREFIX = '見直しの年月を過ぎた計画(予定): ';
 // ---------------------------------------------------------------- 検査の手段と計画(Issue #314 / ADR-0084)
 
 /** 検査の手段(ADR-0061)。#314 以後、属性を欠くマークは検査が落とす */
-export const CHECK_VALUES = ['machine', 'presence', 'manual'];
+export const CHECK_VALUES = ['machine', 'presence', 'judge', 'manual'];
 /** presence の注記に書く、規則を運ぶ単位(ADR-0084 決定1)。より粗い単位(節の見出し)の確認は manual とする */
 export const PRESENCE_UNIT_RE = /単位:\s*(欄|キー|行|ファイル)/;
 /** manual の注記に書く、確かめる者(ADR-0061 決定1・ADR-0084 決定1。#314 の突合 X-6) */
 export const MANUAL_WHO_RE = /確かめる者[::]|人が確かめるのは/;
+/** judge の注記に書く、照らす基準と、当たり外れを抜き取りで見る者(ADR-0280) */
+export const JUDGE_BASIS_RE = /基準[::]/;
+export const JUDGE_WHO_RE = /確かめる者[::]/;
+/** state=undelivered の machine の注記に書く、決定可能な条件(ADR-0280) */
+export const DECIDABLE_RE = /決定可能な条件[::]/;
 /** 降りていない規定の計画(ADR-0084 決定4)。state は 2 値のまま、別の属性で持つ */
 export const PLANS = { scheduled: '予定', adopter: '採用者が実装する' };
 
@@ -424,14 +429,22 @@ export const PLANS = { scheduled: '予定', adopter: '採用者が実装する' 
  */
 export function markAttrProblems(attrs, { noAdopter = false } = {}) {
   const out = [];
-  if (!attrs.check) out.push('check がありません(machine / presence / manual。#314 以後は必須)');
-  else if (!CHECK_VALUES.includes(attrs.check)) out.push(`check が不正です: ${attrs.check}(machine / presence / manual)`);
+  if (!attrs.check) out.push('check がありません(machine / presence / judge / manual。#314 以後は必須)');
+  else if (!CHECK_VALUES.includes(attrs.check)) out.push(`check が不正です: ${attrs.check}(machine / presence / judge / manual)`);
   if (attrs.check === 'machine' && !attrs.test) {
-    out.push('check=machine に test= がありません。違反と適合の対を持つ試験のファイルを名指してください。試験が無ければ presence か manual へ下げます');
+    if (attrs.state !== 'undelivered') {
+      out.push('check=machine に test= がありません。違反と適合の対を持つ試験のファイルを名指してください。試験が無ければ presence・judge・manual へ下げます(state=undelivered に限り、試験の無い machine を受けます)');
+    } else if (!DECIDABLE_RE.test(attrs.note ?? '')) {
+      out.push('state=undelivered の check=machine(試験なし)の注記に、決定可能な条件(「決定可能な条件: 」。値の一致・存在・構文)がありません。書けなければ judge か manual です');
+    }
   }
   if (attrs.test && attrs.check !== 'machine') out.push(`test= は check=machine のマークだけに書きます(check=${attrs.check ?? 'なし'})`);
   if (attrs.check === 'presence' && !PRESENCE_UNIT_RE.test(attrs.note ?? '')) {
     out.push('check=presence の注記に、規則を運ぶ単位(単位: 欄 / キー / 行 / ファイル)がありません。より粗い単位の確認は manual です');
+  }
+  if (attrs.check === 'judge') {
+    if (!JUDGE_BASIS_RE.test(attrs.note ?? '')) out.push('check=judge の注記に、照らす基準(「基準: 」)がありません。基準が書けない規定は manual です');
+    if (!JUDGE_WHO_RE.test(attrs.note ?? '')) out.push('check=judge の注記に、当たり外れを見る者(「確かめる者: 」)がありません。判定を置いていない間に読む者も、ここに書きます');
   }
   if (attrs.check === 'manual' && !MANUAL_WHO_RE.test(attrs.note ?? '')) {
     out.push('check=manual の注記に、確かめる者(「確かめる者: 」または「人が確かめるのは」)がありません。誰がいつ確かめるかを書きます');

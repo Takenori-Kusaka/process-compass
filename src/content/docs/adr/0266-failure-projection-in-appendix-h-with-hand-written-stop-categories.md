@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-27)。審議は軽です。記録は `research/456-deliberation/` にあります。次の ADR を置き換えません。
 
+一部置き換え(→ [ADR-0280](/process-compass/adr/0280-checks-in-three-kinds-and-failure-table-in-three-columns/) の決定4・決定5): 決定3(6 値の区分と「最も弱い止め方」)、決定4(審議中の列)、決定5 のうち区分に関わる検査 (d)〜(g)を置き換えました。「採らなかった案」のうち、未達を一般論へ送ること・審議中の番号を本文に書かないこと・区分を台帳から導くことの 3 行も置き換えました(2026-12-02)。
+
 | 対象 | 本 ADR との関係 |
 | --- | --- |
 | [ADR-0041](/process-compass/adr/0041-scope-is-not-exhaustive/) 決定3・4 | 従う(構成原理と拾えない性質を併記する) |

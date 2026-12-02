@@ -84,8 +84,13 @@ const STATES = { delivered: '降りている', undelivered: '**降りていな�
 const CHECKS = {
   machine: '機械が確かめる',
   presence: '実在だけ確かめる',
+  judge: 'AI の判定で確かめうる',
   manual: '人が確かめる',
 };
+/** state=undelivered で、試験を持たない machine。機械で確かめうるが、いま確かめてはいない(ADR-0280) */
+const MACHINE_UNDELIVERED = '機械で確かめうる(降りていない)';
+const isMachineUndelivered = (m) => m.check === 'machine' && m.state === 'undelivered' && !m.test;
+const checkLabel = (m) => (isMachineUndelivered(m) ? MACHINE_UNDELIVERED : CHECKS[m.check] ?? m.check);
 
 const INVENTORY_PATH = 'src/data/impl-inventory.yaml';
 const BASELINE_PATH = 'src/data/impl-inventory-baseline.yaml';
@@ -249,8 +254,11 @@ async function verifyTargets(used) {
 
 /** 検査の手段ごとの件数 */
 function countChecks(rows) {
-  const counts = Object.fromEntries(Object.keys(CHECKS).map((k) => [k, 0]));
-  for (const m of rows) if (CHECKS[m.check]) counts[m.check] += 1;
+  const counts = { ...Object.fromEntries(Object.keys(CHECKS).map((k) => [k, 0])), machineUndelivered: 0 };
+  for (const m of rows) {
+    if (isMachineUndelivered(m)) counts.machineUndelivered += 1;
+    else if (CHECKS[m.check]) counts[m.check] += 1;
+  }
   return counts;
 }
 
@@ -317,14 +325,20 @@ function renderLedger(rows, sections, entries) {
   out.push('');
   out.push('| 検査の手段 | 意味 | 件数 |');
   out.push('| --- | --- | --- |');
-  out.push(`| ${CHECKS.machine} | 機械が規定の中身を検査し、違反を止めるか件数で出す | ${counts.machine} |`);
+  out.push(`| ${CHECKS.machine} | 必ず同じ答えになる検査。機械が規定の中身を検査し、違反を止めるか件数で出す | ${counts.machine} |`);
+  out.push(`| ${MACHINE_UNDELIVERED} | 決定可能な条件で書けるが、試験を持たない。いま機械が確かめているのではない | ${counts.machineUndelivered} |`);
   out.push(`| ${CHECKS.presence} | 機械が確かめるのは、規則を運ぶ単位(欄・キー・行・ファイル)の有無までである | ${counts.presence} |`);
-  out.push(`| ${CHECKS.manual} | 機械は確かめない。確かめる者と時点は注記に書く | ${counts.manual} |`);
+  out.push(`| ${CHECKS.judge} | 基準が書けて、読んで当てはめる確認。**判定が動いている件数ではない**。置いていない間は、注記の確かめる者が読む。当たるかは別で、測るまでは未測定である | ${counts.judge} |`);
+  out.push(`| ${CHECKS.manual} | 人にしか決められない規定。確かめる者と時点は注記に書く | ${counts.manual} |`);
   out.push('');
   out.push(
     `「${CHECKS.machine}」について検査が確かめるのは、試験(全件の表の試験の列)が違反の入力で検出する場面(落ちる、または件数・一覧・警告に出る)と適合の入力で通る場面の対を別の行の目印で持つこと、必須の集約から結線の不備なく実行されることまでです。` +
       '試験の中身が規定を正しく確かめていることは示しません。' +
       `「${CHECKS.presence}」は、規則を運ぶ単位(欄・キー・行・ファイル。注記に書く)の実在の確認に限ります。それより粗い単位(節の見出し)の確認は「${CHECKS.manual}」です。`
+  );
+  out.push('');
+  out.push(
+    `「${CHECKS.manual}」には、基準に照らして読めば答えが出るもの(「${CHECKS.judge}」)と、決定可能な条件で書けるが試験を持たないものが混ざったままです。分け直していません。このため、${CHECKS.judge}と機械で確かめうる範囲は、この表の件数より広いです。`
   );
   out.push('');
 
@@ -371,7 +385,7 @@ function renderLedger(rows, sections, entries) {
     const page = m.file.replace(/\\/g, '/').replace(`${DOCS_ROOT}/`, '').replace(/\.mdx?$/, '');
     out.push(
       `| ${m.id} | ${m.note} | ${t?.name ?? m.target} | ${t?.checker ? `\`${t.checker}\`` : '—'} | ` +
-        `${STATES[m.state] ?? m.state} | ${CHECKS[m.check] ?? m.check} | ${m.test ? `\`${m.test}\`` : '—'} | [${page}](${m.url}) |`
+        `${STATES[m.state] ?? m.state} | ${checkLabel(m)} | ${m.test ? `\`${m.test}\`` : '—'} | [${page}](${m.url}) |`
     );
   }
   return out.join('\n');
@@ -626,7 +640,7 @@ console.log(
 console.log(`実装マーク: ${marks.length}件(降りていない規定: ${undelivered.length}件)`);
 console.log(
   `検査の手段: ${CHECKS.machine} ${checkCounts.machine}件 / ${CHECKS.presence} ${checkCounts.presence}件 / ` +
-    `${CHECKS.manual} ${checkCounts.manual}件`
+    `${MACHINE_UNDELIVERED} ${checkCounts.machineUndelivered}件 / ${CHECKS.judge} ${checkCounts.judge}件 / ${CHECKS.manual} ${checkCounts.manual}件`
 );
 console.log(`見直しの年月(${MONTH} の時点)を過ぎた計画: ${overdueCount(undelivered, MONTH)}件(合否に使わない)`);
 for (const m of undelivered) console.log(`  降りていない ${m.id} [${m.plan}] ${m.file}:${m.line} — ${m.note}`);
