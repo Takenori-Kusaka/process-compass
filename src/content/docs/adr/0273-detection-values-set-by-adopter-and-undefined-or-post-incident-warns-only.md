@@ -31,6 +31,8 @@ CL1 以上・規制業の案件では、ADR-0081 の決定3・4・6 と N-2 は�
 | [ADR-0126](/process-compass/adr/0126-instruction-asset-checks-write-scope-and-agent-records/) | 先例。値が未設定のときに、欠落に数えず宣言の表へ出す形を借りる |
 | [ADR-0272](/process-compass/adr/0272-delegation-path-passable-without-halting-until-evidence-is-ready/) | 互いに引く。委任の停止の置き換えは 0272、値の型は本 ADR |
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定7): 「影響」の実装していない所のうち、委任の検査の出力への 1 行と、`/pit` の強調は、課しません(2026-12-02)。
+
 ## コンテキスト
 
 - [#466](https://github.com/Takenori-Kusaka/process-compass/issues/466): 人がボトルネックになる既定の構成への所有者の懸念。標準と準拠テンプレートは、E0(実証なし)の値を既定として置いていた(最小標本数 30・観測の窓 2 か月・同時保有 3 件・抜き取り 5 件など)。既定は、置いた時点で採用者の既定になる

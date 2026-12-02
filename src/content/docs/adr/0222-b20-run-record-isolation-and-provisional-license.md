@@ -11,6 +11,8 @@ sidebar:
 
 [ADR-0126](/process-compass/adr/0126-instruction-asset-checks-write-scope-and-agent-records/) の決定3・4・5 と [ADR-0153](/process-compass/adr/0153-safety-judgment-and-ship-prohibitions-outside-exception-approval/) の決定2 を保ちます。置き換える決定はありません。
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定5): 決定18(IMPL-0200 を undelivered のまま実測を待つ)を、採用者が作る定めとして改めました(2026-12-02)。
+
 ## コンテキスト
 
 - 暫定のライセンスの許可は、期限までのすべての PR に効く。許可を出す者は法務またはその委任先で、第7章の決定者(D-0 節3)と別である

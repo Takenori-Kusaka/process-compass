@@ -18,6 +18,8 @@ sidebar:
 | [ADR-0033](/process-compass/adr/0033-no-target-as-recorded-state/) | 維持する。宣言の外のスタックは対象なしではなく、対象があり実施していない状態であり、第4章 G-5 の「未実施は失敗に数える」をそのまま当てる |
 | [ADR-0115](/process-compass/adr/0115-g5-judgment-code-from-base-and-control-change-approval/) | 維持する。除外の一覧を統制の設定に入れ、変更の承認の照合に乗せる |
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定7): 決定4 の第2段(複数のアダプタ)は降ろさず、課しません(2026-12-02)。
+
 ## コンテキスト
 
 [#363](https://github.com/Takenori-Kusaka/process-compass/issues/363) は、python のアダプタの前提と、複数のスタックを持つリポジトリの扱いを問いました。Issue 本文の「ADR-0084」は ADR-0085 の誤記です(決定2 は ADR-0085 にあります)。#360 本文の「IMPL-0253」は IMPL-0259 の誤記です。

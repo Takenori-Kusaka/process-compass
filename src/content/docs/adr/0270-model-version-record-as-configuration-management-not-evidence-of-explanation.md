@@ -16,6 +16,8 @@ sidebar:
 | [ADR-0126](/process-compass/adr/0126-instruction-asset-checks-write-scope-and-agent-records/) 決定5 | 従う(変えない) |
 | [ADR-0269](/process-compass/adr/0269-trace-start-at-pr-body-and-research-record-scope-unchanged/) | 従う(ブラックボックス化への答えは、追跡と検証の記録) |
 
+一部置き換え(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定1・決定3): 決定1 のうちモデルの版を変更ごとに求める部分、決定3、決定4 の表示の揃え、「採らないと決めたこと」の 1・2 行目を置き換えました。決定2(版の記録を説明・再現・正しさの証跡に数えない)は維持します。「影響」の限界の段落は決定1・決定2 で補われました。H.5 問11・問22 は、いまは H.9 にあります(2026-12-02)。
+
 ## コンテキスト
 
 - [#457](https://github.com/Takenori-Kusaka/process-compass/issues/457): 所有者の意見(2026-11-27。決定ではなく審議の入力)。モデルの版そのものを証跡にする価値は無い

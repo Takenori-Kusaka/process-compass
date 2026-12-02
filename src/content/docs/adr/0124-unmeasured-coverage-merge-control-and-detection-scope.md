@@ -19,6 +19,8 @@ sidebar:
 | [ADR-0089](/process-compass/adr/0089-regression-suite-under-version-control/) 決定3・4 | 維持する。本標準自身の回帰の試験の形で、採用者の製品の試験の検出には当てない(決定2・決定3) |
 | [ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/) 決定4 | 維持する。降ろす手段の無い規定を `scheduled` と表示し続けない。課さないと決めた規定は条項を改める(決定4・決定6) |
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定6): 決定2 の検証の弱体化の検出は、実装の例です。標準が求めるのは G-6 の判定者の確認までです(2026-12-02)。
+
 ## コンテキスト
 
 [#360](https://github.com/Takenori-Kusaka/process-compass/issues/360) は、PR 単位の検査・ルールセット・AI レビュー・カバレッジのアダプタに欠けがある 10 件の実装マークを扱いました。Issue 本文のマークの番号は、付け直しの後の番号とずれていました(`research/360-deliberation/intake.md`)。軽の2委員の結論が割れ、go の扱いで ADR どうしの食い違いが重大度「高」と出たため、重へ上げました。

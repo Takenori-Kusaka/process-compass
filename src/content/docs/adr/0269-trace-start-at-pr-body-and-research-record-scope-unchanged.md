@@ -19,6 +19,8 @@ sidebar:
 | [ADR-0101](/process-compass/adr/0101-review-scope-depth-and-decision-detection/) | 従う(設計上の選択は 2.6、作業上の選択は 5.5.1 の境を保つ) |
 | [ADR-0172](/process-compass/adr/0172-ai-line-short-term-rewrite-rate-to-adopter-and-first-pass-approval-paired/) | 従う(トレーラは末尾の段落を読む) |
 
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定1): 決定3 で変更から引けるのは、指示資産の版と読みます(2026-12-02)。
+
 ## コンテキスト
 
 - [#457](https://github.com/Takenori-Kusaka/process-compass/issues/457): 所有者の意見(2026-11-27。決定ではなく審議の入力)。チケットのように、目的・ゴール・調査・ステップ・インプット・結果を追えること。すべての記録を取るのではないこと

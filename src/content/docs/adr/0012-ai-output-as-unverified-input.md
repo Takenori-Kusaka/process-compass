@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-08-05)。一部置き換え(→ [ADR-0270](/process-compass/adr/0270-model-version-record-as-configuration-management-not-evidence-of-explanation/) の決定1): 決定3 の理由(版を記録しない生成は再現できず)を、構成管理の記録として改めました。記録の要求は保ちます(2026-11-27)。決定5 の段階「最強」の担当者の条件は、[ADR-0088](/process-compass/adr/0088-organizational-distance-steps-and-cl1-stage-relaxation/)の決定1〜3 が、案件の安全重要度ごとの組織上の距離の段で補いました。4段階の区分は維持します(2026-10-24)。
 
+一部置き換え(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定1): 決定3 のうち、モデルの版を変更ごとの記録とする部分を置き換えました。生成に用いた指示(指示資産の版)と検証の記録は残ります(2026-12-02)。
+
 ## コンテキスト
 
 当初は「PLr/SIL の要件と故障注入テスト手順の標準化」を行う方針を置いていた。調査により次が判明した。

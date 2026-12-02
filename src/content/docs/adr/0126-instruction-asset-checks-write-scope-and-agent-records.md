@@ -19,6 +19,8 @@ sidebar:
 | [ADR-0124](/process-compass/adr/0124-unmeasured-coverage-merge-control-and-detection-scope/) 決定4 | 維持する。既定ブランチ以外へ取り込むマージの拒否の設定を課さない。AI の担い手への禁止を指示文の行で置く(決定2) |
 | [ADR-0012](/process-compass/adr/0012-ai-output-as-unverified-input/) | 維持する。AI の判定を機械の検査にも人の確認にも数えない(決定1) |
 
+一部置き換え(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定1・決定5): 決定3 の書き込みの許可の作り方(実装計画の対象のパスの和)を決定5 で、決定5 の自動の記録を標準の要求とする部分を決定1 で置き換えました。既定の拒否・列挙・広げられないと、導出で近似の値を記録としない扱いは維持します。決定5 の実行の記録の保持の文は、決定1 で補われました(2026-12-02)。
+
 ## コンテキスト
 
 [#358](https://github.com/Takenori-Kusaka/process-compass/issues/358) は、エージェントの指示資産・権限・実行の記録の規定のうち、準拠テンプレートに降りていない 14 件と、試験の無い書き込みの遮断のフック 2 件を扱いました。本文の実装マークの番号は付け直しの後の番号とずれており、現在の番号で扱いました(`research/358-deliberation/intake.md`)。

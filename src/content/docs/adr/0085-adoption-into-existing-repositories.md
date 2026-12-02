@@ -17,6 +17,8 @@ sidebar:
 
 決定2 の「カバレッジの測定の穴は止めない」の理由(黙っては外れない)の射程は、[ADR-0121](/process-compass/adr/0121-all-product-stacks-in-g5/)で製品のコードが単一のスタックの場合に限られました。複数のスタックを持つリポジトリでは、構成のアダプタの外のスタックのテストが走らないまま G-5 を通るためです(#363)。決定2 の結論(事前点検では止めない)は維持します。止める位置は、PR ごとの契約検査に置きました(2026-11-11)。
 
+一部置き換え(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定7): 決定4 の「G-8 ごとに機械が読み取り、乖離を検出の層として出す」を置き換えました。課しません。持ち込みの時点と強制層の変化点の人の記名の確認は維持します。採らなかった案(定期の再確認)の理由「G-8 の機械の読み取りで受け」は、前提が動きました(2026-12-02)。
+
 ## コンテキスト
 
 [#315](https://github.com/Takenori-Kusaka/process-compass/issues/315) は、既存のリポジトリへ準拠テンプレートを持ち込む手順と、旧い版で生成した構成の扱いを問いました。指摘をそのまま条項にせず、調査(内部1本・外部1本)、会議体(起草・現場・品質保証と監査・規格・擁護の5つの立場)、突合の順で扱いました。記録は `research/315-deliberation/`(`survey-315-1-internal.md`、`survey-315-2-external.md`、`council-00`〜`05`、`decision.md` の R-1〜R-6、`implementation.md`)にあります。
