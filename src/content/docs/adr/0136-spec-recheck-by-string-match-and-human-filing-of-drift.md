@@ -18,7 +18,7 @@ sidebar:
 | [ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/) 決定4 | 維持する。降ろす手段の無い規定を `scheduled` と表示し続けない |
 | [ADR-0124](/process-compass/adr/0124-unmeasured-coverage-merge-control-and-detection-scope/) 決定4・[ADR-0126](/process-compass/adr/0126-instruction-asset-checks-write-scope-and-agent-records/) 決定2 | 維持する。層の合わさりの数え方を変えない |
 
-補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定2): 決定3 の宣言と実態のずれの機械の検出(IMPL-0023)は、実装の例として残ります。標準は求めません(2026-12-02)。
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定2): 決定3 の宣言と実態のずれのうち、担い手の識別の突き合わせは課しません。宣言に無い名の警告は実装の例として残ります。人数と D-0 の版の2組の検出(IMPL-0023)と、人が起票することは変えません(2026-12-02)。
 
 ## コンテキスト
 

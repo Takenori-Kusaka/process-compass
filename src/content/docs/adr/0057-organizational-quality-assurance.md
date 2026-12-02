@@ -13,7 +13,7 @@ sidebar:
 
 「採らなかった案」の行「層1 の改版にも PR を課す」の理由(記名の意味と二重になる)は、[ADR-0106](/process-compass/adr/0106-material-records-attributed-before-effect/)の決定5 で置き換えました。層1 は効力を持つ記録であり、効力を持つ前に記名者本人の操作で帰属を裏づけます。帰属の確認は中身を承認しないため、記名と二重になりません(#380)。
 
-補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定3): 補足の決定 S14 の影響範囲の抽出は、指示資産の版と、用いる AI の届け出の履歴の期間から行います(2026-12-02)。
+補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定3): 補足の決定 S14 の影響範囲の抽出は、指示資産の版と、担い手の宣言の履歴の期間から行います(2026-12-02)。
 
 ## コンテキスト
 

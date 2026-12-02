@@ -159,7 +159,7 @@ frontmatter の値は、この分離が正しく行われたかを CI で検査�
 | リリースの許可と、許可した人の記録 | 第4章 G-7(出荷判定者の記名)・G-8(事業決裁者の記名)。署名の意味は同章「出荷判定者の署名の意味」に基づく |
 | 基準を満たさないものの識別と、受け入れの許可 | 第4章の欠陥トリアージ基準と既知の不具合、[第7章 7.3](/process-compass/phase4-process-design/exception-escalation/)の例外承認、未達・逸脱・列挙に無い離脱の表示 |
 | 変更の管理 | [第3章 3.12.3](/process-compass/phase4-process-design/roles-responsibilities/)(モデルの差し替え)・3.13(体制の変化点)、D-0 体制図の改訂履歴 |
-| 識別とトレーサビリティ | 第5章 5.8.2(指示資産の版・用いる AI の届け出の履歴・検証の記録)、[エージェントの操作の統制](/process-compass/phase5-implementation/agent-trace-control/) |
+| 識別とトレーサビリティ | 第5章 5.8.2(指示資産の版・担い手の宣言の履歴・検証の記録)、[エージェントの操作の統制](/process-compass/phase5-implementation/agent-trace-control/) |
 
 下の6行は、AI を介した開発成果物をどう担保するかという問いに関わります。主張と証跡の対応、および対応の弱い点は、[附属書H 品質保証の論証](/process-compass/phase4-process-design/assurance-case/)に示します。
 

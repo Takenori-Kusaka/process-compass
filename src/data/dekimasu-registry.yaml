@@ -294,7 +294,7 @@ entries:
     page: phase4-process-design/assurance-case
     class: capability
     basis: ai-context
-    text: 変更ごとの指示資産の版と、用いる AI の届け出の履歴の期間から、同じ条件で生成した成果物を特定できる
+    text: 変更ごとの指示資産の版と、担い手の宣言の履歴の期間から、同じ条件で生成した成果物を特定できる
   - id: K-076
     page: phase4-process-design/assurance-case
     class: capability
