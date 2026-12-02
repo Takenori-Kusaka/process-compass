@@ -265,21 +265,11 @@ entries:
     class: capability
     basis: ai-blind
     text: 版の不一致は機械で検出できる
-  - id: K-067
-    page: phase4-process-design/assurance-case
-    class: capability
-    basis: ai-blind
-    text: 担い手の識別の不一致は機械で検出できる
   - id: K-068
     page: phase4-process-design/assurance-case
     class: capability
     basis: ai-blind
     text: 異議の欄の空欄は、記載の欠落として機械で検出できる
-  - id: K-069
-    page: phase4-process-design/assurance-case
-    class: capability
-    basis: ai-blind
-    text: 宣言した担い手の識別と、変更に記録された共著者の不一致は、機械で警告できる
   - id: K-070
     page: phase4-process-design/assurance-case
     class: capability
@@ -304,7 +294,7 @@ entries:
     page: phase4-process-design/assurance-case
     class: capability
     basis: ai-context
-    text: 変更ごとの記録から、同じ条件(モデルの版・指示資産の版)で生成した成果物を特定できる
+    text: 変更ごとの指示資産の版と、用いる AI の届け出の履歴の期間から、同じ条件で生成した成果物を特定できる
   - id: K-076
     page: phase4-process-design/assurance-case
     class: capability

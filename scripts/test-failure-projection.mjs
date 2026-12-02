@@ -44,15 +44,15 @@ test('(a) 見出しの列が違えば落ちる', () => detects(run(mutate('| 困
 test('(a) 列の数が違えば落ちる', () => detects(run(mutate('| AI の作業量を、人が確かめきれない |', '| 余分 | AI の作業量を、人が確かめきれない |')), /7個/));
 test('(b) 実在しない IMPL を引くと落ちる', () => detects(run(mutate('IMPL-0682', 'IMPL-9998')), /\(b\).*IMPL-9998/));
 test('(c) 語彙の外の区分は落ちる', () => detects(run(mutate('/ 人(G-6 基準1・2)/ 開示', '/ 半自動(G-6 基準1・2)/ 開示')), /\(c\)/));
-test('(d) 未達の升に state=delivered の IMPL があると落ちる', () => detects(run(text, withMark('IMPL-0512', { state: 'delivered' })), /\(d\).*IMPL-0512/));
+test('(d) 未達の升に state=delivered の IMPL があると落ちる', () => detects(run(text, withMark('IMPL-1061', { state: 'delivered' })), /\(d\).*IMPL-1061/));
 test('(d) 区分の外に state=undelivered の IMPL があると落ちる', () => detects(run(text, withMark('IMPL-0682', { state: 'undelivered' })), /\(d\).*IMPL-0682/));
 test('(e) 機械が止める に check=machine の IMPL が無いと落ちる', () => detects(run(text, withMark('IMPL-0142', { check: 'manual' })), /\(e\)/));
 test('(e) 機械が止める に state=delivered の IMPL が無いと落ちる', () => detects(run(text, withMark('IMPL-0474', { state: 'undelivered' })), /\(e\)/));
 test('(f) 最も弱い止め方が導かれる値と違えば落ちる', () => detects(run(mutate('開示: 人のレビューが全行を', '人: 人のレビューが全行を')), /\(f\) 行1/));
 test('(f) 最も弱い止め方の先頭の値が無ければ落ちる', () => detects(run(mutate('人: 機械検査で確かめられない', '機械検査で確かめられない')), /\(f\) 行2/));
 test('(c) 値の前方一致(人工知能が止める)は落ちる', () => detects(run(mutate('/ 人(G-6 基準1・2)/ 開示', '/ 人工知能が止める(G-6 基準1・2)/ 開示')), /\(c\)/));
-test('(d) 未達の部分に IMPL が無いと落ちる', () => detects(run(mutate('未達(IMPL-1061。複数コミットを1つにまとめるマージで、途中のコミットの Agent-Run・Agent-Assets が既定ブランチに残らないと読める。EV-0367。IMPL-0512。実行の記録そのものの保持。採用者)', '未達(実行の記録そのものの保持。採用者)')), /\(d\).*IMPL が無い/));
-test('(b) 仮番号の IMPL は落ちる', () => detects(run(mutate('IMPL-0512。実行の記録そのものの保持。採用者', 'IMPL-TBD-457-1。実行の記録そのものの保持。採用者')), /\(b\).*仮番号/));
+test('(d) 未達の部分に IMPL が無いと落ちる', () => detects(run(mutate('未達(IMPL-1061。複数コミットを1つにまとめるマージで、途中のコミットの Agent-Run・Agent-Assets が既定ブランチに残らないと読める。EV-0367)', '未達(複数コミットのスカッシュ)')), /\(d\).*IMPL が無い/));
+test('(b) 仮番号の IMPL は落ちる', () => detects(run(mutate('IMPL-1061。複数コミットを1つにまとめるマージで', 'IMPL-TBD-457-1。複数コミットを1つにまとめるマージで')), /\(b\).*仮番号/));
 test('(g) 土台: 正しい形の審議中の行は通る', () => assert.deepEqual(run(deliberatingBase), []));
 test('(g) 審議中の表示が定めた形でないと落ちる', () => detects(run(mutateDelib('審議中(#455、2026-11-27 時点 参考)')), /\(g\) 行11/));
 test('マークの読み: 囲みのコードの中の例を読まない', () => {
@@ -66,7 +66,7 @@ test('マークの読み: 規約と台帳を読むファイルから除く', () 
 });
 test('(b) 仮番号の別の形(小文字・全角ハイフン・下線・3桁・5桁)は落ちる', () => {
   for (const w of ['impl-tbd-1', 'IMPL‐TBD', 'IMPL_TBD', 'IMPL-045', 'IMPL-04870'])
-    detects(run(mutate('IMPL-0512。実行の記録そのものの保持。採用者', `IMPL-0512。${w}。実行の記録そのものの保持。採用者`)), /\(b\)/);
+    detects(run(mutate('EV-0367)/ 開示', `EV-0367。${w})/ 開示`)), /\(b\)/);
 });
 test('(g) 審議中の表示の日付が実在しないと落ちる', () => detects(run(mutateDelib('審議中(#455、2026-13-45 時点)')), /\(g\) 行11/));
 test('(g) 審議中の行に日付が無いと落ちる', () => detects(run(mutateDelib('審議中(#455)')), /\(g\) 行11/));

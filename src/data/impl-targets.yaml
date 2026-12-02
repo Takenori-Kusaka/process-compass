@@ -439,7 +439,7 @@ targets:
     name: 変更単位の生成の条件の記録(実行の識別子・指示資産の版)
     kind: template-file
     path: scripts/gate/agent-run-record.mjs
-    description: フェーズ5「エージェントの操作の統制」の生成の条件を、変更単位で自動で記録する。SessionStart のフックが実行の識別子ごとに開始の時点の HEAD・指示資産の要約値・コミットに無い変更の有無を .claude/agent-runs/ へ書き、.githooks/commit-msg が Claude Code の実行のコミットにだけ Agent-Run と Agent-Assets を足す。出荷の証跡の集約が AI の印のあるコミットを5区分で数える。モデルの識別はトレーラ Co-Authored-By による。実機の確認は未了(ADR-0222。Issue #444)
+    description: フェーズ5「エージェントの操作の統制」の生成の条件を、変更単位で自動で記録する。SessionStart のフックが実行の識別子ごとに開始の時点の HEAD・指示資産の要約値・コミットに無い変更の有無を .claude/agent-runs/ へ書き、.githooks/commit-msg が Claude Code の実行のコミットにだけ Agent-Run と Agent-Assets を足す。出荷の証跡の集約が AI の印のあるコミットを5区分で数える。実行の識別子は実装の例で、標準が変更ごとに求めるのは指示資産の版。AI が関わったことの印はトレーラ Co-Authored-By による。実機の確認は未了(ADR-0222。Issue #444)
 
   - id: g5-local
     name: G-5 の手元の検査(g5-local)

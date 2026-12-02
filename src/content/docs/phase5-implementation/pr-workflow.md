@@ -69,7 +69,7 @@ Spec: F-xxx / Task-N(実装計画のタスクID。fix/chore の場合は Issue �
 
 ## AI 関与範囲
 
-- 正本はコミットのトレーラ `Co-Authored-By`・`Agent-Run` です(この欄への導出は未実装。人は書きません)
+- 正本はコミットのトレーラ `Co-Authored-By`・`Agent-Run` です(実装の例。標準が変更ごとに求めるのは指示資産の版で、AI の関与はその記録が兼ねます。この欄への導出は未実装。人は書きません)
 
 ## 作成を指示した者
 
@@ -183,7 +183,7 @@ flowchart LR
 | 4 | 検証方法と結果 | PR の本文の「検証方法と結果」([G-6 基準6](/process-compass/phase4-process-design/gate-criteria/) の記録) | どう確かめたか |
 | 5 | 計画と実際のパスの差 | G-5 の PR 単位の検査の出力 | 計画に無い変更は無いか |
 | 6 | 判断記録 | トレーラ `ADR`([第2章 2.6](/process-compass/phase4-process-design/lifecycle/)) | 設計上の選択を、どの調査と代替案で決めたか |
-| 7 | 生成の条件(モデルの識別、指示資産の版) | トレーラ `Co-Authored-By`・`Agent-Assets` | どの条件で生成したか。同じ条件の変更は他にあるか |
+| 7 | 生成の条件(指示資産の版) | トレーラ `Agent-Assets`(AI が関わった印は `Co-Authored-By`) | どの条件で生成したか。同じ条件の変更は他にあるか。用いた AI は、担い手の宣言の履歴の期間から引く |
 | 8 | 実行の記録 | トレーラ `Agent-Run` が指す実行の記録 | 実際の手順は何か。**保持は採用者が定める。本標準は課さない** |
 
 辿れない箇所と、その扱いは次のとおりです。リンクがあることは、記録の内容が整合していることを意味しません。辿れることは機械で確かめません。
@@ -206,7 +206,7 @@ flowchart LR
 
 前提の台帳(第6章 テンプレ10)は、本標準が置いた前提を観測する様式であり、案件の調査の寄せ先ではない([ADR-0075](/process-compass/adr/0075-acceptance-criteria-coverage-premises-and-ai-findings/))。
 
-全件の調査の記録(読んだ資料・調べた事項)は課さないと決めました。理由は ADR-0269 に書いています。モデルの版は、説明・再現・正しさの証跡ではありません。影響範囲の特定と、宣言と実態のずれの検出の入口として読みます([ADR-0270](/process-compass/adr/0270-model-version-record-as-configuration-management-not-evidence-of-explanation/))。
+全件の調査の記録(読んだ資料・調べた事項)は課さないと決めました。理由は ADR-0269 に書いています。指示資産の版と用いる AI の履歴は、説明・再現・正しさの証跡ではありません。影響範囲の特定の入口として読みます([ADR-0270](/process-compass/adr/0270-model-version-record-as-configuration-management-not-evidence-of-explanation/))。
 
 :::caution[暫定 EV-0365 / 見直し 2027-11]
 **対象**: PR の本文を起点に、本節の順序で1つの変更を辿れることが、後からの説明を支えること。
