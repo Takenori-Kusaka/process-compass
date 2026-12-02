@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-27)。審議は軽です(2 委員の結論は割れ、議長が裁定した)。記録は `research/465-deliberation/` にあります。次の ADR を置き換えません。
 
+一部置き換え(→ [ADR-0280](/process-compass/adr/0280-checks-in-three-kinds-and-failure-table-in-three-columns/) の決定4): 決定5(13 行目の区分を `機械が止める` とし、止まらない部分を「最も弱い止め方」の欄に書くこと)と決定8(機械の検査を変えない)を置き換えました。行を置くことと出所の分類は残ります(2026-12-02)。
+
 | 対象 | 本 ADR との関係 |
 | --- | --- |
 | [ADR-0266](/process-compass/adr/0266-failure-projection-in-appendix-h-with-hand-written-stop-categories/) 決定2 | 補う(行は外部の分類から取らない。行の出所を行ごとに開示する) |

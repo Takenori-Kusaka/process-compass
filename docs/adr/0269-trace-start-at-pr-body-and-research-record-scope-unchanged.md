@@ -21,6 +21,8 @@ sidebar:
 
 補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定1): 決定3 で変更から引けるのは、指示資産の版と読みます(2026-12-02)。
 
+一部置き換え(→ [ADR-0280](/process-compass/adr/0280-checks-in-three-kinds-and-failure-table-in-three-columns/) の決定4): 決定1 のうち、H.3 の 2 行を分けた理由(止め方の区分が違う)を置き換えました。2 行を保つ理由は、従来の担保と、残す記録が違うことです(2026-12-02)。
+
 ## コンテキスト
 
 - [#457](https://github.com/Takenori-Kusaka/process-compass/issues/457): 所有者の意見(2026-11-27。決定ではなく審議の入力)。チケットのように、目的・ゴール・調査・ステップ・インプット・結果を追えること。すべての記録を取るのではないこと
