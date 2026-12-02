@@ -295,7 +295,7 @@ fixes(['標準 3.8.1', 'ADR-0054 決定5']);
   git('commit', '-q', '-m', 'docs: メモ');
   r = pr(body('R3'));
   check('区分の下限: 規則に当たらない変更は R3 で通る', !r.j.errors.some((e) => /区分の下限/.test(e)), r.j.errors.join('\n'));
-  // 規則を変える PR は下限 R2、規則と製品のコードの同時変更は失敗
+  // 規則を変える PR は下限 R2。規則と製品のコードの同時変更は失敗にしない(ADR-0281)
   git('switch', '-q', 'main');
   git('switch', '-q', '-c', 'chore/floor');
   ch = change({ kind: 'settings', summary: '規則を足す', settings: { riskFloor: { rules: [...JSON.parse(read('process.config.json')).riskFloor.rules, { id: 'pii', paths: ['src/pii/**'], floor: 'R1', why: '個人データ' }] } } });
@@ -303,7 +303,7 @@ fixes(['標準 3.8.1', 'ADR-0054 決定5']);
   git('add', '-A');
   git('commit', '-q', '-m', 'chore: 規則');
   r = pr(body('R3'));
-  check('規則の変更: 下限 R2、製品のコードとの同時変更は失敗', !r.ok && r.j.errors.some((e) => e.includes('riskFloor の変更')) && r.j.errors.some((e) => e.includes('同じ PR で変わっています')), r.j.errors.join('\n'));
+  check('規則の変更: 下限 R2。製品のコードとの同時変更は失敗にしない', !r.ok && r.j.errors.some((e) => e.includes('riskFloor の変更')) && !r.j.errors.some((e) => e.includes('同じ PR で変わっています')), r.j.errors.join('\n'));
   // 規則を削る・下限を下げる変化点は、緩める向き(記名と理由を要する)
   git('switch', '-q', 'main');
   ch = change({ kind: 'settings', summary: '規則を削る', settings: { riskFloor: { rules: [{ id: 'auth', paths: ['src/auth/**'], floor: 'R2', why: '認証' }] } } });
