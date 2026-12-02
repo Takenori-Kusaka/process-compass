@@ -51,7 +51,7 @@ graph TD
 | 規定 | 主な出力 | それを入力とする先 |
 | --- | --- | --- |
 | [第1章 総則](/process-compass/phase4-process-design/overview/) | 用語の定義、引用規格、構成 | 全章 |
-| [第2章 ライフサイクル](/process-compass/phase4-process-design/lifecycle/) | 事業ステージ、移行ゲート、立ち上げ手順、移管ゲート、スコープ3層と進捗の観測 | 第4章、フェーズ5、フェーズ6 |
+| [第2章 ライフサイクル](/process-compass/phase4-process-design/lifecycle/) | 事業ステージ、移行ゲート、立ち上げ手順、担当の交代、スコープ3層と進捗の観測 | 第4章、フェーズ5、フェーズ6 |
 | [第3章 体制・会議体](/process-compass/phase4-process-design/roles-responsibilities/) | ロール、決裁権限、会議体、判定の前の意見集め | 第4章、[事前レビュー期間の自動化](/process-compass/phase5-implementation/pre-review-automation/) |
 | [第4章 ゲートと判定基準](/process-compass/phase4-process-design/gate-criteria/) | 判定基準、SLA、欠陥トリアージ基準、保証の開示 | [CI/CD ゲート](/process-compass/phase5-implementation/ci-gates/)、[メトリクス](/process-compass/phase6-operation/metrics/)、附属書H |
 | [第5章 役割境界](/process-compass/phase4-process-design/human-ai-boundary/) | AI自律レベル、生成物の統制、形骸化の防止 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/)、附属書E・F |
@@ -75,7 +75,6 @@ graph TD
 | S0 / S1 / S2 | 事業ステージ(探索・価値確立・スケール) | [第2章 2.3](/process-compass/phase4-process-design/lifecycle/) |
 | SG-0 / SG-1 / SG-2 | ステージ移行ゲート | [第2章 2.4](/process-compass/phase4-process-design/lifecycle/) |
 | G-1 〜 G-8 | 工程ゲート | [第4章](/process-compass/phase4-process-design/gate-criteria/) |
-| H-1 / H-2 / H-3 | コンテキスト移管ゲート(要員の交代) | [第2章 2.9](/process-compass/phase4-process-design/lifecycle/) |
 | B-1 〜 B-4 | 会議体 | [第3章 3.7](/process-compass/phase4-process-design/roles-responsibilities/) |
 | D-0 | 意思決定・エスカレーション体制図 | [第6章 テンプレ0](/process-compass/phase4-process-design/deliverable-templates/) |
 | R1 / R2 / R3 | リスク区分(決定の取り消し可能性) | [第3章 3.8.1](/process-compass/phase4-process-design/roles-responsibilities/) |

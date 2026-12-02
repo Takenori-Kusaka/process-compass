@@ -148,7 +148,7 @@ graph LR
 - 受容した妥協・仮実装は技術負債台帳へ
 - 恒久層コンテキストに反映すべき規約・用語の変更
 
-採らなかった選択肢を書き残すことは、後任者が同じ検討を繰り返さないための唯一の手段です([第2章 2.9.4](/process-compass/phase4-process-design/lifecycle/))。
+採らなかった選択肢を書き残すことは、後任者が同じ検討を繰り返さないための唯一の手段です([第2章 2.9](/process-compass/phase4-process-design/lifecycle/))。
 
 ## E.9 行わない作業
 

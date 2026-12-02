@@ -42,6 +42,7 @@ sidebar:
 | 5.5.4 委任の条件 | CL0・R3 の変更 | 変更ごと | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/#554-委任の条件適用-cl0r3-の変更) |
 | 5.7.3 選択肢の比較 | R1 の決定・例外承認 | 変更ごと | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/#573-選択肢の比較適用-r1-の決定例外承認) |
 | 5.8.7 推定による注意の喚起 | 推定による注意の喚起を置く案件 | その他 | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/#587-推定による注意の喚起適用-推定による注意の喚起を置く案件) |
+| 2.9 担当の交代 | 結果責任者・文脈オーナーの交代、理解保持者が1名以下になる交代 | その他 | [phase4-process-design/lifecycle](/process-compass/phase4-process-design/lifecycle/#29-担当の交代適用-結果責任者文脈オーナーの交代理解保持者が1名以下になる交代) |
 | 2.10.2 規模の合意 | 事業ステージのスコープ3層の規模の合意 | ステージごと | [phase4-process-design/lifecycle](/process-compass/phase4-process-design/lifecycle/#2102-規模の合意適用-事業ステージのスコープ3層の規模の合意) |
 | 既存のリポジトリで適用を始める場合 | 既存のコードと履歴を持つリポジトリで適用を始める案件 | その他 | [phase4-process-design/overview](/process-compass/phase4-process-design/overview/#既存のリポジトリで適用を始める場合適用-既存のコードと履歴を持つリポジトリで適用を始める案件) |
 | 委任を適用した変更 | CL0・R3 の変更 | 変更ごと | [phase4-process-design/review-guide](/process-compass/phase4-process-design/review-guide/#委任を適用した変更適用-cl0r3-の変更) |
@@ -49,8 +50,6 @@ sidebar:
 | 入力の分離 | 確認側の担い手に AI を置く場合 | その他 | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#入力の分離適用-確認側の担い手に-ai-を置く場合) |
 | 人と AI の担い手の名義 | AI の担い手がホスティングを操作する構成 | その他 | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#人と-ai-の担い手の名義適用-ai-の担い手がホスティングを操作する構成) |
 | B-3 設計審査会 | S2 スケール、または安全・法規制の対象となる機能 | 機能ごと | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#b-3-設計審査会適用-s2-スケールまたは安全法規制の対象となる機能) |
-| 3.12.12 能力依存の定数の再評価 | 能力依存として登録した定数 | その他 | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#31212-能力依存の定数の再評価適用-能力依存として登録した定数) |
-| 3.12.13 AI の採点者の較正 | AI の採点を用いる評価 | その他 | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#31213-ai-の採点者の較正適用-ai-の採点を用いる評価) |
 | 外部の確認者を高リスクの変更へ集中させる | チーム規模 1〜2名 | その他 | [phase4-process-design/tailoring-guide](/process-compass/phase4-process-design/tailoring-guide/#外部の確認者を高リスクの変更へ集中させる適用-チーム規模-12名) |
 | 事後監査の手続 | 委任を適用した R3 の変更と、AI のレビューで取り込む行の変更。体制の規模によらない | 変更ごと | [phase4-process-design/tailoring-guide](/process-compass/phase4-process-design/tailoring-guide/#事後監査の手続適用-委任を適用した-r3-の変更とai-のレビューで取り込む行の変更体制の規模によらない) |
 | 人が触る場所 | 安全重要度 CL0・標準品質以上・確認者を置ける体制。規制業を除く | 案件ごと | [phase4-process-design/tailoring-guide](/process-compass/phase4-process-design/tailoring-guide/#人が触る場所適用-安全重要度-cl0標準品質以上確認者を置ける体制規制業を除く) |

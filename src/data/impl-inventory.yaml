@@ -4008,7 +4008,7 @@ sections:
         status: marked
         ids:
           - IMPL-0882
-    note: "移管記録と完了条件5つ。準拠テンプレートに様式も検査も無く IMPL-0882(降りていない。予定の降ろし先 context-transfer-record)。2.9 を併せて適用する旨は参照。"
+    note: "移管記録と完了条件5つ。準拠テンプレートに様式も検査も無く IMPL-0882(降りていない。予定の降ろし先 context-transfer-record)。2.9 の担当の交代を併せて適用する旨は参照。"
     issue: 324
   - key: "phase4-process-design/lifecycle#2.8 案件の立ち上げ手順"
     status: marked
@@ -4063,100 +4063,17 @@ sections:
       - "phase4-process-design/tailoring-guide#軸E: 安全重要度による調整 > 判定の記録と確認"
     note: "D-0 が承認されていない案件で G-1 の審議を開始しないことと、前提条件の充足を機械の検査で判定することは G-1 の IMPL-0679。安全重要度の判定の記録と判定者の記名がそろわない案件で G-1 の審議を開始しないことは第8章 軸E の IMPL-0449(IMPL-0679 の note が名指す)。判定の確認が届かないことが審議を止めないことは、止めないことの明記。SR4 が残る案件で G-1 を開始しないことは IMPL-0849、D-0 の次回レビュー期日の超過の検出(check-d0.mjs と gates/SG.md の材料)は IMPL-0850(降りている)、超過のとき SG の判定を開始しないことは IMPL-0951(降りていない)。SR4 の残存は IMPL-0849(降りていない)"
     issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート"
-    status: none
-    category: explanation
-    reason: "節の導入の文(コンテキスト移管ゲートの趣旨と、規定が下位の節にあること)。規定の文は無い"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.1 適用対象"
+  - key: "phase4-process-design/lifecycle#2.9 担当の交代"
     status: marked
     ids:
       - IMPL-0885
-    note: "適用の契機(結果責任者・文脈オーナー・理解保持者の交代)の検出と記録は IMPL-0885(降りていない。予定の降ろし先 context-transfer-record)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.2 移管の成立条件"
-    status: marked
-    ids:
       - IMPL-0886
-    note: "移管の成立の定義は IMPL-0886(降りていない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.3 3つのゲート"
-    status: marked
-    ids:
-      - IMPL-0887
-    note: "3つのゲートの判定時期と判定者は IMPL-0887(降りていない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 予告期間"
-    status: marked
-    ids:
-      - IMPL-0888
-    note: "予告期間の数え方は IMPL-0888(降りていない)。予告期間の長さを要求しない旨は課さない明記。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.4 H-1 移管準備: 欠落の棚卸し"
-    status: marked
-    ids:
       - IMPL-0889
       - IMPL-0890
       - IMPL-0891
-    note: "棚卸しの4類型は IMPL-0889、理解保持者1名の機能を交代の前に2名以上へ増やすことは IMPL-0890(降りている。process-change の手順で人が数える。ADR-0222)。IMPL-0889 は降りていない。保持者の数え方は IMPL-0891(運用引き継ぎ文書が運ぶ。IMPL-0066 が本人の確認を受け付けない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.5 H-2 書き戻し完了"
-    status: marked
-    ids:
-      - IMPL-0892
-    note: "H-2 の進め方は IMPL-0892(降りていない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.5 H-2 書き戻し完了 > 期限と範囲を予告期間で決める"
-    status: marked
-    ids:
-      - IMPL-0893
-    note: "予告期間に応じた期限・範囲と前任者の関与の延長は IMPL-0893(降りていない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.5 H-2 書き戻し完了 > 短い予告のときに何から書き戻すか"
-    status: marked
-    ids:
-      - IMPL-0894
-    note: "優先順位を入れ替えないことは IMPL-0894(降りていない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.5 H-2 書き戻し完了 > H-1 の記録に書くこと"
-    status: marked
-    ids:
-      - IMPL-0895
-    note: "H-1 の必須欄の検査は IMPL-0895(降りていない。決定可能な条件のため、様式ができたときに機械の検査にできるが、本件では check=machine を足さない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.6 H-3 理解の実証"
-    status: marked
-    ids:
       - IMPL-0896
-    rows:
-      確かめる事柄1:
-        status: marked
-        ids:
-          - IMPL-0896
-      確かめる事柄2:
-        status: marked
-        ids:
-          - IMPL-0896
-      確かめる事柄3:
-        status: marked
-        ids:
-          - IMPL-0896
-      確かめる事柄4:
-        status: marked
-        ids:
-          - IMPL-0896
-    note: "H-3 の4つの確かめる事柄と評価者の限定は IMPL-0896(降りていない)。"
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.7 準備段階における AI の利用"
-    status: none
-    category: explanation
-    reason: 準備段階での AI の利用の仕方を勧める説明。要求事項ではないと本文が述べる
-    issue: 324
-  - key: "phase4-process-design/lifecycle#2.9 コンテキスト移管ゲート > 2.9.8 H-3 が期限内に合格しない場合"
-    status: marked
-    ids:
       - IMPL-0898
-    note: "延長・移管先・A の空席の禁止は IMPL-0898(降りていない)。H-3 の不合格を後任者の人事評価に用いない旨は制度設計である。縛る相手は人事の席で、本標準が求める記録(構成・様式の欄・判定記録・台帳・CI の結果・集約の出力)のどれにも現れない。探した場所: context-transfer-record(予定)・gate-entry-workflow・evidence-aggregation・d0-template(2026-11-15)。マークは付けない(束 C の突合 1巡目 C1-40)。"
+    note: "適用の契機(結果責任者・文脈オーナー・理解保持者の交代)と完了の定義は IMPL-0885・IMPL-0886(降りている。process-change の種別 accountable と運用引き継ぎ文書の手引きが運ぶ。記録の置き場は採用者が決める)。前任者がいる間に記録へ残すことは IMPL-0889、理解保持者を交代の前に2名以上にすることは IMPL-0890(人が数える。ADR-0222)、保持者の数え方は IMPL-0891(運用引き継ぎ文書が運ぶ。IMPL-0066 が本人の確認を受け付けない)、確かめる事柄と確かめた人・方法・結果の記録は IMPL-0896、確かめが終わるまで A を空席にしないことは IMPL-0898。確かめの不合格を後任者の人事評価に使わない旨は制度設計である。縛る相手は人事の席で、本標準が求める記録のどれにも現れないため、マークを付けない。異動の予告・引き継ぎの期限・様式・日程を組織の決まりに委ねる旨は、課さないことの明記である。"
     issue: 324
   - key: phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制
     status: none
@@ -5745,7 +5662,7 @@ sections:
       - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止)
       - phase4-process-design/roles-responsibilities#3.4 任命基準 > 3.4.1 任命基準の充足をどう確認するか > 暫定任命
       - phase4-process-design/roles-responsibilities#3.4 任命基準 > 3.4.2 AI を担い手に置くときの適合性確認
-    note: 最初のゲート判定より前に D-0 と構成を改めることは 3.13.4 の IMPL-0022。失効(3名未満の例外・適合性確認・承認・暫定任命)は 3.4.2 の IMPL-0639、3.5 の節の IMPL-0114、暫定任命の期間満了は暫定任命の節の IMPL-0637 が追い、担い手の識別を変えるときの4条件は 3.4.2 の IMPL-0641 が追う。成立済みの判定記録を書き換えないことは判定の成立の規定(ADR-0036)、未完了の判定の引き継ぎとコンテキスト移管ゲートの併用は他章の規定への参照。出荷済みの成果物の再検証を求めないことは課さない明記
+    note: 最初のゲート判定より前に D-0 と構成を改めることは 3.13.4 の IMPL-0022。失効(3名未満の例外・適合性確認・承認・暫定任命)は 3.4.2 の IMPL-0639、3.5 の節の IMPL-0114、暫定任命の期間満了は暫定任命の節の IMPL-0637 が追い、担い手の識別を変えるときの4条件は 3.4.2 の IMPL-0641 が追う。成立済みの判定記録を書き換えないことは判定の成立の規定(ADR-0036)、未完了の判定の引き継ぎと担当の交代の併用は他章の規定への参照。出荷済みの成果物の再検証を求めないことは課さない明記
     issue: 324
   - key: phase4-process-design/roles-responsibilities#3.13 体制の変化点 > 3.13.4 記録
     status: marked

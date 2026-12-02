@@ -8,7 +8,7 @@ sidebar:
 開発プロセスは、同じ人が同じ対象を担当し続けることを前提にしがちです。しかし日本企業では、担当者は制度として入れ替わります。このページは、その入れ替わりの速さと予告の長さを**一次統計**で整理します。
 
 :::note
-本ページは調査層です。ここに規範は書きません。要求事項は[第2章 2.9 コンテキスト移管ゲート](/process-compass/phase4-process-design/lifecycle/)に規定します。調査の記録は `research/phase1/20260806-workforce-mobility.md` にあります。
+本ページは調査層です。ここに規範は書きません。要求事項は[第2章 2.9 担当の交代](/process-compass/phase4-process-design/lifecycle/)に規定します。調査の記録は `research/phase1/20260806-workforce-mobility.md` にあります。
 :::
 
 ## 出典とその読み方
@@ -96,9 +96,9 @@ JILPT 調査の母集団は**300人以上の企業**です。中小企業の実�
 | 本ページの所見 | 規範層での扱い |
 | --- | --- |
 | 周期は3年を中心に広く分布する | [第2章 2.9](/process-compass/phase4-process-design/lifecycle/)は特定の年数を前提とせず「数年で入れ替わる」と記述する |
-| 予告は多くの企業で1か月未満 | [第2章 2.9.5](/process-compass/phase4-process-design/lifecycle/)は H-2 の期限と範囲を**予告期間で段階化**する([ADR-0022](/process-compass/adr/0022-handover-deadlines-relative-to-notice/)) |
-| 異動は育成目的で会社主導 | 交代時期を開発の節目に合わせられない前提で、[H-1〜H-3](/process-compass/phase4-process-design/lifecycle/)を設計する |
-| 理解の所在は変更履歴から測れない | [第2章 2.9.4](/process-compass/phase4-process-design/lifecycle/)の理解保持者数の数え方 |
+| 予告は多くの企業で1か月未満 | [第2章 2.9](/process-compass/phase4-process-design/lifecycle/)は、異動の予告と引き継ぎの期限・様式・日程を**組織の決まりに委ねる** |
+| 異動は育成目的で会社主導 | 交代時期を開発の節目に合わせられない前提で、[第2章 2.9](/process-compass/phase4-process-design/lifecycle/)を設計する |
+| 理解の所在は変更履歴から測れない | [第2章 2.9](/process-compass/phase4-process-design/lifecycle/)の理解保持者数の数え方([第3章 3.4.3](/process-compass/phase4-process-design/roles-responsibilities/)) |
 
 ## 未確認の事項
 

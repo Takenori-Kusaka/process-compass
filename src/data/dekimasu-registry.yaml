@@ -25,21 +25,6 @@ entries:
     class: capability
     basis: ai-blind
     text: 構成の変更の記録は、後から切り詰めや書き換えができます
-  - id: K-002
-    page: phase4-process-design/lifecycle
-    class: capability
-    basis: ai-context
-    text: 後から再構成できる
-  - id: K-004
-    page: phase4-process-design/lifecycle
-    class: criterion
-    basis: ai-blind
-    text: 対象のコア機能について、記録を参照せずに設計判断とその理由を自分の言葉で説明できる
-  - id: K-005
-    page: phase4-process-design/lifecycle
-    class: criterion
-    basis: ai-blind
-    text: 採らなかった選択肢を1つ以上挙げ、採らなかった理由を説明できる
   - id: K-006
     page: phase4-process-design/roles-responsibilities
     class: criterion

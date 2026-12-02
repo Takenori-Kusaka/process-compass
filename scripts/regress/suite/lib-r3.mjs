@@ -198,7 +198,7 @@ export function adopter(ws, { performer = true, riskFloor = true } = {}) {
   brief = brief.replace(costRe, '| $1 | $2 | 10時間 | 見積り | 見積りの方法 | 10時間 |');
   write('docs/project-brief.md', brief);
   write('docs/defect-ledger.md', '# 欠陥の台帳\n\n## 台帳\n\n| ID | 現象 | 重大度(Sev1 / Sev2 / Sev3) | 優先度 | 状態(未解決 / 解決済み) | コア機能(はい / いいえ) | 回避策(文書の所在) |\n| --- | --- | --- | --- | --- | --- | --- |\n\n既知の欠陥なし\n');
-  write('docs/handover.md', m(read('templates/05-handover.md'), '| 機能 | 理解保持者 | 確認した者(本人以外) | 確認の記録と確認日 | 判断記録 | 関わる登録した変更種別 |\n| --- | --- | --- | --- | --- | --- |\n| | | | | | |', `| 機能 | 理解保持者 | 確認した者(本人以外) | 確認の記録と確認日 | 判断記録 | 関わる登録した変更種別 |\n| --- | --- | --- | --- | --- | --- |\n| 点検期限 | 開発 一郎 | 審査 花子 | H-3 理解の実証 ${TODAY} | ADR-0001 | |\n| 点検期限 | 審査 花子 | 品証 三郎 | H-3 理解の実証 ${TODAY} | ADR-0001 | |`, '引き継ぎ文書の節2 の表'));
+  write('docs/handover.md', m(read('templates/05-handover.md'), '| 機能 | 理解保持者 | 確認した者(本人以外) | 確認の記録と確認日 | 判断記録 | 関わる登録した変更種別 |\n| --- | --- | --- | --- | --- | --- |\n| | | | | | |', `| 機能 | 理解保持者 | 確認した者(本人以外) | 確認の記録と確認日 | 判断記録 | 関わる登録した変更種別 |\n| --- | --- | --- | --- | --- | --- |\n| 点検期限 | 開発 一郎 | 審査 花子 | 交代の確かめ ${TODAY} | ADR-0001 | |\n| 点検期限 | 審査 花子 | 品証 三郎 | 交代の確かめ ${TODAY} | ADR-0001 | |`, '引き継ぎ文書の節2 の表'));
   write('docs/debt-ledger.md', '# 技術負債台帳\n\n## 台帳\n\n| ID | 区分 | 対象 | 内容 | 受容した理由 | 顕在化の兆候 | 返却の目安 | 状態 | 記録者 | 承認した者 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n');
   write('docs/gates/g1-P-2026-017.md', gateRecord('G-1 企画承認', 'P-2026-017', '審査 花子', cfg().d0Version));
   write('evidence/license-scan.json', '{ "scanRun": true, "result": "success", "scannedAt": "2026-10-01T00:00:00Z" }\n');
