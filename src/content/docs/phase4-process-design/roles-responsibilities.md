@@ -1073,7 +1073,7 @@ B-3 と B-4 は工程ゲートを**置き換えません**。工程ゲートの�
 
 - 機械の一次判定からの引き下げは、下限より低い区分へは記名の有無に関わらず効かない(要求事項2)。下限以上の範囲で一次判定から下げた区分の確定は、R1・R2 が要求事項3、R3 が要求事項4 による。[フェーズ5](/process-compass/phase5-implementation/pre-review-automation/)の技術判断者の記名は手引きの手段であり、本文の要求事項ではない([第1章 1.8](/process-compass/phase4-process-design/overview/))
 
-<!-- impl IMPL-0391 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-direct-commit-rules.mjs note="要求事項2・6 のうち、PR を経ないコミットへの照合。出荷の証跡の集約が、当該コミットの直前の構成の riskFloor.rules をコミットの差分に当て、トレーラ Risk(または判定記録の区分)が下限より低いコミットを記載の欠落にする。R1・R2 の確定者の記名は、PR を経ないコミットについては判定記録の件数として開示するだけで、コミットごとに欠落にしない(#423)" -->
+<!-- impl IMPL-0391 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-direct-commit-rules.mjs note="要求事項2・6 のうち、PR を経ないコミットへの照合。出荷の証跡の集約が、当該コミットの直前の構成の riskFloor.rules をコミットの差分に当て、トレーラ Risk(または判定記録の区分)が下限より低いコミットを記載の欠落にする。riskFloor を変える・消すコミットには、規則の当たりに依らず下限 R2 を当てる。R1・R2 の確定者の記名は、PR を経ないコミットについては判定記録の件数として開示するだけで、コミットごとに欠落にしない(#423)" -->
 <!-- impl IMPL-0062 target=pr-checks state=delivered check=machine test=template/scripts/gate/test-check-pr.mjs note="プロセス構成に区分の下限の規則(パスと変更種別から R1・R2 の下限を導く)を置き、pr-rules が、PR の差分から導いた下限より低い区分の記載を失敗させる。R1・R2 の区分に、作成を指示した者以外の名簿の人による確定の記名(AI の名義でない)が無い PR を失敗させる。ただし、事業ステージ S2 の取り込む前に人が読む範囲の外の R2 は、確定者の記名が無くても失敗させず、出荷判定までに求める(出荷の証跡の集約が欠落に数える。IMPL-1070)。規則のファイルを変える PR の下限を R2 とし、規則と製品のコードの同時変更を失敗させる。下限の規則は基底ブランチから読む" -->
 
 委任の範囲([第5章 5.5.4](/process-compass/phase4-process-design/human-ai-boundary/))に当たるかどうかは、事前に定めた機械の規則で判定します。**行為する AI 自身に判定させません**。規則で分類できない変更の区分は、人間が確定します。規則に関わる者は、次のとおり分かれます。
