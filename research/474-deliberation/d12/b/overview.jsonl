@@ -2,12 +2,12 @@
 {"id":"IMPL-0854","check":"judge","basis":"第1章 1.9 の、外部の確認者を置かない1名体制は品質を保証すると主張しない定め","reason":"(ア) 1名体制の保証の主張の文"}
 {"id":"IMPL-0081","check":"manual","reason":"(オ) env-check の実環境の読み取りと4値"}
 {"id":"IMPL-0076","check":"manual","reason":"(オ) 導入前の検証のコマンドの手順と出力"}
-{"id":"IMPL-0573","check":"judge","basis":"第1章 1.10.2 の、例外承認の件数の併記と、句を省く短い引用に添える所在","reason":"(ア) 表明・主張の例外承認の件数の句"}
-{"id":"IMPL-1095","check":"machine","basis":"番号つきの節ごとの行の存在、値が3値のいずれかで所在を持つこと、人の確認の所在の有無と句の一致","reason":"(オ) 節ごとの表示の併記。値と所在の存在"}
+{"id":"IMPL-0573","check":"manual","reason":"(オ) 抜き取りで judge と manual に割れた。迷ったら manual"}
+{"id":"IMPL-1095","check":"manual","reason":"抜き取りと読み直しで judge と machine に割れた。決められないので manual"}
 {"id":"IMPL-1096","check":"machine","basis":"表明に併記した未達のゲートの名と構成の未達の一致、記録の欠落の一覧の所在の存在","reason":"(オ) 未達の名と一覧の所在の出力。値の一致"}
 {"id":"IMPL-1003","check":"manual","reason":"(カ) 注入の秘匿が成り立つかはリポジトリ外の事実"}
 {"id":"IMPL-1004","check":"manual","reason":"(カ) 認証情報を実際に誰が使ったかの事実"}
 {"id":"IMPL-1030","check":"judge","basis":"第1章 1.10.2「列挙に無い離脱」の、禁止した組の席どうしと別の自然人どうしの共有の2行","reason":"(エ) D-0 節12 の共有の2種の書き分け"}
 {"id":"IMPL-1005","check":"manual","reason":"(イ) 出荷判定者が unverifiable を読む"}
 {"id":"IMPL-0325","check":"manual","reason":"(イ) 検査の更新と版の切り替えを同時に取り込む"}
-{"id":"IMPL-0309","check":"machine","basis":"件数の起点と最初の適用の開始日の一致、終了日から再開日までの期間の記録の欠落への表示","reason":"(オ) 再開後の件数の起点と空白の期間。日付の一致"}
+{"id":"IMPL-0309","check":"manual","reason":"抜き取りで2回、judge と machine に割れた。決められないので manual"}
