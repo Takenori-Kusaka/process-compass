@@ -2259,7 +2259,7 @@ sections:
     status: kb
     ids:
       - IMPL-0269
-    note: 判定基準の表は知識ベースへ降りる(ADR-0048)。基準3 の測る範囲は基準3 の節(IMPL-0245・0259〜0262・0246)。基準6 の参照切れは IMPL-0269(相対リンクと取り込みだけが降りた。#314)、分量の上限の検査は降りていない(IMPL-0312。上限が未設定の状態を宣言の欠落として出さないことは IMPL-1001。上限の規定は 3.11.4 の IMPL-0222)
+    note: 判定基準の表は知識ベースへ降りる(ADR-0048)。基準3 の測る範囲は基準3 の節(IMPL-0245・0259〜0262・0246)。基準6 の参照切れは IMPL-0269(相対リンクと取り込みだけが降りた。#314)。分量の上限は本標準が定めない
     issue: 296
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > 判定基準を実装する検査と集約
     status: marked
@@ -5261,7 +5261,7 @@ sections:
       - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.3 判定資料の要求事項
       - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.5 期限までに意見がない場合の扱い
       - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.11 応答を引き出す手段
-    note: "期間の短縮をファストトラックの適用に限ることは IMPL-0830(undelivered)。T−5・T−2・T−1 の時点と責任者のうち、判定資料の公開と指名は 3.10.3 の IMPL-0210、受付の終了と全ての意見への応答が付いた状態は 3.10.5 の IMPL-0214、応答を引き出す手段は 3.10.11 の IMPL-0219 が追う。R1 の案件の T−10 営業日の公開・T−5 営業日の締切の理由は説明"
+    note: "期間の短縮をファストトラックの適用に限ることは IMPL-0830(undelivered)。T−5・T−2・T−1 の時点と責任者のうち、判定資料の公開と指名は 3.10.3 の IMPL-0210、受付の終了と全ての意見への応答が付いた状態は 3.10.5 の IMPL-0214 が追う。R1 の案件の T−10 営業日の公開・T−5 営業日の締切の理由は説明"
     issue: 324
   - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.3 判定資料の要求事項
     status: marked
@@ -5363,7 +5363,7 @@ sections:
     status: none
     issue: 292
     category: elsewhere
-    reason: 承認権限は IMPL-0146(指示資産と検査)と IMPL-0229(外部ツール)、読み込み実績の監査は IMPL-0225 が追跡する。任命基準は組織の制度設計
+    reason: 承認権限は IMPL-0146(指示資産と検査)と IMPL-0229(外部ツール)が追跡する。任命基準は組織の制度設計
     location:
       - "phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > 統制の設定の変更の承認"
       - "phase4-process-design/tailoring-guide#軸D: 開発形態による調整 > 強制層をどちらが所有するか > 強制層の変更の承認と、所有する組織の同意"
@@ -6596,7 +6596,7 @@ sections:
     status: marked
     ids:
       - IMPL-1064
-    note: S1 の承認数 0 とコア機能だけの承認は IMPL-1064(実機未確認のため降りていない扱い)、ステージの宣言の真偽は IMPL-1065。R の列の読みは manual(機械で照らすのは S×G-6 の升と導出の一致まで。IMPL-0447)
+    note: S1 の承認数 0 とコア機能だけの承認は IMPL-1064(実機未確認のため降りていない扱い)。R の列の読みは manual(機械で照らすのは S×G-6 の升と導出の一致まで。IMPL-0447)
   - key: "phase4-process-design/tailoring-guide#軸B: 事業ステージによる調整 > S0 の省略が成立する前提"
     status: marked
     ids:

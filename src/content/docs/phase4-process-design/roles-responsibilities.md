@@ -1410,7 +1410,7 @@ sequenceDiagram
 
 同期の場の結論は、根拠と反対意見をあわせて記録し、元の非同期スレッドへ戻します。**記録を伴わない口頭の合意を、有効な合意として扱いません**。この一点を外すと、本節は記録に残らない事前調整を復活させる経路になります。
 
-<!-- impl IMPL-0218 target=gate-skill state=delivered check=manual note="同じ論点の対立が文面の応答で収束しないときなどに起案者が同期の場へ上げ、判定を保留にし、同期の場の結論を根拠と反対意見とともに元のスレッドへ戻す手順を、.claude/skills/gate/reference/sync-escalation.md に置き、/gate の SKILL.md の参照から辿れるようにした(T を改めた後の締切の通知を新しい締切で出し直すのは、実装済み・結線済みの自動化 pre-review.mjs で、降りているのはこの手引きだけ。欄を改めた時点で過ぎた時点の通知は出ない。判定資料の本文の T は起案者が直す)。往復の機械の検知は作らない(Issue のコメントは平らで、論点の境界が構造に無く、同一論点の判断は意味を読むため)。往復を交互の回数で近似すると、論点が違う往復を数えて誤った保留を促す。確かめる者: 決定者(判定当日に、保留の記録と結論の書き戻しの有無を見る)。所在を読んだ(実行して確かめていない)" -->
+<!-- impl IMPL-0218 target=gate-skill state=delivered check=manual note="同じ論点の応答の往復が、定めた数を超えたときなどに起案者が同期の場へ上げ、判定を保留にし、同期の場の結論を根拠と反対意見とともに元のスレッドへ戻す手順を、.claude/skills/gate/reference/sync-escalation.md に置き、/gate の SKILL.md の参照から辿れるようにした(T を改めた後の締切の通知を新しい締切で出し直すのは、実装済み・結線済みの自動化 pre-review.mjs で、降りているのはこの手引きだけ。欄を改めた時点で過ぎた時点の通知は出ない。判定資料の本文の T は起案者が直す)。往復の機械の検知は作らない(Issue のコメントは平らで、論点の境界が構造に無く、同一論点の判断は意味を読むため)。往復を交互の回数で近似すると、論点が違う往復を数えて誤った保留を促す。確かめる者: 決定者(判定当日に、保留の記録と結論の書き戻しの有無を見る)。所在を読んだ(実行して確かめていない)" -->
 
 ### 3.10.11 応答を引き出す手段
 
@@ -1437,7 +1437,7 @@ sequenceDiagram
 
 <!-- impl IMPL-0999 target=pre-review-automation state=undelivered check=manual plan=adopter decision=ADR-0155 note="3.10.8 で記録する応答率と、応答の件数・速さを、個人の評価指標にしないこと(3.10.11 の本文の禁止)。禁止するのは評価への使用で、ロール単位の計測ではない。評価の基準は採用組織の人事の制度で、標準も準拠テンプレートも見ない。降ろし先に検査は無い。確かめる者: 採用組織(評価の基準を定める者)と、応答率の記録の承認者" -->
 
-<!-- impl IMPL-0213 target=pre-review-automation state=delivered check=machine test=template/scripts/gate/test-pre-review.mjs note="実装済み・結線済み(試験 test-pre-review.mjs が gate-g5.yml の gate-contract から実行される。2026-11-18): pre-review.mjs が、締切の2営業日前と前営業日に指名レビュアを記名して通知し(宛先は未応答の者)、誰がいつ通知を受け、いつ最初に応答したかの一覧を Issue の1件のコメントに残す。営業日は business-days.mjs(祝日のファイルが無ければ土日だけで、その旨を出す)。通知の印と一覧は機械(github-actions[bot])のコメントのものだけを読み、人が書いた印で通知を止めたり時刻を偽ったりできない。残る改ざんの余地(同じ権限を持つ者が機械の名義で書く・コメントを削除する)は機械で閉じず、判定当日に決定者が一覧を見て確かめる。一覧は締切後の措置の通知の時刻も載せる。前営業日の判定する者の行は載せない。機械が見つけた注意(起案者を読めない・欄の誤り・login として成り立たない綴りなど)は Actions の出力だけに出て Issue へは書かない(外部の者を記名で呼ぶ経路を増やさないため。採らないと決めた)。実物の GitHub では確かめていない。workflow の契機と呼び出しは試験で確かめていない(実物の GitHub で未確認)。" -->
+<!-- impl IMPL-0213 target=pre-review-automation state=delivered check=machine test=template/scripts/gate/test-pre-review.mjs note="実装の例では(本標準は締切の前の知らせを求めない)、実装済み・結線済み(試験 test-pre-review.mjs が gate-g5.yml の gate-contract から実行される。2026-11-18): pre-review.mjs が、締切の2営業日前と前営業日に指名レビュアを記名して通知し(宛先は未応答の者)、誰がいつ通知を受け、いつ最初に応答したかの一覧を Issue の1件のコメントに残す。営業日は business-days.mjs(祝日のファイルが無ければ土日だけで、その旨を出す)。通知の印と一覧は機械(github-actions[bot])のコメントのものだけを読み、人が書いた印で通知を止めたり時刻を偽ったりできない。残る改ざんの余地(同じ権限を持つ者が機械の名義で書く・コメントを削除する)は機械で閉じず、判定当日に決定者が一覧を見て確かめる。一覧は締切後の措置の通知の時刻も載せる。前営業日の判定する者の行は載せない。機械が見つけた注意(起案者を読めない・欄の誤り・login として成り立たない綴りなど)は Actions の出力だけに出て Issue へは書かない(外部の者を記名で呼ぶ経路を増やさないため。採らないと決めた)。実物の GitHub では確かめていない。workflow の契機と呼び出しは試験で確かめていない(実物の GitHub で未確認)。" -->
 
 ### 3.10.12 重点箇所の提示
 
@@ -1824,7 +1824,7 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 - 月次の消費実績を B-2 へ報告する。[第7章 7.7.4](/process-compass/phase4-process-design/exception-escalation/)の閾値を超えた場合は、判定を要さずに上程する
 
 <!-- impl IMPL-0257 target=claude-md-resident state=delivered check=presence note="待つことで費用が増えることを、ゲートの判定や人の承認を急がせる理由にしない。CLAUDE.md の判断の確定と委任の節の行に置く。催促の有無を機械は確かめない。AI維持管理者が、承認の催促に費用を理由として挙げた記録が無いかを抜き取りで確かめる(#358)(単位: 行)" -->
-<!-- impl IMPL-0833 target=ai-runtime-connection state=undelivered check=manual plan=adopter decision=ADR-0175 note="接続経路上のチーム単位の上限の強制(消費の前)と、提供者が課す利用上限を組織の上限に数えないこと。経路は採用者の AI 実行基盤に属する(ADR-0175)。G-1 での上限到達時の扱いの合意の記録は IMPL-0902 が企画書で受け、月次の消費実績の報告と閾値超過の自動の上程は IMPL-0370(ADR-0096)が追う。確かめる者: 採用者の AI運用担当者(上限を設けるとき)" -->
+<!-- impl IMPL-0833 target=ai-runtime-connection state=undelivered check=manual plan=adopter decision=ADR-0175 note="実装の例では接続経路の上で、チーム単位の上限の強制(消費の前)と、提供者が課す利用上限を組織の上限に数えないこと。経路は採用者の AI 実行基盤に属する(ADR-0175)。G-1 での上限到達時の扱いの合意の記録は IMPL-0902 が企画書で受け、月次の消費実績の報告と閾値超過の自動の上程は IMPL-0370(ADR-0096)が追う。確かめる者: 採用者の AI運用担当者(上限を設けるとき)" -->
 
 <!-- impl IMPL-0902 target=project-brief-template state=delivered check=manual note="3.12.7 の、チーム単位の上限に到達したときの扱いを G-1 で合意して記録すること。templates/06-project-brief.md の節「指標の閾値と予算区分」の行「チーム単位の上限に到達したときの扱い」が置く(提供者の上限への到達時の扱いを含む)。確かめる者: 事業決裁者(G-1 で企画書を判定するとき。所在を読んだ。実行して確かめていない)" -->
 

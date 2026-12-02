@@ -20,7 +20,7 @@ sidebar:
 
 補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定7): 決定4 の第2段(複数のアダプタ)は降ろさず、課しません(2026-12-02)。
 
-一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定2 の宣言の単位と、検出に使う目印と拡張子を、実装の例へ移しました。宣言を人が行い、検出の結果で埋めないことは維持します(2026-12-02)。
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定2 の、検出に使う目印と拡張子を、実装の例へ移しました。宣言の単位(スタックと、検査の及ぶ場所)と、宣言を人が行い、検出の結果で埋めないことは維持します(2026-12-02)。
 
 ## コンテキスト
 

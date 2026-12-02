@@ -605,7 +605,7 @@ flowchart LR
 
 <!-- impl IMPL-0119 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-edition-end.mjs note="適用の開始(構成の初期化の記録)より前の変更を変更の件数に数えず欠落にもせず、後の変更は導いた要求事項のすべての対象にする。途中の段階を表す値を持たない。初期化の直後の出荷で、記録の無い変更が欠落として出ることを実行して確かめた(#306)(#314 の突合 X-6 で違反と適合の対の試験を足し、machine へ戻した)" -->
 
-<!-- impl IMPL-0304 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-edition-end.mjs note="適用の開始の境を、構成が configured: true になった最初のコミットとする(findInitCommit)。そのコミットに changeLog の init の記録が無い場合、集約の範囲にそのコミットがあれば記録の欠落として出し、境は動かさない。契約の検査(verify-gate-contract)は、そのコミットが検査の範囲(PR の基底の祖先でない、または手元の HEAD)にあれば失敗にし、範囲の外であれば注記として出す。test-edition-end.mjs が、init の記録を欠いた履歴で欠落が出ること、境が動かないこと、HEAD が初期化のコミットのとき契約の検査が失敗することを実行して確かめる(#313)" -->
+<!-- impl IMPL-0304 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-edition-end.mjs note="適用の開始の境を、構成が configured: true になった最初のコミットとする(findInitCommit)。そのコミットに changeLog の init の記録が無い場合、実装の例では、集約も契約の検査(verify-gate-contract)も注意として出し、境は動かさない。test-edition-end.mjs が、init の記録を欠いた履歴で注意が出ること、境が動かないこと、欠落に数えないことを実行して確かめる(#313)" -->
 
 <!-- impl IMPL-0313 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-adoption.mjs note="適用の開始の境を、既定ブランチの第1親の連鎖の上で configured: true になった最初のコミットとする(findInitCommit が git log --first-parent で探す)。併合した別の履歴の中の configured: true のコミットを境にしない。旧い探し方(全履歴を歩く)が、開始の後に併合した別の履歴の古いコミットを境にすることを、先に test-adoption.mjs で再現した(品質保証 V-4)。境がマージのときは、第2親の側を含む境の全祖先を開始より前とする(#315)" -->
 
@@ -856,9 +856,9 @@ flowchart LR
 :::
 
 :::caution[暫定 EV-0162 / 見直し 2027-10]
-**対象**: 件数を数える範囲を表明の種類ごとに分け(適用の表明は開始から表明の時点まで、2つの主張は主張の範囲)、主張の範囲を開始と終了の間の1つの版の中に置く定め。および、適用の開始の境を構成が設定済みになった最初のコミットに置き。
+**対象**: 件数を数える範囲を表明の種類ごとに分け(適用の表明は開始から表明の時点まで、2つの主張は主張の範囲)、主張の範囲を開始と終了の間の1つの版の中に置く定め。
 **根拠の水準**: E0(なし)。
-**差し替え条件**: 観測の源は、採用者の適用の表明と主張の記録と、出荷の証跡の集約の出力です。主張の範囲が版の切り替えをまたいで述べられた件数を数えます。版をまたぐ範囲の主張を求められ、版ごとに分けると主張の意味を失う事例が観測されれば、範囲の定めを緩める向きで見直します。観測されなければ、範囲の定めと開始の境の定めを保ちます。
+**差し替え条件**: 観測の源は、採用者の適用の表明と主張の記録と、出荷の証跡の集約の出力です。主張の範囲が版の切り替えをまたいで述べられた件数を数えます。版をまたぐ範囲の主張を求められ、版ごとに分けると主張の意味を失う事例が観測されれば、範囲の定めを緩める向きで見直します。観測されなければ、範囲の定めを保ちます。
 
 範囲の定めは、本標準の内部の整合(版ごとの要求、適用の期間)から導きました。外部の規格が範囲の数え方を定めた例は、読めた範囲にありませんでした(2026-10-24 時点)。適用の開始の境の定めは、EV-0408 の対象へ移しました。
 :::

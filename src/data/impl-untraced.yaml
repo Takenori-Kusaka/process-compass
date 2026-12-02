@@ -145,7 +145,7 @@ files:
     why: flow-observation.yml(降ろし先 flow-observation)が呼ぶ、滞留期間の観測と通知の本体。規定は IMPL-0283 で追う
   - path: .github/workflows/pre-review.yml
     reason: infra
-    why: pre-review-automation(降ろし先 pre-review-automation)の pre-review.mjs を定期に呼ぶ workflow。起票と通知と月次の集計の契機だけを持つ。必須チェックにしない(ADR-0200 決定4)。規定は IMPL-0571・0210・0213・0219・0215・0216 で追う
+    why: pre-review-automation(降ろし先 pre-review-automation)の pre-review.mjs を定期に呼ぶ workflow。起票と通知と月次の集計の契機だけを持つ。必須チェックにしない(ADR-0200 決定4)。規定は IMPL-0571・0210・0213・0215・0216 で追う
   - path: .github/workflows/pre-review-responded.yml
     reason: infra
     why: pre-review-automation(降ろし先 pre-review-automation)の pre-review.mjs responded を、判定の記録を入れる PR で呼ぶ workflow。応答の宣言行の有無の確認の契機だけを持つ。既定では必須にしない(ADR-0223 決定6)。規定は IMPL-0214 で追う

@@ -735,7 +735,7 @@ forms:
         template: '| AI の実行 |'
       - standard: 実績 / 見積り
         template: 実績 / 見積り
-      - standard: 条件ごとに識別子 QC-NN を振り
+      - standard: 条件ごとに識別子を振り
         template: QC-NN
     # 標準の様式に節として対応しない見出し(方向3。ADR-0087 決定4)。kind: same-as-standard / structure / guide
     extra:
