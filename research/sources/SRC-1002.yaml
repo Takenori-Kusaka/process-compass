@@ -1,0 +1,59 @@
+schemaVersion: 0
+id: SRC-1002
+status: included
+excludeReason: null
+title: "The NIST Cybersecurity Framework (CSF) 2.0 (NIST CSWP 29)"
+url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+canonicalUrl: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "NIST"
+authors: ["NIST"]
+orgType: government
+region: us
+lang: en
+sourceType: standard
+published: "2024-02"
+publishedBasis: meta
+version: null
+updated: null
+accessed: 2026-12-03
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D14: 会社の決まり・外から買う道具を要求に当てる指針の材料(research/474-deliberation/d14/10-survey.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "組織の現状(Current Profile)と目標(Target Profile)を、枠組みの Core の成果に当てて記述し、差(gap)を分析して優先順位つきの行動計画にする。CSF は成果の達成の仕方を定めない任意の枠組みで、Tiers は Profile に当てるかを組織が選ぶ。点数や認証は出さない。"
+claims:
+  - id: c1
+    text: "Organizational Profile は、組織の現状と目標の姿勢を Core の成果で記述する。現状の Profile は成果をどの程度達成しているかを特徴づけ、目標の Profile は選んで優先づけた成果を指す。"
+    quote: "A Current Profile specifies the Core outcomes that an organization is currently achieving (or attempting to achieve) and characterizes how or to what extent each outcome is being achieved."
+    locator: "CSWP 29 §3.1 Organizational Profiles"
+    quant: null
+    evidenceKind: normative
+    issues: [474]
+    stance: context
+  - id: c2
+    text: "現状と目標の差を分析し、優先づけた行動計画(例: リスク登録簿、POA&M)にする。Tiers は Profile に当てるかを組織が選ぶ。"
+    quote: "Analyze the gaps between the Current and Target Profiles, and create an action plan."
+    locator: "CSWP 29 §3.1 Fig. 3 step 4"
+    quant: null
+    evidenceKind: normative
+    issues: [474]
+    stance: context
+verification:
+  status: partial
+  method:
+    - webfetch-pdf-download
+    - pdftotext-body
+  date: 2026-12-03
+  humanChecked: false
+  note: "一次の PDF を取得して本文を読んだ。引用は本文から取った。全文は読んでいない"
+volatility: medium
+reviewBy: 2027-06

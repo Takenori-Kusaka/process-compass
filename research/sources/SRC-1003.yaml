@@ -1,0 +1,59 @@
+schemaVersion: 0
+id: SRC-1003
+status: included
+excludeReason: null
+title: "Computer Software Assurance for Production and Quality Management System Software(FDA 手引き、2026-02-03 版)"
+url: https://www.fda.gov/media/188844/download
+canonicalUrl: https://www.fda.gov/media/188844/download
+ids:
+  arxiv: null
+  doi: null
+publisher: "FDA(米国食品医薬品局)CDRH・CBER"
+authors: ["FDA(米国食品医薬品局)CDRH・CBER"]
+orgType: government
+region: us
+lang: en
+sourceType: regulation
+published: "2026-02"
+publishedBasis: meta
+version: null
+updated: null
+accessed: 2026-12-03
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D14: 会社の決まり・外から買う道具を要求に当てる指針の材料(research/474-deliberation/d14/10-survey.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "生産・品質システムのソフトウェア(AI/ML ツール・クラウドを含む)を、意図した用途ごとに、失敗の「高い工程リスク」か否かで二分し、保証の活動の量を決める手引き。拘束力のない推奨。供給者などが行った検証を活用してよい。意思決定の過程を文書にすることを勧める。2025-09-24 版を置き換えた。"
+claims:
+  - id: c1
+    text: "保証の努力は、ソフトウェアの意図した用途の失敗が安全・品質を損なう危険に応じて決める。供給者などの行った検証を活用してよい。"
+    quote: "Computer software assurance is a risk-based approach for establishing and maintaining confidence that software is fit for its intended use."
+    locator: "Section IV(概念の節)"
+    quant: null
+    evidenceKind: normative
+    issues: [474]
+    stance: context
+  - id: c2
+    text: "機能ごとの意図した用途を調べ、高い工程リスクか否かの二区分で提示する。既製の表計算の例では、入力の用途は供給者の評価と設定で足り、独自の計算式を使うと追加の検証が要りうる。"
+    quote: "FDA is presenting the process risks in a binary manner, \"high process risk\" and \"not high process risk.\""
+    locator: "Section V(2) Determining the Risk-Based Approach"
+    quant: null
+    evidenceKind: normative
+    issues: [474]
+    stance: context
+verification:
+  status: partial
+  method:
+    - webfetch-pdf-download
+    - pdftotext-body
+  date: 2026-12-03
+  humanChecked: false
+  note: "一次の PDF を取得して本文を読んだ。引用は本文から取った。全文は読んでいない"
+volatility: medium
+reviewBy: 2027-06

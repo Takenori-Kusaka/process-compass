@@ -1,0 +1,50 @@
+schemaVersion: 0
+id: SRC-1007
+status: included
+excludeReason: null
+title: "Inspect AI(UK AI Security Institute の評価の枠組み)の文書"
+url: https://inspect.aisi.org.uk/
+canonicalUrl: https://inspect.aisi.org.uk/
+ids:
+  arxiv: null
+  doi: null
+publisher: "UK AI Security Institute、Meridian Labs"
+authors: ["UK AI Security Institute、Meridian Labs"]
+orgType: government
+region: eu
+lang: en
+sourceType: repo
+published: "2026"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-03
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D14: 会社の決まり・外から買う道具を要求に当てる指針の材料(research/474-deliberation/d14/10-survey.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "AI の評価の枠組み。評価は Task で、データセット(input と target)・ソルバー(単発の生成から多段のエージェントまで)・スコアラー(文字列の比較、モデルによる採点、独自の方式)を組む。出力はログと採点。ツール承認の方針(許可・拒否・上申・修正・終了)と、信頼できないコードを動かす隔離の仕組みを持つ。モデル採点の信頼度の記述は採点の頁には無い。"
+claims:
+  - id: c1
+    text: "スコアラーは出力を target に照らして CORRECT/INCORRECT を返し、指標へ集計する。モデル採点は別のモデルが出力を評価する。採点の頁には採点者の信頼度の記述が無い。"
+    quote: "These incorrect scores contribute 0.0 to the default metrics."
+    locator: "inspect.aisi.org.uk/scorers.html"
+    quant: null
+    evidenceKind: normative
+    issues: [474]
+    stance: context
+verification:
+  status: partial
+  method:
+    - webfetch-summary
+  date: 2026-12-03
+  humanChecked: false
+  note: "取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる"
+volatility: fast
+reviewBy: 2027-03

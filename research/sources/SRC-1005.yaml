@@ -1,0 +1,50 @@
+schemaVersion: 0
+id: SRC-1005
+status: included
+excludeReason: null
+title: "AWS Greenlight(製品ページ、プレビュー)"
+url: https://aws.amazon.com/greenlight
+canonicalUrl: https://aws.amazon.com/greenlight
+ids:
+  arxiv: null
+  doi: null
+publisher: "Amazon Web Services"
+authors: ["Amazon Web Services"]
+orgType: vendor
+region: us
+lang: en
+sourceType: vendor-official
+published: "2026-12"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-03
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D14: 会社の決まり・外から買う道具を要求に当てる指針の材料(research/474-deliberation/d14/10-survey.md)"
+derivedFrom: []
+selfReported: true
+themes:
+  - TH06
+events: []
+summary: "文書とエージェントの記録から規則を下書きし、保つかを検証する。入力は手順書・セキュリティ標準・過去のツール呼び出し・エージェントのツールと権限と経路。出力は規則案、矛盾と未承認の資源へ届く経路の旗、止めることになる場面。利用者が根拠とする資料の選択、矛盾の解決、承認を行う。承認した規則は AgentCore Gateway または Strands Box へ配備する。"
+claims:
+  - id: c1
+    text: "承認した規則は、エージェントの枠組みの外側で決定的に強制される。利用者は根拠の資料を選び、矛盾の解決と変更の受け入れを行う。"
+    quote: "Your policies are enforced deterministically outside your agent's harness where your agent can't change or bypass them."
+    locator: "製品ページ(強制の説明)"
+    quant: null
+    evidenceKind: vendor-guidance
+    issues: [474]
+    stance: context
+verification:
+  status: partial
+  method:
+    - webfetch-summary
+  date: 2026-12-03
+  humanChecked: false
+  note: "取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる"
+volatility: fast
+reviewBy: 2027-03

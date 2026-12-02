@@ -1,0 +1,50 @@
+schemaVersion: 0
+id: SRC-1006
+status: included
+excludeReason: null
+title: "AWS Greenlight(IEEE Spectrum の記事)"
+url: https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
+canonicalUrl: https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
+ids:
+  arxiv: null
+  doi: null
+publisher: "IEEE Spectrum"
+authors: ["IEEE Spectrum"]
+orgType: media
+region: us
+lang: en
+sourceType: news
+published: "2026-12"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-03
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D14: 会社の決まり・外から買う道具を要求に当てる指針の材料(research/474-deliberation/d14/10-survey.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "Greenlight は平易な規則を形式検証された規則へ変換し、Strands Box が外へ作用する行動を傍受して許否する。規則は Dogwood(一階時相論理に基づく言語)で書かれ、Lean の証明へ変換され、実行時は SQL へ。研究者は、非形式から形式への翻訳に形式的な保証が無いこと、証明は仕様に違反しないことを示すだけで仕様が望む挙動を表すとは限らないことを指摘する。"
+claims:
+  - id: c1
+    text: "研究者は、非形式から形式への変換が正しいかは確かめられず、証明が示すのは仕様に反しないことだけだと指摘する。"
+    quote: "You're never really sure whether the informal natural English language was rendered correctly in logic."
+    locator: "記事の研究者の発言(André Platzer)"
+    quant: null
+    evidenceKind: news-fact
+    issues: [474]
+    stance: context
+verification:
+  status: partial
+  method:
+    - webfetch-summary
+  date: 2026-12-03
+  humanChecked: false
+  note: "取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる"
+volatility: fast
+reviewBy: 2027-03

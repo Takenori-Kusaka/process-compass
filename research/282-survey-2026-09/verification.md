@@ -17,7 +17,7 @@
 ## 集計
 
 <!-- ledger:verification:start -->
-集計(生成日 2026-12-02): verified 670 / partial 160 / unverified 1 / needs-agent 6 / unreachable 1
+集計(生成日 2026-12-02): verified 670 / partial 167 / unverified 1 / needs-agent 6 / unreachable 1
 
 ### 要確認(verified 以外)
 
@@ -191,6 +191,13 @@
 | SRC-0994 | partial | pdftotext,manual-quote-check | 読み方: 本文を抽出して該当文を目で照合。機械照合(npm run lint:sources)と目隠し抽出は未実施。 | [Revisiting the Debate: Are Code Metrics Useful for Measuring Maintenance Effort? (Chowdhur](https://www.cs.ubc.ca/~rtholmes/papers/emse_2022_chowdhury_preprint.pdf) |
 | SRC-0995 | partial | webfetch-publisher-page | abstract の逐語は一次の出版頁(Microsoft Research)で照合した。本文は未読。「欠陥発見が主ではない」と書くときは、abstract の「欠陥の発見が主な動機であり続ける」と並べて引くこと(動機と成果は別)。abstract は成果の中心が知識の共有だとは言っておらず「追加の恩恵」と書く | [Expectations, Outcomes, and Challenges of Modern Code Review](https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/) |
 | SRC-1001 | partial | webfetch-pdf-download,pdftotext-body | 一次の PDF を取得して本文を読んだ(全 43 ページの部分 B)。公開日は本文から取れなかった。提案(NPA)であり、採択の有無は今回確かめていない(二次メモは意見募集の延長を 2026-03-10 とする。未照合)。「検証に AI を使うことを認めた発行済みの規格は見つかっていない」は調査の範囲の文で、この出典の文ではない。表 4 の行は (d)(4) と併せて読む。表 4 が検証ツールへ TQL5 を割り当てることを「AI の検証を認めた」と読む二次メモの書きぶりは、本文の (d)(4) と合わない | [NPA 2025-07 (B) 提案 DS.AI: AI の信頼性の詳細仕様と受入れ可能な遵守手段(EASA)](https://www.easa.europa.eu/en/downloads/142701/en) |
+| SRC-1002 | partial | webfetch-pdf-download,pdftotext-body | 一次の PDF を取得して本文を読んだ。引用は本文から取った。全文は読んでいない | [The NIST Cybersecurity Framework (CSF) 2.0 (NIST CSWP 29)](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) |
+| SRC-1003 | partial | webfetch-pdf-download,pdftotext-body | 一次の PDF を取得して本文を読んだ。引用は本文から取った。全文は読んでいない | [Computer Software Assurance for Production and Quality Management System Software(FDA 手引き、](https://www.fda.gov/media/188844/download) |
+| SRC-1004 | partial | webfetch-summary | 取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる | [AWS Greenlight(Amazon 公式記事、2026-12-01、プレビュー)](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) |
+| SRC-1005 | partial | webfetch-summary | 取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる | [AWS Greenlight(製品ページ、プレビュー)](https://aws.amazon.com/greenlight) |
+| SRC-1006 | partial | webfetch-summary | 取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる | [AWS Greenlight(IEEE Spectrum の記事)](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) |
+| SRC-1007 | partial | webfetch-summary | 取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる | [Inspect AI(UK AI Security Institute の評価の枠組み)の文書](https://inspect.aisi.org.uk/) |
+| SRC-1008 | partial | webfetch-pdf-download,pdftotext-body | 一次の PDF を取得して本文を読んだ。引用は本文から取った。全文は読んでいない | [NIST AI 800-4: Challenges to the Monitoring of Deployed AI Systems(CAISI、2026-03)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf) |
 
 ### 除外した出典(却下は成果)
 

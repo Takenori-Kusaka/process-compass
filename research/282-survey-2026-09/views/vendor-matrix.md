@@ -92,9 +92,14 @@
 
 - [SRC-0375] 2018-04-18 [2017 Letter to Shareholders](https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders) — Amazon 2017年度株主書簡(2018-04-18 公開)の一次資料。スライドを使わず物語構造の6ページメモを会議冒頭で黙読する運用と、良いメモは書き直し
 
-### Amazon(1)
+### Amazon Web Services(1)
+
+- [SRC-1005] 2026-12 [AWS Greenlight(製品ページ、プレビュー)](https://aws.amazon.com/greenlight) — 文書とエージェントの記録から規則を下書きし、保つかを検証する。入力は手順書・セキュリティ標準・過去のツール呼び出し・エージェントのツールと権限と経路。出力は規則
+
+### Amazon(2)
 
 - [SRC-0145] 2017-04 [2016 Letter to Shareholders (Jeff Bezos)](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders) — one-way/two-way door と「情報 70% で決める」の原典。可逆な決定には軽量なプロセスを使い、待ちすぎるより誤りを素早く訂正する方が安いとす
+- [SRC-1004] 2026-12-01 [AWS Greenlight(Amazon 公式記事、2026-12-01、プレビュー)](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) — AI エージェントの行動を、自然言語で書いた規則から作った決定的な規則に照らして許可・拒否する自動推論のサービス(プレビュー)。規則どうしが矛盾しないかを実行前
 
 ### Anthropic (Claude Code Docs)(3)
 

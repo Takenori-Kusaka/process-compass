@@ -1,0 +1,50 @@
+schemaVersion: 0
+id: SRC-1004
+status: included
+excludeReason: null
+title: "AWS Greenlight(Amazon 公式記事、2026-12-01、プレビュー)"
+url: https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents
+canonicalUrl: https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents
+ids:
+  arxiv: null
+  doi: null
+publisher: "Amazon"
+authors: ["Amazon"]
+orgType: vendor
+region: us
+lang: en
+sourceType: vendor-official
+published: "2026-12-01"
+publishedBasis: meta
+version: null
+updated: null
+accessed: 2026-12-03
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D14: 会社の決まり・外から買う道具を要求に当てる指針の材料(research/474-deliberation/d14/10-survey.md)"
+derivedFrom: []
+selfReported: true
+themes:
+  - TH06
+events: []
+summary: "AI エージェントの行動を、自然言語で書いた規則から作った決定的な規則に照らして許可・拒否する自動推論のサービス(プレビュー)。規則どうしが矛盾しないかを実行前に調べ、展開後は挙動から規則の改善案を出して人が比較・承認する。複数エージェントは未対応(今後)と書く。限界の一覧は記事に無い。"
+claims:
+  - id: c1
+    text: "規則は自然言語で定義し、サービスがすべてのエージェントの行動を規則に照らして検査し、違反を止める。エージェントの外側の機構で、エージェントが変えられない。"
+    quote: "checks every agent action against the rules, blocking any action that breaks one."
+    locator: "記事の本文(機能の説明)"
+    quant: null
+    evidenceKind: vendor-guidance
+    issues: [474]
+    stance: context
+verification:
+  status: partial
+  method:
+    - webfetch-summary
+  date: 2026-12-03
+  humanChecked: false
+  note: "取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる"
+volatility: fast
+reviewBy: 2027-03

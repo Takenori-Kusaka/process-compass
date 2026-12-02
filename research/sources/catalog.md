@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-件数: 839(included 838、excluded 1)。生成日 2026-12-02。
+件数: 846(included 845、excluded 1)。生成日 2026-12-02。
 
 読み方: ID で `research/sources/SRC-NNNN.yaml` を開くと主張(claims)と検証結果がある。テーマ・Issue から引くときは調査スナップショットの `by-issue.md` / `questions.md` を先に見る。
 
@@ -847,4 +847,11 @@
 | SRC-0999 | 2025-10 | preprint | global/en | verified | TH06 | 14 の LLM を検証役に、366 件の高校 Python の誤りを含む課題へのフィードバックの当否を判定させた。有効な出力を有効と見抜く率(TPR)は多くが | [Beyond Consensus: Mitigating the Agreeableness Bias in LLM Judge Evaluations (Jain, Ahmed,](https://arxiv.org/abs/2510.11822) |
 | SRC-1000 | 2025-09-01 | paper-peer | cn/en | verified | TH06 | 検証済み PR 1,000 件のコードレビュー評価。「正解の変更点に当たったか」を数える LLM の判定(Hit)は人の好みと κ 0.528〜0.620(人同 | [SWR-Bench: Assessing LLM Performance in Real-World Code Review Comment Generation (Zeng et](https://arxiv.org/abs/2509.01494) |
 | SRC-1001 | 2025 | regulation | eu/en | partial | TH06 | 航空の AI の信頼性の詳細仕様の提案。DS.AI.010(d)(4) は「AI が生成した成果物の検証に関わる AI ベースの検証ツール」を、すべての出力を人 | [NPA 2025-07 (B) 提案 DS.AI: AI の信頼性の詳細仕様と受入れ可能な遵守手段(EASA)](https://www.easa.europa.eu/en/downloads/142701/en) |
+| SRC-1002 | 2024-02 | standard | us/en | partial | TH06 | 組織の現状(Current Profile)と目標(Target Profile)を、枠組みの Core の成果に当てて記述し、差(gap)を分析して優先順位つ | [The NIST Cybersecurity Framework (CSF) 2.0 (NIST CSWP 29)](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) |
+| SRC-1003 | 2026-02 | regulation | us/en | partial | TH06 | 生産・品質システムのソフトウェア(AI/ML ツール・クラウドを含む)を、意図した用途ごとに、失敗の「高い工程リスク」か否かで二分し、保証の活動の量を決める手引 | [Computer Software Assurance for Production and Quality Management System Software(FDA 手引き、](https://www.fda.gov/media/188844/download) |
+| SRC-1004 | 2026-12-01 | vendor-official | us/en | partial | TH06 | AI エージェントの行動を、自然言語で書いた規則から作った決定的な規則に照らして許可・拒否する自動推論のサービス(プレビュー)。規則どうしが矛盾しないかを実行前 | [AWS Greenlight(Amazon 公式記事、2026-12-01、プレビュー)](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) |
+| SRC-1005 | 2026-12 | vendor-official | us/en | partial | TH06 | 文書とエージェントの記録から規則を下書きし、保つかを検証する。入力は手順書・セキュリティ標準・過去のツール呼び出し・エージェントのツールと権限と経路。出力は規則 | [AWS Greenlight(製品ページ、プレビュー)](https://aws.amazon.com/greenlight) |
+| SRC-1006 | 2026-12 | news | us/en | partial | TH06 | Greenlight は平易な規則を形式検証された規則へ変換し、Strands Box が外へ作用する行動を傍受して許否する。規則は Dogwood(一階時相論 | [AWS Greenlight(IEEE Spectrum の記事)](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) |
+| SRC-1007 | 2026 | repo | eu/en | partial | TH06 | AI の評価の枠組み。評価は Task で、データセット(input と target)・ソルバー(単発の生成から多段のエージェントまで)・スコアラー(文字列の | [Inspect AI(UK AI Security Institute の評価の枠組み)の文書](https://inspect.aisi.org.uk/) |
+| SRC-1008 | 2026-03 | public-agency | us/en | partial | TH06 | 配備後の AI の監視を 6 つに分ける(機能・運用・人間要因・セキュリティ・適合・大規模な影響)。作業会合と文献調査に基づく研究の整理で、指針ではない。監視の | [NIST AI 800-4: Challenges to the Monitoring of Deployed AI Systems(CAISI、2026-03)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf) |
 
