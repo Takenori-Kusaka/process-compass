@@ -1,17 +1,17 @@
 # Graph Report - process-compass  (2026-12-02)
 
 ## Corpus Check
-- 3969 files · ~2,683,039 words
+- 4006 files · ~2,684,555 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 84 file(s) not represented in the graph (top: .jsonl 50, (none) 10, .tsv 10)
 
 ## Summary
-- 111080 nodes · 109465 edges · 9948 communities (9665 shown, 283 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 325 edges (avg confidence: 0.94)
+- 111595 nodes · 109922 edges · 9985 communities (9696 shown, 289 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 326 edges (avg confidence: 0.94)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `40255f3b`
+- Built from commit: `8890e961`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -147,7 +147,7 @@
 - 調査メモ: AI自律レベルの動的境界と開発者役割の移行（Issue #109 / #110）
 - 3.12 AI運用担当者と全社統制の接続
 - roles-responsibilities.md
-- 3.10 事前レビュー期間
+- test-check-ci-wiring.mjs
 - 3.11 AI基盤に関するロール
 - 調査メモ: プロセスのテーラリングと提案ツールへの接続（Issue #126）
 - 5. 人間が担保すべき領域の議論
@@ -221,7 +221,7 @@
 - review-package.md
 - 0052-delivery-is-verified-at-the-destination.md
 - 0028-unmet-gate-distinct-from-omitted.md
-- check-evidence.mjs
+- performer-account.mjs
 - 3.4.1 任命基準の充足をどう確認するか
 - 140/131 一次調査: スコープの確約・進捗の観測・仕様ドリフトの検知
 - 0019-scope-commitment-three-layers.md
@@ -1322,7 +1322,7 @@
 - mech
 - mech
 - mech
-- ci.yml
+- regress/suite/new.mjs
 - claims
 - claims
 - claims
@@ -6690,7 +6690,7 @@
 - claims
 - claims
 - 5.6.2 欠陥注入による検出能力の測定
-- publish
+- deploy
 - #313 外部調査 2: 版の付け方・改訂時の適合主張・適用の終了・他規格の引用
 - #413 会議体: 弁護の委員の意見
 - 会議体の議題(#316 規定の表現形式の残り)
@@ -6702,7 +6702,7 @@
 - 5.5 判断の席と、確定の担い手
 - tailoring-guide.md
 - 極小規模での事後監査への切替
-- steps
+- SRC-1002.yaml
 - 審議の入力: Issue #290 と、束ねた元 Issue の要点
 - 審議の入力: Issue #291 と、束ねた元 Issue の要点
 - 審議の入力: Issue #292 と、元 Issue #259 の要点
@@ -6796,8 +6796,8 @@
 - verification
 - verification
 - verification
-- deploy
-- with
+- SRC-1003.yaml
+- SRC-1004.yaml
 - 会議体の議題(Issue #290 検査装置の総量)
 - 会議体の議題(Issue #291 254 系: G-4 の数え上げ、仕様の前提、AI の指摘、往復)
 - 会議体の議題(Issue #292 実装マークを足すべき条項の特定)
@@ -6808,7 +6808,7 @@
 - 5.8 AI が生成した成果物の統制
 - files
 - セキュリティポリシー
-- permissions
+- SRC-1005.yaml
 - 会議体の議題(Issue #293 リポジトリ運営 — CI・配布)
 - 会議体の議題(Issue #294 次の改訂の入力 — 8 論点)
 - 会議体の議題(Issue #296 固定定数の棚卸し(#295)の後継)
@@ -6826,7 +6826,7 @@
 - 回帰の試験の処置の表(#319 裁定 R-1.1)
 - 軸E: 安全重要度による調整
 - 組み合わせ例(3つの典型)
-- env
+- SRC-1006.yaml
 - claims
 - 会議体 意見書 01 — 起草(Issue #296 固定定数の棚卸し(#295)の後継)
 - L-5 監査の抽出
@@ -7428,7 +7428,7 @@
 - c2
 - c2
 - #474 独立の突合(1 巡目。全体)
-- Issue #439 起案・反論・裁定の案
+- 2. 所見
 - #438 会議体(軽) 委員2: 反対の委員
 - 4. テンプレート側の実装
 - 内部の調査と実行での確認(#357)
@@ -7802,7 +7802,7 @@
 - #334 調査(内部の調査と実行での確認。外部調査なし)
 - content.config.ts
 - #333 反対の委員の意見
-- 0020-process-model-belongs-to-phase4.md
+- ProcessPhase.astro
 - 5.4 次セッションへの引き継ぎ（2026-08-06 時点・最新）
 - #351 受付と内部の調査(2026-11-17。標準の本文・template は未変更)
 - 束 B20 独立の突合 1巡目の所見への議長の裁定の案
@@ -7979,7 +7979,7 @@
 - 要求事項1
 - #455 独立の突合 1巡目(全体)
 - 要求事項6
-- 3. 論点ごとの詳細
+- 調査: 「escape clause」の意味と、基準が言い訳に転用されるパターンの扱い — Issue #290(#269 の残り)・#275 原則5
 - calibration-answers.md
 - ruling-C1.md
 - ruling-C2-D.md
@@ -8268,7 +8268,7 @@
 - foundBy
 - ids
 - foundBy
-- on
+- SRC-1007.yaml
 - 1. 項目ごとの裁定の案
 - #356 B 委員 03 意見書(品質監査)
 - #356 B 委員04 意見書(立場: 規格)
@@ -8427,7 +8427,7 @@
 - #447 へのコメント案(束 B16)
 - 会議体 委員2(現場): #340 要求事項5 の L2 への適用
 - 外部の調査: #340 要求事項5 の L2 への適用
-- regress/suite/lib.mjs
+- regress/suite/verify-n.mjs
 - #448 へのコメント案(束 B16)
 - #449 へのコメント案(束 B16)
 - #450 へのコメント案(束 B16)
@@ -8854,7 +8854,7 @@
 - B28 push の準備(2回目。担当の記録)
 - B28 push の準備(3回目。担当の記録)
 - 回帰の落ち(通常の実行)の原因の調査(束 B28)
-- regress/suite/unit.mjs
+- regress/suite/lib.mjs
 - SRC-0773.yaml
 - 調査 318-1: 内部の事実(独立の強さ、S0 の残り、下限、CL2 のルールセット)
 - 束 B30 — #356 単位 Z1(単位 Y の全部)の実装(2026-11-20)
@@ -8903,7 +8903,7 @@
 - check-scope.mjs
 - #361 受付(束 B34、2026-11-26)
 - #361・#452 実装の記録(束 B34、2026-11-26)
-- 所見
+- regress/suite/matrix-sweep.mjs
 - 2. 所見
 - reviewers
 - #452 裁定の案(束 B34、2026-11-26)
@@ -9388,7 +9388,7 @@
 - 3.5 採らない(残す)
 - #474 段 1 反対の委員の意見
 - 1. 資料ごとの記録
-- test-check-ci-wiring.mjs
+- inputs.mjs
 - 0268-failure-projection-row-provenance-disclosed-without-occurrence-evidence-column.md
 - 0269-trace-start-at-pr-body-and-research-record-scope-unchanged.md
 - 0270-model-version-record-as-configuration-management-not-evidence-of-explanation.md
@@ -9510,7 +9510,7 @@
 - 束 D4 の状態(2026-11-27。議長)
 - #467 独立の突合 1 巡目(全体)(2026-11-27)
 - #467 独立の突合 2 巡目(直した差分だけ)(2026-11-27)
-- implementation-marking.md
+- SRC-1008.yaml
 - #470 議長の裁定(所有者の回答 1 を受けた設計。2026-11-28)
 - #466 所有者の回答(4 回目。2026-11-27)
 - #246: 「利用者が、それを見て使い方に気づけるか」を問う工程が無い
@@ -9571,7 +9571,7 @@
 - 0281-means-removed-results-kept-and-21-provisions-dropped.md
 - #474 受付(審議の重さの決定)
 - SRC-0991.yaml
-- 2. 所見
+- fix288-tpl2/suite/scenarios.mjs
 - AI レビューの記録と監督の実務装置(2026-11 時点)
 - 所見
 - #470 議長の裁定の案(下書き。2026-11-28)
@@ -9782,7 +9782,7 @@
 - sources-draft(#473)
 - #470 所有者の回答 3(2026-11-28。議長の読み 1「いつも調べる」の範囲)
 - A-6 所有者の 2 つの工夫は、今の定めで採れるか
-- gh
+- suite/clock.mjs
 - 49-check-round1-ruling.md
 - 所見
 - 1. 残り1: IMPL-1045 と試行前チェックリストの行
@@ -9803,7 +9803,7 @@
 - #463 議長の裁定(束 D9)
 - #463 独立の突合(束 D9、2巡目)
 - 中
-- 決定
+- regress/suite/v3b.mjs
 - ソフトウェア工学における LLM-as-a-judge と AI コーディングエージェントの採点(2026-11-29 時点)
 - 3. IMPL-1074: 累積の差分で読む組の条件
 - 束 D10 委員の意見: 品質監査
@@ -9842,25 +9842,25 @@
 - 3. 実装の作業一覧(file:行)
 - 束 D11 まとまり B: 起案の委員の本文案
 - 3. 作り直しの実行での確認
-- check-citations.mjs
+- name-confirmation.mjs
 - 0280-checks-in-three-kinds-and-failure-table-in-three-columns.md
 - 束 D11 まとまり A の実装の独立の突合(1 巡目・全体)(#474)
-- #444 WSL2 の実機の確認の記録(段 I6)
+- #378 会議体 委員意見: 起案
 - 突合 1巡目の所見の直し 2(4b と第2章。2026-12-03)
 - 束 D11 まとまり B: H.4「基準に照らした AI の判定」の外れ方の出典(一次を開いて確かめた記録)
 - 3. 論点ごとの詳細
 - inspection.js
 - まとまり B の裁定(確定)
-- #333 独立の突合(2巡目・直した差分だけ)
+- test-tailoring-engine.mjs
 - 束 D10(実装の例に実装が無い 9 件を、「その定めは要るのか」から見直す。#474)
 - 束 D12 まとまり A の裁定(2026-12-02。議長。軽)
 - claims
 - claims
 - claims
-- 2.3 疑義応答集(第1集〜第3集)
+- 2. 指摘
 - 実装の記録 168(第1・6・8章、附属書 B・F・H)
 - research/ — 調査メモ置き場
-- 4.2 論点 2: 検収の無い契約での読み替え
+- @astrojs/starlight
 - 束 D14(#474: 各社に任せる所の指針と、会社の決まり・道具の適合の見方。D13 の裁定の前半の実装)
 - 4b の実装の記録(gate-criteria.md 1200 行より後と lifecycle.md)
 - 1. 区分(たたき台)
@@ -9877,7 +9877,7 @@
 - quant
 - 準拠テンプレートの直しの記録(束 D12 まとまり A。2026-12-02)
 - 突合 2巡目: 1巡目の所見の直しと ADR-0281(束 D12 まとまり A。2026-12-03)
-- 1. 標準の現状(突合)
+- #352 議長の裁定の案(「列挙に無い離脱」のうち、閉じた列挙へ入れるべきものがあるか)
 - foundBy
 - ids
 - foundBy
@@ -9893,8 +9893,8 @@
 - 456-deliberation/fix-round2.md
 - 95-b-fix1.md
 - 束 D12(#474: やり方まで決めている定めの洗い出しと、人が確かめるとしたマークの分け直し)
-- #333 直し(1巡目)
-- 1.3 検収に対応づけた記述の全箇所
+- mixed-change-point.mjs
+- #375 実行による確認: 名簿へ足すのと同じ変化点で任命すると記名が拒否される
 - #430 前半(名簿の数値の識別子による照合)の実装の記録
 - 束 D11(#474: 束 D10 の裁定の確定と実装、確かめ方の 3 区分、附属書H H.3 の 3 列)
 - 束 D12 の報告(2026-12-03。まとまり A と B)
@@ -9905,10 +9905,10 @@
 - 突合 1巡目の所見の直し(担当 357・168-4a。2026-12-02)
 - 準拠テンプレートの突合の所見の直しの記録(束 D12 まとまり A。2026-12-03)
 - G-8 リリース決裁(事業決裁者・48時間)
-- 3.5.3 兼務を判定する単位(人と実行主体の文脈)
+- clauseScopes
 - 反対の委員 B の意見(束 D12 まとまり A。2026-12-02)
 - 準拠テンプレートの差分の独立の突合(束 D12 まとまり A。2026-12-03)
-- 4.1 論点 1: 指示の経路にどこまで触れるか
+- 3. 所見
 - 第7章・第1章の分け直しの読み直し(#474 まとまり B)
 - まとまり B の独立の突合(1巡目)担当 B
 - 所有者の回答(2026-12-02。`20-ruling-a.md` §4 の 4 問)
@@ -9926,32 +9926,69 @@
 - 41-b-check1-brief.md
 - 42-b-check1-A.md
 - 42-b-check1-C.md
-- 会議体2 標準策定者 意見書
+- 道具 A: AWS Greenlight
 - 束 D12 の続き(#474。前の作業役が途中で失われた)
 - 束 D13 外部の調査(2026-12-03)
-- 重の9論点の内部の調査(Issue #440。2026-11-17)
+- 中
 - 担当の共通の決まり
-- 対象の棚卸し
-- 再確認 2(束 B20 段 F2T。2026-11-18 13:05 UTC。T2 のやり直し)
-- 2. 起案: 閉じた Issue の名指しの検出
-- 再確認(束 B20 直しの段 F2V。2026-11-18 12:57〜13:00 UTC)
-- 会議体 意見書 05: 現行の規定の擁護者(Issue #292 実装マークを足すべき条項の特定)
+- 2. 所見
+- 1. 既存の決まり・外から買う道具を、要求にどう当てて見せているか
+- 束 D14 品質監査(audit)の意見
+- 0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut.md
+- 他の案を落とす理由
 - 会議体へ出す案(2026-12-03。議長)
-- 2.5 IPA・経済産業省「アジャイル開発外部委託モデル契約」(情報システム・モデル取引・契約書〈アジャイル開発版〉)
-- 2.8 規格は、法令上の要求事項をどう扱うか
+- #378 実装の記録
+- 会議体へ出す案(A: 任せた所の指針。議長)
 - 束 D13 の 4 問への所有者の回答(2026-12-03)
+- 束 D14 委員意見: 起案(drafter)
+- 現場(field)の意見(束 D14)
 - 束 D13 の報告(2026-12-03)
 - d13/00-intake.md
 - 02-survey-brief.md
 - 13-committee-brief.md
 - 30-check-brief.md
+- 規格(standards)委員の意見(束 D14)
+- 中
+- #337 独立の突合(2巡目・直した差分だけ)
+- 31 実装の記録: 場所 1(第3章 3.10)
+- company-rules-and-tools.md
+- #337 独立の突合(1巡目・全体)
+- #355 束3 起案委員の意見書(IMPL-0241・IMPL-0023・IMPL-0498)
+- 366-deliberation/extract.mjs
+- Issue #440 重の論点の独立の突合(1巡目・全体。2026-11-17)
+- Issue #440 重の論点の独立の突合(2巡目・直した差分。2026-11-17)
+- 意見: 弁護(defense)
+- 束 D14 場所 2 の実装(第3章 3.12.3・3.12.4・3.12.12・3.12.13。AI を替えるときの評価と見張り)
+- 場所 5a 実装の記録(第2章 2.9 担当の交代)
+- proposal-logic.md
+- 1. BPMN 2.0(OMG 標準)+ bpmn-js
+- まとまり B の実装の独立の突合(2 巡目・直した差分)
+- 手引きを会社 A・B に当てた結果
+- 18-blind-page-used.md
+- 場所 8・7b・7c の実装の記録(束 D14 まとまり B)
+- 束 D14 の報告(2026-12-03)
+- 3. 現行の条文の食い違いの直し(文案と所在)
+- 道具 A: AWS Greenlight(行動の制約。2026-12-03 時点。プレビュー)
+- 道具 B: Inspect AI(評価・採点。2026-12-03 時点)
+- 束 D14 まとまり A の裁定(2026-12-03。議長。重)
+- 束 D14 まとまり A の独立の突合(2026-12-03。1 巡目)
+- 束 D14 まとまり B 突合 1 巡目の所見への直し(2026-12-03)
+- 3.9 会議体の運用規律
+- 次の束(D15)で出す 2 領域の下書き
+- 架空の会社 2 つの決まり(実在しない)
+- d14/00-intake.md
+- d14/01-common.md
+- d14/02-survey-brief.md
+- d14/13-committee-brief.md
+- 30-impl-common.md
+- 32-check-brief.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `付録: 公式出典の一覧(生成)` - 84 edges
+1. `付録: 公式出典の一覧(生成)` - 85 edges
 2. `Issue 別の根拠索引` - 65 edges
 3. `open Issue 全件の突合(2026-10-08)` - 59 edges
 4. `付録 A. 事前点検への適応を足した場合に落ちる 47 場面(出力と差分)` - 48 edges
-5. `scripts` - 46 edges
+5. `scripts` - 44 edges
 6. `3. 項目ごとの判定` - 32 edges
 7. `independence` - 30 edges
 8. `rosterAccount()` - 28 edges
@@ -9959,21 +9996,21 @@
 10. `checker()` - 27 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `PR 単位の検査(pr-rules)` --references--> `cfg()`  [INFERRED]
+  src/content/docs/phase5-implementation/ci-gates.md → research/319-deliberation/legacy-suite/fix288-r3/setup.mjs
 - `決定2: `LIMIT_RE` を、語彙を限定して拡張する` --references--> `clauseScopes()`  [INFERRED]
   research/phase4-standard/council2-02-drafter.md → scripts/build-template-kb.mjs
-- `項目 2: provision-ok の早期 return` --references--> `hasMark()`  [INFERRED]
-  research/326-deliberation/03-opinion-opposition.md → scripts/lib/exempt-marks.mjs
-- `2. 検査17 の動詞を「定める・課す」へ広げる振り分け` --references--> `subjectlessDeclarations()`  [INFERRED]
-  research/440-deliberation/survey-heavy-internal.md → scripts/lib/frame-checks.mjs
-- `規則データとエンジン` --references--> `evaluate()`  [INFERRED]
-  research/302-310-deliberation/survey-309.md → src/lib/tailoring-engine.mjs
-- `1.3 実行と読みで確かめたこと` --references--> `evaluate()`  [INFERRED]
-  research/355-deliberation/b13-intake.md → src/lib/tailoring-engine.mjs
+- `1.1 (a) 要求文の中の逃げ道の句 — 既にある規範(逐語)` --references--> `ambiguousTerms()`  [INFERRED]
+  research/290-deliberation/survey-290-3-escape-clause.md → scripts/build-template-kb.mjs
+- `場面 1: 台帳の件数を読む出荷判定者・品質監査` --references--> `countChecks()`  [INFERRED]
+  research/474-deliberation/89-b-opposition.md → scripts/check-impl.mjs
+- `最も強い反対の論` --references--> `countChecks()`  [INFERRED]
+  research/474-deliberation/89-b-opposition.md → scripts/check-impl.mjs
 
 ## Import Cycles
 - None detected.
 
-## Communities (9948 total, 283 thin omitted)
+## Communities (9985 total, 289 thin omitted)
 
 ### Community 0 - "ウォーターフォール開発プロセス 調査メモ"
 Cohesion: 0.12
@@ -9984,8 +10021,8 @@ Cohesion: 0.06
 Nodes (32): 0. 要約: この4週間〜3か月で何が変わったか, 10. 出典一覧, 1-1. Anthropic — Mythos クラスの登場と Opus 5, 1-2. Cognition(Devin)— 自社モデル路線と「群」への転換, 1-3. OpenAI — Codex の世代交代と GPT-5.6 ファミリー, 1-4. GitHub Copilot coding agent — 統制設計は維持、範囲は拡大, 1-5. Google — Jules の GA と Gemini 3 系, 1-6. 新興・その他 (+24 more)
 
 ### Community 2 - "プロセス表示のスキーマ駆動化: 既存 OSS / DSL 調査"
-Cohesion: 0.06
-Nodes (31): 1. BPMN 2.0(OMG 標準)+ bpmn-js, 2. SPEM 2.0 / Eclipse Process Framework (EPF) Composer, 3. Structurizr DSL / C4 model, 4.1 Mermaid, 4.2 PlantUML, 4.3 D2, 4.4 Kroki, 4. テキスト DSL 勢(Mermaid / PlantUML / D2 / Kroki) (+23 more)
+Cohesion: 0.08
+Nodes (24): 2. SPEM 2.0 / Eclipse Process Framework (EPF) Composer, 3. Structurizr DSL / C4 model, 4.1 Mermaid, 4.2 PlantUML, 4.3 D2, 4.4 Kroki, 4. テキスト DSL 勢(Mermaid / PlantUML / D2 / Kroki), 5.1 Serverless Workflow DSL(CNCF) (+16 more)
 
 ### Community 3 - "2. やめる候補の上位 10 件(効果 × 確かさの順)"
 Cohesion: 0.06
@@ -10093,7 +10130,7 @@ Nodes (12): 保証の開示を納品ごとに受け渡す, 判定の結果を受
 
 ### Community 29 - "metrics.md"
 Cohesion: 0.07
-Nodes (27): 3つの原則の根拠, AI協調(委譲の効き), ダッシュボード化, レビューの負荷の偏り, 三識メトリクス(AI協調の習熟度), 事業継続性(理解の維持), 分類別の指標と警戒サイン, 参考値として測ることはできない (+19 more)
+Nodes (26): 3つの原則の根拠, AI協調(委譲の効き), ダッシュボード化, レビューの負荷の偏り, 三識メトリクス(AI協調の習熟度), 事業継続性(理解の維持), 分類別の指標と警戒サイン, 参考値として測ることはできない (+18 more)
 
 ### Community 30 - "表現ポリシーの複数案検討と批評ループの記録"
 Cohesion: 0.20
@@ -10181,7 +10218,7 @@ Nodes (7): もう一つの発見: 事業継続性の責任が社内に戻る, �
 
 ### Community 51 - "ears-guide.md"
 Cohesion: 0.25
-Nodes (7): 5つのパターン, なぜ形式を決めるのか, チェックリスト(G-2 提出前のセルフチェック), 出典, 書き方の手順(タスク「受入基準の形式化」の実施手順), 良い例・悪い例, 草案を受け取ったときに確かめること
+Nodes (7): 5つのパターン, なぜ形式があるとよいのか, 出典, 提出前のセルフチェックの例, 書き方の手順の例, 良い例・悪い例, 草案を受け取ったときに確かめること
 
 ### Community 52 - "integrated-process.md"
 Cohesion: 0.17
@@ -10217,7 +10254,7 @@ Nodes (5): Mermaid 作図規約, スタイル規約, 書き方, 記法の選択�
 
 ### Community 60 - "ref_node_fs"
 Cohesion: 0.01
-Nodes (244): before, { check, refused, done }, { git, write, read, cfg, gen, contract, checkD0, checkRules, d0 }, r, check, cond(), CYCLE, done (+236 more)
+Nodes (207): before, { check, refused, done }, { git, write, read, cfg, gen, contract, checkD0, checkRules, d0 }, r, check, cond(), CYCLE, done (+199 more)
 
 ### Community 61 - "作図規約の検討メモ(2026-07-08)"
 Cohesion: 0.33
@@ -10225,7 +10262,7 @@ Nodes (5): 作図規約の検討メモ(2026-07-08), 手段の整理, 未決事�
 
 ### Community 62 - "付録: 公式出典の一覧(生成)"
 Cohesion: 0.02
-Nodes (84): About Amazon(Amazon Staff)(1), About Amazon(Bryar & Carr『Working Backwards』の抜粋を Amazon が公式サイトに掲載)(1), Advisera(1), Agentic AI Foundation(Linux Foundation)(1), Amazon(1), Amazon (About Amazon)(1), Anthropic(23), Anthropic (Claude blog)(2) (+76 more)
+Nodes (85): About Amazon(Amazon Staff)(1), About Amazon(Bryar & Carr『Working Backwards』の抜粋を Amazon が公式サイトに掲載)(1), Advisera(1), Agentic AI Foundation(Linux Foundation)(1), Amazon(2), Amazon (About Amazon)(1), Amazon Web Services(1), Anthropic(23) (+77 more)
 
 ### Community 63 - "0001-public-adr.md"
 Cohesion: 0.33
@@ -10344,8 +10381,8 @@ Cohesion: 0.07
 Nodes (27): 1.0 名称, 1.10.1 適用の開始, 1.10.2 適用の表明と適合の主張, 1.10.3 本標準の版, 1.10.4 適用の終了, 1.10 適用の開始と適合の主張, 1.1 目的, 1.2 適用範囲 (+19 more)
 
 ### Community 92 - "288 採用判断シートでの7回目の判定(2026-10-08、最終版・金融系 5名 CL0 quality-high)— 指摘(検証担当の報告を主担当が転記)"
-Cohesion: 0.12
-Nodes (15): 288 採用判断シートでの7回目の判定(2026-10-08、最終版・金融系 5名 CL0 quality-high)— 指摘(検証担当の報告を主担当が転記), 3回目の判定からの変化(穴A〜F と、以後の巡で直した穴のうちこの設定に関わるもの), Q1〜Q18 の表(5要素 = 主張 / 範囲 / 根拠 / 証拠 / 限界と責任), W【低・手引き】穴S の「期間の表現」の検出が、「許容期間に依らず当たる」と明記した文にも食い違いを出す, X【中・手引き】印 `[未測定]` は人の層と AI の層を区別できず、「AI の層は検出の層に数えない」と定めた層1 でも、モデルの世代交代のたびに全変更が条件6 不成立になる, Y【中】3名体制(I.5 条件6 の例の割り当て)では、委任の登録(事業決裁者の決定)・規則の承認(AI維持管理者)・委任の変更の事前承認(独立レビュア)が同一人物に集まり、1つの変化点で1人が委任を有効にできる。層1 の「委任の登録は認めない」は読まれず、CL0 では構成に錠を掛ける経路が無い, Z【中・手引き】quality-high の `coreReviewerCount 2`(コア機能の独立レビューは2名)は、構成と PROCESS-PROFILE.md に出るが、check-pr・出荷の集約・env-check のどれも読まず、実装の台帳の「降りていない規定」にも無い。コアの R1 変更が1名承認で「独立した人の確認あり」になる, 冒頭 (+7 more)
+Cohesion: 0.13
+Nodes (14): 288 採用判断シートでの7回目の判定(2026-10-08、最終版・金融系 5名 CL0 quality-high)— 指摘(検証担当の報告を主担当が転記), 3回目の判定からの変化(穴A〜F と、以後の巡で直した穴のうちこの設定に関わるもの), Q1〜Q18 の表(5要素 = 主張 / 範囲 / 根拠 / 証拠 / 限界と責任), W【低・手引き】穴S の「期間の表現」の検出が、「許容期間に依らず当たる」と明記した文にも食い違いを出す, X【中・手引き】印 `[未測定]` は人の層と AI の層を区別できず、「AI の層は検出の層に数えない」と定めた層1 でも、モデルの世代交代のたびに全変更が条件6 不成立になる, Y【中】3名体制(I.5 条件6 の例の割り当て)では、委任の登録(事業決裁者の決定)・規則の承認(AI維持管理者)・委任の変更の事前承認(独立レビュア)が同一人物に集まり、1つの変化点で1人が委任を有効にできる。層1 の「委任の登録は認めない」は読まれず、CL0 では構成に錠を掛ける経路が無い, Z【中・手引き】quality-high の `coreReviewerCount 2`(コア機能の独立レビューは2名)は、構成と PROCESS-PROFILE.md に出るが、check-pr・出荷の集約・env-check のどれも読まず、実装の台帳の「降りていない規定」にも無い。コアの R1 変更が1名承認で「独立した人の確認あり」になる, 即時保留・不採用の8条件 (+6 more)
 
 ### Community 94 - "index.mdx"
 Cohesion: 0.33
@@ -10356,8 +10393,8 @@ Cohesion: 0.33
 Nodes (5): 実装とは組織移行である, 実装リファレンス一覧, 段階と実装リファレンスの対応, 移行の全体像, 設定作業の順序
 
 ### Community 97 - "scripts"
-Cohesion: 0.04
-Nodes (46): scripts, astro, brand:check, brand:sync, build, check, criteria:write, dev (+38 more)
+Cohesion: 0.05
+Nodes (44): scripts, astro, brand:check, brand:sync, build, check, criteria:write, dev (+36 more)
 
 ### Community 99 - "調査メモ: 4大会議体と決裁権限マトリクス／デジタル根回し（Issue #102・#103）"
 Cohesion: 0.05
@@ -10404,8 +10441,8 @@ Cohesion: 0.18
 Nodes (11): 5.4.1 レベルを定義する3変数, 5.4.2 3つのレベル, 5.4.3 レベルによらない不変条件, 5.4.4 リスク区分による上限, 5.4.5 レベルの引き上げ, 5.4.6 レベルの引き下げ, 5.4.7 能力維持措置, 5.4.8 見直しの頻度 (+3 more)
 
 ### Community 111 - "lifecycle.md"
-Cohesion: 0.05
-Nodes (38): 2.10.1 スコープの3層, 2.10.2 規模の合意(適用: 事業ステージのスコープ3層の規模の合意), 2.10.3 スコープを確定する時期, 2.10.4 進捗の観測, 2.10.5 棚卸しとスコープの調整, 2.10.6 期日に間に合わない見込みが立った場合, 2.10.7 通常運転と例外の境界, 2.10.8 合意した範囲から外れた変更の扱い (+30 more)
+Cohesion: 0.07
+Nodes (26): 2.10.1 スコープの3層, 2.10.2 規模の合意(適用: 事業ステージのスコープ3層の規模の合意), 2.10.3 スコープを確定する時期, 2.10.4 進捗の観測, 2.10.5 棚卸しとスコープの調整, 2.10.6 期日に間に合わない見込みが立った場合, 2.10.7 通常運転と例外の境界, 2.10.8 合意した範囲から外れた変更の扱い (+18 more)
 
 ### Community 112 - "0009-phase4-standard-chapter-structure.md"
 Cohesion: 0.33
@@ -10464,8 +10501,8 @@ Cohesion: 0.14
 Nodes (14): 0. プロセスの概要, 10. 出典一覧, 1. title / purpose / outcomes, 2. 階層構造(process → activities → tasks), 3. roles(ロール), 4. information items(成果物・文書), 5. gates(ゲート・決裁), 6. レビュープロセス (+6 more)
 
 ### Community 126 - "pre-review-automation.md"
-Cohesion: 0.17
-Nodes (11): レビュアの自動指名, 何を機械に担わせるか, 全体の流れ, 判定資料の自動起票, 勧め(判定の当日と応答の督促), 導入の順序, 意見の様式の機械検査, 指標の自動集計 (+3 more)
+Cohesion: 0.29
+Nodes (6): 何を機械に担わせるか, 意見の様式の機械検査, 意見を聞く担当の導出, 準拠テンプレートの見本, 記名の応答の揃いの確認, 高リスク事項の自動ラベル付与
 
 ### Community 127 - "調査メモ: JTC におけるプロセスの社会実装・組織移行(Enablement)計画（Issue #121）"
 Cohesion: 0.04
@@ -10481,15 +10518,15 @@ Nodes (9): 0. 本メモの鮮度と読み方, 11. 埋められなかった観点
 
 ### Community 131 - "3.12 AI運用担当者と全社統制の接続"
 Cohesion: 0.14
-Nodes (14): 3.12.11 依存先の一覧と単一障害点, 3.12.12 能力依存の定数の再評価(適用: 能力依存として登録した定数), 3.12.13 AI の採点者の較正(適用: AI の採点を用いる評価), 3.12.1 位置づけ, 3.12.2 インタフェース, 3.12.3 モデルの適合性評価, 3.12.4 可用性と品質を分けて監視する, 3.12.5 障害と切り替え (+6 more)
+Nodes (14): 3.12.11 依存先の一覧と単一障害点, 3.12.12 欠番, 3.12.13 欠番, 3.12.1 位置づけ, 3.12.2 インタフェース, 3.12.3 用いる AI を替えるとき, 3.12.4 応答が正常でも、質が落ちることがある, 3.12.5 障害と切り替え (+6 more)
 
 ### Community 132 - "roles-responsibilities.md"
-Cohesion: 0.18
-Nodes (10): 3.14 関連する章, 3.1 本章が達成すべき成果, 3.2 責任の種類: A と R を分ける, 3.3 RACI マトリクス(作業 × ロール), 3.6 委譲ルール, 3.9.1 判定期限の起算, 3.9.2 定例を待てない場合の措置, 3.9.3 期限を超過した場合 (+2 more)
+Cohesion: 0.29
+Nodes (6): 3.10 判定の前に意見を集める, 3.14 関連する章, 3.1 本章が達成すべき成果, 3.2 責任の種類: A と R を分ける, 3.3 RACI マトリクス(作業 × ロール), 3.6 委譲ルール
 
-### Community 133 - "3.10 事前レビュー期間"
-Cohesion: 0.15
-Nodes (13): 3.10.10 同期の場へのエスカレーション, 3.10.11 応答を引き出す手段, 3.10.12 重点箇所の提示, 3.10.1 適用範囲, 3.10.2 期間の構成, 3.10.3 判定資料の要求事項, 3.10.4 意見の様式, 3.10.5 期限までに意見がない場合の扱い (+5 more)
+### Community 133 - "test-check-ci-wiring.mjs"
+Cohesion: 0.05
+Nodes (52): X-10 軽 委任の実装の表の「次行」が別の行を指す, X-11 軽 compute-strategy の新しい文が、判定の材料を基底から読むことを一般化している, X-12 軽 登録簿の区分: デプロイゲートの親の節を「説明」とした, X-14 軽 git-strategy の1名の行の重複, X-15 軽 新しい文「失敗に数えなければなりません」と、アダプタの任意の検査の通過, X-1 重大 デプロイゲートの新しい規範が、本標準のタグによるリリースと、プランの制限に反する, X-2 中 テンプレートの `delegation.yml` が、既定で無効のまま、保護の無い Environment を全採用者に作らせる(IMPL-0236 の `delivered` が成り立たない), X-3 中 デプロイゲートに、裁定に無い G-8 の代替の手段が入った(QMS の成立の条件と衝突する) (+44 more)
 
 ### Community 134 - "3.11 AI基盤に関するロール"
 Cohesion: 0.22
@@ -10617,7 +10654,7 @@ Nodes (48): id, inputs, name, outputs, roles, summary, tasks, category (+40 more
 
 ### Community 165 - "build-template-kb.mjs"
 Cohesion: 0.02
-Nodes (85): ADR-0031, ADR-0035, ADR-0060, ADR-0062, 0. 本委員が自分で確かめた事実(調査に無いもの), #319 会議体 意見書 02: 現場(field), R-1 何を、どこへ、どの形で移すか, R-2 いま落ちる場面の扱い (+77 more)
+Nodes (81): ADR-0031, ADR-0035, ADR-0060, ADR-0062, 1. 立場と、全体の見立て, 2. 判定の一覧表, 3. 論点ごとの詳細, 4. 他の委員に問いたいこと (+73 more)
 
 ### Community 166 - "review-burden-measurement.md"
 Cohesion: 0.12
@@ -10783,9 +10820,9 @@ Nodes (12): 1. 配布物そのものを検査する, 2. 配布物へ、生成元
 Cohesion: 0.33
 Nodes (5): コンテキスト, ステータス, 影響, 検討した選択肢, 決定
 
-### Community 207 - "check-evidence.mjs"
-Cohesion: 0.12
-Nodes (15): ADR-0045, args, collect(), errors, expired, files, ledgerBody, ledgerText (+7 more)
+### Community 207 - "performer-account.mjs"
+Cohesion: 0.05
+Nodes (35): ADR-0109, ADR-0126, 試験の材料の直し(意図は変えていない), ADR-0108, regressAccountId(), rosterAccount(), assign, { check, done, ghRun, fixes } (+27 more)
 
 ### Community 208 - "3.4.1 任命基準の充足をどう確認するか"
 Cohesion: 0.22
@@ -10817,7 +10854,7 @@ Nodes (5): コンテキスト, ステータス, 影響, 検討した選択肢, �
 
 ### Community 215 - "1. 裁定ごとの記録"
 Cohesion: 0.06
-Nodes (33): 0.1 番号, 0.2 マージの前提(利用者へ伝えること), 0.3 利用者の了承が要るもの, 0.4 別 Issue として起票すること(裁定 6 章), 0. 次の担当へ引き継ぐこと, 1. 裁定ごとの記録, 2. 使った番号, 3.1 本リポジトリ (+25 more)
+Nodes (34): 0.1 番号, 0.2 マージの前提(利用者へ伝えること), 0.3 利用者の了承が要るもの, 0.4 別 Issue として起票すること(裁定 6 章), 0. 次の担当へ引き継ぐこと, 1. 裁定ごとの記録, 2. 使った番号, 3.1 本リポジトリ (+26 more)
 
 ### Community 216 - "0024-decision-as-risk-acceptance.md"
 Cohesion: 0.33
@@ -10901,7 +10938,7 @@ Nodes (48): AI どうしの往復, AI の関与を前提にした保証の根拠
 
 ### Community 236 - "run.mjs"
 Cohesion: 0.03
-Nodes (86): 0.1 流したもの, 0.2 分類の枠, 0. 方法, 1.1 事実, 1.2 分類: I(fixture・入力が決定に反する), 1.3 移した試験の側で直すこと, 1. 事前点検で初期化が止まる件(移した版のまま、900 件), 1.1 R-1〜R-7 (+78 more)
+Nodes (73): 2.1 期待値を改めた場面(D。`changed` に記録), 2.2 入力を直した場面(I。期待値は変えていない), 2.3 照合を分けた場面(P。期待の語は元のまま), 2.4 印を付けた場面(J), 2.5 足した場面・改めた場面, 2. 変わった場面の一覧(旧・新・引いた決定), #319 第2段の実装の記録, 3. 直しを当てた後の結果(凍結した時計) (+65 more)
 
 ### Community 237 - "日本の実務動向(出典一覧)"
 Cohesion: 0.12
@@ -11136,12 +11173,12 @@ Cohesion: 0.04
 Nodes (56): commits, measured, reason, criteria, debt, ledgerPresent, decisionRecheck, items (+48 more)
 
 ### Community 297 - "check-provisions.mjs"
-Cohesion: 0.01
-Nodes (165): ADR-0097, ADR-0156, 項目2 provision-ok の早期 return, 1. 裁定との対応, 2. 除外の印の実行での確認, 3. 異表記の登録と自己試験, 4. 記述と実装の食い違い, 5. npm run check への結線 (+157 more)
+Cohesion: 0.02
+Nodes (161): ADR-0097, ADR-0156, (d) 集約が版の無い「Claude」・Co-Authored-By の欠落を通す件(項目6・7), (e) Issue 本文の IMPL 番号の誤り, Issue #326 起案の委員の意見書, template に及ぶ項目 6〜11 の一覧の当否, 全体の弱点, 重とされた項目 12・13 をこの束で決めないことの当否 (+153 more)
 
 ### Community 298 - "3.5 兼務ルール(許可 / 禁止)"
-Cohesion: 0.22
-Nodes (9): 3.5.1 兼務を禁じた役割の作業を分けた文脈で行う(作業領域の分離), 3.5.2 出荷判定者の兼務に限った例外(代償措置つき), 3.5.4 独立と分離の語の定義, 3.5.5 受信箱による引き渡し, 3.5 兼務ルール(許可 / 禁止), ロールとレーンの写像, 引き渡しの場面と、次に動く席, 支援と判定の分離 (+1 more)
+Cohesion: 0.13
+Nodes (15): 3.5.1 兼務を禁じた役割の作業を分けた文脈で行う(作業領域の分離), 3.5.2 出荷判定者の兼務に限った例外(代償措置つき), 3.5.3 兼務を判定する単位(人と実行主体の文脈), 3.5.4 独立と分離の語の定義, 3.5.5 受信箱による引き渡し, 3.5 兼務ルール(許可 / 禁止), ロールとレーンの写像, 人と AI の担い手の名義(適用: AI の担い手がホスティングを操作する構成) (+7 more)
 
 ### Community 299 - "決定"
 Cohesion: 0.10
@@ -12069,11 +12106,11 @@ Nodes (27): 1. 立場と、全体の見立て, 2. 判定の一覧表, 3. 論点�
 
 ### Community 533 - "1. 論点ごとの記録"
 Cohesion: 0.07
-Nodes (28): 0.1 文末(1.7.1), 0.2 表の升の語(1.7.3), 0.3 附属書の種別(1.5), 0.4 同じ事項は 1 か所に書く(1.7), 0.5 番号の割り当て, 0.6 実装マークの属性(C-5), 0. 後の担当(組A・組B)が従う決まり, 1. 論点ごとの記録 (+20 more)
+Nodes (27): 0.1 文末(1.7.1), 0.2 表の升の語(1.7.3), 0.3 附属書の種別(1.5), 0.4 同じ事項は 1 か所に書く(1.7), 0.5 番号の割り当て, 0.6 実装マークの属性(C-5), 0. 後の担当(組A・組B)が従う決まり, 1. 論点ごとの記録 (+19 more)
 
 ### Community 534 - "2. 世の中がどうなっているか(原典の逐語)"
-Cohesion: 0.20
-Nodes (10): 2.1 労働者派遣事業と請負により行われる事業との区分に関する基準(昭和61年労働省告示第37号), 2.2 厚生労働省の具体的判断基準(「労働者派遣・請負を適正に行うためのガイド」), 2.4 IPA「情報システム・モデル取引・契約書」第二版, 2.6 発注側の承認・差し戻しと、作業者への直接の指示の違い(原典の区別のまとめ), 2.7 民法(請負と準委任、検収、契約不適合責任、善管注意義務), 2.9 2026-09 の外部調査(#282)との関係, 2. 世の中がどうなっているか(原典の逐語), 契約の類型と、工程の終わりの確認行為 (+2 more)
+Cohesion: 0.07
+Nodes (28): 2.1 労働者派遣事業と請負により行われる事業との区分に関する基準(昭和61年労働省告示第37号), 2.2 厚生労働省の具体的判断基準(「労働者派遣・請負を適正に行うためのガイド」), 2.3 疑義応答集(第1集〜第3集), 2.4 IPA「情報システム・モデル取引・契約書」第二版, 2.5 IPA・経済産業省「アジャイル開発外部委託モデル契約」(情報システム・モデル取引・契約書〈アジャイル開発版〉), 2.6 発注側の承認・差し戻しと、作業者への直接の指示の違い(原典の区別のまとめ), 2.7 民法(請負と準委任、検収、契約不適合責任、善管注意義務), 2.8 規格は、法令上の要求事項をどう扱うか (+20 more)
 
 ### Community 535 - "コンテキスト"
 Cohesion: 0.13
@@ -14844,8 +14881,8 @@ Cohesion: 0.05
 Nodes (39): 0.1 外部調査の吟味(一次資料の水準で), 0. 根拠の区分と、この意見書での確かめ方, R-1 独立の強さを、承認者の人数ではなく確認者の距離で上げるか, R-2 CL1 以上かつ S0 の G-7, R-3 `tool/requirements.md` シナリオ1, R-4 未達が解けた後のカバレッジの下限, R-5 既存の CL2 の構成への案内(ルールセット `safety`), R-6 重なりと分担 (+31 more)
 
 ### Community 1227 - "steps"
-Cohesion: 0.09
-Nodes (22): GH_TOKEN, jobs, review, name, on, schedule, workflow_dispatch, permissions (+14 more)
+Cohesion: 0.05
+Nodes (37): ADR-0045, GH_TOKEN, jobs, review, name, on, schedule, workflow_dispatch (+29 more)
 
 ### Community 1228 - "with"
 Cohesion: 0.10
@@ -15167,9 +15204,9 @@ Nodes (16): arxiv, checkedAt, contentType, crossref, dateMeta, finalUrl, fullTex
 Cohesion: 0.12
 Nodes (16): checkedAt, contentType, crossref, dateMeta, finalUrl, fullText, httpStatus, note (+8 more)
 
-### Community 1308 - "ci.yml"
-Cohesion: 0.33
-Nodes (5): runs-on, timeout-minutes, jobs, check, name
+### Community 1308 - "regress/suite/new.mjs"
+Cohesion: 0.04
+Nodes (43): ADR-0274, again, again2, blank, CHANGED_0122, { check, refused, accepted, done, fixes }, cl1, drop (+35 more)
 
 ### Community 1309 - "claims"
 Cohesion: 0.13
@@ -22633,7 +22670,7 @@ Nodes (31): R-1 段階ごとの報告先を、本標準の語で何と書くか,
 
 ### Community 3174 - "check-gate-criteria.mjs"
 Cohesion: 0.02
-Nodes (102): ADR-0052, X-1 重大 版を発行した後の main が、発行した版の名で配られ、記録される, 0. 裁定の一覧, 1. 版(Q-1), 2. 適用の終了(Q-2), 3. 逸脱と適合の主張(Q-3), 4. 引用規格の版(Q-4), 5. 適用の開始の境(Q-5) (+94 more)
+Nodes (120): ADR-0052, yaml, X-1 重大 版を発行した後の main が、発行した版の名で配られ、記録される, 0. 裁定の一覧, 1. 版(Q-1), 2. 適用の終了(Q-2), 3. 逸脱と適合の主張(Q-3), 4. 引用規格の版(Q-4) (+112 more)
 
 ### Community 3175 - "arxiv"
 Cohesion: 0.29
@@ -24088,12 +24125,12 @@ Cohesion: 0.33
 Nodes (6): verification, date, humanChecked, method, note, status
 
 ### Community 3538 - "#319 落ちる場面の分類(草案)"
-Cohesion: 0.06
-Nodes (31): 2.1 matrix-sweep(3 場面), 2.2 new(1 場面), 2.3 replay(5 場面), 2. 47 場面の表, 2.4 s5-init-pr(1 場面), 2.5 scenarios(4 場面), 2.6 stages(20 場面), 2.7 t288(9 場面)と t288b(1 場面) (+23 more)
+Cohesion: 0.05
+Nodes (38): 0.1 流したもの, 0.2 分類の枠, 0. 方法, 1.1 事実, 1.2 分類: I(fixture・入力が決定に反する), 1.3 移した試験の側で直すこと, 1. 事前点検で初期化が止まる件(移した版のまま、900 件), 2.1 matrix-sweep(3 場面) (+30 more)
 
 ### Community 3539 - "#378 会議体 委員2(反対)の意見"
-Cohesion: 0.08
-Nodes (23): 1. 論点1: 連鎖する場面の分け方, 2. 論点2: 採用者の製品のコードの生成を決定的にする方法, #378 会議体 委員2(反対)の意見, 3. 論点3: 場面の期待値をどこから取るか, 4. 論点4: 退避物に無い docs の段の逆算は循環にならないか, 5. 論点5: [前提] の場面を場面の一覧に入れることの可否, 7. 見つけた欠陥, 8. 結論(各論点) (+15 more)
+Cohesion: 0.07
+Nodes (27): 0. 実行で確かめたこと, 1. 論点1: 連鎖する場面の分け方, 2. 論点2: 採用者の製品のコードの生成を決定的にする方法, #378 会議体 委員2(反対)の意見, 3. 論点3: 場面の期待値をどこから取るか, 4. 論点4: 退避物に無い docs の段の逆算は循環にならないか, 5. 論点5: [前提] の場面を場面の一覧に入れることの可否, 6. 論点6: DISPOSITION.md の表示 (+19 more)
 
 ### Community 3540 - "c4"
 Cohesion: 0.33
@@ -24984,8 +25021,8 @@ Cohesion: 0.07
 Nodes (26): 1. どの企業が出願しているか・件数と時期, 2. 何が請求されているか, 3. コードの変更の自動の承認・ゲート、人の抜き取りによる監査, 4. 付与と係属、法域、日本の出願, 5. 特許の状況の報告書・集計, Cited Findings, Cited Findings, Cited Findings (+18 more)
 
 ### Community 3762 - "保証の開示の出力"
-Cohesion: 0.15
-Nodes (13): 例外承認の記録が対応づく条件, 保証の主張の成立判定の出力, 保証の開示の出力, 出荷判定者が突合するもの, 出荷判定者の異議の検査, 委任で先へ進めた変更と、G-6 の判定を事後へ移した変更, 委任の期間ごとの保証の開示, 独立した人の確認の数え方 (+5 more)
+Cohesion: 0.11
+Nodes (19): 例外承認の記録が対応づく条件, 保証の主張の成立判定の出力, 保証の開示の出力, 出荷判定(G-7)エビデンスの自動集約, 出荷判定者が突合するもの, 出荷判定者の異議の検査, 判定基準との対応(機械が確かめる範囲と、人が突合する範囲), 委任で先へ進めた変更と、G-6 の判定を事後へ移した変更 (+11 more)
 
 ### Community 3763 - "c2"
 Cohesion: 0.33
@@ -35325,7 +35362,7 @@ Nodes (35): 0. 一次資料の水準での吟味(外部調査への所見), #346
 
 ### Community 6348 - "3. 選択肢"
 Cohesion: 0.06
-Nodes (33): 0. 要約(10 行), 1.1.1 `npm run check` の中身(`package.json`), 1.1 #276 — 検査の一覧と CI, 1.1.2 ワークフローと契機, 1.1.3 検査を列挙する箇所・CI と同じと主張する箇所(逐語), 1.1.4 CI で `npm run check` を走らせる前提, 1.2.1 対象が無いときの各検査の振る舞い, 1.2 #277 — 配布物の検査と、対象が無いときの扱い (+25 more)
+Nodes (34): 0. 要約(10 行), 1.1.1 `npm run check` の中身(`package.json`), 1.1 #276 — 検査の一覧と CI, 1.1.2 ワークフローと契機, 1.1.3 検査を列挙する箇所・CI と同じと主張する箇所(逐語), 1.1.4 CI で `npm run check` を走らせる前提, 1.2.1 対象が無いときの各検査の振る舞い, 1.2 #277 — 配布物の検査と、対象が無いときの扱い (+26 more)
 
 ### Community 6349 - "2. 業界の実務(AI コーディングエージェント、2025〜2026)"
 Cohesion: 0.06
@@ -35340,8 +35377,8 @@ Cohesion: 0.05
 Nodes (40): 0.1 「本標準を適用する者への要求」と「本標準を維持する者の手順」を分ける, 0.2 検証可能性の基準, 0. 全議題に通じる指摘(先に述べる), Q-1 標準の版の付番と改訂時の扱い, Q-2 適用の終了, Q-3 逸脱がある場合の適合の主張, Q-4 引用規格の版の書き方, Q-5 適用の開始の境(pre-init) (+32 more)
 
 ### Community 6352 - "#314 内部調査 1: 実装マークの検査の手段と、降りていない規定"
-Cohesion: 0.04
-Nodes (51): 1.1 属性と `check` の値, 1.3 `impl-targets.yaml` の種別, 1. 実装マークの規約と ADR-0061, 2.1 全体(マーク 304 件。識別子は IMPL-0001〜0311、欠番は 0104 だけ), 2.2 降ろし先 × state/check(d=delivered, u=undelivered, -=未分類), 2.3 `check` の無いマーク(未分類 100 件), 2.4 `delivered` かつ `manual`(19 件), 2.5 `machine` のうち note に実行の裏づけを書いていないもの (+43 more)
+Cohesion: 0.05
+Nodes (43): 1.1 属性と `check` の値, 1.3 `impl-targets.yaml` の種別, 1. 実装マークの規約と ADR-0061, 2.1 全体(マーク 304 件。識別子は IMPL-0001〜0311、欠番は 0104 だけ), 2.2 降ろし先 × state/check(d=delivered, u=undelivered, -=未分類), 2.3 `check` の無いマーク(未分類 100 件), 2.4 `delivered` かつ `manual`(19 件), 2.5 `machine` のうち note に実行の裏づけを書いていないもの (+35 more)
 
 ### Community 6353 - "#315 会議体 意見書 02 — 現場(既存のリポジトリへ持ち込む開発チーム)"
 Cohesion: 0.05
@@ -35981,7 +36018,7 @@ Nodes (28): access, accessed, authors, canonicalUrl, derivedFrom, derivedFromUrl
 
 ### Community 6512 - "指摘"
 Cohesion: 0.10
-Nodes (19): X-10 軽微 コードブロックの検出が、字下げのコードブロックとインラインのコードを見ない, X-11 軽微 区分の使い方が節によって揺れている, X-12 軽微 IMPL-0160(目的の限定)の `delivered` は、実行主体に届く文を持たない, X-13 軽微 フェーズ5 と第3章で督促の時点が食い違ったまま、両側にマークが付いた, X-14 軽微 ADR-0075 の本文の修正が、ADR-0075 の側に記録されていない, X-2 要修正 棚卸し済みの節を `pending` へ戻しても通る(「減る向きにしか動かない」が偽), X-3 要修正 5.8.4 の新しい文が、裁定に無い要求と準拠テンプレートの名を本文へ入れた, X-4 要検討 事前レビューの「判定者が判定記録で確かめる」が、フェーズ5 の頁にだけある (+11 more)
+Nodes (20): X-10 軽微 コードブロックの検出が、字下げのコードブロックとインラインのコードを見ない, X-11 軽微 区分の使い方が節によって揺れている, X-12 軽微 IMPL-0160(目的の限定)の `delivered` は、実行主体に届く文を持たない, X-13 軽微 フェーズ5 と第3章で督促の時点が食い違ったまま、両側にマークが付いた, X-14 軽微 ADR-0075 の本文の修正が、ADR-0075 の側に記録されていない, X-1 要修正 基準線のラチェットが、見出しの改名で素通りする(裁定 I-4 の目的が満たされない), X-2 要修正 棚卸し済みの節を `pending` へ戻しても通る(「減る向きにしか動かない」が偽), X-3 要修正 5.8.4 の新しい文が、裁定に無い要求と準拠テンプレートの名を本文へ入れた (+12 more)
 
 ### Community 6513 - "3. 論点ごとの詳細"
 Cohesion: 0.10
@@ -36635,9 +36672,9 @@ Nodes (10): claims, evidenceKind, id, issues, locator, quant, quote, rqs (+2 mor
 Cohesion: 0.18
 Nodes (11): 5.6.2 欠陥注入による検出能力の測定, AIによるレビュー層も対象とする, 事前の周知, 実装上の要求, 注入する欠陥の要件, 注入に気づいたときの手続, 演習の停止, 目的の限定 (+3 more)
 
-### Community 6676 - "publish"
-Cohesion: 0.25
-Nodes (9): cancel-in-progress, group, concurrency, publish, concurrency, environment, if, needs (+1 more)
+### Community 6676 - "deploy"
+Cohesion: 0.06
+Nodes (46): runs-on, steps, timeout-minutes, cancel-in-progress, group, concurrency, environment, if (+38 more)
 
 ### Community 6677 - "#313 外部調査 2: 版の付け方・改訂時の適合主張・適用の終了・他規格の引用"
 Cohesion: 0.22
@@ -36683,9 +36720,9 @@ Nodes (10): テーラリングの禁止事項, 入力: 5つの調整軸, 再テ�
 Cohesion: 0.15
 Nodes (13): AI のレビューで取り込む行の抜き取り(適用: AI のレビューで取り込む行の変更), AI の確認を独立した人の確認に数えません, 事後監査の手続(適用: 委任を適用した R3 の変更と、AI のレビューで取り込む行の変更。体制の規模によらない), 切替が成立する条件, 外部の確認者を高リスクの変更へ集中させる(適用: チーム規模 1〜2名), 委任・標準変更・AI自律レベル L3 は同じ変更種別を指す, 対象にできる変更の境界, 市場・顧客仮説の検証が成立しない場合 (+5 more)
 
-### Community 6688 - "steps"
-Cohesion: 0.43
-Nodes (8): steps, steps, steps, id, if, name, run, uses
+### Community 6688 - "SRC-1002.yaml"
+Cohesion: 0.04
+Nodes (48): access, accessed, authors, canonicalUrl, claims, evidenceKind, id, issues (+40 more)
 
 ### Community 6689 - "審議の入力: Issue #290 と、束ねた元 Issue の要点"
 Cohesion: 0.25
@@ -37059,13 +37096,13 @@ Nodes (8): verification, agent, date, humanChecked, mech, method, note, status
 Cohesion: 0.25
 Nodes (8): verification, agent, date, humanChecked, mech, method, note, status
 
-### Community 6782 - "deploy"
-Cohesion: 0.29
-Nodes (7): environment, if, needs, runs-on, name, url, deploy
+### Community 6782 - "SRC-1003.yaml"
+Cohesion: 0.04
+Nodes (48): access, accessed, authors, canonicalUrl, claims, evidenceKind, id, issues (+40 more)
 
-### Community 6783 - "with"
-Cohesion: 0.29
-Nodes (7): with, cache, fetch-depth, if-no-files-found, name, node-version, path
+### Community 6783 - "SRC-1004.yaml"
+Cohesion: 0.04
+Nodes (48): access, accessed, authors, canonicalUrl, claims, evidenceKind, id, issues (+40 more)
 
 ### Community 6784 - "会議体の議題(Issue #290 検査装置の総量)"
 Cohesion: 0.29
@@ -37107,9 +37144,9 @@ Nodes (6): files, of, path, reason, why, schemaVersion
 Cohesion: 0.33
 Nodes (4): セキュリティポリシー, 対象, 脆弱性の報告方法, サポート
 
-### Community 6794 - "permissions"
-Cohesion: 0.33
-Nodes (6): permissions, permissions, contents, id-token, pages, permissions
+### Community 6794 - "SRC-1005.yaml"
+Cohesion: 0.04
+Nodes (48): access, accessed, authors, canonicalUrl, claims, evidenceKind, id, issues (+40 more)
 
 ### Community 6795 - "会議体の議題(Issue #293 リポジトリ運営 — CI・配布)"
 Cohesion: 0.33
@@ -37179,9 +37216,9 @@ Nodes (7): 人員が足りない場合, 判定の記録と確認, 区分ごと�
 Cohesion: 0.33
 Nodes (6): 会議体と体制図の調整, 例1: スタートアップの PoC(2名・S0・標準品質・内製・CL0), 例2: 事業会社のグロース期プロダクト(8名・S2・高品質・内製・CL1), 例3: SIer の受託開発(15名・S2・規制業・受託受注側・CL2), 社会実装の段階の調整, 組み合わせ例(3つの典型)
 
-### Community 6812 - "env"
-Cohesion: 0.40
-Nodes (5): BASE, GH_TOKEN, IMPL_BASE_REF, REGRESS_OUT, env
+### Community 6812 - "SRC-1006.yaml"
+Cohesion: 0.04
+Nodes (48): access, accessed, authors, canonicalUrl, claims, evidenceKind, id, issues (+40 more)
 
 ### Community 6813 - "claims"
 Cohesion: 0.20
@@ -37976,8 +38013,8 @@ Cohesion: 0.09
 Nodes (22): R-1 営業・企画を席として置くか, R-2 顧客目線の常駐のセッション(AI の担い手を含む), R-3 軸D(受託)の受注側の営業と、発注側の価値責任者, R-4 記録, すり替えの経路と、塞ぐ手段, 反論されうる点, 反論されうる点, 反論されうる点 (+14 more)
 
 ### Community 7028 - "setup.mjs"
-Cohesion: 0.18
-Nodes (19): change(), clone(), commit(), DIR, git(), HERE, init(), LOG (+11 more)
+Cohesion: 0.19
+Nodes (20): change(), clone(), commit(), DIR, git(), HERE, init(), LOG (+12 more)
 
 ### Community 7029 - "Issue #418 外部調査 2: 逸脱の段階ごとの報告先と、報告者と決定者の分離"
 Cohesion: 0.08
@@ -38552,8 +38589,8 @@ Cohesion: 0.11
 Nodes (17): 10. pit-crew との関係, 1. 置き場と、課すもの・課さないもの, 2. 一致の読み方, 3. 記録の項目, 4. 偏りの統制, 5. 未測定の扱い, 6. 失効と見直し, 7. 適用範囲と採点者の位置づけ (+9 more)
 
 ### Community 7172 - "check-impl.mjs"
-Cohesion: 0.01
-Nodes (181): X-1 要修正 基準線のラチェットが、見出しの改名で素通りする(裁定 I-4 の目的が満たされない), 0.2 機械の決まり(今回足したもの), I-1 母集団, I-5 0 件(課さないと明記), 本意見書が確かめていないこと, 0. 結論の要約, 1. 実装者が申告した逸れの判定, 2. 指摘 (+173 more)
+Cohesion: 0.02
+Nodes (144): 0.2 機械の決まり(今回足したもの), I-1 母集団, 本意見書が確かめていないこと, X-11 試験の目印の確かめは容易に満たせる。`:ng` の定義が `machine` の定義と合わない, 1. 裁定ごとの変更, 2. 裁定からの逸れと理由, 3. 7 節の突合の結果, 4. 人が行うこと (+136 more)
 
 ### Community 7173 - "#401 会議体 委員「弁護」の意見書"
 Cohesion: 0.07
@@ -38568,8 +38605,8 @@ Cohesion: 0.08
 Nodes (23): 1.1 第1章 1.10 の全文(`src/content/docs/phase4-process-design/overview.md:343-392`), 1.2 第1章 1.3 の全文(`overview.md:60-80`), 1.3 1.4 の用語(`overview.md:138-140`), 1.4 附属書H H.8 の該当行(`src/content/docs/phase4-process-design/assurance-case.md:732-771`), 1.5 ADR-0029(`src/content/docs/adr/0029-shipping-approver-merge-exception.md`), 1.6 ADR-0068(`src/content/docs/adr/0068-start-of-application-and-conformance-claim.md`), 1.7 「版」「改訂」「適用の開始/終了」の用例(1.10 以外), 1. 現行の条項の全文 (+15 more)
 
 ### Community 7176 - "log"
-Cohesion: 0.11
-Nodes (19): log(), 6. 論点6: DISPOSITION.md の表示, 代案(行の文の案), 立場, 288 採用判断シートでの8回目の判定(2026-10-08、最終版・医療機器 8名 規制業 CL2)— 指摘(検証担当の報告を主担当が転記), 4回目の判定からの変化, 4回目の穴G〜M と、以後の巡で直した穴N〜V: 解消/未解消(実走), Q1〜Q18 の表(5要素 = 主張 / 範囲 / 根拠 / 証拠 / 限界と責任) (+11 more)
+Cohesion: 0.12
+Nodes (15): 288 採用判断シートでの8回目の判定(2026-10-08、最終版・医療機器 8名 規制業 CL2)— 指摘(検証担当の報告を主担当が転記), 4回目の判定からの変化, 4回目の穴G〜M と、以後の巡で直した穴N〜V: 解消/未解消(実走), Q1〜Q18 の表(5要素 = 主張 / 範囲 / 根拠 / 証拠 / 限界と責任), W【中・手引き】独立した安全性の評価の記録(CL2)の置き場が、リポジトリの記録の置き場に無い, X【低】承認レビューの本文が1語(LGTM)でも「挙動要約あり」に数える, Y【中】名簿から人を外すと、その人が行った承認・判定記録が独立した人の確認に数えられなくなる, Z【低・手引き】`[未測定]` の文に「期間」の語があるだけで「層1 の文と機械の判定の食い違い」と注記する (+7 more)
 
 ### Community 7177 - "推す案"
 Cohesion: 0.07
@@ -38768,8 +38805,8 @@ Cohesion: 0.18
 Nodes (10): 1. 数値の識別子の要求を維持し、すべての照合へ広げる, 2. 移行期間を置かない。写しの数値の識別子から移す, 3. 「リポジトリの外側で保守する」を性質の要求に改める, 4. リポジトリとの関係を持たないアカウントの承認を数えない, 5. 降ろす順序, コンテキスト, ステータス, 帰結 (+2 more)
 
 ### Community 7226 - "1.1 第8章 軸D の全文(逐語)"
-Cohesion: 0.20
-Nodes (10): 1.1 第8章 軸D の全文(逐語), 「保証の開示を納品ごとに受け渡す」(550〜560 行), 冒頭の表と本文(479〜500 行), 「判定をどちらの組織へ置くか」(502〜523 行), 「受け入れの速度を契約で合意する」(562〜568 行), 「受領する記録が保証するもの」(538〜548 行), 「強制層をどちらが所有するか」(525〜536 行), 「発注側に読解の帯域がない場合」(586〜596 行) (+2 more)
+Cohesion: 0.09
+Nodes (22): 1.1 第8章 軸D の全文(逐語), 1.2 #300 で軸D に入れた記述, 1.3 検収に対応づけた記述の全箇所, 1.4 附属書H の問15・問16(逐語), 1.5 議題に無い事実: テンプレ8(準拠テンプレート側)の第2節, 1.6 準拠テンプレートの受信箱は、組織の境界を区別しない, 1.7 関連する ADR(所在だけ), 1. 標準の現状(突合) (+14 more)
 
 ### Community 7227 - "R-3 担い手の識別にアカウントを含めるか"
 Cohesion: 0.20
@@ -38840,8 +38877,8 @@ Cohesion: 0.12
 Nodes (16): 1. 置き場の要求を「成立した記録を、記録を残さずには書き換えられない場所」へ改める, 2. 写しの正を欄で決める, 3. 署名の無い author の一致を判定記録の帰属に数えない, 4. 先取りを三重に塞ぎ、委任の判定が数える差し戻しを効力を持つ記録に加える, 5. 書き込める主体を限れないことを開示する, コンテキスト, ステータス, 反論されうる点 (+8 more)
 
 ### Community 7244 - "288 採用判断シートでの9回目の判定(2026-10-08、第8巡の修正後・金融系 5名 CL0 quality-high)— 指摘(検証担当の報告を主担当が転記)"
-Cohesion: 0.12
-Nodes (15): 288 採用判断シートでの9回目の判定(2026-10-08、第8巡の修正後・金融系 5名 CL0 quality-high)— 指摘(検証担当の報告を主担当が転記), 3回目の穴A〜F と、以後の巡の穴のうちこの設定に関わるものの維持, 7回目からの変化(穴W7〜Z7 の解消/未解消と、採用条件 (a)〜(f)), AA【中・手引き】`/pit` の同一人物の注記の文が、標準(ADR-0057 S50「拒否は採らない」)と `/process-change` の実際の挙動(受け付けた)に反する, AB【低・手引き】層1(`docs/quality-assurance-policy.md`)の改版のコミットが、記録の置き場の外の「製品の変更」として数えられる, AC【低・手引き】`env-check` の項目1「ルールセットの適用」は、全変更の要求(1 名)とだけ突合して「確認済み」と出し、コアの2名がルールセットでは強制されないことを言わない, Q1〜Q18 の表(5要素 = 主張 / 範囲 / 根拠 / 証拠 / 限界と責任), 冒頭 (+7 more)
+Cohesion: 0.13
+Nodes (14): 288 採用判断シートでの9回目の判定(2026-10-08、第8巡の修正後・金融系 5名 CL0 quality-high)— 指摘(検証担当の報告を主担当が転記), 3回目の穴A〜F と、以後の巡の穴のうちこの設定に関わるものの維持, 7回目からの変化(穴W7〜Z7 の解消/未解消と、採用条件 (a)〜(f)), AA【中・手引き】`/pit` の同一人物の注記の文が、標準(ADR-0057 S50「拒否は採らない」)と `/process-change` の実際の挙動(受け付けた)に反する, AB【低・手引き】層1(`docs/quality-assurance-policy.md`)の改版のコミットが、記録の置き場の外の「製品の変更」として数えられる, AC【低・手引き】`env-check` の項目1「ルールセットの適用」は、全変更の要求(1 名)とだけ突合して「確認済み」と出し、コアの2名がルールセットでは強制されないことを言わない, Q1〜Q18 の表(5要素 = 主張 / 範囲 / 根拠 / 証拠 / 限界と責任), 即時保留・不採用の8条件 (+6 more)
 
 ### Community 7245 - "#371 会議体 意見書 03: 品質監査(監査・品質保証部門)の立場"
 Cohesion: 0.08
@@ -39004,8 +39041,8 @@ Cohesion: 0.14
 Nodes (14): arxiv, checkedAt, contentType, crossref, dateMeta, finalUrl, fullText, httpStatus (+6 more)
 
 ### Community 7285 - "総論 — 9件を3つの型に分ける"
-Cohesion: 0.15
-Nodes (13): 1. 事業ステージは案件の自己申告であり、統制の解除条件にできない, #235: 軸B(事業ステージ)が統制の水準に効かない, 2. 有効化されるゲートの数は記録に残るが、強制層の有無は記録に残らない, 3. P-001 の事象1 は、ステージの問題ではない, 反対されうる点, 変更の総量, 実装形態, 根拠水準 (+5 more)
+Cohesion: 0.17
+Nodes (12): 1. 事業ステージは案件の自己申告であり、統制の解除条件にできない, #235: 軸B(事業ステージ)が統制の水準に効かない, 2. 有効化されるゲートの数は記録に残るが、強制層の有無は記録に残らない, 3. P-001 の事象1 は、ステージの問題ではない, 反対されうる点, 変更の総量, 実装形態, 根拠水準 (+4 more)
 
 ### Community 7286 - "#375 会議体 意見書: 規格の委員"
 Cohesion: 0.09
@@ -39140,8 +39177,8 @@ Cohesion: 0.09
 Nodes (21): 1.1 `pull_request` と `pull_request_target` の違い, 1.2 GitHub Security Lab "Preventing pwn requests", 1.3 必須の状態チェックの送り手の指定(expected source / integration_id), 1.4 ルールセットの「Require workflows to pass before merging」(ruleset workflows), 1.5 CODEOWNERS による `.github/workflows/` の保護と code owner レビュー必須, 1.6 「Require approval of the most recent reviewable push」, 1.7 プランと所有形態による利用可否, 1. GitHub の機能 (+13 more)
 
 ### Community 7319 - "Issue #309 調査: 受発注での指示の経路(発注側の判定者と受注側の担い手。37 号告示との関係)"
-Cohesion: 0.25
-Nodes (7): 0. 要約(論点ごと), 3.1 Issue の「決めること」と材料, 3.2 Issue に無いが、避けられない事実, 3. 論点の整理(材料の対応づけ), 5. 会議体への問い, 6. 確認できなかったこと, Issue #309 調査: 受発注での指示の経路(発注側の判定者と受注側の担い手。37 号告示との関係)
+Cohesion: 0.10
+Nodes (20): 0. 要約(論点ごと), 3.1 Issue の「決めること」と材料, 3.2 Issue に無いが、避けられない事実, 3. 論点の整理(材料の対応づけ), 4.1 論点 1: 指示の経路にどこまで触れるか, 4.2 論点 2: 検収の無い契約での読み替え, 4.3 どの案でも共通に要る手当て, 4. 選択肢 (+12 more)
 
 ### Community 7320 - "#367 会議体(軽) 委員1: 起案"
 Cohesion: 0.14
@@ -39523,9 +39560,9 @@ Nodes (6): extractedQuote, extractedValue, locator, note, verdict, c2
 Cohesion: 0.07
 Nodes (28): 1. 線の基準の目隠しの試験から(所見 2・3・4・18), 2. 所有者の方針との突合(所見 6・7), 3. 既存の決定との突合(所見 1・5・12・14), #474 独立の突合(1 巡目。全体), 4. 調査との突合(所見 9・11・15・17), 5. 内部の矛盾・抜け・最初に壊れる箇所(所見 8・10・13・16・19), 所見 10(中)移す順序で、最初に壊れる箇所, 所見 11(中)03 の見積もりの引き方 (+20 more)
 
-### Community 7415 - "Issue #439 起案・反論・裁定の案"
-Cohesion: 0.12
-Nodes (15): 1.1 合う Issue が無いと判断した理由と、起票の案, 1.2 IMPL-0174 の扱い(本件では決めない), 1.3 見直しの年月(`review=2026-11` の 2 件), 1. 起案: 担い手の付け替え(14 件), 3.1 付け替えについて, 3.2 検出について, 3. 反対の立場からの反論, 4.1 付け替え (+7 more)
+### Community 7415 - "2. 所見"
+Cohesion: 0.02
+Nodes (85): #333 直し(1巡目), ワークフローのシェルの確認(H-1), 実装を壊すと試験が落ちること(H-2・H-3), 所見ごとの対応, 流した試験, 確かめていない点(note へ書いた), 裁定に無い設計の変更の有無, 議長の変更の記録 (+77 more)
 
 ### Community 7416 - "#438 会議体(軽) 委員2: 反対の委員"
 Cohesion: 0.22
@@ -39544,8 +39581,8 @@ Cohesion: 0.08
 Nodes (23): 1.1 diff-cover(python 系。Cobertura・Clover・JaCoCo の XML、LCov), 1.2 Codecov の patch status, 1.3 Coveralls, 1.4 SonarQube の new code(Clean as You Code), 1.5 go の道具, 1.6 測れない・報告が無いときの既定の向き(まとめ), 1. 変更の範囲のカバレッジ(diff / patch coverage), 2. 既存の利用者に新しい失敗を課す検査を足すときの移行の実務 (+15 more)
 
 ### Community 7420 - "lib-r3.mjs"
-Cohesion: 0.02
-Nodes (124): #375 実行による確認: 名簿へ足すのと同じ変化点で任命すると記名が拒否される, p302 → 試作 a2(観測), まとめ: 内部調査 §6 の仮説の判定, テンプレートの試験(観測), 回帰スイート(観測), 回帰スイート全体(観測), 実行環境とコマンド, 根の場面と分けた経路(観測) (+116 more)
+Cohesion: 0.07
+Nodes (60): ADR-0092, ADR-0281, 7. 試作に見つけた欠陥, 立場, 4. 確かめて問題が無かった点, R-1 分け方(論点1), 1. 変えたもの, check (+52 more)
 
 ### Community 7421 - "#454 会議体 意見書: 品質監査"
 Cohesion: 0.12
@@ -39584,8 +39621,8 @@ Cohesion: 0.12
 Nodes (16): 1. 軽の2委員が一致した点, 2. 割れた点, 2巡目への裁定, 3. 重へ上げる, H-1 3.11.5 の機械検査(5 委員のうち4名が改めるべき。弁護は項目を残して範囲を開示する案), H-2 5.8.6 要求事項3 と隔離(5 委員とも、範囲を「人が確定した計画の対象パスの和」と「人が定めた計画外の置き場」に限る読みで一致。改めの要否で弁護だけが「現行の文言の内」), H-3 IMPL-0491, H-4 IMPL-0207 (+8 more)
 
 ### Community 7431 - "3. 論点ごとの詳細"
-Cohesion: 0.13
-Nodes (18): 3. 論点ごとの詳細, H-10 附属書E E.5, H-11 3.11.4 要求事項6, H-12 3.10.4 と `pre-review-automation.md`, H-13 5.6〜5.8 ほかの未マークの規範、IMPL-0095, H-14 範囲の外の発見, H-1 母集団, H-2 分類の単位と区分 (+10 more)
+Cohesion: 0.05
+Nodes (42): 1. 立場と、全体の見立て, 2. 判定の一覧表, 3. 論点ごとの詳細, 4. 他の委員に問いたいこと, H-10 附属書E E.5, H-11 3.11.4 要求事項6, H-12 3.10.4 と `pre-review-automation.md`, H-13 5.6〜5.8 ほかの未マークの規範、IMPL-0095 (+34 more)
 
 ### Community 7432 - "反対委員(#358)"
 Cohesion: 0.13
@@ -39884,8 +39921,8 @@ Cohesion: 0.14
 Nodes (13): 1. 準拠テンプレート template/, 2. 標準の本文, 3. 回帰の試験 scripts/regress/, #434 の実装の記録, 4.1 台本(`scratchpad/p434/probe-434.mjs`), 4.2 直す前のコードで落ちること, 4. 確かめたこと, 5. 採らなかった案・持ち越し (+5 more)
 
 ### Community 7507 - "1. 準拠テンプレートのアダプタの仕組み"
-Cohesion: 0.13
-Nodes (16): cfg(), read(), 1.1 構成の adapter の欄と読み込み, 1.2 python アダプタ(`adapters/python.json`), 1.3 対象の検出(`hasTarget`。`config.mjs` 2456 行), 1.4 `adapter.mjs` の順序, 1.5 setup-stack(`.github/actions/setup-stack/action.yml`), 1.6 カバレッジ(`coverage-check.mjs`) (+8 more)
+Cohesion: 0.22
+Nodes (10): cfg(), read(), 1.1 構成の adapter の欄と読み込み, 1.2 python アダプタ(`adapters/python.json`), 1.3 対象の検出(`hasTarget`。`config.mjs` 2456 行), 1.4 `adapter.mjs` の順序, 1.5 setup-stack(`.github/actions/setup-stack/action.yml`), 1.6 カバレッジ(`coverage-check.mjs`) (+2 more)
 
 ### Community 7508 - "2. 指摘"
 Cohesion: 0.15
@@ -39980,8 +40017,8 @@ Cohesion: 0.11
 Nodes (17): 1. 2委員の結論が重なる部分(重の審議へ、合意として渡す), 2. 2委員の結論が割れた部分(重へ上げる), 3. 議長の判断, 4. 採らない案(2委員がともに退けたもの), H-10: 実装の中で議長が加えた裁定, H-1(S-1): 誤っているのは ADR-0085 決定2 の go の句。ADR-0121 の「補う」の表の限定も誤りを引き継いでいる, H-2(S-2): 「テストのみの変更で失敗が解消」は分けて、静的な近似は名前どおりの表示として降ろす, H-3(S-3): 落ちることを期待する印の書式をテンプレートが定め、表示する。予期せず通った場合の失敗は枠組みごとに降ろす (+9 more)
 
 ### Community 7531 - "R-4 記録・開示・ADR"
-Cohesion: 0.06
-Nodes (32): #374 会議体 弁護の委員の意見, 4.1 保証の開示の項目2, 4.2 テンプレートの変化点の順位と既存の構成, 4.3 エンジンの試験(`scripts/test-tailoring-engine.mjs`), 4.4 本文・規則・道具の頁で直す箇所(突合の候補), 4.5 新しい ADR, 4.6 根拠水準(EV), 4.7 実装マーク(IMPL) (+24 more)
+Cohesion: 0.09
+Nodes (22): #374 会議体 弁護の委員の意見, 4.1 保証の開示の項目2, 4.2 テンプレートの変化点の順位と既存の構成, 4.3 エンジンの試験(`scripts/test-tailoring-engine.mjs`), 4.4 本文・規則・道具の頁で直す箇所(突合の候補), 4.5 新しい ADR, 4.6 根拠水準(EV), 4.7 実装マーク(IMPL) (+14 more)
 
 ### Community 7532 - "議長の裁定(#363 python アダプタの前提と、複数のスタックを持つリポジトリ)"
 Cohesion: 0.25
@@ -40979,13 +41016,13 @@ Nodes (13): ADR-0004, ADR-0010, activitySchema, adjustmentSchema, collections, p
 Cohesion: 0.14
 Nodes (13): 0. 先に認める点(何もしない案の損失), 1. 事象(1) 置き場と保持, 2. 事象(2) 保持切れと未実施の区別, #333 反対の委員の意見, 3. 事象(3) coverage の取り込み, 4. 事象(4) 「検証方法と結果」の文の写しと改変の検出, 5. 採る場合に付ける条件と開示(まとめ), 6. 重への上げ方 (+5 more)
 
-### Community 7790 - "0020-process-model-belongs-to-phase4.md"
-Cohesion: 0.33
-Nodes (5): コンテキスト, ステータス, 影響, 検討した選択肢, 決定
+### Community 7790 - "ProcessPhase.astro"
+Cohesion: 0.14
+Nodes (15): diagram, exitGates, roleName, seg, コンテキスト, ステータス, 影響, 検討した選択肢 (+7 more)
 
 ### Community 7791 - "5.4 次セッションへの引き継ぎ（2026-08-06 時点・最新）"
-Cohesion: 0.14
-Nodes (14): #129 で確定した設計（後続で覆さないこと）, #130 で確定した設計（後続で覆さないこと）, #132 で確定した設計（後続で覆さないこと）, #133 で確定した設計（後続で覆さないこと）, #140・#131 で確定した語彙（以降は必ずこれに従う）, #141 で判明した重要な訂正（引用しないこと・引用すること）, #142 で変わった URL（重要）, #143 で確定した設計（後続で覆さないこと） (+6 more)
+Cohesion: 0.15
+Nodes (13): #129 で確定した設計（後続で覆さないこと）, #130 で確定した設計（後続で覆さないこと）, #132 で確定した設計（後続で覆さないこと）, #133 で確定した設計（後続で覆さないこと）, #140・#131 で確定した語彙（以降は必ずこれに従う）, #141 で判明した重要な訂正（引用しないこと・引用すること）, #143 で確定した設計（後続で覆さないこと）, 5.4 次セッションへの引き継ぎ（2026-08-06 時点・最新） (+5 more)
 
 ### Community 7792 - "#351 受付と内部の調査(2026-11-17。標準の本文・template は未変更)"
 Cohesion: 0.11
@@ -41084,8 +41121,8 @@ Cohesion: 0.10
 Nodes (19): 1.1 当たらないと決める案(推す案 A'), 1.2 当たると決める案(C)への反対, 1.3 区分の欠け(K-1)は弁護しない, 1. 例外承認は「逸脱」に当たるか, 2.1 開示を足す案(B・E)への反対, 2.2 現行の開示の場は足りているか, 2.3 弁護しない点: 主張が単独で出回る(K-3), 2. 開示させるか(B 案の検討) (+11 more)
 
 ### Community 7816 - "process-diagrams.ts"
-Cohesion: 0.07
-Nodes (34): @astrojs/starlight@^0.42.8, @astrojs/starlight, roleName, seg, wpName, categoryLabel, diagram, roleName (+26 more)
+Cohesion: 0.15
+Nodes (8): categoryLabel, diagram, roleName, seg, PROCESS_MODEL_ID, ADR-0006, ADR-0007, ADR-0020
 
 ### Community 7817 - "1. 規定ごとの起案"
 Cohesion: 0.11
@@ -41620,16 +41657,16 @@ Cohesion: 0.40
 Nodes (4): 受け入れ条件, 対象のマーク(23 件), 準拠テンプレートに及ぶこと, 背景
 
 ### Community 7953 - "1. 項目ごとの現状・突合・改め"
-Cohesion: 0.12
-Nodes (16): 0. 受付(審議の重さ), 1.1 IMPL-0954 の集約の側(#443), 1.2 IMPL-0761 CL2 以上の F.7 の記録を G-7 の判定基準にする(#445), 1.3 IMPL-0771 差し戻し基準を持たないゲートを作らない(#445), 1.4 IMPL-0630 7.9.5 の枠(#445。Q1=N), 1.5 G-5 の段(IMPL-0763・0836・0930・0931。B22・ADR-0224), 1.6 #326 の 326-A・326-B と IMPL-0145, 1.7 D-0 節5 の 3.9.1 の引用の範囲(#445 の 2026-11-18 のコメント。編集) (+8 more)
+Cohesion: 0.11
+Nodes (17): 0. 受付(審議の重さ), 1.1 IMPL-0954 の集約の側(#443), 1.2 IMPL-0761 CL2 以上の F.7 の記録を G-7 の判定基準にする(#445), 1.3 IMPL-0771 差し戻し基準を持たないゲートを作らない(#445), 1.4 IMPL-0630 7.9.5 の枠(#445。Q1=N), 1.5 G-5 の段(IMPL-0763・0836・0930・0931。B22・ADR-0224), 1.6 #326 の 326-A・326-B と IMPL-0145, 1.7 D-0 節5 の 3.9.1 の引用の範囲(#445 の 2026-11-18 のコメント。編集) (+9 more)
 
 ### Community 7954 - "束 A の独立の突合 1巡目を受けた裁定(Issue #324。束 B5 の議長。2026-11-15)"
 Cohesion: 0.40
 Nodes (4): 1. 所見への裁定, 2. `pending` に残った節への裁定(decision.md 2章 #4), 3. 採らない案(まとめ), 束 A の独立の突合 1巡目を受けた裁定(Issue #324。束 B5 の議長。2026-11-15)
 
 ### Community 7955 - "1. 所見"
-Cohesion: 0.11
-Nodes (18): 0. 実行で確かめたこと, 1. 所見, 2. 所見の無い観点, #355 束4 独立の突合 1巡目(全体)(2026-11-15), 3. 確かめていないこと, R1-01【高】強制層・構成だけの変更が「文書だけの変更」として数えられ、比からも消える, R1-02【中】gh で読めない PR は観測の母数から消え、節は「取れなかった 0 件」と出す, R1-03【中】IMPL-0048 の試験は「結果が未記入・判定の値でない」記録を固定していない (+10 more)
+Cohesion: 0.10
+Nodes (19): 0. 実行で確かめたこと, 1. 所見, 2. 所見の無い観点, #355 束4 独立の突合 1巡目(全体)(2026-11-15), 3. 確かめていないこと, R1-01【高】強制層・構成だけの変更が「文書だけの変更」として数えられ、比からも消える, R1-02【中】gh で読めない PR は観測の母数から消え、節は「取れなかった 0 件」と出す, R1-03【中】IMPL-0048 の試験は「結果が未記入・判定の値でない」記録を固定していない (+11 more)
 
 ### Community 7956 - "束 B の独立の突合 1巡目を受けた裁定(Issue #324。束 B5 の議長。2026-11-15)"
 Cohesion: 0.50
@@ -41659,9 +41696,9 @@ Nodes (15): 0. 結論, 1. 実行で確かめたこと, 2. 所見, 3. 裁定の�
 Cohesion: 0.67
 Nodes (3): 要求事項6, ids, status
 
-### Community 7967 - "3. 論点ごとの詳細"
-Cohesion: 0.03
-Nodes (57): 1. 立場と、全体の見立て, 2. 判定の一覧表, 3. 論点ごとの詳細, 4. 他の委員に問いたいこと, E-10 (a) の残る隙間, E-11 (c) を横断の要求にするか(#275 原則5), E-12 (b) 当てはまらない項目を外す規定を採るか, E-13 範囲外の誤り (+49 more)
+### Community 7967 - "調査: 「escape clause」の意味と、基準が言い訳に転用されるパターンの扱い — Issue #290(#269 の残り)・#275 原則5"
+Cohesion: 0.09
+Nodes (21): 0. 要約(10 行), 1.1 (a) 要求文の中の逃げ道の句 — 既にある規範(逐語), 1.2 (b) 当てはまらない項目を外す規定 — 既にある形(逐語), 1.3 (c) 基準が言い訳に転用されるパターン — 起票の文言, 1.4 (c) の個別の歯止め(逐語。「〜を理由に緩めない」型), 1.5 関係する既存の決定(蒸し返さない前提), 1. 標準の現状(突合), 2.1 (a) 要求文の逃げ道の句 (+13 more)
 
 ### Community 7974 - "1. 内部の現状"
 Cohesion: 0.12
@@ -41901,7 +41938,7 @@ Nodes (5): #351 独立の突合(1巡目・全体)の所見(2026-11-17), ed-1 表
 
 ### Community 8033 - "decision-refs.mjs"
 Cohesion: 0.05
-Nodes (48): ADR-0036, ADR-0078, 0. 確かめ方の前提, 2. 項目ごとの結果, 3. 流せなかった確認, Issue #439 独立の突合 1巡目(全体、2026-11-15), 項目1 裁定どおりか, 項目2 実行で確かめる (+40 more)
+Nodes (50): ADR-0036, ADR-0078, 独立の突合(#427 / ADR-0105), 確かめて問題が無かったこと, 0. 確かめ方の前提, 2. 項目ごとの結果, 3. 流せなかった確認, Issue #439 独立の突合 1巡目(全体、2026-11-15) (+42 more)
 
 ### Community 8034 - "0138-handover-items-and-decision-fields-checks.md"
 Cohesion: 0.15
@@ -42200,8 +42237,8 @@ Cohesion: 0.12
 Nodes (15): Issue #440 委員「規格」の意見(重。2026-11-17), 採らない案(規格の立場から), 最大の懸念と議長へ, 検査17(定める・課す)の振り分け, 横断の所見(規格の作法), 確認の水準(先に開示する), 結論(論点ごとの一言), 重-1 本番稼働中の安全関連システムへの故障挿入 (+7 more)
 
 ### Community 8141 - "1. 論点ごと"
-Cohesion: 0.20
-Nodes (10): 1. 論点ごと, 重-1 本番稼働中の安全関連システムへ故障を挿入しない(安全), 重-2 RRS3 でリスクを下げてはならない(安全), 重-3 情報の提供は RRS1・RRS2 を尽くして残る部分にだけ適用する(安全), 重-4 段階的な開示と対比を唯一の防御としない, 重-5 滞留期間とゲート滞留時間を同じ指標として集計しない, 重-6 市場規模の欄を設けない, 重-7 応答に対する報奨を設けない (+2 more)
+Cohesion: 0.12
+Nodes (15): 0. 先に読む(横断の所見), 1. 論点ごと, 2. 検査17 の動詞を「定める・課す」へ広げる振り分け, 3. 準拠テンプレート(template/)の写し 4 件の所在(読むだけ。触らない), 4. 会議体へ渡す要点, 重-1 本番稼働中の安全関連システムへ故障を挿入しない(安全), 重-2 RRS3 でリスクを下げてはならない(安全), 重-3 情報の提供は RRS1・RRS2 を尽くして残る部分にだけ適用する(安全) (+7 more)
 
 ### Community 8142 - "#355 束2 議長の裁定の案(重。IMPL-0045・0044・0046・0548・0042・0136・0981)"
 Cohesion: 0.07
@@ -42615,9 +42652,9 @@ Nodes (3): ids, arxiv, doi
 Cohesion: 0.67
 Nodes (3): foundBy, cluster, query
 
-### Community 8260 - "on"
-Cohesion: 0.40
-Nodes (5): on, pull_request, push, workflow_dispatch, branches
+### Community 8260 - "SRC-1007.yaml"
+Cohesion: 0.04
+Nodes (48): access, accessed, authors, canonicalUrl, claims, evidenceKind, id, issues (+40 more)
 
 ### Community 8261 - "1. 項目ごとの裁定の案"
 Cohesion: 0.09
@@ -42937,7 +42974,7 @@ Nodes (5): `impl:issues`, 回帰(WSL・node v26.13.1・LF の写し・npm ci 後
 
 ### Community 8347 - "ci-gates.md"
 Cohesion: 0.12
-Nodes (15): ゲートの前提条件を機械検査する(D-0 の統制), デプロイゲート, 「人が毎回指摘すること」を CI へ移す運用, 全社の統制を開発組織へ反映する順序の例, 出荷判定(G-7)エビデンスの自動集約, 判定基準との対応(機械が確かめる範囲と、人が突合する範囲), 委任の該当の判定とマージの経路, 実装の制約 (+7 more)
+Nodes (15): G-5(自動検証)のパイプライン構成, PR 単位の検査(pr-rules), ゲートの前提条件を機械検査する(D-0 の統制), デプロイゲート, 「人が毎回指摘すること」を CI へ移す運用, 依存の追加を PR の記述へ出力する, 全社の統制を開発組織へ反映する順序の例, 承認記録を監査証跡として成立させる (+7 more)
 
 ### Community 8348 - "所見"
 Cohesion: 0.11
@@ -43187,9 +43224,9 @@ Nodes (17): 0. 現場の見立て(先に結論), 1. 所有者の方針の3問, (
 Cohesion: 0.11
 Nodes (17): 0. 結論の要約(事実だけ。含意は各問の節), 1.1 事実, 1.2 案 A/B/C への含意, 1.3 確かさ, 1. 問1: 製品の実務(2026-11-17 時点), 2.1 事実, 2.2 案 A/B/C への含意, 2.3 確かさ (+9 more)
 
-### Community 8419 - "regress/suite/lib.mjs"
-Cohesion: 0.01
-Nodes (274): ADR-0075, ADR-0085, ADR-0092, ADR-0109, ADR-0110, ADR-0120, ADR-0123, ADR-0126 (+266 more)
+### Community 8419 - "regress/suite/verify-n.mjs"
+Cohesion: 0.03
+Nodes (53): ADR-0075, { check, refused, accepted, fixes, done }, init(), ADR-0113, ADR-0171, PEOPLE, reset(), SEATS3 (+45 more)
 
 ### Community 8420 - "#448 へのコメント案(束 B16)"
 Cohesion: 0.29
@@ -44065,7 +44102,7 @@ Nodes (4): 変えたファイル, 実装の記録: #340 要求事項5 の L2 へ
 
 ### Community 8685 - "test-plan-issues.mjs"
 Cohesion: 0.04
-Nodes (75): 0. impl-plan-issues の仕組み(確かめたこと), 1. IMPL-0120(適用の表明に併記する事項の様式), 2. IMPL-0309(同じ案件で適用を再開する経路), #354 の残り3マーク(IMPL-0120・IMPL-0309・IMPL-0986)の起案(束 B12・軽・起案委員), 3. IMPL-0986(配備の資格情報を参照に結び付けていない構成), 4. 新 ADR(案。番号は議長が付ける。現在の最後は 0156 なので 0157), 5. 緑になるか, 1. 所見 (+67 more)
+Nodes (72): 0. impl-plan-issues の仕組み(確かめたこと), 1. IMPL-0120(適用の表明に併記する事項の様式), 2. IMPL-0309(同じ案件で適用を再開する経路), #354 の残り3マーク(IMPL-0120・IMPL-0309・IMPL-0986)の起案(束 B12・軽・起案委員), 3. IMPL-0986(配備の資格情報を参照に結び付けていない構成), 4. 新 ADR(案。番号は議長が付ける。現在の最後は 0156 なので 0157), 5. 緑になるか, 1. 所見 (+64 more)
 
 ### Community 8686 - "束 B22 — 受付(議長、2026-11-19)"
 Cohesion: 0.33
@@ -44631,9 +44668,9 @@ Nodes (6): 1. U5 2巡目の直し(ruling-u5-fix2.md), 2. 載せ直し, 3. 番号
 Cohesion: 0.29
 Nodes (6): 作業物, 再現, 原因の分類: (a) 本束の実装の欠陥(ただし直す場所が B29 の保護の対象), 回帰の落ち(通常の実行)の原因の調査(束 B28), 直さなかった理由と議長へ返す点, 落ちたもの
 
-### Community 8847 - "regress/suite/unit.mjs"
-Cohesion: 0.12
-Nodes (14): TPL, appended, base, c, cfg, { check, done, fixes }, cut, dcfg (+6 more)
+### Community 8847 - "regress/suite/lib.mjs"
+Cohesion: 0.04
+Nodes (48): ADR-0221, 1.1 R-1〜R-7, 1.2 7.5 節, 1.3 ほかの `refused` の場面の網羅(7.5 J-5), 1.4 898 行と 900 件の差, 1. 裁定の各項目と実装の対応, 回帰スイート(観測), BASE_FIXES (+40 more)
 
 ### Community 8848 - "SRC-0773.yaml"
 Cohesion: 0.07
@@ -44780,8 +44817,8 @@ Cohesion: 0.10
 Nodes (20): 1.1 案 1(明文にしない): 採らない, 1.2 案 3(3 層の表示だけ): 採らない, 1.3 案 2(所有者の案): 線として採る。ただし 2 点を足す, 1.4 案 4(検査の向きを逆にする): 骨子を採る, 1.5 案 2 と案 4 のどちらが所有者の方針をよく実現するか, 1. 各案への賛否, 2.1 問い(5 問), 2.2 当てはめの試験(本文の規定 11 件) (+12 more)
 
 ### Community 8899 - "check-scope.mjs"
-Cohesion: 0.02
-Nodes (83): ADR-0049, 10. 棚卸しの入力(IMPL-0145), 11. IMPL-0497(是正の記録の欠け), 12. 「コア機能」の定義の二重(コメント1), 13. 抑止・却下が検査を外す変更に当たるか(コメント2), 14. 1.10.2 と H.8 の文の型, 15. マークの付け替え, 1. scope-exempt の残骸と reason (+75 more)
+Cohesion: 0.03
+Nodes (74): ADR-0049, 10. 棚卸しの入力(IMPL-0145), 11. IMPL-0497(是正の記録の欠け), 12. 「コア機能」の定義の二重(コメント1), 13. 抑止・却下が検査を外す変更に当たるか(コメント2), 14. 1.10.2 と H.8 の文の型, 15. マークの付け替え, 1. scope-exempt の残骸と reason (+66 more)
 
 ### Community 8900 - "#361 受付(束 B34、2026-11-26)"
 Cohesion: 0.18
@@ -44791,9 +44828,9 @@ Nodes (10): 1. 受付で見つけた食い違い(編集の指摘。本文の意�
 Cohesion: 0.18
 Nodes (10): 1. 実装した裁定の項目と残り, 2. R-1 の切り分け(WSL ubuntu、node 26.13.1、LF の写し), #361・#452 実装の記録(束 B34、2026-11-26), 3. 未特定として開示するもの, 4. R-9 template に check-pr が掛かるか, 5. 突合と開示, 6. 仮の番号, 7. template のコミット(b34、base は origin/main d5d2d86) (+2 more)
 
-### Community 8902 - "所見"
-Cohesion: 0.15
-Nodes (12): H-1(高): 閾値を変える種別 settings が「構成の変更なし」と出て、変化点の記録も no-change になる, L-1(低): 初期化の出力に閾値の未設定の警告が無い, L-2(低): 「閾値を入れると契約検査が閾値の問題で落ちない」の検査が、出力に文が無いことしか見ない, L-3(低): 一度入れた閾値を外す(未設定へ戻す)経路が無い, L-4(低): PROCESS-PROFILE.md に閾値が出ない, M-1(中): settings.md の「下げるのは緩める向き」と、生成器の扱いが合わない, 作業物, 所見 (+4 more)
+### Community 8902 - "regress/suite/matrix-sweep.mjs"
+Cohesion: 0.06
+Nodes (26): ADR-0224, H-1(高): 閾値を変える種別 settings が「構成の変更なし」と出て、変化点の記録も no-change になる, L-1(低): 初期化の出力に閾値の未設定の警告が無い, L-2(低): 「閾値を入れると契約検査が閾値の問題で落ちない」の検査が、出力に文が無いことしか見ない, L-3(低): 一度入れた閾値を外す(未設定へ戻す)経路が無い, L-4(低): PROCESS-PROFILE.md に閾値が出ない, M-1(中): settings.md の「下げるのは緩める向き」と、生成器の扱いが合わない, 作業物 (+18 more)
 
 ### Community 8903 - "2. 所見"
 Cohesion: 0.18
@@ -44836,8 +44873,8 @@ Cohesion: 0.09
 Nodes (22): 0. 先に結論, 1. 先に答える: 追跡を読むのは誰で、いつか(現場の前提), 2. 論点1: 一続きの追跡, 3. 論点2: 「何を調査したか」の範囲, #457 再審議 会議体 意見(現場委員)(2026-11-27), 4. 論点3: モデルの版, 5. 最も重い懸念, 6. 議長への勧め (+14 more)
 
 ### Community 8913 - "低"
-Cohesion: 0.07
-Nodes (26): X-10 #426 の本文が、IMPL-0410・0411 と 3.12.13 を受け入れ条件に持たない, X-11 未測定の受容の記録先と表示先が書かれていない, X-12 一致の読み方(組織が定める値)の記録先が書かれていない, X-13 採点のモデルの行で、依存先の一覧の「退出の予行を最後に行った日」の扱いが定まらない, X-14 要求事項3 の「無作為または層別の無作為で選ぶ」は裁定に無い義務である, X-15 「採点者どうしの判定が割れた事例」の主体が曖昧, X-16 ADR-0105 の細部, X-17 IMPL-0411 の降ろし先 process-change-skill が、記録を読む側と一致しない (+18 more)
+Cohesion: 0.08
+Nodes (24): X-10 #426 の本文が、IMPL-0410・0411 と 3.12.13 を受け入れ条件に持たない, X-11 未測定の受容の記録先と表示先が書かれていない, X-12 一致の読み方(組織が定める値)の記録先が書かれていない, X-13 採点のモデルの行で、依存先の一覧の「退出の予行を最後に行った日」の扱いが定まらない, X-14 要求事項3 の「無作為または層別の無作為で選ぶ」は裁定に無い義務である, X-15 「採点者どうしの判定が割れた事例」の主体が曖昧, X-16 ADR-0105 の細部, X-17 IMPL-0411 の降ろし先 process-change-skill が、記録を読む側と一致しない (+16 more)
 
 ### Community 8914 - "決定"
 Cohesion: 0.12
@@ -44936,8 +44973,8 @@ Cohesion: 0.11
 Nodes (17): #459・#460 独立の突合 1巡目(全体)(2026-11-27), ed, H-1 効力を持つ記録の裏づけの列挙に、組織の決裁の仕組みの経路が無い(裁定の漏れ), H-2 「氏名・日付の欄を求めない」と書いた注記と、同じ標準の様式に残る人が記入する欄が食い違う。しかも未達の表示が無い, L-1 性質の列挙が番号付きでないのに、「性質1〜5」「性質2・4」と番号で引く, L-2 adoption-guide の性質の言い換えが4つしかない, L-3 IMPL-1041〜1043 を manual にした扱いは規則に合う。ただし「確かめる者」が、実装が無い間は確かめられない者になっている, L-4 ADR-0264 に、gate-criteria の既存の差し替え条件(名前の一致へ戻さない向きの見直し)との関係が書かれていない (+9 more)
 
 ### Community 8951 - "ref_node_fs"
-Cohesion: 0.01
-Nodes (117): normalized, relative, repoRoot, res, yaml, APPOINTER, BASE, BASIS (+109 more)
+Cohesion: 0.02
+Nodes (98): normalized, relative, repoRoot, res, APPOINTER, BASE, BASIS, HERE (+90 more)
 
 ### Community 8952 - "#456 裁定の案(議長の案。2委員の会議体へ出す)"
 Cohesion: 0.13
@@ -46553,7 +46590,7 @@ Nodes (24): 10. 規則を置く・広げるのは統制を緩める向きの変�
 
 ### Community 9382 - "#355 束1 議長の裁定の案(IMPL-0043・IMPL-0132・IMPL-0042)"
 Cohesion: 0.05
-Nodes (36): 0. 実行で確かめたこと(WSL、node v26.13.1。template は WSL のホームへ clone した写し。試作は scratchpad の `b1proto.mjs`), 1.1 IMPL-0043: 第3の形を採る(基準は出荷判定者の判定として降ろす。機械は未記入の検出までを別の文・別のマークで持つ), 1.2 IMPL-0132: 3検査を `delivered check=machine` にする。初期セルの比較を採る。「前の記録との一致」は所見として出し、別のマークで manual, 1.3 IMPL-0042: 束2(重)へ移す。この束では note と `review=` だけを直す, 1.4 反対委員の注文(presence と完備): この束の裁定の記録と ADR-0138 に留める。規約は直さない, 1.5 重へ上げる点, 1. 裁定, 2. 採らない案と理由 (+28 more)
+Nodes (35): 0. 実行で確かめたこと(WSL、node v26.13.1。template は WSL のホームへ clone した写し。試作は scratchpad の `b1proto.mjs`), 1.1 IMPL-0043: 第3の形を採る(基準は出荷判定者の判定として降ろす。機械は未記入の検出までを別の文・別のマークで持つ), 1.2 IMPL-0132: 3検査を `delivered check=machine` にする。初期セルの比較を採る。「前の記録との一致」は所見として出し、別のマークで manual, 1.3 IMPL-0042: 束2(重)へ移す。この束では note と `review=` だけを直す, 1.4 反対委員の注文(presence と完備): この束の裁定の記録と ADR-0138 に留める。規約は直さない, 1.5 重へ上げる点, 1. 裁定, 2. 採らない案と理由 (+27 more)
 
 ### Community 9383 - "#457 再審議: 受付と内部の調査(2026-11-27)"
 Cohesion: 0.20
@@ -46575,9 +46612,9 @@ Nodes (18): #474 段 1 反対の委員の意見, (a) 裁定 §5.4 との食い�
 Cohesion: 0.09
 Nodes (21): 0. 結論の先出し(事実のみ。判断は会議体), 1. 資料ごとの記録, 2. 標準 H.4 条件4 との違い(事実の整理。判断はしない), 3. 論点への含意(支える証拠と、支えない・逆の証拠), #464(人へ渡す情報を絞る・順位づける・まとめる), #466 外部の調査(追加): Anthropic の公開の実務, 4. 取得できなかったもの・限界, A-01 Code Review(Claude Code Docs) (+13 more)
 
-### Community 9388 - "test-check-ci-wiring.mjs"
-Cohesion: 0.01
-Nodes (162): ADR-0040, ADR-0058, J-3 検査の対象・入力が無いとき, X-10 軽 委任の実装の表の「次行」が別の行を指す, X-11 軽 compute-strategy の新しい文が、判定の材料を基底から読むことを一般化している, X-12 軽 登録簿の区分: デプロイゲートの親の節を「説明」とした, X-13 軽 `build-template-kb.mjs` は template/ が無いとき失敗しない(反映の記録の確認が偽), X-14 軽 git-strategy の1名の行の重複 (+154 more)
+### Community 9388 - "inputs.mjs"
+Cohesion: 0.03
+Nodes (79): ADR-0040, J-3 検査の対象・入力が無いとき, X-13 軽 `build-template-kb.mjs` は template/ が無いとき失敗しない(反映の記録の確認が偽), 0.1 番号, 0.2 マージの前提(利用者へ伝えること), 0.3 管理者の設定(利用者が設定画面で行う。AI は行わない), 0.4 Issue に書くこと, 0. 次の担当へ引き継ぐこと (+71 more)
 
 ### Community 9389 - "0268-failure-projection-row-provenance-disclosed-without-occurrence-evidence-column.md"
 Cohesion: 0.25
@@ -46684,8 +46721,8 @@ Cohesion: 0.12
 Nodes (16): 1.1 案R(条件つき賛成), 1.2 事後へ移して信頼性が落ちる場面(表は §3), 1.3 所有者の 3 つの例外の受け方, 1.4 H.4 条件4 — **維持する。条件の文言は変えない**, 1.5 値の案(proposal-04), 1.6 起草の案の誤り・漏れ(所在つき), 1. 見解, 2. ADR の割り当て(本数は最小) (+8 more)
 
 ### Community 9418 - "check-stage-table.mjs"
-Cohesion: 0.03
-Nodes (82): ADR-0065, 1. 確かめて食い違いが無かった点, 2. 所見, 3. 閉じ方, Issue #353 準拠テンプレートの7項目 独立の突合 2巡目(直した差分だけ。2026-11-17), L2-1(低) 閉じた値でない状態の行は、期限内なら欠落に出ない。IMPL-0574 の note は条件をつけずに「欠落に出す」と書く, L2-2(低) 連鎖では、元の行が直接名指した行だけを見る。外し方は欠落の文に書かれていない。期限前の承認し直しを重ねると未回収を多く数える, L2-3(低) 対象の一致は表記の正規化(空白・NFKC・小文字)だけで比べる。`PR #14` と `#14` は一致しない (+74 more)
+Cohesion: 0.06
+Nodes (41): 1. 規則データとエンジンの試験, 2. 升の表記とエンジンの出力の突合、中身の無い「簡略」の検査, #374 の実装の記録, 3. 標準の本文, 4. 準拠テンプレート template/, 5. 副次の所見(集約が G-6 の範囲 core-only を読まない)と S0 の前提3 — 食い違いあり。直していない, 6. 回帰スイートの期待値, 7. 試験の結果 (+33 more)
 
 ### Community 9419 - "1. 所見"
 Cohesion: 0.12
@@ -47051,9 +47088,9 @@ Nodes (5): #467 独立の突合 1 巡目(全体)(2026-11-27), 所見, 流した�
 Cohesion: 0.33
 Nodes (5): #467 独立の突合 2 巡目(直した差分だけ)(2026-11-27), V-01〜V-20 の判定, 新しい所見, 流した検査と結果, 結論
 
-### Community 9510 - "implementation-marking.md"
-Cohesion: 0.15
-Nodes (12): `machine` の要件, `presence` の単位, 何を追跡するか, 書式, 検査の対象, 検査の手段, 検査の限界, 準拠テンプレートのスキルの文 (+4 more)
+### Community 9510 - "SRC-1008.yaml"
+Cohesion: 0.04
+Nodes (48): access, accessed, authors, canonicalUrl, claims, evidenceKind, id, issues (+40 more)
 
 ### Community 9511 - "#470 議長の裁定(所有者の回答 1 を受けた設計。2026-11-28)"
 Cohesion: 0.09
@@ -47200,8 +47237,8 @@ Cohesion: 0.25
 Nodes (7): 1. 変えた所, 2. ADR-0275 の決定の箇条, 3. マーク, 4. 決定と食い違った所・書かなかった所, 5. 未確認の点・議長が見る点, 6. コミット, 段 D2 の後半(template の手順と様式の文)と段 E2(ADR-0275 と標準の本文)— 実装の結果
 
 ### Community 9547 - "changed-scenes.mjs"
-Cohesion: 0.05
-Nodes (35): 1. 裁定, 2.1 論点1, 2.2 論点2 で合否にしない理由, 2.3 2-B の条件を改めた理由(実物を読んで分かったこと), 2.4 ADR を新設しない理由, 2. 理由, #334 議長の裁定の案, 3. 採らない案と理由 (+27 more)
+Cohesion: 0.04
+Nodes (41): name, on, pull_request, push, workflow_dispatch, branches, 1. 裁定, 2.1 論点1 (+33 more)
 
 ### Community 9548 - "#474 委員の意見: 規格の委員"
 Cohesion: 0.17
@@ -47295,9 +47332,9 @@ Nodes (5): #474 受付(審議の重さの決定), 受付の 3 つの問い(2026-
 Cohesion: 0.04
 Nodes (46): access, accessed, canonicalUrl, claims, evidenceKind, id, issues, locator (+38 more)
 
-### Community 9571 - "2. 所見"
-Cohesion: 0.17
-Nodes (12): 2. 所見, H2-1(高・統制の弱化。直しが入れた)verify の一式の検査が、PR の側の一覧の形で落ちると、黙って通る, H2-2(高・表示と実態)「前回なし」に見た場所と理由を添える、は品質レポートに出ない, L2-1(低)IMPL-0522 の `test=` が指す試験は、note が言う「手順の本文を偽の gh で動かす」試験ではない, L2-2(低)`test-g5-missing.mjs` の通しは、git の作業ツリーの外では落ちる, L2-3(低)基底ブランチに形の壊れた一覧が1つあると、`previous` が落ち、読める写しも読まない, L2-4(低)ADR-0135 決定2 の前置き「採用者に求めることは次の3点です」が、直した後の箇条と合わない, M2-1(中・表示)`retention-days` の明示をやめた後の、古い文が2か所に残る (+4 more)
+### Community 9571 - "fix288-tpl2/suite/scenarios.mjs"
+Cohesion: 0.05
+Nodes (37): addRule, before, blockedChange, { check, refused, accepted, done }, CLAUDE_D, cls, DELEGATE_DEV, digest (+29 more)
 
 ### Community 9572 - "AI レビューの記録と監督の実務装置(2026-11 時点)"
 Cohesion: 0.06
@@ -47417,7 +47454,7 @@ Nodes (13): 1 巡目の所見ごとの結果, 3 巡目を行わないので、�
 
 ### Community 9601 - "1. 裁定ごとの記録"
 Cohesion: 0.06
-Nodes (32): 0.1 番号, 0.3 見出しを改める・節を足すとき, 0. 次の担当へ引き継ぐこと, 1. 裁定ごとの記録, 2. 番号の割り当て(この担当が使ったもの), 3. 変更したファイル, 4.1 検査と試験の結果(突合の前), 4. 棚卸しの件数(2026-10-23、台帳の冒頭と同じ) (+24 more)
+Nodes (33): 0.1 番号, 0.3 見出しを改める・節を足すとき, 0. 次の担当へ引き継ぐこと, 1. 裁定ごとの記録, 2. 番号の割り当て(この担当が使ったもの), 3. 変更したファイル, 4.1 検査と試験の結果(突合の前), 4. 棚卸しの件数(2026-10-23、台帳の冒頭と同じ) (+25 more)
 
 ### Community 9602 - "所見"
 Cohesion: 0.15
@@ -47596,16 +47633,16 @@ Cohesion: 0.05
 Nodes (43): access, accessed, canonicalUrl, claims, evidenceKind, id, issues, locator (+35 more)
 
 ### Community 9655 - "fix288-r3/trial.mjs"
-Cohesion: 0.18
-Nodes (10): commit(), DIR, git(), HERE, log(), now, OUT, run() (+2 more)
+Cohesion: 0.15
+Nodes (12): commit(), DIR, git(), HERE, log(), now, OUT, run() (+4 more)
 
 ### Community 9656 - "場所 8 の内部の調査(附属書B EARS 記法を規定の附属書とすること)"
 Cohesion: 0.17
 Nodes (11): 1. いま何を求めているか, 2. 義務のまとまりの一覧, 3. 寄りかかっている所, 4. 置いた理由, 5. 行き先の案の全体, 6. 外部の調査が要るか, 7. 見ていないもの・自信の無いもの, 参照の張り替えで済むもの (+3 more)
 
 ### Community 9657 - "#238: 判定基準の実物が案件へ降りていない"
-Cohesion: 0.20
-Nodes (10): #238: 判定基準の実物が案件へ降りていない, 反対されうる点, 変更の総量, 実装形態, 根拠水準, 決定1: 判定基準の正本を `gate-criteria.md` の判定基準表とする, 決定2: KB へ判定基準の中身を載せる, 決定3: テンプレ4 の「確認した項目」を KB から生成する (+2 more)
+Cohesion: 0.13
+Nodes (14): #238: 判定基準の実物が案件へ降りていない, 会議体2 標準策定者 意見書, 反対されうる点, 変更の総量, 実装形態, 採否の一覧, 根拠水準, 根拠水準のマークの一覧 (+6 more)
 
 ### Community 9658 - "draft-03-github-copilot-approvals-ga.yaml"
 Cohesion: 0.05
@@ -48111,9 +48148,9 @@ Nodes (4): #470 所有者の回答 3(2026-11-28。議長の読み 1「いつも�
 Cohesion: 0.40
 Nodes (5): #466 の後、人は何を、いつ読むか(R の低い・人手で戻せる変更), A-6 所有者の 2 つの工夫は、今の定めで採れるか, (a) AI が何をどうレビューし何を基準に判断したかの記録を後から振り返る, (b) AI のレビュー結果の要約を人がレビューする, 数えない定めの範囲が、安全・規制・R の別でどう違うか
 
-### Community 9784 - "gh"
-Cohesion: 0.20
-Nodes (10): 所見ごとの対応, 1. 所見ごとの対応, 2. 流した試験(1行), #333 直し(2巡目), 3. 実装を壊すと試験が落ちること, 4. 直さなかった点と理由, 5. 確かめられなかった点, N-1(中・議長の裁定が要る)裁定に無い継ぎ目 `AGGREGATE_GH_FAKE` (+2 more)
+### Community 9784 - "suite/clock.mjs"
+Cohesion: 0.06
+Nodes (30): before, { check, refused, done, fixes }, { git, write, read, cfg, gen, contract, checkD0, checkRules, d0 }, ADR-0113, r, A, answers, { check, refused, accepted, done } (+22 more)
 
 ### Community 9786 - "所見"
 Cohesion: 0.14
@@ -48187,9 +48224,9 @@ Nodes (8): 1 巡目の所見の処理, #463 独立の突合(束 D9、2巡目), �
 Cohesion: 0.11
 Nodes (18): H-1 1034: 「取り方はチーム任せ・人の記入も可」が、新しい理由の柱(食い違いの発見)を自分で崩している。問 1 (a) の「失うもの ほぼ無し」は不正確, H-2 1034: ADR-0270・ADR-0269・ADR-0126 決定5 との突合が「変えない」で済まされている, M-10 0200: 「結果を残し手段を引く」でなく、要求事項1 の結果の読み替えを伴う。IMPL-0200・0487 のマークの行き先が書かれていない, M-11 0492: adopter へ寄せる案が ADR-0126 決定6 と食い違うが、§5 に無い, M-1 所有者への答え「スキルの版は既に変更ごとに自動で残っており」は過大, M-2 1034: 理由の柱の移しは、実証の無い理由を別の実証の無い理由へ替えている。所有者向けの答えではそれを言っていない, M-3 1034: 自動の記録を引く理由を、作り込みの手間(費用)で述べている, M-4 1034: 改め後「項目が欠けた変更は、条件を特定できない変更として扱います」は、欠けの読みを変える (+10 more)
 
-### Community 9805 - "決定"
-Cohesion: 0.18
-Nodes (10): 1. 検出する。置き場は検査の外のワークフローと、手元の同じスクリプトとする, 2. 機械は Issue の状態を変えない, 3. オフラインの検査で、番号の実在と種別を確かめる, 4. 閉じる者の手順は残し、道具を与える, 5. 機械で閉じない部分は manual とし、根拠水準マークで開示する, コンテキスト, ステータス, 影響 (+2 more)
+### Community 9805 - "regress/suite/v3b.mjs"
+Cohesion: 0.06
+Nodes (25): ADR-0123, BASIS, change(), { check, done, fixes }, gen(), ADR-0113, P, PEOPLE (+17 more)
 
 ### Community 9806 - "ソフトウェア工学における LLM-as-a-judge と AI コーディングエージェントの採点(2026-11-29 時点)"
 Cohesion: 0.07
@@ -48249,7 +48286,7 @@ Nodes (9): 1. 総論: 規格の書き方の物差し, 2. 9 件の行き先の案
 
 ### Community 9827 - "regress/suite/replay.mjs"
 Cohesion: 0.10
-Nodes (19): FIXTURES, apply(), back5, { check, refused, accepted, done, fixes }, clampDates(), IN, input(), ADR-0066 (+11 more)
+Nodes (18): apply(), back5, { check, refused, accepted, done, fixes }, clampDates(), IN, input(), ADR-0066, ADR-0108 (+10 more)
 
 ### Community 9828 - "AI レビューは承認へ進み、証拠は追い付いていない"
 Cohesion: 0.10
@@ -48257,7 +48294,7 @@ Nodes (20): AI ガバナンスの枠組みは、開発工程のレビューを�
 
 ### Community 9829 - "所見"
 Cohesion: 0.10
-Nodes (19): (a) 第6章 テンプレ4 に「作業単位の完了の条件」の行を足したこと, (b) IMPL-0884 で、G-1 を通過済みの案件を失敗にせず警告にしたこと, (c) 単位期間の長さを企画書の欄から読むこと, L-1(低)IMPL-0884: コミットの日付が自己申告であることを開示していない, L-2(低)IMPL-0884: 実物の GitHub で確かめていないことを note に書いていない, L-3(低)IMPL-0878: 前案件の企画書は、このリポジトリの中の物しか比べられない, L-4(低)IMPL-0801: G-1 を通過済みの企画書も遡って失敗させる, L-5(低)標準テンプレ4 の「機械が出してよい欄」と「人が書く欄」の表に、新しい欄の分類が無い (+11 more)
+Nodes (20): 6. 本体の回帰スイートの見込み, (a) 第6章 テンプレ4 に「作業単位の完了の条件」の行を足したこと, (b) IMPL-0884 で、G-1 を通過済みの案件を失敗にせず警告にしたこと, (c) 単位期間の長さを企画書の欄から読むこと, L-1(低)IMPL-0884: コミットの日付が自己申告であることを開示していない, L-2(低)IMPL-0884: 実物の GitHub で確かめていないことを note に書いていない, L-3(低)IMPL-0878: 前案件の企画書は、このリポジトリの中の物しか比べられない, L-4(低)IMPL-0801: G-1 を通過済みの企画書も遡って失敗させる (+12 more)
 
 ### Community 9830 - "束 D10 の受付(実装の例に実装が無い 9 件を「その定めは要るのか」から見直す)"
 Cohesion: 0.29
@@ -48276,8 +48313,8 @@ Cohesion: 0.14
 Nodes (13): #376 実行による確認: 任免と緩める向きを同じ変化点に含む場面, p302 のテンプレートでの同じ入力(観測), まとめ: 内部調査の仮説の判定, 基準の回帰スイート(観測), 実行環境とコマンド, 確認1: 2名 cl0 の2回目の変化点が出す行(観測), 確認2: §2.2 (a) 任命権者の記名 + 緩める行(観測), 確認3: §2.2 (b) 決定者の交代 + 緩める行(観測) (+5 more)
 
 ### Community 9834 - "1. 「AI が見たから大丈夫」へ滑る場面(7 つ)"
-Cohesion: 0.11
-Nodes (18): 0. 先に言う 3 つの根本の食い違い, 1. 「AI が見たから大丈夫」へ滑る場面(7 つ), 2. 論点 (あ) への反対, 3. `check=judge` を `delivered` のマークに書いたときの、台帳の読み手の誤読, 4. H.3 を 3 列にすることで失われる情報, 5. H.1・H.4・第8章・ADR との食い違い, 6. 賛成できる点, 場面 2: R 区分を確定する人・準備物を書くチームのリーダー (+10 more)
+Cohesion: 0.10
+Nodes (19): 0. 先に言う 3 つの根本の食い違い, 1. 「AI が見たから大丈夫」へ滑る場面(7 つ), 2. 論点 (あ) への反対, 3. `check=judge` を `delivered` のマークに書いたときの、台帳の読み手の誤読, 4. H.3 を 3 列にすることで失われる情報, 5. H.1・H.4・第8章・ADR との食い違い, 6. 賛成できる点, 場面 1: 台帳の件数を読む出荷判定者・品質監査 (+11 more)
 
 ### Community 9835 - "突合 1巡目: 4b(第4章の後半)と第2章、食い違い 3・4 の G-7 の分"
 Cohesion: 0.20
@@ -48312,12 +48349,12 @@ Cohesion: 0.14
 Nodes (13): 1. 附属書H H.4 の冒頭(表と前後の文), 2.1 節の題, 2.2 節の前後の文, 2.3 表(13行), 2. 附属書H H.3「困りごとから、止める場所と証跡へ引く」, 3. `community/implementation-marking.md` の「検査の手段」の節, 4. CLAUDE.md の 1 項, 5. たたき台への反対と留意 (+5 more)
 
 ### Community 9843 - "3. 作り直しの実行での確認"
-Cohesion: 0.13
-Nodes (14): 1. 退避物の所在と、そこから読めること, 2.1 scen.mjs(27), 2.2 scen2.mjs(11), 2.3 scen3.mjs(12), 2.4 まとめ, 2. 50 場面の棚卸し, #378 調査: fix288-r3 の 50 場面の棚卸しと、作り直しの実行での確認, 3.1 作り直したもの (+6 more)
+Cohesion: 0.14
+Nodes (13): 2.1 scen.mjs(27), 2.2 scen2.mjs(11), 2.3 scen3.mjs(12), 2.4 まとめ, 2. 50 場面の棚卸し, #378 調査: fix288-r3 の 50 場面の棚卸しと、作り直しの実行での確認, 3.1 作り直したもの, 3.2 いまのテンプレートに合わせて入力を足した点(場面の期待は変えない) (+5 more)
 
-### Community 9844 - "check-citations.mjs"
-Cohesion: 0.26
-Nodes (10): canon(), cardDesignations(), checkCitations(), ADR-0083, norm(), OVERVIEW, ROOT, section13() (+2 more)
+### Community 9844 - "name-confirmation.mjs"
+Cohesion: 0.07
+Nodes (25): ADR-0120, ADD2, after2b, BASIS2, { check, refused, accepted, fixes, done }, DELEG, DQ, DRULE (+17 more)
 
 ### Community 9845 - "0280-checks-in-three-kinds-and-failure-table-in-three-columns.md"
 Cohesion: 0.15
@@ -48327,9 +48364,9 @@ Nodes (12): 1. 確かめ方を、確かめる仕事の性質で 3 つに分け�
 Cohesion: 0.22
 Nodes (8): 0. 結論, 1. 所見, 2. 観点ごとの答え, 3. 実行したもの, 4. 確かめていないこと・申し送り, 中, 低, 束 D11 まとまり A の実装の独立の突合(1 巡目・全体)(#474)
 
-### Community 9847 - "#444 WSL2 の実機の確認の記録(段 I6)"
-Cohesion: 0.22
-Nodes (8): #444 WSL2 の実機の確認の記録(段 I6), 判定と反映, 手順の再現, 未確認(開示を保つ), 気づいたこと(裁定に無い点), 環境, 結果, 議長の裁定(独立の突合 1巡目 R1-08。`research/448-deliberation/b20-round1-ruling.md` 5.3 節)
+### Community 9847 - "#378 会議体 委員意見: 起案"
+Cohesion: 0.07
+Nodes (26): 0. 結論の要約, 1. 論点1: 連鎖する場面を単独で流せる形にどう分けるか, 2. 論点2: 採用者の製品のコードの生成を決定的にする方法, #378 会議体 委員意見: 起案, 3. 論点3: 場面の期待値をどこから取るか, 4. 論点4: 退避物に無い「docs の段」を、期待値から逆算して作り直したことの妥当性, 5. 論点5: [前提] の場面を場面の一覧に入れることの可否, 6. 論点6: DISPOSITION.md の表示をどう改めるか (+18 more)
 
 ### Community 9848 - "突合 1巡目の所見の直し 2(4b と第2章。2026-12-03)"
 Cohesion: 0.22
@@ -48351,9 +48388,9 @@ Nodes (4): can(), isOverdue(), nextDue(), removeRecord()
 Cohesion: 0.22
 Nodes (8): 1. 確かめ方の 3 区分(H.4), 2. 実装マーク, 3. CLAUDE.md の 1 項, 4. H.3 の 3 列, 5. 新しい ADR(ADR-0280), 6. 開示, 7. 1 巡目の突合(94)への裁定(上と食い違う所は本節を正とする), まとまり B の裁定(確定)
 
-### Community 9853 - "#333 独立の突合(2巡目・直した差分だけ)"
-Cohesion: 0.22
-Nodes (8): 0. 確かめ方, 1.1 H-1, 1. 1巡目の高3件, 1.2 H-2(IMPL-0244), 1.3 H-3(IMPL-0522)・M-9(IMPL-0246), #333 独立の突合(2巡目・直した差分だけ), 3. 確かめて所見なし, 4. 内訳と判定
+### Community 9853 - "test-tailoring-engine.mjs"
+Cohesion: 0.10
+Nodes (23): ADR-0065, integrated, kb, knownIds, load(), ADR-0028, ADR-0063, ADR-0066 (+15 more)
 
 ### Community 9854 - "束 D10(実装の例に実装が無い 9 件を、「その定めは要るのか」から見直す。#474)"
 Cohesion: 0.29
@@ -48375,9 +48412,9 @@ Nodes (8): claims, evidenceKind, id, issues, locator, quote, stance, text
 Cohesion: 0.25
 Nodes (8): claims, evidenceKind, id, issues, locator, quote, stance, text
 
-### Community 9859 - "2.3 疑義応答集(第1集〜第3集)"
-Cohesion: 0.25
-Nodes (8): 2.3 疑義応答集(第1集〜第3集), (a) 作り直しの要求と、直接の指示の違い(第1集 Q2), (b) 文書で詳細に示す場合(第1集 Q7), (c) 受注側が 1 名の場合(第1集 Q4、第2集 問8), (d) 打ち合わせへの同席、メールの同報(第2集 問9・問10), (e) 情報提供と、対応方針の指示の違い(第2集 問1), (f) 技術指導と仕様の補足説明(第1集 Q10・Q11、事務連絡), (g) 第3集(アジャイル型開発。全 8 問)
+### Community 9859 - "2. 指摘"
+Cohesion: 0.08
+Nodes (24): 0. 結論の要約, 1. 実装者が申告した逸れの判定, 2. 指摘, 3. 突合(ADR・規約・語彙), 4. 抜き取りの結果(分類したマーク), 5. 再現の記録, X-10 強制層の変更の開示が一部にとどまる(ADR-0074 決定3), X-12 常駐の規則の一覧の縮小と、後置の打ち消しは機械で止まらない (+16 more)
 
 ### Community 9860 - "実装の記録 168(第1・6・8章、附属書 B・F・H)"
 Cohesion: 0.25
@@ -48387,9 +48424,9 @@ Nodes (7): template と data, ほかの担当へ, 実装の記録 168(第1・6�
 Cohesion: 0.14
 Nodes (12): research/ — 調査メモ置き場, 出典台帳(2026-09 開始), 最新の外部調査を引くとき, 構成, 運用ルール(実運用で確定済み), ID の規則, スキーマ(`schemaVersion: 0`、欄名は camelCase), 主張(`claims[]`) (+4 more)
 
-### Community 9862 - "4.2 論点 2: 検収の無い契約での読み替え"
-Cohesion: 0.29
-Nodes (7): 4.2 論点 2: 検収の無い契約での読み替え, 4.3 どの案でも共通に要る手当て, 4. 選択肢, 案 2-A: 読み替えを書かない。前提を行の中に限定として書く, 案 2-B: 上位の語へ置き換える(契約上の確認行為), 案 2-C: 類型ごとの読み替え表を置く, 案 2-D: 契約ゲートの対応づけを標準から外す
+### Community 9862 - "@astrojs/starlight"
+Cohesion: 0.10
+Nodes (17): @astrojs/starlight@^0.42.8, @astrojs/starlight, roleName, seg, wpName, allRows, categoryLabel, proposalRows (+9 more)
 
 ### Community 9863 - "束 D14(#474: 各社に任せる所の指針と、会社の決まり・道具の適合の見方。D13 の裁定の前半の実装)"
 Cohesion: 0.29
@@ -48443,9 +48480,9 @@ Nodes (7): 1. 挙動が変わったもの, 2. 文だけを直したもの(手段
 Cohesion: 0.25
 Nodes (7): 1. 1巡目の所見の閉じ方, 2. 所見(中), 3. 所見(低), 4. 引いたマークと枠の番号の残り, 5. ADR-0281 の照合, 6. 見ていないもの, 突合 2巡目: 1巡目の所見の直しと ADR-0281(束 D12 まとまり A。2026-12-03)
 
-### Community 9879 - "1. 標準の現状(突合)"
-Cohesion: 0.33
-Nodes (6): 1.2 #300 で軸D に入れた記述, 1.4 附属書H の問15・問16(逐語), 1.5 議題に無い事実: テンプレ8(準拠テンプレート側)の第2節, 1.6 準拠テンプレートの受信箱は、組織の境界を区別しない, 1.7 関連する ADR(所在だけ), 1. 標準の現状(突合)
+### Community 9879 - "#352 議長の裁定の案(「列挙に無い離脱」のうち、閉じた列挙へ入れるべきものがあるか)"
+Cohesion: 0.10
+Nodes (20): 0. 先に示す事実(意見どうしの食い違いを実物で確かめた結果), 1.1 一覧, 1.2 割れた点1: 保持者を D-2 として入れるか, 1.3 割れた点2: 判定記録の置き場を D-3 として入れるか(#329 と同時), 1.4 割れた点3: 離脱を「構造的」と「選べる」に分けて機械が出す(現場の (d)), 1.5 一致した規定について、起案された措置を採らない記録, 1. 規定ごとの裁定の案, 2.1 裁定の案: (a) 主張できないままにし、理由と「課さないと決めた」ことを本文に明記する (+12 more)
 
 ### Community 9880 - "foundBy"
 Cohesion: 0.67
@@ -48495,13 +48532,13 @@ Nodes (6): ほかの章・手引きの取り残し(実装の記録 22 の「ほ�
 Cohesion: 0.22
 Nodes (8): この束でしないこと, まとまり A: やり方まで決めている定め(洗い出し → 裁定 → 実装 → push), まとまり B: 人が確かめるとしたマークの分け直し(A の push の後), 守ること, 所有者が示した向き, 束 D12(#474: やり方まで決めている定めの洗い出しと、人が確かめるとしたマークの分け直し), 終わり方, 読むもの(すべて main にある)
 
-### Community 9895 - "#333 直し(1巡目)"
-Cohesion: 0.25
-Nodes (7): #333 直し(1巡目), ワークフローのシェルの確認(H-1), 実装を壊すと試験が落ちること(H-2・H-3), 流した試験, 確かめていない点(note へ書いた), 裁定に無い設計の変更の有無, 議長の変更の記録
+### Community 9895 - "mixed-change-point.mjs"
+Cohesion: 0.13
+Nodes (17): ADR-0110, a1, a2, ALL(), aSetup(), b1, b2, B_MIXED (+9 more)
 
-### Community 9896 - "1.3 検収に対応づけた記述の全箇所"
-Cohesion: 0.33
-Nodes (6): 1.3 検収に対応づけた記述の全箇所, 他プロセスの調査データ(標準の規範ではない), 標準の内部での語の揺れ, 標準本文, 準拠テンプレート, 規則データとエンジン
+### Community 9896 - "#375 実行による確認: 名簿へ足すのと同じ変化点で任命すると記名が拒否される"
+Cohesion: 0.11
+Nodes (18): #375 実行による確認: 名簿へ足すのと同じ変化点で任命すると記名が拒否される, p302 → 試作 a2(観測), まとめ: 内部調査 §6 の仮説の判定, テンプレートの試験(観測), 回帰スイート全体(観測), 実行環境とコマンド, 根の場面と分けた経路(観測), 案(a) の試作(§6-4〜7 の前提) (+10 more)
 
 ### Community 9897 - "#430 前半(名簿の数値の識別子による照合)の実装の記録"
 Cohesion: 0.29
@@ -48539,9 +48576,9 @@ Nodes (5): 1. 所見ごとの直し, 2. 足した試験, 3. 試験の結果, 4. 
 Cohesion: 0.33
 Nodes (6): G-8 リリース決裁(事業決裁者・48時間), 出荷判定者の異議, 判定記録と配備の順序, 受容の基準との照合と上申, 残存リスクの受容を決断の記録に含める, 配備の統制と資格情報の置き場
 
-### Community 9907 - "3.5.3 兼務を判定する単位(人と実行主体の文脈)"
-Cohesion: 0.33
-Nodes (6): 3.5.3 兼務を判定する単位(人と実行主体の文脈), 人と AI の担い手の名義(適用: AI の担い手がホスティングを操作する構成), 入力の分離(適用: 確認側の担い手に AI を置く場合), 実行主体が参照するもの, 成果物を起案した文脈と、判定の草案を作る文脈, 文脈の分離が成立する条件
+### Community 9907 - "clauseScopes"
+Cohesion: 0.11
+Nodes (17): 1巡目の所見の直しの確かめ, #347 独立の突合(2巡目・直した差分)の所見(2026-11-17), ed-1 実装マークの note と棚卸しの理由が、直した本文の旧い文言を引く, H-1(高) 見出しの適用範囲を変えたため、準拠テンプレートの知識ベースが複製元と食い違い、`npm run check` が落ちる, L-2(低) 規則に当たる記号だけの書き方が2か所残る, 所見, 6.1 本件の裁定が template に求める変更, 6.2 本文だけを先に入れたとき、`npm run check` が落ちるか(検査の実物による判定) (+9 more)
 
 ### Community 9908 - "反対の委員 B の意見(束 D12 まとまり A。2026-12-02)"
 Cohesion: 0.40
@@ -48551,9 +48588,9 @@ Nodes (4): もっと引ける(「残す」案の中で), 反対の委員 B の�
 Cohesion: 0.40
 Nodes (4): 1. 所見, 2. 見たこと(1)〜(5)への答え, 3. 確かめた場面, 準拠テンプレートの差分の独立の突合(束 D12 まとまり A。2026-12-03)
 
-### Community 9910 - "4.1 論点 1: 指示の経路にどこまで触れるか"
-Cohesion: 0.33
-Nodes (6): 4.1 論点 1: 指示の経路にどこまで触れるか, 案 1-A: 触れない。課さないと決めたことを明記する, 案 1-B: 注記で注意を促す(外部の制約の形式), 案 1-C: 「合意して記録する」ことを要求事項にする(経路の中身は定めない), 案 1-D: 標準自身の統制として、判定の宛先と中身を定める, 案 1-E: 判定の置き先の許容を狭める
+### Community 9910 - "3. 所見"
+Cohesion: 0.12
+Nodes (15): 1. 結論の要約, 2. 50 場面の対応と判定の式の照合, #378 独立の突合, 3. 所見, 5. 重へ上げるかについて, F-10 低: 「注入の分岐でテストが落ちる」の [前提] が、落ちた理由を見ない, F-11 低: 文書と検査の注記の小さな食い違い, F-2 中: `changed-scenes.mjs` が `inputs` と `kind: 'precondition'` を拾わない (+7 more)
 
 ### Community 9911 - "第7章・第1章の分け直しの読み直し(#474 まとまり B)"
 Cohesion: 0.40
@@ -48579,9 +48616,9 @@ Nodes (4): 3.12.10 実行の強制停止(サーキットブレーカー), 停止
 Cohesion: 0.50
 Nodes (3): まとまり B の突合 1巡目への裁定(2026-12-03。議長), 区分の件数(実装台帳による), 議長が記録から数え直したこと
 
-### Community 9929 - "会議体2 標準策定者 意見書"
-Cohesion: 0.40
-Nodes (4): 会議体2 標準策定者 意見書, 採否の一覧, 根拠水準のマークの一覧, 私の意見書の最も弱いところ
+### Community 9929 - "道具 A: AWS Greenlight"
+Cohesion: 0.13
+Nodes (14): (1) 働き, (1) 働き, (2) 答えないこと → 自社の受け持ち, (2) 答えないこと → 自社の受け持ち, (3) 使う前の評価, (3) 使う前の評価, (4) 使い方, (4) 使い方 (+6 more)
 
 ### Community 9930 - "束 D12 の続き(#474。前の作業役が途中で失われた)"
 Cohesion: 0.50
@@ -48591,69 +48628,193 @@ Nodes (3): 束 D12 の続き(#474。前の作業役が途中で失われた), �
 Cohesion: 0.25
 Nodes (7): 先に: 規格の立場の総括(12207 の適用範囲)[原], 問い(1) AI の提供者・供給者の評価・変更・出口, 問い(2) 要員の交代と知識の引き継ぎ, 問い(3) 投資の継続・中止と見積り, 問い(4) 会議・決定の前の意見集め・変更の大きさの値, 本審議への全体の含意(読めた範囲), 束 D13 外部の調査(2026-12-03)
 
-### Community 9932 - "重の9論点の内部の調査(Issue #440。2026-11-17)"
-Cohesion: 0.33
-Nodes (5): 0. 先に読む(横断の所見), 2. 検査17 の動詞を「定める・課す」へ広げる振り分け, 3. 準拠テンプレート(template/)の写し 4 件の所在(読むだけ。触らない), 4. 会議体へ渡す要点, 重の9論点の内部の調査(Issue #440。2026-11-17)
+### Community 9932 - "中"
+Cohesion: 0.13
+Nodes (14): H1. 撤退の条件が、規程の無い会社に掛からなくなった(弱まり), H2. 回帰の場面の宣言を直しておらず、`test:regress` が落ちる, M1. 1.7.7 の歯止めが、「本標準の記述にだけ掛かる」の直後にある, M2. 見本が、比べていない AI の採点を、すべて根拠から外す(強まり), M3. 見本が、引いた記録の欠けで「承認なし」とする, M4. チェックリストの見本が、例の項目の欠けで「試行を始めない」と言う, M5. 附属書D に、引いた定めが「推奨」で戻っている, M6. ADR-0282 の置き換えの漏れと、誤った記述 (+6 more)
 
 ### Community 9933 - "担当の共通の決まり"
 Cohesion: 0.33
 Nodes (5): 8 か所, 動かさないもの, 問い, 担当の共通の決まり, 行き先の 4 つ
 
-### Community 9934 - "対象の棚卸し"
-Cohesion: 0.33
-Nodes (6): 区分, 区分の確かめ方, 基準線, 対象の棚卸し, 検査が失敗にするもの, 母集団と単位
+### Community 9934 - "2. 所見"
+Cohesion: 0.17
+Nodes (11): 1. 確かめて食い違いが無かった点, 2. 所見, 3. 閉じ方, Issue #353 準拠テンプレートの7項目 独立の突合 2巡目(直した差分だけ。2026-11-17), L2-1(低) 閉じた値でない状態の行は、期限内なら欠落に出ない。IMPL-0574 の note は条件をつけずに「欠落に出す」と書く, L2-2(低) 連鎖では、元の行が直接名指した行だけを見る。外し方は欠落の文に書かれていない。期限前の承認し直しを重ねると未回収を多く数える, L2-3(低) 対象の一致は表記の正規化(空白・NFKC・小文字)だけで比べる。`PR #14` と `#14` は一致しない, L2-4(低) ship-evidence が渡す日は実行の日(UTC)なのに、出どころには「判定の日」と出る (+3 more)
 
-### Community 9935 - "再確認 2(束 B20 段 F2T。2026-11-18 13:05 UTC。T2 のやり直し)"
-Cohesion: 0.33
-Nodes (6): T2 のやり直し(WSL2), 再確認 2(束 B20 段 F2T。2026-11-18 13:05 UTC。T2 のやり直し), 判定, 直した内容, 試験(`test-agent-run-record.mjs`、25 件), 足場の実物
+### Community 9935 - "1. 既存の決まり・外から買う道具を、要求にどう当てて見せているか"
+Cohesion: 0.17
+Nodes (11): 1-1. NIST CSF 2.0 の Organizational Profile(SRC-1002。本文を読んだ), 1-2. FDA の Computer Software Assurance(2026-02-03 版。SRC-1003。本文を読んだ), 1-3. ISO 26262-8 の道具の信頼(二次資料だけ), 1-4. 読めなかったもの, 1. 既存の決まり・外から買う道具を、要求にどう当てて見せているか, 2. AI の評価・採点・行動の制約・監視の道具の働き(2026-12 時点), 3. 内部: 会社の決まりや道具を手に「合う/足りない/ぶつかる」を見る入口が既にあるか, 4. 後の段へ渡す確認事項(未確認の列挙) (+3 more)
 
-### Community 9936 - "2. 起案: 閉じた Issue の名指しの検出"
-Cohesion: 0.40
-Nodes (5): 2.1 事実, 2.2 競わせる案, 2.3 起案の推す形: C + E。D の手順は残す, 2.4 機械で閉じない部分(開示する), 2. 起案: 閉じた Issue の名指しの検出
+### Community 9936 - "束 D14 品質監査(audit)の意見"
+Cohesion: 0.18
+Nodes (10): 1. 案の選択(§4 の 1), 2. §1 の 3 つの読み(§4 の 2), 3. 見どころ「合うが、かみ合いが悪い」(§4 の 3), 4. §3 の働きの分け方と、確かめておくこと(§4 の 4), 5. 置き場と長さ(§4 の 5), 6. 新しい義務・言い換えに読める文(§4 の 6), 7. 採らないと決めて書くこと(却下を成果にする), 8. 補足: 監査人が困る点 (+2 more)
 
-### Community 9937 - "再確認(束 B20 直しの段 F2V。2026-11-18 12:57〜13:00 UTC)"
-Cohesion: 0.33
-Nodes (6): 再確認(束 B20 直しの段 F2V。2026-11-18 12:57〜13:00 UTC), 前回と結果が変わったマーク, 実施しなかったこと, 差の原因(T2・T4 の `assets=dirty`), 環境, 結果
+### Community 9937 - "0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut.md"
+Cohesion: 0.18
+Nodes (10): 1. 6 か所を、残す結果だけにする, 2. 任せた所に、同じ版で指針を置く, 3. 変えないもの、次の束へ送るもの, コンテキスト, ステータス, 影響, 根拠水準, 検討した選択肢 (+2 more)
 
-### Community 9938 - "会議体 意見書 05: 現行の規定の擁護者(Issue #292 実装マークを足すべき条項の特定)"
-Cohesion: 0.40
-Nodes (4): 1. 立場と、全体の見立て, 2. 判定の一覧表, 4. 他の委員に問いたいこと, 会議体 意見書 05: 現行の規定の擁護者(Issue #292 実装マークを足すべき条項の特定)
+### Community 9938 - "他の案を落とす理由"
+Cohesion: 0.20
+Nodes (10): (d3) 組織の選択にする ― 採らない, (d4) 決めずに暫定マークで残す ― 採らない, R-1 「簡略」の扱い, 他の案を落とす理由, 推す案, 条件と留保(適用へ寄せる案の弱点), 案(a) 基準ごとに中身を定義する ― 採らない, 案(c) 省略へ寄せる ― 採らない (+2 more)
 
 ### Community 9939 - "会議体へ出す案(2026-12-03。議長)"
 Cohesion: 0.40
 Nodes (4): 8 か所の案, 事実として分かったこと(行き先によらない), 会議体で決める点(必ず立場と理由を書く), 会議体へ出す案(2026-12-03。議長)
 
-### Community 9940 - "2.5 IPA・経済産業省「アジャイル開発外部委託モデル契約」(情報システム・モデル取引・契約書〈アジャイル開発版〉)"
-Cohesion: 0.40
-Nodes (5): 2.5 IPA・経済産業省「アジャイル開発外部委託モデル契約」(情報システム・モデル取引・契約書〈アジャイル開発版〉), WG の中の整理と、割れた意見(解説 16〜18 ページ), 指示の経路(第3条 体制), 「準委任でも問題が残る」の所在(解説 16 ページ「・偽装請負」), 準委任の帰結と、工程の確認行為
+### Community 9940 - "#378 実装の記録"
+Cohesion: 0.20
+Nodes (9): 2. 場面の数, #378 実装の記録, 3. 元のとおりではない点, 4.1 回帰スイート(WSL、LF の写し), 4.2 変異の確認(直した後), 4.3 Windows の `npm run check` の各段, 4.4 最終の実行(WSL、突合を受けた直しの後), 4. 確かめた検査 (+1 more)
 
-### Community 9941 - "2.8 規格は、法令上の要求事項をどう扱うか"
-Cohesion: 0.40
-Nodes (5): 2.8 規格は、法令上の要求事項をどう扱うか, ISO/IEC 専門業務用指針 第2部(第9版、2021), JIS Q 9001:2015(ISO 9001:2015), JIS X 0160:2012(ISO/IEC 12207:2008), JIS Z 8301:2019(規格票の様式及び作成方法)
+### Community 9941 - "会議体へ出す案(A: 任せた所の指針。議長)"
+Cohesion: 0.20
+Nodes (9): 0. 決まっていること(争わない), 1. 読み分けの定義(3 案に共通の土台。ここも審議する), 2. 案, 3. AI の仕組み・道具の分(3 案に共通の下書き), 4. 審議する点, 会議体へ出す案(A: 任せた所の指針。議長), 案丙: 頁を作らず、条項の脇に置く, 案乙: 新しい頁 1 つ。領域ごとに 3〜5 の問いと、「いいえ」のときの 1 行 (+1 more)
 
 ### Community 9942 - "束 D13 の 4 問への所有者の回答(2026-12-03)"
 Cohesion: 0.50
 Nodes (3): 例に挙がった AWS Greenlight(指揮役の担当が 2026-12-03 に読んだ要点。プレビュー。条文に使うなら一次の出典を開き直す), 指揮役の読み(未確認。原文を正とする), 束 D13 の 4 問への所有者の回答(2026-12-03)
 
+### Community 9943 - "束 D14 委員意見: 起案(drafter)"
+Cohesion: 0.20
+Nodes (9): 1. 甲・乙・丙(確かめた + 推論), 2. 3 つの読みと動き方(確かめた + 推論), 3. 見どころ「合うが、かみ合いが悪い」(確かめた + 推論), 4. §3 の働きの分け方(確かめた + 推論), 5. 置き場と長さ(確かめた + 推論), 6. 引いた定めの言い換え・新しい義務に読める文(名指し), 7. 確からしさのまとめ, 束 D14 委員意見: 起案(drafter) (+1 more)
+
+### Community 9944 - "現場(field)の意見(束 D14)"
+Cohesion: 0.20
+Nodes (9): 1. 案の選び方(点1)。落とす案は甲と丙, 2. 3 つの読みの直し(点2), 3. 「合うが、かみ合いが悪い」は置かない(点3。落とす案), 4. 領域ごとの読み分け(A・B), 5. 置き場と長さ(点5), 6. 道具の表(点4), 7. 新しい義務に読める文(点6), 8. 任せて守られなくなる人 (+1 more)
+
+### Community 9950 - "規格(standards)委員の意見(束 D14)"
+Cohesion: 0.20
+Nodes (9): 1. 甲・乙・丙, 2. 3 つの読み, 3. 見どころ, 4. §3 の働きと H.4, 5. 置き場と長さ, 6. 言い換え・新しい義務に読める文, 確かめていないこと, 結論 (+1 more)
+
+### Community 9951 - "中"
+Cohesion: 0.20
+Nodes (9): N1. 指針の頁が、決める人の沈黙を承認とみなすことまで許すと読める, N2. ADR-0282 が、対象の残る EV-0356 を「対象を失った」として引いている, N3. ADR-0282 の置き換えに、ADR-0057 の補足の決定 3 つが漏れている, N4. ADR-0265 決定7 の `presence` を置き換えたとしながら、IMPL-1045 は降ろす予定のまま, 中, 低, 束 D14 まとまり B 独立の突合(2 巡目。直した差分だけ。2026-12-03), 確かめて問題の無かったもの (+1 more)
+
+### Community 9952 - "#337 独立の突合(2巡目・直した差分だけ)"
+Cohesion: 0.22
+Nodes (8): 1巡目の所見は直ったか, #337 独立の突合(2巡目・直した差分だけ), 中: 1 件, 低: 5 件, 実行で確かめたこと(node v26.13.0), 所見, 新しい食い違いの有無(要約), 高: 0 件
+
+### Community 9953 - "31 実装の記録: 場所 1(第3章 3.10)"
+Cohesion: 0.22
+Nodes (8): 31 実装の記録: 場所 1(第3章 3.10), ADR に書くべき置き換える決定, phase5 pre-review-automation.md, template, 引いたもの, 残したもの, 気づいた食い違い・申し送り, 裁定の文から変えた所
+
+### Community 9954 - "company-rules-and-tools.md"
+Cohesion: 0.22
+Nodes (8): AI の仕組み・道具, AI の評価と見張り, 会議での判定, 使い方, 使う前に評価しておくこと, 導入の手順, 担当の交代, 読み方の例
+
+### Community 9955 - "#337 独立の突合(1巡目・全体)"
+Cohesion: 0.25
+Nodes (7): #337 独立の突合(1巡目・全体), 中: 3 件, 低: 4 件, 実行で確かめたこと(node v26.13.0), 所見, 裁定どおりか(観点1 の要約), 高: 0 件
+
+### Community 9956 - "#355 束3 起案委員の意見書(IMPL-0241・IMPL-0023・IMPL-0498)"
+Cohesion: 0.25
+Nodes (7): 1. IMPL-0241(版の変更と判定記録の整合), 2. IMPL-0023(宣言と実態のずれ), #355 束3 起案委員の意見書(IMPL-0241・IMPL-0023・IMPL-0498), 3. IMPL-0498(層ごとの G-6 の承認の数え方), 4. 重へ上げるべき点, 5. 採らない案とその理由, 6. 実証を欠く点(EV で開示)
+
+### Community 9957 - "366-deliberation/extract.mjs"
+Cohesion: 0.25
+Nodes (6): aux, by, files, items, ADR-0086, part
+
+### Community 9958 - "Issue #440 重の論点の独立の突合(1巡目・全体。2026-11-17)"
+Cohesion: 0.25
+Nodes (7): 1. 結果の要約, 2. 所見, 3. 自分で試した変異, 4. 確かめていないこと, Issue #440 重の論点の独立の突合(1巡目・全体。2026-11-17), 中, 低
+
+### Community 9959 - "Issue #440 重の論点の独立の突合(2巡目・直した差分。2026-11-17)"
+Cohesion: 0.25
+Nodes (7): 1. 結果の要約, 2. 変異の試験(395a690a の写しに当て、1つごとに戻した), 3. 所見, 4. 確かめていないこと, Issue #440 重の論点の独立の突合(2巡目・直した差分。2026-11-17), 中, 低
+
+### Community 9960 - "意見: 弁護(defense)"
+Cohesion: 0.25
+Nodes (7): 1. どの案か, 2. 3 つの読みと動き方, 3. かみ合いの見どころ, 4. 道具の表, 5. 置き場と長さ, 6. 名指しと、任せた結果守られなくなる人, 意見: 弁護(defense)
+
+### Community 9961 - "束 D14 場所 2 の実装(第3章 3.12.3・3.12.4・3.12.12・3.12.13。AI を替えるときの評価と見張り)"
+Cohesion: 0.25
+Nodes (7): ADR に書くべき置き換える決定, template の変更, 引いたもの, 束 D14 場所 2 の実装(第3章 3.12.3・3.12.4・3.12.12・3.12.13。AI を替えるときの評価と見張り), 残したもの(裁定の文のまま), 気づいた食い違い, 裁定の文から変えた所と理由
+
+### Community 9962 - "場所 5a 実装の記録(第2章 2.9 担当の交代)"
+Cohesion: 0.25
+Nodes (7): template(コミット 8b7bdb5、bundle: tmp/474/d14-tpl-5a.bundle), 場所 5a 実装の記録(第2章 2.9 担当の交代), 引いたもの, 張り替え(参照だけ), 残したもの(裁定の文を 4 つの段落へ), 気づいた食い違い・ADR に書くべき置き換える決定, 確かめ
+
+### Community 9963 - "proposal-logic.md"
+Cohesion: 0.25
+Nodes (7): トレース(調整の根拠), 優先度の設計, 処理の流れ, 後続の実装との接続, 検証, 決定性, 競合解決の規則
+
+### Community 9964 - "1. BPMN 2.0(OMG 標準)+ bpmn-js"
+Cohesion: 0.29
+Nodes (7): 1. BPMN 2.0(OMG 標準)+ bpmn-js, Astro 静的サイトへの組み込み現実性, データ形式, ビューア・レンダラ OSS, ライセンス, 何ができるか, 懸念(事実)
+
+### Community 9965 - "まとまり B の実装の独立の突合(2 巡目・直した差分)"
+Cohesion: 0.29
+Nodes (6): 1 巡目の所見が解けたか, N1. 表の前の文が、指す範囲を逆に読める(AC:321), N2. ADR-0280 の決定2 が、検査と規約の新しい要件を持たない(ADR-0280:46), まとまり B の実装の独立の突合(2 巡目・直した差分), 中, 低
+
+### Community 9966 - "手引きを会社 A・B に当てた結果"
+Cohesion: 0.29
+Nodes (6): 会社 A(300 人), 会社 A の迷い, 会社 B(5 人), 会社 B の迷い, 使いにくかった所, 手引きを会社 A・B に当てた結果
+
+### Community 9967 - "18-blind-page-used.md"
+Cohesion: 0.29
+Nodes (6): AI の仕組み・道具, AI の評価と見張り, 会議での判定, 使い方, 導入の手順, 担当の交代
+
+### Community 9968 - "場所 8・7b・7c の実装の記録(束 D14 まとまり B)"
+Cohesion: 0.29
+Nodes (6): 入口の案内, 場所 7b(附属書D), 場所 7c(第8章), 場所 8・7b・7c の実装の記録(束 D14 まとまり B), 場所 8(附属書B), 気づいた食い違い・ADR に書くべき決定
+
+### Community 9969 - "束 D14 の報告(2026-12-03)"
+Cohesion: 0.29
+Nodes (6): 会社の人が指針をどう使うか(例), 採用チームから見て軽くなった点, 提案スライドの要旨に影響する点, 束 D14 の報告(2026-12-03), 次の束(D15)へ渡すもの, 消費の記録
+
+### Community 9970 - "3. 現行の条文の食い違いの直し(文案と所在)"
+Cohesion: 0.33
+Nodes (6): 3.1 1.10.2 の注記の「常に当たる」(`overview.md:657-677`), 3.2 ADR-0035 決定2 の「代償措置つきの逸脱」, 3.3 3.4.3 要求事項6・7(`roles-responsibilities.md:248-249`、注記 `:273-274`), 3.4 3.5・3.5.2 の「広げない」理由, 3.5 新しい ADR の骨子(ADR-NNNN), 3. 現行の条文の食い違いの直し(文案と所在)
+
+### Community 9971 - "道具 A: AWS Greenlight(行動の制約。2026-12-03 時点。プレビュー)"
+Cohesion: 0.33
+Nodes (5): 利用者の作業として文書が書いていること(推測を含まないもの), 文書が言っていないこと, 文書が言っていること, 未確認, 道具 A: AWS Greenlight(行動の制約。2026-12-03 時点。プレビュー)
+
+### Community 9972 - "道具 B: Inspect AI(評価・採点。2026-12-03 時点)"
+Cohesion: 0.33
+Nodes (5): 文書が言っていないこと(取得した範囲), 文書が言っていること, 文書の所在(取得した範囲), 未確認, 道具 B: Inspect AI(評価・採点。2026-12-03 時点)
+
+### Community 9973 - "束 D14 まとまり A の裁定(2026-12-03。議長。重)"
+Cohesion: 0.33
+Nodes (5): 使って確かめた結果(目隠し), 採らない案, 束 D14 まとまり A の裁定(2026-12-03。議長。重), 独立の突合(1 回。`21-check-a.md`)の扱い, 裁定
+
+### Community 9974 - "束 D14 まとまり A の独立の突合(2026-12-03。1 巡目)"
+Cohesion: 0.33
+Nodes (5): 中, 低, 問題の無かった所, 束 D14 まとまり A の独立の突合(2026-12-03。1 巡目), 高(足りないのに「合う」と読む)
+
+### Community 9975 - "束 D14 まとまり B 突合 1 巡目の所見への直し(2026-12-03)"
+Cohesion: 0.33
+Nodes (5): 2 巡目(`35-check-b2.md`。高 0・中 4・低 5)の扱い(議長), 引いた語の洗い直しで足した直し, 束 D14 まとまり B 突合 1 巡目の所見への直し(2026-12-03), 検査, 残した語(理由)
+
+### Community 9976 - "3.9 会議体の運用規律"
+Cohesion: 0.40
+Nodes (5): 3.9.1 判定期限の起算, 3.9.2 定例を待てない場合の措置, 3.9.3 期限を超過した場合, 3.9.4 会議体の健全性指標, 3.9 会議体の運用規律
+
+### Community 9977 - "次の束(D15)で出す 2 領域の下書き"
+Cohesion: 0.50
+Nodes (3): 予算と中止, 企画, 次の束(D15)で出す 2 領域の下書き
+
+### Community 9978 - "架空の会社 2 つの決まり(実在しない)"
+Cohesion: 0.50
+Nodes (3): 会社 A(社員 300 人。業務用ソフトウェア), 会社 B(社員 5 人。規程なし), 架空の会社 2 つの決まり(実在しない)
+
 ## Knowledge Gaps
-- **214 isolated node(s):** `ADR-0031`, `ADR-0035`, `ADR-0060`, `ADR-0062`, `ADR-0039` (+209 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 94031 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **283 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **210 isolated node(s):** `ADR-0006`, `ADR-0017`, `ADR-0020`, `PATH`, `GH_LOG` (+205 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 94489 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **289 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `gh()` connect `gh` to `2. 起案: 閉じた Issue の名指しの検出`, `決定`, `test-plan-issues.mjs`, `Issue #439 起案・反論・裁定の案`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
-- **What connects `ADR-0031`, `ADR-0035`, `ADR-0060` to the rest of the system?**
-  _214 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `evaluate()` connect `test-tailoring-engine.mjs` to `#355 束 B13 受付の案: S0・標準品質・CL0 で G-7 を省く構成と、附属書F F.2 の Q1 が「はい」の案件`, `check-stage-table.mjs`, `R-4 記録・開示・ADR`, `proposal-logic.md`, `#374 内部調査: CL0 の S1 で G-7 を「簡略」とするときの中身`, `調査 318-1: 内部の事実(独立の強さ、S0 の残り、下限、CL2 のルールセット)`, `推す案(項目ごと)`, `#466 内部調査 02: 事業ステージ連動の現状(2026-11-27)`, `1.1 第8章 軸D の全文(逐語)`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **What connects `ADR-0006`, `ADR-0017`, `ADR-0020` to the rest of the system?**
+  _210 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `ウォーターフォール開発プロセス 調査メモ` be split into smaller, more focused modules?**
   _Cohesion score 0.125 - nodes in this community are weakly interconnected._
+- **Why does `#374 会議体 委員意見: 起案の委員` connect `推す案(項目ごと)` to `test-tailoring-engine.mjs`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `エージェント型開発の現在地 更新調査メモ(2026-08-04 時点)` be split into smaller, more focused modules?**
   _Cohesion score 0.0625 - nodes in this community are weakly interconnected._
 - **Should `プロセス表示のスキーマ駆動化: 既存 OSS / DSL 調査` be split into smaller, more focused modules?**
-  _Cohesion score 0.0625 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08 - nodes in this community are weakly interconnected._
 - **Should `2. やめる候補の上位 10 件(効果 × 確かさの順)` be split into smaller, more focused modules?**
   _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._
-- **Should `日本企業のガバナンス・決裁ゲートの実態 調査メモ` be split into smaller, more focused modules?**
-  _Cohesion score 0.06060606060606061 - nodes in this community are weakly interconnected._
