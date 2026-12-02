@@ -376,10 +376,10 @@ targets:
     description: 実装の例。R2 の変更の変異試験を週次で走らせる(本標準は求めない。ADR-0243・ADR-0281)。schedule と workflow_dispatch で、週次の型(PIT_IN_MUTATION_MODE=weekly。scripts/gate/mutation-stage.mjs の weeklyModeOf。schedule・workflow_dispatch のときだけ有効)の段 mutation を走らせる。必須の判定をせず、commands.mutation が空なら注意で終了 0(既定は空で何も測らない)、閾値割れも終了 0 で段の出力の1行とジョブの要約へ出す。コマンドの終了コードが 0 でない・出力の行が壊れているときだけ失敗する。gate-g5 の集約に入れず、ジョブの名も gate-g5 にしない。比較の起点は置かない。実際の GitHub 上の cron・週次の所要時間と費用は確かめていない。定期実行が止まったことの検知は無い。test-adapter.mjs が段の挙動と workflow の形を確かめる
 
   - id: pre-review-automation
-    name: 事前レビュー期間の受付・判定資料の起票・締切の通知と一覧・意見の様式の欄の注意・月次の集計
+    name: 意見を集める場の受付・判定資料の起票・締切の通知・応答の揃いの確認(見本)
     kind: template-file
     path: scripts/gate/pre-review.mjs
-    description: フェーズ5「事前レビュー期間の自動化」の置き場。Issue の様式 .github/ISSUE_TEMPLATE/pre-review.yml で起票した上程を、workflow pre-review.yml が定期に読み、判定資料の Issue の起票(草案の印つき)・締切の通知・通知と応答の一覧・意見の欄の注意・月次の集計を行う。いずれも観測と通知で合否を持たない。判定資料の所在が PR を指すときの必須応答の記載(CODEOWNERS から導出。IMPL-0217)と、行の無い短縮の通知(IMPL-0830)も持つ。これらは通知で、合否を持たない。判定へ進めない場合の応答の宣言行の検査(IMPL-0214)は別に用意し、既定の必須ステータスチェックにはしない(ADR-0223)。実物の GitHub では確かめていない(2026-11-18。束 B21 単位11・12)。必須応答と短縮は 束 B21 P3
+    description: フェーズ5「事前レビュー期間の自動化」の置き場。Issue の様式 .github/ISSUE_TEMPLATE/pre-review.yml で起票した上程を、workflow pre-review.yml が定期に読み、判定資料の Issue の起票(草案の印つき)・締切の通知・通知と応答の一覧・意見の欄の注意を行う。期間と通知の時点は見本の選択で、標準は定めない。いずれも観測と通知で合否を持たない。判定資料の所在が PR を指すときの意見を聞く担当(見本の語は必須応答の者)の記載(CODEOWNERS から導出。IMPL-0217)も持つ。判定へ進めない場合の応答の宣言行の検査(IMPL-0214)は別に用意し、既定の必須ステータスチェックにはしない。実物の GitHub では確かめていない
 
   - id: review-order
     name: 確認を求める項目の並びの周期的な変更
@@ -575,7 +575,7 @@ targets:
     name: 試行前チェックリストの様式と検査
     kind: template-file
     path: templates/trial-checklist.md
-    description: 第8章「社会実装の段階の調整」の試行前チェックリスト(T-1 開始条件)の様式。サンドボックスによる免除の期限と延長の決定の欄を含む。附属書H H.3 の観点5 が照合する記録になる。形の検査は scripts/gate/trial-checklist.mjs、/pit が注記に出す(Issue #367 / ADR-0116 決定6。#359 で置いた)
+    description: 第8章「社会実装の段階の調整」が定める免除の期限・署名の意味の置き換え・撤退の条件を記録する、試行前チェックリストの見本(T-1 開始条件。ほかの項目は例)。サンドボックスによる免除の期限と延長の決定の欄を含む。附属書H H.3 の観点5 が照合する記録になる。形の検査は scripts/gate/trial-checklist.mjs、/pit が注記に出す(Issue #367 / ADR-0116 決定6。#359 で置いた)
 
   - id: proposal-record
     name: 提案書の様式と表現の確認(採用者の稟議の文書)
@@ -594,12 +594,6 @@ targets:
     kind: planned
     path: (採用者の AI 実行基盤)
     description: 第3章 3.12.2 の接続経路の限定。開発組織が AI 実行基盤へ直接接続せず、AI運用担当者が用意した経路だけを通すための置き場(経路の用意、接続設定、資格情報の配り方)に加え、3.12.5 の切り替え先の限定と通知の手順、3.12.7 のチーム単位の上限の強制(消費の前に接続経路の上で止める)も置く。置き場は採用者の AI 実行基盤にあり、準拠テンプレートは AI 実行基盤を持たない(2026-11-15 確認。Issue #324 の議長の裁定 T1・T2)
-
-  - id: committee-agenda
-    name: 判定当日の議題の照合(予定)
-    kind: planned
-    path: scripts/committee/
-    description: 第3章 3.10.7 の、判定当日の議題を未解決論点と高リスク事項に限り、事前レビュー期間で解決した事項を再度扱わないことの照合の置き場。上程の判定資料(求める判断)の未解決論点の一覧に議題を照らす。準拠テンプレートに実装は無い(2026-11-15 確認。Issue #324。束 B の突合 1巡目の裁定で 3.10.7 を足した)。3.7.4・3.7.5 の議題の限定と 3.9.4 の健全性指標の集計は、会議体の運営が組織に属するため committee-operation へ移した(ADR-0175)。ADR-0175 の突合 1巡目で 3.10.7(IMPL-0832)は採用者の実装から外し、テンプレートの手引きで届ける予定とした
 
   - id: committee-operation
     name: 会議体の議題の運営と健全性指標の集計(採用者の会議体)

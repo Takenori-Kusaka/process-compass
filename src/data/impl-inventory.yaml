@@ -160,14 +160,14 @@ sections:
     location:
       - phase4-process-design/tailoring-guide#テーラリングの禁止事項
       - phase4-process-design/roles-responsibilities#3.4 任命基準 > 3.4.2 AI を担い手に置くときの適合性確認
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.12 重点箇所の提示
+      - phase4-process-design/gate-criteria#ゲート運用の共通ルール
       - phase4-process-design/human-ai-boundary#5.5 判断の席と、確定の担い手 > 5.5.1 席・責任者・担い手
       - phase4-process-design/human-ai-boundary#5.8 AI が生成した成果物の統制 > 5.8.7 推定による注意の喚起
       - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.4 独立と分離の語の定義
       - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > AIによるレビュー層も対象とする
       - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 結果の反映
       - phase4-process-design/human-ai-boundary#5.8 AI が生成した成果物の統制 > 5.8.4 テスト生成における分離の段階
-    note: '「次のものを数えてはなりません」の7項目の所在: 適合性確認が失効した担い手は IMPL-0030(テーラリングの禁止事項)、合議・多数決・自己修正は IMPL-0153、AI の要約だけの人の承認は IMPL-0220(3.10.12)、推定による注意の喚起は IMPL-0398(5.5.1)・IMPL-0399(5.8.7)(両マークの語は「判定・承認に使わない」で、本節の「検出の層に数えない」はこの読み替え)、系統の違いだけを根拠にした独立の表示は IMPL-0158(3.5.4)、役割名(ペルソナ・席名)の付与だけを根拠にした表示は IMPL-0639(3.4.2)、エージェントを分けただけの表示は IMPL-0966(delivered。CLAUDE.md と CR-043 の「独立レビューと呼ばない」)、検出率が未測定の層を確かめた層として示さないことは IMPL-0166・0167(5.6.2)と IMPL-0032。同じセッション・作業領域・認証情報の確認を数えないことは名指すマークが無かったため IMPL-0907(undelivered)を足した。決定論的な検査の条件(期待値の出所・テスト生成の分離)は 5.8.4 の IMPL-0181〜0184。条件4 の「合否条件に入れない」は ai-review-workflow が合否に使わない旨(IMPL-0253)。本標準が評価に用いる物差しを本節の対象にしないことは範囲の限定'
+    note: '「次のものを数えてはなりません」の7項目の所在: 適合性確認が失効した担い手は IMPL-0030(テーラリングの禁止事項)、合議・多数決・自己修正は IMPL-0153、AI の要約だけの人の承認は IMPL-0220(第4章 ゲート運用の共通ルール)、推定による注意の喚起は IMPL-0398(5.5.1)・IMPL-0399(5.8.7)(両マークの語は「判定・承認に使わない」で、本節の「検出の層に数えない」はこの読み替え)、系統の違いだけを根拠にした独立の表示は IMPL-0158(3.5.4)、役割名(ペルソナ・席名)の付与だけを根拠にした表示は IMPL-0639(3.4.2)、エージェントを分けただけの表示は IMPL-0966(delivered。CLAUDE.md と CR-043 の「独立レビューと呼ばない」)、検出率が未測定の層を確かめた層として示さないことは IMPL-0166・0167(5.6.2)と IMPL-0032。同じセッション・作業領域・認証情報の確認を数えないことは名指すマークが無かったため IMPL-0907(undelivered)を足した。決定論的な検査の条件(期待値の出所・テスト生成の分離)は 5.8.4 の IMPL-0181〜0184。条件4 の「合否条件に入れない」は ai-review-workflow が合否に使わない旨(IMPL-0253)。本標準が評価に用いる物差しを本節の対象にしないことは範囲の限定'
     issue: 324
     rows:
       条件1:
@@ -228,7 +228,7 @@ sections:
   - key: phase4-process-design/assurance-case#H.4 AI による確認の数え方 > 指摘の内容(条件5) > 意見と指摘
     status: none
     category: explanation
-    reason: AI の担い手の出力が第3章 3.10 の意見に当たるかは 3.10.1 による、という参照の2文。規定は 3.10 の節(IMPL-0214 ほか)と H.4 の本節にあり、本節は規定の文を持たない
+    reason: AI の名義の応答を第3章 3.10 の応答に数えない、という参照の2文。規定は 3.10 の節(IMPL-0214)と H.4 の本節にあり、本節は規定の文を持たない
     issue: 324
   - key: phase4-process-design/assurance-case#H.4 AI による確認の数え方 > 指摘の内容(条件5) > AI どうしの往復
     status: marked
@@ -425,7 +425,7 @@ sections:
       - 'phase4-process-design/overview#1.10 適用の開始と適合の主張 > 1.10.2 適用の表明と適合の主張'
       - 'phase4-process-design/overview#1.10 適用の開始と適合の主張 > 1.10.3 本標準の版'
       - 'phase4-process-design/overview#1.10 適用の開始と適合の主張 > 1.10.4 適用の終了'
-    note: 対外の表現の禁止は IMPL-0963(undelivered)。附属書D の提案書の同じ規定は IMPL-0962。適用の表明・適合の主張の文の型と末尾の禁止は第1章 1.10.2〜1.10.4 の再掲で、IMPL-0120・0573・0308 が追う(束 D 突合 D-O12)。禁止は採用者の対外の表明を縛る。違反は対外の文書に現れる
+    note: 対外の表現の禁止は IMPL-0963(undelivered)。適用の表明・適合の主張の文の型と末尾の禁止は第1章 1.10.2〜1.10.4 の再掲で、IMPL-0120・0573・0308 が追う(束 D 突合 D-O12)。禁止は採用者の対外の表明を縛る。違反は対外の文書に現れる
     issue: 324
   - key: phase4-process-design/assurance-case#H.9 品質保証部門の問いと回答
     status: none
@@ -1272,7 +1272,7 @@ sections:
     location:
       - "phase4-process-design/gate-criteria#ゲート運用の共通ルール"
       - "phase4-process-design/roles-responsibilities#3.7 会議体 > 3.7.1 会議体を置く階層"
-    note: "判定会議を開かず非同期コメントの後に単独で判定することは IMPL-0536・IMPL-0656。提出者の応答の定め(反映の義務を置かない・応答は 3.10.1 の対象では 3.10.4、AI の指摘を検出の層に数える場合は H.4 条件5 がその条件・不採用に一言の理由)は IMPL-0877(降りていない)。応答の義務の食い違いは #325 の裁定1 で解いた(research/325-deliberation/04-ruling.md)。第6章の節冒頭の範囲(判定会議)と 3.10.7 の食い違いは #325 の未決の点。"
+    note: "判定会議を開かず非同期コメントの後に単独で判定することは IMPL-0536・IMPL-0656。提出者の応答の定め(反映の義務を置かない・AI の指摘を検出の層に数える場合は H.4 条件5 がその条件・不採用に一言の理由)は IMPL-0877(降りていない)。"
     issue: 324
   - key: phase4-process-design/deliverable-templates#判断の順序に関する要求事項
     status: none
@@ -1297,53 +1297,6 @@ sections:
     status: none
     category: explanation
     reason: 様式を AI の出力形式の指定として恒久層に登録する旨と、機械チェック・人間判定の流れの説明。具体的な組み込みはフェーズ5(参考・対象外)で扱うと本文が書く。「コンテキスト基盤(恒久層)に登録します」は、様式の使い道の説明である。登録を要求する形(しなければならない)ではなく、準拠テンプレートの CLAUDE.md は templates/ の様式を名指さない(2026-11-15 に語を検索)。登録を規定として読む余地は残る(束 C の突合 1巡目 C1-34。目隠しの区分で迷った文として開示する)
-    issue: 324
-  - key: phase4-process-design/ears-guide#(冒頭)
-    status: none
-    category: explanation
-    reason: G-2 の通過条件(受入基準が検証可能な形式で記述されている)と EARS 記法の説明、本附属書が規定であること、第4章 G-2 の基準1 が本附属書の形式への準拠を求めること。基準1 の判定基準の表は第4章の kb に降りる。読み方の規則。
-    issue: 324
-  - key: phase4-process-design/ears-guide#なぜ形式を決めるのか
-    status: none
-    category: explanation
-    reason: 形式を決める理由の3点(曖昧語は AI にテストへ変換する手段がなく人にも合否を判定する手段がない、AI へ5つの型で書けと指示できる、基準がそのままテスト名になる)。理由だけを述べる文で、規定の文は無い。
-    issue: 324
-  - key: phase4-process-design/ears-guide#5つのパターン
-    status: marked
-    ids:
-      - IMPL-0935
-    note: 「受入基準の文末の形は組織が定めます。本附属書が定めるのはパターンであり、文末の形ではありません」は本標準が文末の形を課さない明記で、IMPL-0935 の note が名指す。見本の文末の形(しなければならない)を示す文と組み合わせの例は見本・例で規定に数えない。
-    issue: 324
-  - key: phase4-process-design/ears-guide#良い例・悪い例
-    status: none
-    category: explanation
-    reason: 悪い例・問題・良い例の対応の表。例の中の文は規定の文に数えない(判定表 P3)。
-    issue: 324
-  - key: phase4-process-design/ears-guide#書き方の手順(タスク「受入基準の形式化」の実施手順)
-    status: marked
-    ids:
-      - IMPL-0937
-      - IMPL-0938
-    note: formalize-criteria の語は準拠テンプレート(template/)に0件である。語は標準のプロセスの定義 src/data/processes/integrated.yaml のタスクの識別子で、附属書B の題はタスクの表示名を引く(識別子 formalize-criteria は integrated.yaml にだけある。#328 で題を表示名へ直した)。手順の4ステップをそれぞれ1件のマークで追う。
-    issue: 324
-  - key: phase4-process-design/ears-guide#草案を受け取ったときに確かめること
-    status: marked
-    ids:
-      - IMPL-0940
-    note: 「受入基準の内容そのものは、G-2 では判定しません」「本節の確認は推奨事項です。判定基準を足しません。確かめたことの記録も求めません」は本標準が課さない明記で、IMPL-0940 の note が名指す。基準の確定が価値判断で人が行うことは第5章 5.5 の規定の参照。EV-0095 の枠は根拠水準の開示。
-    issue: 324
-  - key: phase4-process-design/ears-guide#チェックリスト(G-2 提出前のセルフチェック)
-    status: marked
-    ids:
-      - IMPL-0941
-      - IMPL-0942
-      - IMPL-0943
-    note: 「記載の当否(異常条件が本当に無いか)は判定しません」「本附属書は、受入基準が言い訳に読み替えられる場合の列挙を、受入基準を書く者に求めません」「事業ステージを理由に未完成を許す読み替えは受入基準の問題ではありません」は課さない明記・理由の説明。IMPL-0941 は「該当なし」の欄を置かないことを含む。
-    issue: 324
-  - key: phase4-process-design/ears-guide#出典
-    status: none
-    category: explanation
-    reason: EARS の出典(論文)の1行。
     issue: 324
   - key: phase4-process-design/exception-escalation#(冒頭)
     status: none
@@ -2045,11 +1998,12 @@ sections:
     ids:
       - IMPL-0535
       - IMPL-0536
+      - IMPL-0220
     location:
       - phase4-process-design/gate-criteria#判定の成立
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-6 独立レビュー(独立レビュア・応答1営業日 / 判定2営業日) > 承認レビューを判定記録とする条件
       - 'phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録'
-    note: 4つの共通ルールのうち、期限付き(自動承認にしない)は B1、単独判定は B2(降りていない)。差し戻しは理由付き(項目番号で示す)は IMPL-0127・IMPL-0328 の note が追い、記録をもって成立するは IMPL-0008(判定の成立)が追う
+    note: 5つの共通ルールのうち、期限付き(自動承認にしない)は B1、単独判定は B2(降りていない)。差し戻しは理由付き(項目番号で示す)は IMPL-0127・IMPL-0328 の note が追い、記録をもって成立するは IMPL-0008(判定の成立)が追い、要約だけで判定しないは IMPL-0220
     issue: 324
   - key: phase4-process-design/gate-criteria#判定の成立
     status: marked
@@ -2151,7 +2105,10 @@ sections:
       - IMPL-0107
       - IMPL-0129
       - IMPL-0258
-    note: 判定記録の対象の版は IMPL-0107、判定者本人のレビューで記録した G-2・G-4 の commit_id とマージ時の head の一致の検査は IMPL-0129(#321 との統合で追加)、判定基準1〜5 の材料の手順は IMPL-0258。基準3 の確認方法(引き受けない前提が残る場合の差し戻し)は前提の欄(基準3)の節の IMPL-0242 も追う
+      - IMPL-0938
+      - IMPL-0942
+      - IMPL-0943
+    note: 異常のときの受入基準を置く定めは IMPL-0938(spec-write の手順)・IMPL-0942(様式)・IMPL-0943(/gate の材料の手順)。判定記録の対象の版は IMPL-0107、判定者本人のレビューで記録した G-2・G-4 の commit_id とマージ時の head の一致の検査は IMPL-0129(#321 との統合で追加)、判定基準1〜5 の材料の手順は IMPL-0258。基準3 の確認方法(引き受けない前提が残る場合の差し戻し)は前提の欄(基準3)の節の IMPL-0242 も追う
     rows:
       前提条件1:
         status: none
@@ -4486,56 +4443,6 @@ sections:
       - IMPL-0309
     note: 再開の経路は undelivered(IMPL-0309)
     issue: 313
-  - key: phase4-process-design/proposal-template#(冒頭)
-    status: marked
-    ids:
-      - IMPL-0960
-    location:
-      - phase4-process-design/tailoring-guide#調整は宣言を伴う
-    note: 提案書を、組織として品質を保証すると言える形で書く定めは IMPL-0960(undelivered。採用者が実装する(ADR-0175。proposal-record))。調整を宣言せずに運用しない部分は第8章の IMPL-0772・IMPL-0959 が追う。提案書は第8章「調整は宣言を伴う」が調整の宣言を含めると定める記録であり、人の行為の制度設計とは読まない(束 D 突合 D-F01 と議長の裁定)。「本ページで回答を独自に書かない」は本標準の記述の起草の規則で、実行主体を縛らない。本附属書は規定であり、提案の進め方と説得の順序の記述は説明(冒頭の定め)
-    issue: 324
-  - key: 'phase4-process-design/proposal-template#提案の戦略: 「変えない」から入る'
-    status: marked
-    ids:
-      - IMPL-0961
-      - IMPL-1046
-    note: 附属書D §7 の承認の表(要る権限・氏名等の欄を置かない)は IMPL-1046(undelivered。採用者)。「変える点を小さく見せません」「出荷判定の手続は変わらないとは説明しません」の禁止は IMPL-0961(undelivered)。提案の進め方と説得の順序(何を変えないかを最初に示す、図の4段)は、冒頭が「説明です」と定める部分で、規定の文に数えない
-    issue: 324
-  - key: phase4-process-design/proposal-template#提案書テンプレート
-    status: none
-    category: elsewhere
-    reason: 提案書の様式の見本(コードブロック)。見本の中の文は規定の文に数えない(判定表 P3)。様式 §5 の「調整の宣言」の行が表す、調整の宣言を提案書に含める定めは、第8章「調整は宣言を伴う」の IMPL-0959(undelivered)が追う。§4 の4つの変更点と §5 の品質統制の観点は附属書H・第4章 G-7・第8章の規定の投影で、規定の正本は各章。提案書の様式そのものを準拠テンプレートが持たないことは、IMPL-0959 の note に書いた
-    location:
-      - phase4-process-design/tailoring-guide#調整は宣言を伴う
-    issue: 324
-  - key: phase4-process-design/proposal-template#提案書で使わない表現
-    status: marked
-    ids:
-      - IMPL-0962
-    location:
-      - phase4-process-design/assurance-case#H.8 対外的に使う表現
-    note: 提案書で使わない表現と、「第三者レビュー」の語を第1章 1.4 の範囲に限ることは IMPL-0962(undelivered)。理由と代わりの表現は附属書H H.8 の IMPL-0963 と同じ規定
-    issue: 324
-  - key: phase4-process-design/proposal-template#想定問答(提案時に必ず出る質問) > 品質保証に関する問い(附属書H からの投影)
-    status: none
-    category: explanation
-    reason: 附属書H H.9 の問いと回答の骨子を引く対応の表。表の中の文は回答の骨子の投影で、規定の正本は附属書H と各章。「H.9 に無い問いを受けたときは、附属書H の側へ問いを足し、本表はそこから引き直します」は本標準の記述の更新の規則(起草)。
-    issue: 324
-  - key: phase4-process-design/proposal-template#想定問答(提案時に必ず出る質問) > 採用の判断と組織継続に関する問い(附属書I からの投影)
-    status: none
-    category: explanation
-    reason: 附属書I の問いと回答の骨子を引く対応の表。「採否の判定は採用者が行います」は採用者の権限の表明(本標準が採否を決めないという説明)。規定の正本は附属書I と各章。
-    issue: 324
-  - key: phase4-process-design/proposal-template#想定問答(提案時に必ず出る質問) > 提案の進め方に関する問い
-    status: none
-    category: explanation
-    reason: 提案の進め方の問いと回答の骨子の表(単独判定は独断にならないか、失敗したらどうするか)。回答の出所は第4章「ゲート運用の共通ルール」と提案書 §6。
-    issue: 324
-  - key: phase4-process-design/proposal-template#提案の進め方
-    status: none
-    category: explanation
-    reason: 提案の進め方の3段(事前の非同期共有・パイロットで実証・展開時にテーラリング)と、定量データを提案前に測っておく推奨。本附属書の冒頭が「提案の進め方と説得の順序の記述は、説明です」と定める部分。
-    issue: 324
   - key: phase4-process-design/roles-responsibilities#(冒頭)
     status: none
     category: explanation
@@ -5239,113 +5146,14 @@ sections:
       - IMPL-0707
     note: 計測と改善の運用の例をフェーズ6 に参照させる文と、中止・差し戻しが出ない会議体の廃止・見直しの検討は手引き
     issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間
-    status: none
-    category: explanation
-    reason: 節の導入の文
-    issue: 292
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.1 適用範囲
-    status: marked
-    ids:
-      - IMPL-0571
-    location:
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.5 期限までに意見がない場合の扱い
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.8 形骸化の検知
-    note: 適用範囲(全ての上程・工程ゲート・標準変更の除外)は R4。AI の担い手の出力を意見に数えないことは IMPL-0214・IMPL-0216
-    issue: 325
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.2 期間の構成
-    status: marked
-    ids:
-      - IMPL-0830
-    location:
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.3 判定資料の要求事項
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.5 期限までに意見がない場合の扱い
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.11 応答を引き出す手段
-    note: "期間の短縮をファストトラックの適用に限ることは IMPL-0830(undelivered)。T−5・T−2・T−1 の時点と責任者のうち、判定資料の公開と指名は 3.10.3 の IMPL-0210、受付の終了と全ての意見への応答が付いた状態は 3.10.5 の IMPL-0214 が追う。R1 の案件の T−10 営業日の公開・T−5 営業日の締切の理由は説明"
-    issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.3 判定資料の要求事項
-    status: marked
-    issue: 316
-    ids:
-      - IMPL-0210
-    rows:
-      記載事項1:
-        status: marked
-        ids:
-          - IMPL-0210
-      記載事項2:
-        status: marked
-        ids:
-          - IMPL-0210
-      記載事項3:
-        status: marked
-        ids:
-          - IMPL-0210
-      記載事項4:
-        status: marked
-        ids:
-          - IMPL-0210
-      記載事項5:
-        status: marked
-        ids:
-          - IMPL-0210
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.4 意見の様式
-    status: marked
-    ids:
-      - IMPL-0231
-      - IMPL-0215
-    note: 意見として扱わないかの手続(起案者の記録と決定者の確認)は節の中の IMPL-0231。意見の様式の欄の検査と全ての意見への応答は、事前レビュー期間の自動化の検査と pre-review-closed のマークで追う(突合 X-4)
-    location:
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.5 期限までに意見がない場合の扱い
-    issue: 292
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.5 期限までに意見がない場合の扱い
-    status: marked
-    issue: 316
-    ids:
-      - IMPL-0214
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.6 意見を出さなかった者の責任
-    status: none
-    category: elsewhere
-    reason: "実行層へ降ろす規定は応答率の記録だけで、事前レビュー期間の自動化の通知と記録・指標の集計のマーク(IMPL-0213・IMPL-0216)で追う。差し戻しの請求の制限と指名の見直しは、組織の会議体の運営規則で、降ろし先を持たない(探した場所: 準拠テンプレートの判定記録の様式、next.mjs の差し戻しの扱い、上程の判定資料の欄。差し戻しの理由を期限内の意見の有無に照らす処理は無い)"
-    location:
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.11 応答を引き出す手段
-      - phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.8 形骸化の検知
-    issue: 292
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.7 判定当日の進め方
-    status: marked
-    ids:
-      - IMPL-0832
-    note: "議題を未解決論点と高リスク事項に限ることは IMPL-0832(undelivered。T8 に揃えて 3.7.5 の IMPL-0665 と同じ型)。冒頭の黙読・資料の読み上げの禁止・期限までに解消しなかった対立を決定者が判定で決めること・判定の後に決定に従って実行することは、判定当日の会議の進め方で、違反が当日のふるまいにしか現れない制度設計の事項として追わない(探した場所: 準拠テンプレートの判定記録の様式、上程の判定資料の欄、next.mjs)。図は説明"
-    issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.8 形骸化の検知
-    status: marked
-    issue: 316
-    ids:
-      - IMPL-0216
-      - IMPL-1031
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.9 必須応答ロール
+  - key: phase4-process-design/roles-responsibilities#3.10 判定の前に意見を集める
     status: marked
     ids:
       - IMPL-0217
       - IMPL-0211
-    issue: 292
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.10 同期の場へのエスカレーション
-    status: marked
-    ids:
-      - IMPL-0218
-    note: 上げる先の表は会議体の制度設計
-    issue: 292
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.11 応答を引き出す手段
-    status: marked
-    ids:
-      - IMPL-0213
-      - IMPL-0999
-    note: 応答に対する報奨を定めない表明は課さない明記。応答率と応答の件数・速さを個人の評価指標にしない禁止は IMPL-0999(採用者。評価の基準は採用組織の人事の制度)
-    issue: 292
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.12 重点箇所の提示
-    status: marked
-    ids:
-      - IMPL-0220
+      - IMPL-0214
+      - IMPL-0571
+    note: 意見を聞く担当を予め決めることと、R1 の応答が揃うまで判定へ進まないこと、AI の名義を応答に数えないことの降ろし先。期間・資料・意見の集め方は組織の決まりによる(標準は定めない)
     issue: 292
   - key: phase4-process-design/roles-responsibilities#3.11 AI基盤に関するロール
     status: none
@@ -6261,8 +6069,7 @@ sections:
     status: marked
     ids:
       - IMPL-0310
-      - IMPL-0959
-    note: 要求事項4(従う本標準の版の宣言)は IMPL-0310。要求事項2の宣言を附属書D の提案書に含めることは IMPL-0959(undelivered)。要求事項1〜3 の行は他節のマークが追う(行ごとの追い先は rows の location)
+    note: 要求事項4(従う本標準の版の宣言)は IMPL-0310。要求事項1〜3 の行は他節のマークが追う(行ごとの追い先は rows の location)
     issue: 324
     rows:
       要求事項1:
@@ -6846,9 +6653,8 @@ sections:
     ids:
       - IMPL-0465
       - IMPL-0466
-      - IMPL-1002
       - IMPL-1045
-    note: 署名の意味の条項の置き換えの記録(IMPL-1045。undelivered。束 D1)。サンドボックスの期限と延長(IMPL-0465)と T-1 の開始条件(IMPL-0466)は、試行前チェックリストの様式へ降ろす規定。準拠テンプレートに置き場が無いことは未達として扱う(ADR-0116 決定6)。移行段階の表・EN-1/EN-3 の兼務・既存規程との併存の適用範囲は組織の体制の設計であり、マークを付けない。申請の様式・承認者は採用組織が決める事項で、本標準は定めない
+    note: 署名の意味の条項の置き換えの記録(IMPL-1045。undelivered)。サンドボックスの期限と延長(IMPL-0465)と撤退の条件(IMPL-0466)は、試行前チェックリストの様式へ降ろす規定。準拠テンプレートに置き場が無いことは未達として扱う。移行段階の表・EN-1/EN-3 の兼務・既存規程との併存の適用範囲は組織の体制の設計であり、マークを付けない。申請の様式・承認者は採用組織が決める事項で、本標準は定めない
     issue: 367
   - key: "phase4-process-design/tailoring-guide#組み合わせ例(3つの典型) > 例1: スタートアップの PoC(2名・S0・標準品質・内製・CL0)"
     status: none

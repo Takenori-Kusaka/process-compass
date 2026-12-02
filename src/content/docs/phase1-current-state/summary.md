@@ -57,7 +57,7 @@ graph TD
 | 発見2 決裁型への回帰 | [第4章](/process-compass/phase4-process-design/gate-criteria/) 8つの工程ゲートと判定基準 |
 | 発見3 責任の非集中 | 結果責任は1名(テーラリングの禁止事項)、[第3章 3.8.2](/process-compass/phase4-process-design/roles-responsibilities/) 決裁権限マトリクス、[第6章 テンプレ0](/process-compass/phase4-process-design/deliverable-templates/) D-0 |
 
-**稟議と根回しは廃止の対象としていません**。[第3章 3.10](/process-compass/phase4-process-design/roles-responsibilities/)は、根回しを非公式な調整のまま残すのではなく、事前レビュー期間として時系列を定めた手続へ置き換えています。責任を分散させる装置としての性格は、結果責任を1名に固定することで打ち消します。
+**稟議と根回しは廃止の対象としていません**。[第3章 3.10](/process-compass/phase4-process-design/roles-responsibilities/)は、判定の前に意見を集めることを定め、根回しを非公式な調整のまま残しません。責任を分散させる装置としての性格は、結果責任を1名に固定することで打ち消します。
 
 ## フェーズ2・3への橋渡し
 

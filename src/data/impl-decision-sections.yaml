@@ -19,7 +19,7 @@ sections:
     why: 欠陥注入の走査の実施記録を G-7 の材料へ渡す(第4層。#316 でフェーズ5 から本文へ移した)
   - key: phase4-process-design/roles-responsibilities#3.8 決裁権限マトリクス > 3.8.1 リスク区分 > 区分の下限と確定者
     why: リスク区分(R1〜R3)の一次判定と、引き下げの記名
-  - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.5 期限までに意見がない場合の扱い
-    why: R1・R2 の変更に課す必須ステータスチェック
+  - key: phase4-process-design/roles-responsibilities#3.10 判定の前に意見を集める
+    why: R1 の変更と、意見を聞く担当を決めた変更に課す必須ステータスチェック
   - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱による引き渡し > 引き渡しの場面と、次に動く席
     why: 既定ブランチへの取り込みが出荷を起動する構成で、G-7 の判定記録の後にマージすること(IMPL-0303)をこの節で定める

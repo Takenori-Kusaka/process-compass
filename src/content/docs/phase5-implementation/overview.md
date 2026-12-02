@@ -76,9 +76,10 @@ graph LR
 | [CI/CD ゲート](/process-compass/phase5-implementation/ci-gates/) | 必須チェック(gate-g5)・エビデンス自動集約 | G-5 / G-7 |
 | [統合検証(非機能)](/process-compass/phase5-implementation/nonfunctional-verify/) | 性能・セキュリティ・運用シナリオの検証手順 | G-7 の入力 |
 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/) | 権限設定(allow/deny/hooks)と実行形態 E1〜E3 | AI 協調ループ全体 |
-| [事前レビュー期間の自動化](/process-compass/phase5-implementation/pre-review-automation/) | 会議前の非同期レビューの自動化 | B-1〜B-4 の運用 |
+| [事前レビュー期間の自動化](/process-compass/phase5-implementation/pre-review-automation/) | 意見を聞く担当の導出と、応答の揃いの確認の例 | B-1〜B-4 の運用 |
 | [コンピューティング戦略](/process-compass/phase5-implementation/compute-strategy/) | CI リソースの確保と多段検査 | G-5 の運用コスト |
 | [コンテキスト基盤](/process-compass/phase5-implementation/context-base/) | 恒久層・案件層の配置、CODEOWNERS、書き戻し | 文脈品質の維持 |
+| [会社の決まりと AI の道具の当て方](/process-compass/phase5-implementation/company-rules-and-tools/) | 会社の決まりや AI の道具が合うかを見る手引き | 会議・担当の交代・導入の手順・AI の評価 |
 
 ## 設定作業の順序
 
