@@ -18,9 +18,9 @@ documents:
   - { page: phase4-process-design/exception-escalation, kind: normative, chapter: 7 }
   - { page: phase4-process-design/tailoring-guide, kind: normative, chapter: 8 }
   - { page: phase4-process-design/integrated-process, kind: informative, annex: A }
-  - { page: phase4-process-design/ears-guide, kind: normative, annex: B }
+  - { page: phase4-process-design/ears-guide, kind: informative, annex: B }
   - { page: phase4-process-design/review-guide, kind: informative, annex: C }
-  - { page: phase4-process-design/proposal-template, kind: normative, annex: D }
+  - { page: phase4-process-design/proposal-template, kind: informative, annex: D }
   - { page: phase4-process-design/developer-guide, kind: informative, annex: E }
   - { page: phase4-process-design/safety-verification, kind: normative, annex: F }
   - { page: phase4-process-design/executive-projection, kind: informative, annex: G }

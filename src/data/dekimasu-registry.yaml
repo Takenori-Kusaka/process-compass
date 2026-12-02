@@ -230,11 +230,6 @@ entries:
     class: criterion
     basis: ai-blind
     text: G-6 の判定を事後へ移した変更は、人の事前確認を経ていない変更として識別できる
-  - id: K-059
-    page: phase4-process-design/ears-guide
-    class: criterion
-    basis: ai-blind
-    text: "[ ] 各基準がテスト名に変換できる"
   - id: K-062
     page: phase4-process-design/assurance-case
     class: capability

@@ -274,9 +274,9 @@ graph TD
 | [第7章](/process-compass/phase4-process-design/exception-escalation/) | 規定(本文) | 例外・エスカレーション | 基準の不充足時の手続、期日リスク、エスカレーションの基準 |
 | [第8章](/process-compass/phase4-process-design/tailoring-guide/) | 規定(本文) | テーラリング | 組織条件に応じた適用度合いの調整、再テーラリングの契機 |
 | [附属書A](/process-compass/phase4-process-design/integrated-process/) | 参考 | 設計の背景と由来 | 本標準の構造を採用した理由、既存プロセスからの由来と既存の開発手法との関係 |
-| [附属書B](/process-compass/phase4-process-design/ears-guide/) | 規定 | EARS 記法 | 受入基準を検証可能な形式で記述する方法 |
+| [附属書B](/process-compass/phase4-process-design/ears-guide/) | 参考 | 受入基準の書き方(EARS 記法の例) | 受入基準を検証可能な形式で記述する方法の例 |
 | [附属書C](/process-compass/phase4-process-design/review-guide/) | 参考 | 独立レビュー実施ガイド | 独立レビューの実施手順 |
-| [附属書D](/process-compass/phase4-process-design/proposal-template/) | 規定 | 導入提案書の様式 | 品質保証部門・決裁者への提案様式 |
+| [附属書D](/process-compass/phase4-process-design/proposal-template/) | 参考 | 導入提案書の例 | 品質保証部門・決裁者への提案書の例 |
 | [附属書E](/process-compass/phase4-process-design/developer-guide/) | 参考 | 開発者のAI協調作業ガイド | 仕様の記述から差分の検証までの作業手順 |
 | [附属書F](/process-compass/phase4-process-design/safety-verification/) | 規定 | 安全適合性の検証ガイド | 安全関連ソフトウェアの検証手順と AI 利用時の追加要求 |
 | [附属書G](/process-compass/phase4-process-design/executive-projection/) | 参考 | 決裁制度への提示 | 経営層へ提示する1枚を、既存成果物からの投影として構成する作法 |

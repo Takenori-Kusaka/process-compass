@@ -112,8 +112,8 @@ const AUX_TEMPLATES = {
   'defect-ledger.md': { doc: 'phase4-process-design/gate-criteria.md', phrase: '欠陥の台帳が無い出荷は、基準2 を確かめられない' },
   // 附属書I I.11: 導入前の検証の合否の基準(実行の前に採用者が記入する)
   'adoption-trial-criteria.md': { doc: 'phase4-process-design/adoption-guide.md', phrase: '## 1. 合否の基準(実行の前に記入する。採用者が書き、コマンドが写す)' },
-  // 第8章「社会実装の段階の調整」: 試行前チェックリスト(T-1 開始条件)。項目(- [ ] の行)は本文の写しと一致させる(#359 / IMPL-0465・IMPL-0466)
-  'trial-checklist.md': { doc: 'phase4-process-design/tailoring-guide.md', phrase: '## 試行前チェックリスト(T-1 開始条件)', items: true },
+  // 試行前チェックリストの見本(T-1 開始条件)。項目(- [ ] の行)は、手引き(フェーズ5)の例と一致させる。標準は定めない(#359 / IMPL-0465・IMPL-0466)
+  'trial-checklist.md': { doc: 'phase5-implementation/enablement.md', phrase: '## 試行前チェックリスト(T-1 開始条件)', items: true },
   // 第5章 5.7.4「四半期の抽出」: 判定記録の記述の内容の抽出の記録(#359 / IMPL-0174)
   'content-sampling.md': { doc: 'phase4-process-design/human-ai-boundary.md', phrase: '| # | 四半期の抽出の要求事項 |' },
 };
