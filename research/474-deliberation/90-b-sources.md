@@ -21,7 +21,7 @@
 
 ## 3. 同系統・高性能のモデルどうしの誤りの相関(SRC-0387 Kim ら。既存を引く)
 
-- 所在: arXiv 2506.07962(2025-06-09)、ICML 2025 の採録(論文の頭書き "Proceedings of the 42nd International Conference on Machine Learning, 2025" で確認)。§1(3)、§4 Case Study: LLM as judge、Figure 2。台帳 SRC-0387 の c1〜c3 は既存で、今回の抽出でも本文と一致を確かめた(HELM の同じ誤答 約 60%、"judges overinflate the accuracy of models that are less accurate than it—especially for models of the same provider or architecture")
+- 所在: arXiv 2506.07962(2025-06-09)、ICML 2025 の採録(arXiv の頁と本文の脚注 "Conference on Machine Learning ... 2025" で確認)。§1(3)、§4 Case Study: LLM as judge、Figure 2。台帳 SRC-0387 の c1〜c3 は既存で、今回の抽出でも本文と一致を確かめた(HELM の同じ誤答 約 60%、"judges overinflate the accuracy of models that are less accurate than it—especially for models of the same provider or architecture")
 - モデルと対象: 350 超のモデル。多肢選択の HELM・Hugging Face の問い、履歴書の選別
 - 限界: 判定の例は多肢選択の問いで、コードや要求の判定ではない。判定役は「同じ提供元・構造で最も精度が高いモデル」を選んだ設定。新たな登録はしない
 
