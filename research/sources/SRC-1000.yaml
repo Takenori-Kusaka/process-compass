@@ -1,0 +1,67 @@
+schemaVersion: 0
+id: SRC-1000
+status: included
+excludeReason: null
+title: "SWR-Bench: Assessing LLM Performance in Real-World Code Review Comment Generation (Zeng et al., arXiv 2509.01494 v2)"
+url: https://arxiv.org/abs/2509.01494
+canonicalUrl: arxiv:2509.01494
+ids:
+  arxiv: "2509.01494"
+  doi: "10.1145/3808144"
+publisher: Proc. ACM Softw. Eng. 3(FSE), Article FSE137, 2026-07
+authors: [Zhengran Zeng, Ruikai Shi, Keke Han, Yixin Li, Kaicheng Sun, Yidong Wang, Zhuohao Yu, Rui Xie, Wei Ye, Shikun Zhang]
+orgType: academic
+region: cn
+lang: en
+sourceType: paper-peer
+published: "2025-09-01"
+publishedBasis: arxiv-v1
+version: v2
+updated: null
+accessed: 2026-12-02
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 まとまり B: H.4 の「基準に照らした AI の判定」の外れ方の根拠(research/474-deliberation/90-b-sources.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: 検証済み PR 1,000 件のコードレビュー評価。「正解の変更点に当たったか」を数える LLM の判定(Hit)は人の好みと κ 0.528〜0.620(人同士 0.563〜0.626)、1〜10 の総合点を付ける判定は κ 0.310〜0.449、BLEU は負。判定は Gemini-2.5-Flash、対比較の課題。
+claims:
+  - id: c1
+    text: 構造化した正解(変更点の一覧)に当たったかを数える LLM の判定は、2 つのレビューのどちらが良いかという人の選好と揃う。κ は 52.8〜62.0(百分率)で、人同士の 56.3〜62.6 と同程度。
+    quote: LLM-Hit-Judge achieved substantial agreement with human preferences, with Cohen's Kappa scores ranging from 52.8 to 62.0.
+    locator: "§5(評価手法の検証、Figure 6c)"
+    quant:
+      value: κ 52.8〜62.0(人同士 56.3〜62.6)
+      n: 1,000 組のレビュー対・人 3 名
+      design: 対比較の選好の κ
+      population: 判定は Gemini-2.5-Flash、PR のレビュー報告
+    evidenceKind: benchmark
+    issues: [474]
+    stance: supports
+  - id: c2
+    text: 同じ課題で LLM に 1〜10 の総合点を付けさせて比べる判定は、人と揃う度合いが低い。κ は 31.0〜44.9、BLEU は負(−35〜−41)。
+    quote: "In contrast, the baseline LLM-Score-Judge showed significantly lower agreement with humans (Kappa range: 31.0 to 44.9), highlighting the unreliability of subjective scoring."
+    locator: "§5(Figure 6c)"
+    quant:
+      value: κ 31.0〜44.9(LLM-Score-Judge)
+      n: 同上
+      design: 同上
+      population: 同上
+    evidenceKind: benchmark
+    issues: [474]
+    stance: supports
+verification:
+  status: verified
+  method:
+    - webfetch-arxiv-abs
+    - pdftotext-arxiv-body
+  date: 2026-12-02
+  humanChecked: false
+  note: 値は arXiv v2(PACM SE 掲載版)の本文で逐語照合した。κ は百分率の表記。比べているのは「対比較で人の選好に当たるか」で、1 件ごとの正誤の判定ではない。Hit は正解の変更点の一覧を前提にし、一覧を作る人の手間は含まない。要旨の「90% 一致」は κ とは別の尺度。比べた判定はすべて Gemini-2.5-Flash(Hit の κ は 100 件の報告での 70.6〜86.7、変更点の分類は 63.4〜87.6 も別にある)
+volatility: medium
+reviewBy: 2027-06

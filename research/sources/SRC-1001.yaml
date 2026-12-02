@@ -1,0 +1,59 @@
+schemaVersion: 0
+id: SRC-1001
+status: included
+excludeReason: null
+title: "NPA 2025-07 (B) 提案 DS.AI: AI の信頼性の詳細仕様と受入れ可能な遵守手段(EASA)"
+url: https://www.easa.europa.eu/en/downloads/142701/en
+canonicalUrl: https://www.easa.europa.eu/en/downloads/142701/en
+ids:
+  arxiv: null
+  doi: null
+publisher: EASA(欧州連合航空安全機関)。意見募集の文書。採択された規則ではない
+authors: [EASA]
+orgType: government
+region: eu
+lang: en
+sourceType: regulation
+published: "2025"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-02
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 まとまり B: H.4 の「基準に照らした AI の判定」の外れ方の根拠(research/474-deliberation/90-b-sources.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: 航空の AI の信頼性の詳細仕様の提案。DS.AI.010(d)(4) は「AI が生成した成果物の検証に関わる AI ベースの検証ツール」を、すべての出力を人が独立に検証しない限り適用範囲から除く。表 4 は検証ツールにも保証水準・ツール認定水準(TQL)を割り当てる。これは AI の検証を認める条項ではなく、範囲の外へ置く条項である。
+claims:
+  - id: c1
+    text: 提案の DS.AI は、AI が生成した成果物を検証する AI ベースの検証ツールを、その出力のすべてを人が独立に検証しない限り適用範囲から除く。AI の判定だけに依る検証を、この提案は扱わない。
+    quote: AI-based verification tools involved in the verification of AI-generated artefacts, unless all outputs of the AI-based verification tool are independently verified by a human user.
+    locator: "DS.AI.010 Scope (d)(4)(適用除外の列挙の 4 つ目)"
+    quant: null
+    evidenceKind: normative
+    issues: [474]
+    stance: context
+  - id: c2
+    text: 同じ提案の表 4 は、AI ベースの検証ツールの危険の寄与が H3・H4 なら AL5/TQL5、H5 なら AL6 を割り当てる。検証ツールを置くこと自体は扱う。
+    quote: Verification tool H3 AL5/TQL5
+    locator: "DS.AI.100 系の保証水準の割り当て、Table 4(Assurance levels and tool qualification levels)"
+    quant: null
+    evidenceKind: normative
+    issues: [474]
+    stance: context
+verification:
+  status: partial
+  method:
+    - webfetch-pdf-download
+    - pdftotext-body
+  date: 2026-12-02
+  humanChecked: false
+  note: 一次の PDF を取得して本文を読んだ(全 43 ページの部分 B)。公開日は本文から取れなかった。提案(NPA)であり、採択の有無は今回確かめていない(二次メモは意見募集の延長を 2026-03-10 とする。未照合)。「検証に AI を使うことを認めた発行済みの規格は見つかっていない」は調査の範囲の文で、この出典の文ではない。表 4 の行は (d)(4) と併せて読む。表 4 が検証ツールへ TQL5 を割り当てることを「AI の検証を認めた」と読む二次メモの書きぶりは、本文の (d)(4) と合わない
+volatility: fast
+reviewBy: 2027-03

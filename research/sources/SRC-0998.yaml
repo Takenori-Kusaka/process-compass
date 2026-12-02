@@ -1,0 +1,75 @@
+schemaVersion: 0
+id: SRC-0998
+status: included
+excludeReason: null
+title: On the Effectiveness of LLM-as-a-judge for Code Generation and Summarization (Crupi et al., arXiv 2507.16587 v1)
+url: https://arxiv.org/abs/2507.16587
+canonicalUrl: arxiv:2507.16587
+ids:
+  arxiv: "2507.16587"
+  doi: null
+publisher: arXiv(IEEE の様式の原稿。査読済みかは v1 から確認できない)
+authors: [Giuseppe Crupi, Rosalia Tufano, Alejandro Velasco, Antonio Mastropaolo, Denys Poshyvanyk, Gabriele Bavota]
+orgType: academic
+region: global
+lang: en
+sourceType: preprint
+published: "2025-07-22"
+publishedBasis: arxiv-v1
+version: v1
+updated: null
+accessed: 2026-12-02
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 まとまり B: H.4 の「基準に照らした AI の判定」の外れ方の根拠(research/474-deliberation/90-b-sources.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: 8 つの LLM が CoderEval の Java 1,405 個・Python 1,281 個の関数の正誤を実行なしで判定し、テストの合否と比べた。最良の GPT-4 でも Cohen の κ は Java 0.21・Python 0.10。Java では誤った実装の 50% を正しいと判定した(Python は 35%)。著者は「実際のコードレビューやバグ修正へ使う実用に疑問が出る」と述べる。テストの代わりになるかの直接の結論は書かれていない。
+claims:
+  - id: c1
+    text: 実行なしで関数の正誤を判定させると、最良の GPT-4(GPT-4-turbo)でもテストの合否との κ は Java 0.21、Python 0.10 である。0.10 未満は一致が無いと著者は読む。
+    quote: Still, Cohen's Kappa between the judgments of GPT-4 and the ground truth is 0.21 for Java (with 0.20 being the lower limit at which the agreement can be considered fair) and 0.10 for Python (i.e., the lower limit at which the agreement can be considered weak).
+    locator: "§3.1 Code Generation(Table 2、自動 CoT のプロンプト)。ほかの 3 つのプロンプトでは Java 0.15〜0.17、Python 0.05〜0.11"
+    quant:
+      value: κ 0.21(Java)/ 0.10(Python)
+      n: Java 1,405 個・Python 1,281 個(CoderEval。モデルまたは人が実装)
+      design: 判定(正/誤)とテスト実行(合/否)の Cohen の κ
+      population: 8 モデル(DeepSeek Coder 1.3B/6.7B/33B、CodeLlama 7B/13B/34B、GPT-3.5-turbo、GPT-4-turbo)
+    evidenceKind: benchmark
+    issues: [474]
+    stance: supports
+  - id: c2
+    text: 最良の GPT-4 は、Java で正しい実装の 72% を正しいと判定したが、誤った実装の 50% も正しいと判定した(Python は正しい実装の 46% を正しいと判定し、誤った実装の 35% を正しいと判定)。誤りを通す側の外れが大きい。
+    quote: we see that GPT-4 correctly classifies 72% of the correct implementations but misjudges 50% of the wrong ones.
+    locator: "§3.1(Fig. 1 の混同行列の説明。Python は直後の文)"
+    quant:
+      value: 誤った実装を正しいとした割合 50%(Java)/ 35%(Python)
+      n: 同上
+      design: 混同行列
+      population: GPT-4-turbo、自動 CoT のプロンプト
+    evidenceKind: benchmark
+    issues: [474]
+    stance: supports
+  - id: c3
+    text: 著者の結論は「最良でもコードの正しさの判定をしばしば誤る」。コード要約の質の判定は人と中程度に揃い、判定の用途で外れ方が違う。
+    quote: Still, even GPT-4-turbo frequently fails in assessing code correctness, while being a reliable judge of code summary quality.
+    locator: "§6 Conclusions and Future Work(§5 Discussion に「実用に疑問が出る」の文)"
+    quant: null
+    evidenceKind: benchmark
+    issues: [474]
+    stance: supports
+verification:
+  status: verified
+  method:
+    - webfetch-arxiv-abs
+    - pdftotext-arxiv-body
+  date: 2026-12-02
+  humanChecked: false
+  note: 数は本文の Table 2 と §3.1 で逐語照合した。2025 年前半までのモデル(最新の推論モデルでの再現は無い)。判定の正解は CoderEval のテスト(著者自身が「テストは常に信頼できるとは限らない」と断る)。Python の 46%/35% は本文の文。二次メモ(deep-research-2026-11/llm-judge)は「IEEE TSE 採録・ICSE 2026 Journal-first」と書くが、v1 の本文から確認できなかったので、査読の有無は「未確認」とする。メモの「テストの代替にはならない」は著者の文ではなく、著者は「実用に疑問が出る」までを書く
+volatility: medium
+reviewBy: 2027-06

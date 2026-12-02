@@ -1,0 +1,75 @@
+schemaVersion: 0
+id: SRC-0999
+status: included
+excludeReason: null
+title: "Beyond Consensus: Mitigating the Agreeableness Bias in LLM Judge Evaluations (Jain, Ahmed, Sahai, Leong, arXiv 2510.11822 v2)"
+url: https://arxiv.org/abs/2510.11822
+canonicalUrl: arxiv:2510.11822
+ids:
+  arxiv: "2510.11822"
+  doi: null
+publisher: arXiv(NUS AICET の頁 https://aicet.comp.nus.edu.sg/llm-as-a-judge-bias が紹介。査読済みかは確認できない)
+authors: [Suryaansh Jain, Umair Z. Ahmed, Shubham Sahai, Ben Leong]
+orgType: academic
+region: global
+lang: en
+sourceType: preprint
+published: "2025-10"
+publishedBasis: arxiv-v1
+version: v2
+updated: null
+accessed: 2026-12-02
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 まとまり B: H.4 の「基準に照らした AI の判定」の外れ方の根拠(research/474-deliberation/90-b-sources.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: 14 の LLM を検証役に、366 件の高校 Python の誤りを含む課題へのフィードバックの当否を判定させた。有効な出力を有効と見抜く率(TPR)は多くが 96% 超、無効を無効と見抜く率(TNR)は典型的に 25% 未満。誤りを見逃す側に甘い。少数の拒否で無効とする方式や人の注釈による回帰補正で外れを減らせる。
+claims:
+  - id: c1
+    text: LLM の判定役は、有効な出力を有効と判定する率が高い(TPR が 96% 超)一方、無効な出力を無効と見抜く率が低い(TNR が 25% 未満)。誤りを見逃す側に甘い。
+    quote: We provide empirical evidence showing that while LLMs can identify valid outputs with high accuracy (i.e., True Positive Rate > 96%), they are remarkably poor at identifying invalid ones (i.e., True Negative Rate < 25%).
+    locator: "Abstract。本文 §3(Figure 4)は「TPR は大半の検証役で 96% 超(consistently exceeded 96% across most validators)」と書く"
+    quant:
+      value: TPR > 96% / TNR < 25%
+      n: 366 件の課題・14 の LLM 検証役・人が注釈した 6 つの生成役
+      design: 人の注釈を正解として TPR/TNR を測る
+      population: 学生の誤りのある Python 課題へのフィードバック(IntroPython)
+    evidenceKind: benchmark
+    issues: [474]
+    stance: supports
+  - id: c2
+    text: 生成が強いモデルが検証にも強いとは限らない。Gemini 2.5-Pro は検証役の中で TNR が最高(53.5%)だが TPR は最低(83.8%)。多数決でも TNR は 19.2% にとどまり、全体の正確さは無効な出力の少なさ(約 7.5%)で高く見える。
+    quote: Its highest TNR (53.5%) comes at the cost of the lowest TPR (83.8%) among all models, highlighting that a model's generation strength does not guarantee its validation reliability.
+    locator: "§3 Experiments(Figure 4 の説明の段落。多数決の TNR 19.2% は §4、無効な出力の割合 7.5% は Table 1)"
+    quant:
+      value: TNR 53.5% / TPR 83.8%(Gemini 2.5-Pro)
+      n: 同上
+      design: 同上
+      population: 同上
+    evidenceKind: benchmark
+    issues: [474]
+    stance: supports
+  - id: c3
+    text: 著者は適用範囲を限る。扱ったのは客観的な正解がある程度ある、コードのフィードバックである。主観的な課題への当てはまりは未検討。
+    quote: Our work focuses on code feedback, a domain with a relatively objective ground truth.
+    locator: "§6 Limitations(Generalizability to other domains)"
+    quant: null
+    evidenceKind: benchmark
+    issues: [474]
+    stance: qualifies
+verification:
+  status: verified
+  method:
+    - webfetch-aicet-page
+    - pdftotext-arxiv-body
+  date: 2026-12-02
+  humanChecked: false
+  note: 数は arXiv v2 の本文で逐語照合した。NUS AICET の頁は「over 96%」と書くが、本文は「大半の検証役で 96% 超」で、Gemini 2.5-Pro の TPR は 83.8%。頁と本文の差は本文を採る。頁の著者の並びは Ahmed が先頭、PDF は Jain が先頭(依頼の「Jain ら」は PDF の並び)。判定の対象は「コードの正誤」ではなく「学生向けフィードバックの当否」。2025 年のモデル
+volatility: medium
+reviewBy: 2027-06

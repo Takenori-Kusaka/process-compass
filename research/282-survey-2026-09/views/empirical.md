@@ -678,6 +678,14 @@
 | [SRC-0997#c1] | observational |   |  | Informal peer reviews              35.00%   50.00%     60.00% | 2011 | verified |  |
 | [SRC-0997#c2] | observational |   |  | Formal code inspections            60.00%   85.00%     96.00% | 2011 | verified |  |
 | [SRC-0997#c3] | observational |   |  | Desk checking                      25.00%   45.00%     55.00% | 2011 | verified |  |
+| [SRC-0998#c1] | benchmark | Java 1,405 個・Python 1,281 個(CoderEval。モデルまたは人が実装) 8 モデル(DeepSeek Coder 1.3B/6.7B/33B、CodeLlama 7B/13B/34B、GPT-3.5-turbo、GPT-4-turbo) | κ 0.21(Java)/ 0.10(Python) | 実行なしで関数の正誤を判定させると、最良の GPT-4(GPT-4-turbo)でもテストの合否との κ は Java 0.21、Python 0.10 である。0.10 未満は一致が無いと著者は読む | 2025-07-22 | verified |  |
+| [SRC-0998#c2] | benchmark | 同上 GPT-4-turbo、自動 CoT のプロンプト | 誤った実装を正しいとした割合 50%(Java)/ 35%(Python) | 最良の GPT-4 は、Java で正しい実装の 72% を正しいと判定したが、誤った実装の 50% も正しいと判定した(Python は正しい実装の 46% を正しいと判定し、誤った実装の 35%  | 2025-07-22 | verified |  |
+| [SRC-0998#c3] | benchmark |   |  | 著者の結論は「最良でもコードの正しさの判定をしばしば誤る」。コード要約の質の判定は人と中程度に揃い、判定の用途で外れ方が違う。 | 2025-07-22 | verified |  |
+| [SRC-0999#c1] | benchmark | 366 件の課題・14 の LLM 検証役・人が注釈した 6 つの生成役 学生の誤りのある Python 課題へのフィードバック(IntroPython) | TPR > 96% / TNR < 25% | LLM の判定役は、有効な出力を有効と判定する率が高い(TPR が 96% 超)一方、無効な出力を無効と見抜く率が低い(TNR が 25% 未満)。誤りを見逃す側に甘い。 | 2025-10 | verified |  |
+| [SRC-0999#c2] | benchmark | 同上 同上 | TNR 53.5% / TPR 83.8%(Gemini 2.5-Pro) | 生成が強いモデルが検証にも強いとは限らない。Gemini 2.5-Pro は検証役の中で TNR が最高(53.5%)だが TPR は最低(83.8%)。多数決でも TNR は 19.2% にとどまり | 2025-10 | verified |  |
+| [SRC-0999#c3] | benchmark |   |  | 著者は適用範囲を限る。扱ったのは客観的な正解がある程度ある、コードのフィードバックである。主観的な課題への当てはまりは未検討。 | 2025-10 | verified |  |
+| [SRC-1000#c1] | benchmark | 1,000 組のレビュー対・人 3 名 判定は Gemini-2.5-Flash、PR のレビュー報告 | κ 52.8〜62.0(人同士 56.3〜62.6) | 構造化した正解(変更点の一覧)に当たったかを数える LLM の判定は、2 つのレビューのどちらが良いかという人の選好と揃う。κ は 52.8〜62.0(百分率)で、人同士の 56.3〜62.6 と同程 | 2025-09-01 | verified |  |
+| [SRC-1000#c2] | benchmark | 同上 同上 | κ 31.0〜44.9(LLM-Score-Judge) | 同じ課題で LLM に 1〜10 の総合点を付けさせて比べる判定は、人と揃う度合いが低い。κ は 31.0〜44.9、BLEU は負(−35〜−41)。 | 2025-09-01 | verified |  |
 
 ## 注記
 

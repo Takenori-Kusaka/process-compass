@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-件数: 835(included 834、excluded 1)。生成日 2026-11-28。
+件数: 839(included 838、excluded 1)。生成日 2026-12-02。
 
 読み方: ID で `research/sources/SRC-NNNN.yaml` を開くと主張(claims)と検証結果がある。テーマ・Issue から引くときは調査スナップショットの `by-issue.md` / `questions.md` を先に見る。
 
@@ -843,4 +843,8 @@
 | SRC-0995 | 2013 | paper-peer | global/en | partial | TH06 | Microsoft の開発者・管理者への観察・面接・調査と数百件のレビューコメントの分類。レビューの第一の動機は欠陥発見だが、成果には知識の移転・チームの認知・ | [Expectations, Outcomes, and Challenges of Modern Code Review](https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/) |
 | SRC-0996 | 2026-01-29 | vendor-official | us/en | verified | TH06 | 52名(多くは初級)の無作為化試験。Anthropic の頁は小テスト 50% 対 67% と書く。arXiv 本文は 27 点満点の差 4.15 点=15.4 | [How AI assistance impacts the formation of coding skills (Shen & Tamkin, arXiv 2601.20245 ](https://www.anthropic.com/research/AI-assistance-coding-skills) |
 | SRC-0997 | 2011 | industry-report | us/en | verified | TH06 | Capers Jones の白書(Copyright 2011)Table 2。欠陥除去率の最小・平均・最大(%)は、正式のコード検査 60/85/96、静的解 | [Software Defect Removal Efficiency (Capers Jones, 2011)](https://www.ppi-int.com/wp-content/uploads/2021/01/Software-Defect-Removal-Efficiency.pdf) |
+| SRC-0998 | 2025-07-22 | preprint | global/en | verified | TH06 | 8 つの LLM が CoderEval の Java 1,405 個・Python 1,281 個の関数の正誤を実行なしで判定し、テストの合否と比べた。最良の | [On the Effectiveness of LLM-as-a-judge for Code Generation and Summarization (Crupi et al.](https://arxiv.org/abs/2507.16587) |
+| SRC-0999 | 2025-10 | preprint | global/en | verified | TH06 | 14 の LLM を検証役に、366 件の高校 Python の誤りを含む課題へのフィードバックの当否を判定させた。有効な出力を有効と見抜く率(TPR)は多くが | [Beyond Consensus: Mitigating the Agreeableness Bias in LLM Judge Evaluations (Jain, Ahmed,](https://arxiv.org/abs/2510.11822) |
+| SRC-1000 | 2025-09-01 | paper-peer | cn/en | verified | TH06 | 検証済み PR 1,000 件のコードレビュー評価。「正解の変更点に当たったか」を数える LLM の判定(Hit)は人の好みと κ 0.528〜0.620(人同 | [SWR-Bench: Assessing LLM Performance in Real-World Code Review Comment Generation (Zeng et](https://arxiv.org/abs/2509.01494) |
+| SRC-1001 | 2025 | regulation | eu/en | partial | TH06 | 航空の AI の信頼性の詳細仕様の提案。DS.AI.010(d)(4) は「AI が生成した成果物の検証に関わる AI ベースの検証ツール」を、すべての出力を人 | [NPA 2025-07 (B) 提案 DS.AI: AI の信頼性の詳細仕様と受入れ可能な遵守手段(EASA)](https://www.easa.europa.eu/en/downloads/142701/en) |
 
