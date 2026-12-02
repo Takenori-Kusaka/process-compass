@@ -30,7 +30,7 @@ sidebar:
 
 要求事項2の宣言は、[附属書D](/process-compass/phase4-process-design/proposal-template/)の提案書に含めます。宣言のない省略には、後から妥当性を検証する手段がありません。
 
-<!-- impl IMPL-0959 target=profile-generator state=delivered check=manual note="要求事項2の宣言(外した項目・簡略化した項目と理由)を附属書D の提案書に含めること。準拠テンプレートの generate-profile.mjs(renderProfileMd)が、PROCESS-PROFILE.md の「提案書へ写す調整の宣言」の節に、外した・簡略化した・統合したゲートと、practice・constraint の調整を理由とともに並べ、無い構成では「なし」と出す。test-edition-end.mjs が違反と適合の対で固定する。節は材料であり、提案書へ写すのは提案書の起案者(人)、承認者の欄は提案書の決裁者が記名する(節は承認者を書かない)ため check=manual。複製した知識ベースの禁止 c-tailoring-must-be-declared の検査(checkConstraints)は、提案書の有無を検査しない(準拠テンプレートに提案書の様式も検査も無い)。宣言せずに運用しないことの全般は IMPL-0772。確かめる者: 採用者の提案書の決裁者(決裁のとき)" -->
+<!-- impl IMPL-0959 target=profile-generator state=delivered check=judge note="要求事項2の宣言(外した項目・簡略化した項目と理由)を附属書D の提案書に含めること。準拠テンプレートの generate-profile.mjs(renderProfileMd)が、PROCESS-PROFILE.md の「提案書へ写す調整の宣言」の節に、外した・簡略化した・統合したゲートと、practice・constraint の調整を理由とともに並べ、無い構成では「なし」と出す。test-edition-end.mjs が違反と適合の対で固定する。節は材料であり、提案書へ写すのは提案書の起案者(人)、承認者の欄は提案書の決裁者が記名する(節は承認者を書かない)。複製した知識ベースの禁止 c-tailoring-must-be-declared の検査(checkConstraints)は、提案書の有無を検査しない(準拠テンプレートに提案書の様式も検査も無い)。宣言せずに運用しないことの全般は IMPL-0772。基準: 第8章「調整は宣言を伴う」の要求事項2(外した・簡略化した項目と理由)を提案書に含める定め。確かめる者: 採用者の提案書の決裁者(決裁のとき)" -->
 
 ## 再テーラリングの契機
 
@@ -106,7 +106,7 @@ D-0 体制図、テーラリングの入力(軸A〜E)、担い手の適合性確
 <!-- impl IMPL-0734 target=process-change-skill state=delivered check=manual note="再実行の向きごとの適用。厳しくする向きは即時に適用し、人の離脱で成立しなくなった統制(未達・逸脱・列挙に無い離脱の発生)は記名を要求せず即時に反映し、緩める向きを含む変更は決定した者の記名と理由を受け取るまで適用しない。ステージを前へ戻す変更は SG の判定記録(sgRecord)を要する。.claude/skills/process-change/reference/direction.md の表と kinds/axis.md が置く。IMPL-0722(3.13.3)が差分の分類を追う。確かめる者: 変化点の決定者(/process-change の出力を読むとき)。所在を読んだ(実行して確かめていない)" -->
 <!-- impl IMPL-0735 target=config-change-log state=delivered check=manual note="緩める向きの変更の記名に AI の名義を受け付けないこと(再実行の時点と向きの表)。scripts/init/generate-profile.mjs の deciderProblems が deciderRowProblems を呼び、その先頭で scripts/gate/config.mjs の nameProblems(requireRoster)が、AI の名義・担い手の識別と同じ文字列・名簿にない名義を、緩める向き・任免を含む変化点の決定者(decidedBy)について拒否の理由に積む。IMPL-0722(3.13.3)の note も同じ所在を指す。確かめる者: 変化点の決定者(/process-change の出力を読むとき)。所在を読んだ(実行して確かめていない)" -->
 <!-- impl IMPL-0736 target=process-change-skill state=delivered check=manual note="未達が解けることに伴う代償措置の終了。代償措置で引き上げたカバレッジの下限は、未達が解けると基準値へ戻り、構成の差分に終了の行が出る。代償措置の値は基準値と分け、由来(derived・compensation・calibrated)で記録し、較正した基準値は未達の解消で動かさない。scripts/init/generate-profile.mjs の diffConfig と coverageOrigin の導出、.claude/skills/process-change/kinds/settings.md が置く。終了の行を示さずに戻す変更の拒否までは確かめていない。確かめる者: 変化点の決定者(/process-change の出力を読むとき)。所在を読んだ(実行して確かめていない)" -->
-<!-- impl IMPL-0737 target=process-change-skill state=delivered check=manual note="再実行のたびに調整の宣言の4点を満たし直すこと。.claude/skills/process-change/SKILL.md の節「宣言を満たし直す」が受ける。宣言の中身は機械では確かめない。確かめる者: 体制の変化点を反映する席の責任者(反映のとき)" -->
+<!-- impl IMPL-0737 target=process-change-skill state=delivered check=judge note="再実行のたびに調整の宣言の4点を満たし直すこと。.claude/skills/process-change/SKILL.md の節「宣言を満たし直す」が受ける。宣言の中身は機械では確かめない。基準: 第8章「調整は宣言を伴う」の要求事項1〜4。確かめる者: 体制の変化点を反映する席の責任者(反映のとき)" -->
 
 緩める向きと厳しくする向きを非対称に扱うのは、[第5章 5.4.5・5.4.6](/process-compass/phase4-process-design/human-ai-boundary/)と同じ構成です。**本標準は、再テーラリングのために、新しいゲート・会議体・台帳を定めません**。
 
@@ -317,7 +317,7 @@ S2 を2区分に分けるのは、負債の扱いとゲートの厳格さが実�
 
 <!-- impl IMPL-0006 target=config-unmet state=delivered check=presence note="目的を達成する構成を示せないゲートを未達として宣言する(単位: キー)" -->
 
-<!-- impl IMPL-0740 target=debt-ledger-template state=delivered check=manual note="市場・顧客仮説の検証が成立しない場合の未達の宣言(理由・代償措置・調達先の3点)。gates/G-1.md の材料項6 と templates/03-debt-ledger.md の節「区分」(ゲートでない決定の未達)が、区分「未解決」の行の書き方として運ぶ。調達先の未記入は「未記入」と書き、代償措置は未達の解消に数えない。構成の unmet[] はゲート単位であり、この決定は台帳の行で書く(単位: 節)。確かめる者: G-1 の判定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
+<!-- impl IMPL-0740 target=debt-ledger-template state=delivered check=judge note="市場・顧客仮説の検証が成立しない場合の未達の宣言(理由・代償措置・調達先の3点)。gates/G-1.md の材料項6 と templates/03-debt-ledger.md の節「区分」(ゲートでない決定の未達)が、区分「未解決」の行の書き方として運ぶ。調達先の未記入は「未記入」と書き、代償措置は未達の解消に数えない。構成の unmet[] はゲート単位であり、この決定は台帳の行で書く(単位: 節)。基準: 第8章「市場・顧客仮説の検証が成立しない場合」の、理由・代償措置・調達先の3点。確かめる者: G-1 の判定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
 
 調達先には、案件に関与していない人から反応を得る経路を書きます。例は次のとおりです。
 
@@ -521,7 +521,7 @@ AI の確認の出力は、検出の層として、また監査の**入力**と�
 - 記録には「AI レビュー通過」ではなく、指摘の内容と採否を残す
 - 代償措置として記録しても、未達の解消に数えない
 
-<!-- impl IMPL-0742 target=gate-skill-g6 state=delivered check=manual note="AI による確認の結果を記録するとき、AI レビュー通過と書かず、指摘の内容と採否を残すこと。AI と bot の承認を数えないこと。.claude/skills/gate/gates/G-6.md の「AI と bot の承認は数えない。AI の確認は検出の層であり、「AI レビュー通過」と書かない。指摘の内容と採否を残す」の行と、CLAUDE.md の常駐の規則(「AI の確認は検出の層」)が運ぶ。AI の確認を検出の層に数える条件は H.4 の IMPL-0075 が追う。次の2文は IMPL-0835(人の確認を減らさない・合否条件に入れない)と IMPL-0843(代償措置)が追う。確かめる者: ゲート判定の記録を作る者(G-6 の判定記録を読むとき)。所在を読んだ(実行して確かめていない)" -->
+<!-- impl IMPL-0742 target=gate-skill-g6 state=delivered check=judge note="AI による確認の結果を記録するとき、AI レビュー通過と書かず、指摘の内容と採否を残すこと。AI と bot の承認を数えないこと。.claude/skills/gate/gates/G-6.md の「AI と bot の承認は数えない。AI の確認は検出の層であり、「AI レビュー通過」と書かない。指摘の内容と採否を残す」の行と、CLAUDE.md の常駐の規則(「AI の確認は検出の層」)が運ぶ。AI の確認を検出の層に数える条件は H.4 の IMPL-0075 が追う。次の2文は IMPL-0835(人の確認を減らさない・合否条件に入れない)と IMPL-0843(代償措置)が追う。基準: 第8章「AI の確認を独立した人の確認に数えません」の、通過の語でなく指摘の内容と採否を残す定め。確かめる者: ゲート判定の記録を作る者(G-6 の判定記録を読むとき)。所在を読んだ(実行して確かめていない)" -->
 
 <!-- impl IMPL-0835 target=gate-skill-g6 state=delivered check=manual note="AI の確認を通過したことを理由に人の確認の件数も範囲も減らさず、合否条件にも入れないこと(準備物で AI のレビューで取り込むと決めた範囲を除く)。.claude/skills/gate/gates/G-6.md 手順11 と template/CLAUDE.md「判断の確定と委任」の行が書く。機械は確かめない。確かめる者: ゲート判定の記録を作る者(G-6 の判定記録を読むとき)。所在を読んだ(実行して確かめていない)" -->
 
@@ -593,7 +593,7 @@ S0 の「統合(G-4 へ)」は、要件合意(G-2)を省略する調整ではあ
 レビューをまとめる場合に確かめた事項と結果を記録させる型は、ISO 9001:2015 8.3.4 の読み(二次資料)に依ります。
 :::
 
-<!-- impl IMPL-0997 target=gate-skill state=delivered check=manual note="S0 で G-2 を統合した G-4 の判定で、G-2 の前提条件1と判定基準1〜5 の項目番号ごとの結果を「確認した項目」に書かせ、G-4 の判定者が層の割り当てを同じ判定記録に範囲内外の判定の前に記入すること(委譲は G-4 の判定者の委譲の既存の規定による。統合のための別の委譲の規則は置かない)。gates/G-4.md の判定記録の書き方が置く。確かめる者: G-4 の判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
+<!-- impl IMPL-0997 target=gate-skill state=delivered check=judge note="S0 で G-2 を統合した G-4 の判定で、G-2 の前提条件1と判定基準1〜5 の項目番号ごとの結果を「確認した項目」に書かせ、G-4 の判定者が層の割り当てを同じ判定記録に範囲内外の判定の前に記入すること(委譲は G-4 の判定者の委譲の既存の規定による。統合のための別の委譲の規則は置かない)。gates/G-4.md の判定記録の書き方が置く。基準: 第8章 軸B の、G-4 の判定記録に書く G-2 の前提条件1と基準1〜5 の項目番号と結果、層の割り当て。確かめる者: G-4 の判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
 
 S0 の「簡略(1枚企画書)」は記述の分量を減らす調整であり、前節の宣言を外すものではありません。誰が市場・顧客仮説の検証を担い、費用をどこから出すかは、様式の大小によらず D-0 と期間予算へ記述します。**本標準は、このための新しい様式を定めません**。
 
@@ -688,7 +688,7 @@ flowchart TD
 - 範囲を書いた案件では、取り込みの記録を持つ変更の件数、抜き取った件数と見つけた見逃しの件数、記録の保持の期間を、出荷ごとの保証の開示の項目3 に出す。既存の項目に載せ、新しい項目を足さない
 - AI のレビューで取り込んだ変更は、抜き取って、作成を指示した者と別の自然人が確かめたものだけが、保証の主張の条件3(附属書H H.1)を満たす。抜き取られなかった変更は満たさず、「品質保証の対象外として出荷した」と顧客へ伝える
 
-<!-- impl IMPL-1088 target=project-brief-template state=undelivered check=manual plan=adopter decision=ADR-0277 note="準備物(企画書の任意の節とステージ移行ゲートの判定記録の継続の行)に、AI のレビューで取り込む範囲と項目を書くのはチームである。準拠テンプレートは節を持たず、必須欄にも登録しない。範囲を書く案件だけの義務で、書いていない行は今の表のまま進む。確かめる者: 出荷判定の記録を書く者(出荷ごとに、準備物を読むとき)" -->
+<!-- impl IMPL-1088 target=project-brief-template state=undelivered check=judge plan=adopter decision=ADR-0277 note="準備物(企画書の任意の節とステージ移行ゲートの判定記録の継続の行)に、AI のレビューで取り込む範囲と項目を書くのはチームである。準拠テンプレートは節を持たず、必須欄にも登録しない。範囲を書く案件だけの義務で、書いていない行は今の表のまま進む。基準: 第8章「準備物に書くこと」の、範囲の行と、取り込みの記録に含める入力・指摘・採否・準備物の版。確かめる者: 出荷判定の記録を書く者(出荷ごとに、準備物を読むとき)" -->
 
 #### 根拠の段と単調の規則
 
@@ -750,7 +750,7 @@ flowchart TD
 変異体は Google の高優先の実欠陥 1,502 件のうち 70% と連動しました(SRC-0988)。残りは連動しないので、満点でも安全の証明になりません。カバレッジは品質の目標に使うべきでありません(SRC-0420)。変異試験は、実装と仕様の乖離を測れません。
 :::
 
-<!-- impl IMPL-1090 target=mutation-weekly-workflow state=undelivered check=manual plan=adopter decision=ADR-0277 note="AI のレビューで取り込む行(人の読みを置き換える行)を開くチームが、テストの効き目の測り方と、効いていないと判断する基準を準備物に書くこと。既定の候補は変異試験で、閾値は標準が置かない。測り方と基準はチームが決める。対応するテストの参照の有無は、出荷の証跡の集約の既存の突合が数える。確かめる者: 抜き取りの監査を行う者(抜き取った変更ごとに、測り方の結果を読むとき)" -->
+<!-- impl IMPL-1090 target=mutation-weekly-workflow state=undelivered check=judge plan=adopter decision=ADR-0277 note="AI のレビューで取り込む行(人の読みを置き換える行)を開くチームが、テストの効き目の測り方と、効いていないと判断する基準を準備物に書くこと。既定の候補は変異試験で、閾値は標準が置かない。測り方と基準はチームが決める。対応するテストの参照の有無は、出荷の証跡の集約の既存の突合が数える。基準: 第8章「人の読みを置き換える行の前提」の4項目(テストの効き目の測り方と基準を含む)。確かめる者: 抜き取りの監査を行う者(抜き取った変更ごとに、測り方の結果を読むとき)" -->
 
 #### 準備物の項目(値は書かない)
 
@@ -932,7 +932,7 @@ ISO 13485 7.3.9 と IEC 62304 8.2.1 の読みに基づきます。査察で承�
 
 <!-- impl IMPL-0838 target=gate-skill state=delivered check=manual note="品質の軸が高の出荷判定へ、限定的な抜き取り確認を加えること。.claude/skills/gate/gates/G-7.md の判定記録の書き方に置く。範囲と件数は判定者が決めて備考に書く。標準は件数を定めない。確かめる者: 当該ゲートの判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
 
-<!-- impl IMPL-0839 target=profile-generator state=delivered check=manual note="規制業の AI 生成箇所のトレーサビリティの必須(軸C)。規則 r-c-regulated が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、人が確かめる(check=manual)。CL1 以上の追跡は IMPL-0760 が追う。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
+<!-- impl IMPL-0839 target=profile-generator state=delivered check=judge note="規制業の AI 生成箇所のトレーサビリティの必須(軸C)。規則 r-c-regulated が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、確かめる者が読む。CL1 以上の追跡は IMPL-0760 が追う。基準: 第8章 軸C の、どこを AI が生成し誰が承認したかの追跡(箇所の単位は軸E の説明)。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
 
 ## 軸D: 開発形態による調整
 
@@ -970,7 +970,7 @@ ISO 13485 7.3.9 と IEC 62304 8.2.1 の読みに基づきます。査察で承�
 
 受託では、AI生成コードの契約不適合責任が未整備の論点です(フェーズ2で確認)。契約が、成果物の適否を確認する行為を定める場合、現時点の推奨は「**確認の基準を受入基準(spec)への適合に限定し、生成手段(人・AIの別)を契約上問わない**」構成です。これにより既存の確認の実務に載せられます。
 
-<!-- impl IMPL-0750 target=ai-sla-template state=delivered check=manual note="契約が成果物の適否を確認する行為を定める場合、確認の基準を受入基準への適合に限定し、生成手段を問わないと契約に明記すること。AI-SLA 合意確認書の様式(templates/08-ai-sla.md)の節「成果物の適否の確認の基準」が置く。記入と契約の中身は確かめない。確かめる者: AI-SLA 合意確認書の締結者(締結の時点)" -->
+<!-- impl IMPL-0750 target=ai-sla-template state=delivered check=judge note="契約が成果物の適否を確認する行為を定める場合、確認の基準を受入基準への適合に限定し、生成手段を問わないと契約に明記すること。AI-SLA 合意確認書の様式(templates/08-ai-sla.md)の節「成果物の適否の確認の基準」が置く。記入と契約の中身は確かめない。基準: 第8章 軸D の、確認の基準を受入基準への適合に限定し生成手段を問わない契約の明記。確かめる者: AI-SLA 合意確認書の締結者(締結の時点)" -->
 
 検収は、契約上の確認行為([第1章 1.4](/process-compass/phase4-process-design/overview/))の1つです。G-2 と G-8 を契約上の確認行為に対応づけるかどうかと、対応づける先は、当事者が締結時に決めて記録します。
 
@@ -982,7 +982,7 @@ ISO 13485 7.3.9 と IEC 62304 8.2.1 の読みに基づきます。査察で承�
 
 <!-- impl IMPL-0382 target=ai-sla-template state=delivered check=presence note="AI-SLA 合意確認書の様式に第14項『範囲と契約変更』(契約の基礎とした見積りの版、契約で固定した範囲の受入基準の識別子、固定した範囲と SC-M の対応、契約変更を伴わずに調整できる範囲)を置き、合意を第15項へ繰り下げる(#414 / ADR-0100)(単位: 欄)" -->
 <!-- impl IMPL-0903 target=project-brief-template state=delivered check=presence note="実測が存在しない間に契約で範囲を固定する場合に、企画書に「実測の裏づけなし」と書き、発注側の事業決裁者が事業リスクとして記名で受容すること。templates/06-project-brief.md の行「契約で固定した範囲(受託)」が、実測が存在しない間に固定した場合は「実測の裏づけなし」と書き、発注側の事業決裁者が節「事業リスクと受容方針」に記名で受容すると定める。templates/08-ai-sla.md の第14項の欄「固定した範囲と SC-M の対応」も「実測の裏づけなし」の記載を運ぶ(降ろし先 ai-sla-template)。記載の有無と記名の実在は機械で確かめない(単位: 行)" -->
-<!-- impl IMPL-0383 target=vendor-estimate-records state=undelivered check=manual plan=adopter decision=ADR-0100 note="受注側が顧客へ示した見積りを版ごとに残し書き換えないこと、変更の見積りを示した版との差として示すこと。受注側の社内の記録であり、準拠テンプレートに置き場が無い。確かめる者: 採用者(受注側。自らの記録の置き場に実装したときに確かめる)" -->
+<!-- impl IMPL-0383 target=vendor-estimate-records state=undelivered check=judge plan=adopter decision=ADR-0100 note="受注側が顧客へ示した見積りを版ごとに残し書き換えないこと、変更の見積りを示した版との差として示すこと。受注側の社内の記録であり、準拠テンプレートに置き場が無い。基準: 第8章 軸D「顧客へ示した見積り」の、版ごとに残し、変更を示した版との差で示す定め。確かめる者: 採用者(受注側。自らの記録の置き場に実装したときに確かめる)" -->
 
 :::caution[暫定 EV-0204 / 見直し 2027-05]
 **対象**: 契約で固定した範囲を層と別の属性とし、それに触れる調整を層によらず契約変更の起点として B-2 へ送る判断と、実測が存在しない間の固定を事業リスクとして記名で受容させる定め。
@@ -1008,8 +1008,8 @@ IPA のモデル契約は、構想〜要件定義の見積りを参考値とし�
 **「知財潔白であること」だけを契約に書いてはなりません**。検知に完全さを期待できない以上、この文言は達成できない義務になります。契約に書くのは、実施する検査の範囲と手段、提出する記録、指摘が出た場合の措置です。
 
 <!-- impl IMPL-0751 target=ai-sla-template state=delivered check=presence note="知財の扱いの欄。依存関係のライセンス検査を合否条件とし、生成物と既存著作物の類似検知を合否条件にせず実施と記録を判定の対象とすること、事業者の知財補償を検査を省略する根拠にしないこと、結果責任を負う者を書くこと。templates/08-ai-sla.md の第7項が置く。記入の有無と中身は確かめない(単位: 欄)" -->
-<!-- impl IMPL-0752 target=ai-sla-template state=delivered check=manual note="知財潔白性の結果責任を受注側に負わせる場合に、検査の範囲と手段を契約で特定すること。templates/08-ai-sla.md の第7項の行「結果責任の検査の範囲と手段」と、手引き 08 の手順 3 の箇条が置く。記入の中身は機械が確かめない。確かめる者: 委託契約の調達・法務の担当者と出荷判定者(G-7 でテンプレ8 を突合するとき。所在を読んだ。実行して確かめていない)" -->
-<!-- impl IMPL-0904 target=ai-sla-guide state=delivered check=manual note="知財潔白性の要求を、AI を利用する場合に限って課さないこと(人が書いたコードにも他者の著作物は混入する)。.claude/skills/artifact/artifacts/08-ai-sla.md の節「作成の手順」3 が「知財潔白性の検査を、AI を利用する場合に限って課さない。事業者の知財補償を、検査を省略する根拠にしない」と置く(IMPL-0955 が第6章の側で同じ規定を追う)。templates/08-ai-sla.md の第7項には、要求を AI の利用に限って課さないとする文は無い(2026-11-15 に開いて確かめた)。確かめる者: 委託契約の調達・法務の担当者と出荷判定者(G-7 でテンプレ8 を突合するとき)" -->
+<!-- impl IMPL-0752 target=ai-sla-template state=delivered check=judge note="知財潔白性の結果責任を受注側に負わせる場合に、検査の範囲と手段を契約で特定すること。templates/08-ai-sla.md の第7項の行「結果責任の検査の範囲と手段」と、手引き 08 の手順 3 の箇条が置く。記入の中身は機械が確かめない。基準: 第8章 軸D の、契約に書く検査の範囲と手段・提出する記録・指摘が出た場合の措置。確かめる者: 委託契約の調達・法務の担当者と出荷判定者(G-7 でテンプレ8 を突合するとき。所在を読んだ。実行して確かめていない)" -->
+<!-- impl IMPL-0904 target=ai-sla-guide state=delivered check=judge note="知財潔白性の要求を、AI を利用する場合に限って課さないこと(人が書いたコードにも他者の著作物は混入する)。.claude/skills/artifact/artifacts/08-ai-sla.md の節「作成の手順」3 が「知財潔白性の検査を、AI を利用する場合に限って課さない。事業者の知財補償を、検査を省略する根拠にしない」と置く(IMPL-0955 が第6章の側で同じ規定を追う)。templates/08-ai-sla.md の第7項には、要求を AI の利用に限って課さないとする文は無い(2026-11-15 に開いて確かめた)。基準: 第8章 軸D の、知財潔白性の要求を AI を利用する場合に限って課さない定め。確かめる者: 委託契約の調達・法務の担当者と出荷判定者(G-7 でテンプレ8 を突合するとき)" -->
 
 ### 判定をどちらの組織へ置くか
 
@@ -1127,7 +1127,7 @@ G-6 を発注側へ置くと完成責任が移るという懸念があります�
 
 **監視によって兼務禁止を担保する構成を採りません**。所有を決めるか、確認できない状態を受け入れるかのいずれかです。受け入れる場合、その事実を契約の記録へ残します。
 
-<!-- impl IMPL-0756 target=ai-sla-template state=delivered check=manual note="強制層の所有を決めず、発注側が兼務禁止を確認できない状態を受け入れる場合に、その事実を契約の記録へ残すこと。templates/08-ai-sla.md の第9項が「強制層を所有する組織」の欄(発注側/受注側)と「所有しない側は、提出された記録を受け取れるだけです。監視によって分離を担保する構成を採りません」の文を持つ。受注側の所有と書けば、発注側が確認できない状態を受け入れた事実が契約の記録に残ると読む。確認できない状態を受け入れる旨を別に書く欄は持たない。確かめる者: ゲート判定を行う者(AI-SLA 合意確認書を締結するとき、第9項の欄を読む)。所在を読んだ(実行して確かめていない)" -->
+<!-- impl IMPL-0756 target=ai-sla-template state=delivered check=judge note="強制層の所有を決めず、発注側が兼務禁止を確認できない状態を受け入れる場合に、その事実を契約の記録へ残すこと。templates/08-ai-sla.md の第9項が「強制層を所有する組織」の欄(発注側/受注側)と「所有しない側は、提出された記録を受け取れるだけです。監視によって分離を担保する構成を採りません」の文を持つ。受注側の所有と書けば、発注側が確認できない状態を受け入れた事実が契約の記録に残ると読む。確認できない状態を受け入れる旨を別に書く欄は持たない。基準: 第8章「強制層をどちらが所有するか」の、確認できない状態を受け入れた事実の契約の記録。確かめる者: ゲート判定を行う者(AI-SLA 合意確認書を締結するとき、第9項の欄を読む)。所在を読んだ(実行して確かめていない)" -->
 
 #### 所有を決める対象と、記録する事項
 
@@ -1439,7 +1439,7 @@ SaaS の利用権(チャットツール・プロジェクト管理ツールな�
 
 <!-- impl IMPL-0080 target=gate-record-template state=delivered check=presence note="CL2 以上の独立した安全性の評価(構成 independentSafetyAssessment: true)。テンプレ4 の「監査対応書式」の表に「安全性の評価者」「安全性の評価の記録の所在」を置き、出荷の証跡の集約が、G-6 の判定記録ごとに記名の有無と段1(名簿の人で、開発者の席の責任者・作成を指示した者・判定者と別人)、または「該当なし(理由)」を確かめる。記録した段と求める段(CL2 は段2 以上、CL3 は段3 以上)の比較は IMPL-0344、距離そのものは IMPL-0514(#357)。評価の実施と内容は確かめない(#288 第5巡)(単位: 欄)" -->
 
-<!-- impl IMPL-0760 target=profile-generator state=delivered check=manual note="CL1 以上の AI 生成箇所の追跡(成果物のどの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態)。規則 r-e-cl1 が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、人が確かめる(check=manual)。5.8.2 の変更ごとの利用記録とは別の規定である。規制業の同じ必須は IMPL-0839 が追う。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
+<!-- impl IMPL-0760 target=profile-generator state=delivered check=judge note="CL1 以上の AI 生成箇所の追跡(成果物のどの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態)。規則 r-e-cl1 が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、確かめる者が読む。5.8.2 の変更ごとの利用記録とは別の規定である。規制業の同じ必須は IMPL-0839 が追う。基準: 第8章 軸E の、どの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
 <!-- impl IMPL-0761 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-safety-record.mjs note="CL2 以上の安全適合性の検証記録(附属書F F.7)を出荷判定(G-7)の判定基準にすること。規則 r-e-cl2 が g-ship の safetyVerificationRecord を required にする。F.7 の記録の在否と欄の空は、集約(基準7)が check-safety-record.mjs で数える。適用の条件は、F.2 の Q1 が「はい」、CL2・CL3(記録の区分と構成の回答の高いほう)、または構成のゲート g7 の params.safetyVerificationRecord が required のいずれかの和(束 B26。2026-11-20。構成の回答と導出の値が食い違う構成で、導出の値が要求しているのに適用外と出す経路を閉じた)。欄の検査(F.7 の記載の欠落)の本体は IMPL-1007。記録の在否と欄の空だけを数え、検証の中身は確かめない(出荷判定者が判定する)。集約は基準7 の欠落を例外承認の行で解かない(実装の選択。標準の扱いは第7章 7.3 と ADR-0153 のとおり)。確かめる者: 出荷判定者(検証の中身を判定するとき)" -->
 <!-- impl IMPL-0762 target=autonomy-derivation state=delivered check=manual note="案件の安全重要度ごとの AI自律レベルの上限(CL2 は L2、CL3 は L1 固定)。規則 r-e-cl2・r-e-cl3 の maxAutonomyLevel を、scripts/gate/autonomy.mjs の capFromAnswers が autonomy.maxLevel へ落とし、PROCESS-PROFILE.md に上限を出す。CL0・CL1 は本軸が上限の値を置かない。CL2 の上限 L2 は案件の上限で、安全関連部は CL に依らず附属書F F.3 により L1 固定(IMPL-0919)。確かめる者: AI維持管理者(構成を生成したとき、上限の表示を読む)。所在を読んだ(実行して確かめていない)" -->
 <!-- impl IMPL-0763 target=g5-adapter state=delivered check=machine test=template/scripts/gate/test-adapter.mjs note="CL3 の CI の必須チェックにミューテーション試験(実行前の故障挿入を含む)の段を加えること。CI で回る故障挿入(実行前の挿入)はミューテーション試験の段で受け、独立の段を置かない(附属書F F.5、ADR-0224)。実行時・ハードウェアの挿入は G-7 基準7 の記録(IMPL-0761 ほか)で受ける。規則 r-e-cl3 の注記は「ミューテーション試験(実行前の故障挿入を含む)をCIの必須チェックに加える」で、G-5 の入口の段 mutation がそれを実装する。閾値割れを 7.3 の台帳の行で受ける段の機械は降ろした(ADR-0243。出荷の集約の側も含めて束 U6c で降ろした。IMPL-0560 は一覧の読解を出荷判定者へ求めないことだけを追う)。段のコマンド・必須の判定・閾値の型・出力の約束(束 U4a)と、集約が段のジョブ mutation・regulatory の success を確かめて skipped を通さないこと、構成に閾値が無いことの注意を出荷の集約へ出すこと(束 U4b)は template で降ろし、test-adapter.mjs・test-g5-aggregate.mjs(段のジョブの結線: 呼び出し・env・全履歴)・test-aggregate-wiring.mjs(集約の報告への出力)・test-init-g5.mjs(契約検査の閾値)が確かめる。確かめるのは段の存在・出力の行・閾値との比較・集約の式・段のジョブの結線までで、変異を作るか・閾値の較正・コマンドの実質は確かめない(EV-0339)。同じ PR が集約の定義ごと書き換える悪意は、ワークフローの変更の承認(ADR-0115)が受ける。実物の gate-g5.yml(段のジョブを含む)の GitHub 上での通しは行っていない(集約の式の観測は縮約版。research/326-deliberation/b26-live-check.md)。" -->
@@ -1568,7 +1568,7 @@ SaaS の利用権(チャットツール・プロジェクト管理ツールな�
 **差し替え条件**: 試行した採用組織での手段の選択と、附属書H H.3 観点5 の所見。
 :::
 
-<!-- impl IMPL-1045 target=trial-checklist state=undelivered check=manual plan=scheduled issue=474 review=2027-01 note="既存規程が出荷判定者の署名の意味を定める組織で、置き換えた文書(改定した規程の版またはサンドボックス適用合意書)を試行前チェックリストに記録すること。準拠テンプレートを改める段(#474)で、チェックリストの行『既存規程の免除を要する場合、サンドボックス申請が承認され、免除の期限が記録されている』を『既存規程が本標準と食い違う場合(出荷判定の署名の意味の条項を含む)、規程の改定(附則を含む)またはサンドボックスの承認で解消し、解消した文書と、サンドボックスでは免除の期限が記録されている』へ改め、templates/trial-checklist.md と enablement.md の写しを対で改める(IMPL-1002 の複製の検査)。置き換えの中身が G-7 と一致するかは機械が確かめない。確かめる者: 試行の責任者(印を付ける時点)と内部監査(サンドボックスの経路では附属書H H.3 観点5)。行を置いた時点で check=presence へ移す(ADR-0265 決定7)。行の改めを取り下げる場合は、ADR-0265 決定2・7 を置き換える ADR を要する。ADR-0265 の「束 D1」は、この段を指す" -->
+<!-- impl IMPL-1045 target=trial-checklist state=undelivered check=judge plan=scheduled issue=474 review=2027-01 note="既存規程が出荷判定者の署名の意味を定める組織で、置き換えた文書(改定した規程の版またはサンドボックス適用合意書)を試行前チェックリストに記録すること。準拠テンプレートを改める段(#474)で、チェックリストの行『既存規程の免除を要する場合、サンドボックス申請が承認され、免除の期限が記録されている』を『既存規程が本標準と食い違う場合(出荷判定の署名の意味の条項を含む)、規程の改定(附則を含む)またはサンドボックスの承認で解消し、解消した文書と、サンドボックスでは免除の期限が記録されている』へ改め、templates/trial-checklist.md と enablement.md の写しを対で改める(IMPL-1002 の複製の検査)。置き換えの中身が G-7 と一致するかは機械が確かめない。基準: 第8章「社会実装の段階の調整」の、試行の前に記録する置き換えた文書(規程の版か適用合意書)。確かめる者: 試行の責任者(印を付ける時点)と内部監査(サンドボックスの経路では附属書H H.3 観点5)。行を置いた時点で check=presence へ移す(ADR-0265 決定7)。行の改めを取り下げる場合は、ADR-0265 決定2・7 を置き換える ADR を要する。ADR-0265 の「束 D1」は、この段を指す" -->
 
 免除の期限が過ぎた後も、期限内に行った出荷判定の署名は、署名の時点で有効だった置き換えの文書と G-7 の意味で読みます。どの文書が有効だったかは、チェックリストに記録した文書と期限、判定記録の判定日時から引きます。期限を過ぎた後の出荷判定は、延長の決定か規程の改定が無ければ、既存規程の署名の意味によります。
 

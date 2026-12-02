@@ -556,7 +556,7 @@ AI維持管理者 × AI運用担当者の兼務禁止と、欠陥注入におけ
 
 案件は写像を D-0 体制図へ記載します。**空欄や未定にしません**。判断の根拠は[ADR-0037](/process-compass/adr/0037-label-points-to-lane-not-role/)と[ADR-0082](/process-compass/adr/0082-seat-combination-boundaries-and-lane-mapping/)によります。
 
-<!-- impl IMPL-0299 target=config-roles state=undelivered check=manual plan=adopter decision=ADR-0084 note="ロールとレーンの写像を、D-0 体制図へ記載すること。実装の例では、構成の roles[] へ出力する。準拠テンプレートの構成はレーンの概念を持たず、ロールと受信箱のラベルの固定の表(MAILBOX)だけを持つ。レーン(作業領域・セッション・認証情報の組)の分け方は、採用者が実行環境の設定で定め、D-0 体制図へ手で書く(#312)。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
+<!-- impl IMPL-0299 target=config-roles state=undelivered check=judge plan=adopter decision=ADR-0084 note="ロールとレーンの写像を、D-0 体制図へ記載すること。実装の例では、構成の roles[] へ出力する。準拠テンプレートの構成はレーンの概念を持たず、ロールと受信箱のラベルの固定の表(MAILBOX)だけを持つ。レーン(作業領域・セッション・認証情報の組)の分け方は、採用者が実行環境の設定で定め、D-0 体制図へ手で書く(#312)。基準: 第3章 3.5.1 の、写像の2条件と、写像を空欄や未定にしない定め。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
 
 ### 3.5.2 出荷判定者の兼務に限った例外(代償措置つき)
 
@@ -582,7 +582,7 @@ AI維持管理者 × AI運用担当者の兼務禁止と、欠陥注入におけ
 
 <!-- impl IMPL-0002 target=config-deviations state=delivered check=machine test=template/scripts/gate/test-roster-rules.mjs note="出荷判定者の兼務に限った例外と代償措置" -->
 
-<!-- impl IMPL-0647 target=gate-record-template state=delivered check=manual note="3.5.2 の例外の条件2。G-7 の判定記録を必須とし、基準の各項目との突合を記録に残すこと。判定記録の様式 templates/04-gate-record.md が節「確認した項目」「機械が確認した項目」と「確認していない事項(空欄および「なし」は無効)」を持ち、.claude/skills/gate/gates/G-7.md が「G-7 は記録と基準の突合に限る」と基準ごとの突合の手順を書く。突合の記録が在ることを例外の条件として照らす検査は無い(verify-gate-contract.mjs は閉じた列挙の逸脱について判定を実施したうえで代償措置つきで属性を持たせるだけ)。IMPL-0724・IMPL-0600・IMPL-0756 と同じく、文と欄が運び、実施や条件の照合は無いものを降りた側で表示する。確かめる者: 出荷判定者(G-7 の判定記録を書くとき)。実行して確かめていない(所在を読んだ)" -->
+<!-- impl IMPL-0647 target=gate-record-template state=delivered check=judge note="3.5.2 の例外の条件2。G-7 の判定記録を必須とし、基準の各項目との突合を記録に残すこと。判定記録の様式 templates/04-gate-record.md が節「確認した項目」「機械が確認した項目」と「確認していない事項(空欄および「なし」は無効)」を持ち、.claude/skills/gate/gates/G-7.md が「G-7 は記録と基準の突合に限る」と基準ごとの突合の手順を書く。突合の記録が在ることを例外の条件として照らす検査は無い(verify-gate-contract.mjs は閉じた列挙の逸脱について判定を実施したうえで代償措置つきで属性を持たせるだけ)。IMPL-0724・IMPL-0600・IMPL-0756 と同じく、文と欄が運び、実施や条件の照合は無いものを降りた側で表示する。基準: 第3章 3.5.2 の例外の条件2 と、突合する第4章 G-7 の判定基準の各項目。確かめる者: 出荷判定者(G-7 の判定記録を書くとき)。実行して確かめていない(所在を読んだ)" -->
 
 <!-- impl IMPL-0648 target=d0-template state=delivered check=presence note="3.5.2 の条件3・4。リリース後の抜き取り確認を運用作業の定常作業として置くことと、兼務の事実と代償措置を D-0 体制図へ明記すること。D-0 の様式(templates/00-d0-governance.md の出荷判定者の兼務の例外の節)に、リリース後の抜き取り確認を定常作業として置いている旨のチェック欄と、兼務の事実・代償措置を書く欄がある(単位: 欄)" -->
 
@@ -600,7 +600,7 @@ AI維持管理者 × AI運用担当者の兼務禁止と、欠陥注入におけ
 - 兼務のまま実施したことを、独立性の確保として扱ってはならない。記録は、後から判定の偏りを疑える状態を保つだけである
 - 支援の側から判定の側へ渡すのは、標準の記述の欠陥(解釈できなかった箇所、実務に合わない手順、改訂が要る事項)に限る。次の3つを渡してはならない。特定のチームの習熟度の評価、支援を求めた回数、支援の場で観測した個人の言動である。ただし、法令違反・安全に関わる不備・意図的な統制の回避は、当該チームへ先に伝えて是正の期限を合意し、期限内に是正されなければ上げる。上げることは事前に伝える。緊急に停止すべき事象は即時に上げ、事後に当該チームへ通知する
 
-<!-- impl IMPL-0831 target=gate-record-template state=delivered check=manual note="3.5.2 の、兼務のまま実施する場合に兼務の事実と支援へ関与した範囲を判定記録へ明記し、独立性の確保として扱わないこと。templates/04-gate-record.md の節「支援と判定の兼務」の欄(単位: 欄)。確かめる者: 当該の判定の判定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
+<!-- impl IMPL-0831 target=gate-record-template state=delivered check=judge note="3.5.2 の、兼務のまま実施する場合に兼務の事実と支援へ関与した範囲を判定記録へ明記し、独立性の確保として扱わないこと。templates/04-gate-record.md の節「支援と判定の兼務」の欄(単位: 欄)。基準: 第3章 3.5.2「支援と判定の分離」の、兼務の事実と関与した範囲を明記し、独立性の確保と書かない定め。確かめる者: 当該の判定の判定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
 
 <!-- impl IMPL-0900 target=gate-skill-g7 state=delivered check=manual note="3.5.2「支援と判定の分離」の要求事項1。支援に関与した者(移行支援担当・標準所管)を、同一案件の出荷判定(G-7)の判定者にしないこと。移行支援担当・標準所管は案件の名簿の外にいる組織の役割で、兼務禁止表(scripts/vendor/tailoring-kb.json)に席が無く、機械は照らさない。.claude/skills/gate/gates/G-7.md の手引きが、判定者本人に、判定記録を書く前に支援への関与の有無を確かめさせ、関与していれば他チーム・外部への移行か、様式 04 の節「支援と判定の兼務」を書くことを求める(兼務の欄は IMPL-0831)。適合性監査の判定者に関する部分は 3.4 の監査担当の要件2(制度設計)。確かめる者: 当該の出荷判定の判定者本人と、適合性監査の抜き取り(手引きを読んだ。実行して確かめていない)" -->
 
@@ -751,7 +751,7 @@ D-0 の版が変わるたびに、参照先が今の版と一致しているこ�
 
 <!-- impl IMPL-0021 target=claude-md-resident state=delivered check=presence note="確認側への入力の分離(3.5.3)と、独立・分離の語の使い分け(3.5.4)(単位: 行)" -->
 
-<!-- impl IMPL-0652 target=gate-skill-g6 state=delivered check=manual note="分離した AI の確認を、構成の unmet[] の代償措置として記録し、未達の解消に数えないこと。.claude/skills/gate/gates/G-6.md の材料の集め方の項10に置く。未達の表が代償措置を別の欄に持つ構造は IMPL-0843 が運ぶ。確かめる者: 当該ゲートの判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
+<!-- impl IMPL-0652 target=gate-skill-g6 state=delivered check=judge note="分離した AI の確認を、構成の unmet[] の代償措置として記録し、未達の解消に数えないこと。.claude/skills/gate/gates/G-6.md の材料の集め方の項10に置く。未達の表が代償措置を別の欄に持つ構造は IMPL-0843 が運ぶ。基準: 第3章 3.5.4 の帰結3 の、AI の確認を代償措置として記録し、未達の解消に数えない定め。確かめる者: 当該ゲートの判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
 
 <!-- impl IMPL-0653 target=config-seats state=delivered check=manual note="3.5.4 帰結5。承認者の人数が組織上の距離の段(第1章 1.4)を上げず、段も承認者の人数を満たさないこと。scripts/gate/config.mjs の組織上の距離の段の反証(stepCeiling)は、判定記録に書いた段と根拠を求める段と比べ、入力は席の責任者の席(出荷判定者・事業決裁者はリリースの権限を持つため段2 以上に数えない)と名簿の所属(team)だけで、承認者の人数を入力に使わない。人数が段を上げる経路が無いことを確かめた。承認者の数が段の求める人数を満たすかは、構成の review.reviewerCount(.claude/skills/gate/gates/G-6.md の「承認者の数は構成の…」)が別の検査で運ぶ(規定の半分を別の検査が運ぶ。IMPL-0771 は束 B26 で降りた)。確かめる者: 判定の確認者(段を記録するとき)。実行して確かめていない(所在を読んだ)" -->
 
@@ -810,7 +810,7 @@ D-0 の版が変わるたびに、参照先が今の版と一致しているこ�
 - 出荷判定(G-7)は、引き渡しでは起動しない。G-7 は出荷の範囲ごとの判定である。既定ブランチへの取り込みが出荷を起動する構成では、出荷判定者は G-7 の判定記録を作成した後に取り込む
 
 <!-- impl IMPL-0302 target=next-role state=delivered check=machine test=template/scripts/gate/test-roster-rules.mjs note="実装の例では、ラベル state:dev-done の受け手は、G-6 が有効なら独立レビュアだけ、G-6 が省略・未達の構成では出荷判定者(準拠テンプレートの mailboxFor と next.mjs --role・/pit)。state:ready-to-merge を付けるのは独立レビュアだけで、出荷判定者の受信箱に入る。G-6 が省略・未達の構成では誰も付けず、開発者も付けない。needs-dev を独立レビュア・出荷判定者は付けず、needs-platform は付けられる。G-7 は next.mjs の出荷の段が出荷の範囲ごとに出し、ラベルでは起動しない。test-roster-rules.mjs が構成ごとに固定する(#312。突合 X-1・X-4)" -->
-<!-- impl IMPL-0303 target=deploy-workflow state=undelivered check=manual plan=adopter decision=ADR-0184 note="既定ブランチへの取り込みが出荷を起動する構成で、出荷判定者が G-7 の判定記録を作成した後にマージすること。準拠テンプレートは配備のワークフローを持たず(ADR-0090 決定6)、マージの前に G-7 の判定記録の有無を確かめない。その取り込みは取り消せない操作として人へ戻す経路(IMPL-0251)に限る。採用者は、配備を起動する取り込みの前に G-7 の判定記録を確かめる手順を社内で定める(#312)。確かめる者: 採用者の出荷判定者(配備の構成を設けるとき)" -->
+<!-- impl IMPL-0303 target=deploy-workflow state=undelivered check=machine plan=adopter decision=ADR-0184 note="既定ブランチへの取り込みが出荷を起動する構成で、出荷判定者が G-7 の判定記録を作成した後にマージすること。準拠テンプレートは配備のワークフローを持たず(ADR-0090 決定6)、マージの前に G-7 の判定記録の有無を確かめない。その取り込みは取り消せない操作として人へ戻す経路(IMPL-0251)に限る。採用者は、配備を起動する取り込みの前に G-7 の判定記録を確かめる手順を社内で定める(#312)。決定可能な条件: 取り込みが出荷を起動する構成で、取り込みより前に作成された当該の範囲の G-7 の判定記録が存在すること。確かめる者: 採用者の出荷判定者(配備の構成を設けるとき)" -->
 
 #### 統制の弱化を検知したときの引き渡し
 
@@ -928,7 +928,7 @@ B-3 と B-4 は工程ゲートを**置き換えません**。工程ゲートの�
 <!-- impl IMPL-1000 target=gate-record-template state=delivered check=manual note="ステージ移行ゲート(第2章 2.4)の判定を、差し戻しを除く継続・保留・中止のいずれかにすること(3.7.3)。準拠テンプレートの判定記録の様式(templates/04-gate-record.md)の節「会議体の判定の記録」の判定の欄と、節「AI の利用の評価」の判定の欄が、ステージ移行ゲートでは差し戻しを用いないと書く(B16 の突合の直し、2026-11-18)。確かめる者: 判定者(ステージ移行ゲートの記録を読むとき。機械は欄の値を検査しない)" -->
 <!-- impl IMPL-1094 target=gate-record-template state=undelivered check=manual plan=adopter decision=ADR-0277 note="段階が移ったら、次段階の AI のレビューで取り込む範囲(書くなら)をステージ移行ゲートの継続の判定で確定し、新しい段階の行を書き直すまでその段階では AI のレビューで取り込む行を開かないこと。準拠テンプレートの判定記録の様式は、この項目を持たない。判定記録へ書き足すのは採用者である。段階の宣言そのものの真偽は機械で確かめない。確かめる者: ステージ移行ゲートの判定者(判定のときに)" -->
 
-<!-- impl IMPL-0658 target=gate-record-template state=delivered check=manual note="3.7.3 の、判定と同時に確定させる事項。templates/04-gate-record.md の節「会議体の判定の記録」の表「判定と同時に確定する事項」(継続・中止・保留・差し戻しの4行。単位: 欄)。確かめる者: 当該の判定の決定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
+<!-- impl IMPL-0658 target=gate-record-template state=delivered check=judge note="3.7.3 の、判定と同時に確定させる事項。templates/04-gate-record.md の節「会議体の判定の記録」の表「判定と同時に確定する事項」(継続・中止・保留・差し戻しの4行。単位: 欄)。基準: 第3章 3.7.3 の表の、4つの判定ごとに同時に確定させる事項(予算・スコープ・解く条件・期限など)。確かめる者: 当該の判定の決定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
 
 ### 3.7.4 各会議体の規定
 
@@ -1134,7 +1134,7 @@ B-3 と B-4 は工程ゲートを**置き換えません**。工程ゲートの�
 
 意見を述べた者は決定者ではありません。意見の数によって決定を導く運用(実質的な多数決)を認めません。決定者が1名であることは、[第7章](/process-compass/phase4-process-design/exception-escalation/)の例外承認における記名要件と同じ原則です。
 
-<!-- impl IMPL-0702 target=gate-record-template state=delivered check=manual note="3.8.3 の、起案・意見・決定の分離。templates/04-gate-record.md の節「会議体の判定の記録」の欄「起案者」「意見を述べた者と賛否・理由」「決定者」(決定者は1名。意見の数によって決定を導かない。単位: 欄)。確かめる者: 当該の判定の決定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
+<!-- impl IMPL-0702 target=gate-record-template state=delivered check=judge note="3.8.3 の、起案・意見・決定の分離。templates/04-gate-record.md の節「会議体の判定の記録」の欄「起案者」「意見を述べた者と賛否・理由」「決定者」(決定者は1名。意見の数によって決定を導かない。単位: 欄)。基準: 第3章 3.8.3 の、起案・意見(賛否と理由)・決定(1名)を分けて記録し、意見の数で決定を導かない定め。確かめる者: 当該の判定の決定者(判定記録を書くとき。所在を読んだ(実行して確かめていない))" -->
 
 ### 3.8.4 決定は技術的正しさの承認ではない
 
@@ -1267,7 +1267,7 @@ graph TD
 
 **経緯の記述を評価対象としません**。判定に必要なのは現在の状態と選択肢です。
 
-<!-- impl IMPL-0210 target=pre-review-automation state=delivered check=manual note="実装済み・結線済み(試験 test-pre-review.mjs が gate-g5.yml の gate-contract から実行される。2026-11-18): pre-review.mjs が、判定予定日 T の5営業日前(R1 は10営業日前)に判定資料の Issue を題名の先頭「[草案] 」の印つきで起票し、3.10.3 の5項目の見出しを置く。各項目の中身(項目5 の求める判断を含む)は起案者が書き、機械は埋めない。印を起案者が外すまで「公開」に数えない。内容の確定は人。機械が確かめるのは起票の時点と見出しの欄の存在までで、判定資料の5項目が揃い中身が足りているかは、人(決定者)が判定の当日に確かめる。5項目を欠く判定資料を検出する試験は無い。確かめる者: 決定者(判定の当日に5項目の充足を確かめる)。判定資料の Issue は、本文の印か題名の「判定資料: #番号」で見つける(起案者が印を消しても重ねて起票しない)。実物の GitHub では確かめていない。workflow の契機と呼び出しは試験で確かめていない(実物の GitHub で未確認)。" -->
+<!-- impl IMPL-0210 target=pre-review-automation state=delivered check=judge note="実装済み・結線済み(試験 test-pre-review.mjs が gate-g5.yml の gate-contract から実行される。2026-11-18): pre-review.mjs が、判定予定日 T の5営業日前(R1 は10営業日前)に判定資料の Issue を題名の先頭「[草案] 」の印つきで起票し、3.10.3 の5項目の見出しを置く。各項目の中身(項目5 の求める判断を含む)は起案者が書き、機械は埋めない。印を起案者が外すまで「公開」に数えない。内容の確定は人。機械が確かめるのは起票の時点と見出しの欄の存在までで、判定資料の5項目が揃い中身が足りているかは、人(決定者)が判定の当日に確かめる。5項目を欠く判定資料を検出する試験は無い。基準: 第3章 3.10.3 の、判定資料の5つの記載事項(充足状況・論点・高リスク事項・区分と根拠・求める判断)。確かめる者: 決定者(判定の当日に5項目の充足を確かめる)。判定資料の Issue は、本文の印か題名の「判定資料: #番号」で見つける(起案者が印を消しても重ねて起票しない)。実物の GitHub では確かめていない。workflow の契機と呼び出しは試験で確かめていない(実物の GitHub で未確認)。" -->
 
 ### 3.10.4 意見の様式
 
@@ -1602,7 +1602,7 @@ AI運用担当者の職掌は、3.12 によります。
 | 5 | 追加および変更は AI維持管理者の承認を要する |
 
 <!-- impl IMPL-0228 target=agent-settings state=delivered check=presence note="要求事項1・3。採用する外部ツールの一覧を、版管理下の案件の設定 .mcp.json に置く(テンプレートはサーバーを持たない空の一覧)。権限設定の enableAllProjectMcpServers を偽にし、一覧のサーバーの自動の有効化をしない。付与する道具の権限は権限設定の mcp__サーバー名__道具名 の規則で限る。権限の範囲の妥当さは機械で確かめない(#358)(単位: ファイル)" -->
-<!-- impl IMPL-0505 target=agent-settings state=undelivered check=manual plan=adopter decision=ADR-0126 note="要求事項1・5のうち、利用者の範囲(Claude Code の user・local の範囲。~/.claude.json)に足した外部ツール。リポジトリの外に保存され、案件の設定では止められない。採用者が組織の管理の設定(許可・拒否の一覧)で限る。確かめる者: 採用者(組織の管理の設定を置いたとき)" -->
+<!-- impl IMPL-0505 target=agent-settings state=undelivered check=machine plan=adopter decision=ADR-0126 note="要求事項1・5のうち、利用者の範囲(Claude Code の user・local の範囲。~/.claude.json)に足した外部ツール。リポジトリの外に保存され、案件の設定では止められない。採用者が組織の管理の設定(許可・拒否の一覧)で限る。決定可能な条件: 利用者の範囲の設定にある外部ツールが、版管理下の採用するツールの一覧にすべて存在すること。確かめる者: 採用者(組織の管理の設定を置いたとき)" -->
 <!-- impl IMPL-0229 target=claude-md-resident state=delivered check=presence note="要求事項2・4・5。CLAUDE.md の行に、外部ツールは .mcp.json に置いたものだけを使い各自の範囲へ足さないこと、足す起案で提供元と付与する権限を PR に書くこと、ツールの説明文と出力を信頼できない入力として扱うことを置く。追加と変更の AI維持管理者の承認は、.mcp.json を承認の対象の統制の設定に入れた G-5(gate-g5-base)が求める(陰性の確認は課さない)(test-control-approval.mjs)。提供元の確認の中身は機械で確かめない(#358)(単位: 行)" -->
 
 要求事項4の理由は、ツールの実行が任意のコード実行と同等の作用を持ち、その説明文が第三者の制御下にある場合があるためです。説明文を経由して意図しない操作を誘導する攻撃が知られています。掲載先の登録簿に載っていることは、安全性の検証を意味しません。
@@ -1716,7 +1716,7 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 <!-- impl IMPL-0054 target=evidence-aggregation state=delivered check=manual note="依存先の一覧(席の担い手のモデルを広げたもの)を構成と退出の予行の記録(docs/exit-rehearsal.json)から作り、退出の予行を最後に行った日と、別の提供者での予行の記録が無い依存先を『退出を試していない』として保証の開示の項目5・7 へ出す。同じ提供者の世代交代の記録は数えない。予行の間隔が層1 の定める間隔を超えたかは判定しない。確かめる者: 出荷判定者(G-7 の判定で、集約の出力と保証の開示を読むとき)" -->
 
 <!-- impl IMPL-0063 target=evidence-aggregation state=delivered check=manual note="退出の予行の最後の日が、層1 の『確認の周期と後継』の表の退出の予行の間隔を過ぎた依存先を『退出を試していない』へ戻して出す。間隔の欄が空欄なら、予行の記録があっても『退出を試していない』と出す。基準集合の範囲の承認(AI運用担当者の起案と技術判断者の記名)の記録が無い場合は、その旨を出す。確かめる者: 出荷判定者(G-7 の判定で、集約の出力と保証の開示を読むとき)" -->
-<!-- impl IMPL-0708 target=handoff-reference state=delivered check=manual note="3.12.3 要求事項6。指示資産のうち提供者の書式・機能に依存する記述を識別して印を付ける、四半期の棚卸し(3.11.4)の観点と印の付け方の例。.claude/skills/pit/reference/handoff.md の節「指示資産の提供者依存の棚卸し」が書く。識別と印の検査は無く、棚卸しを行う者が目で確かめる。 確かめる者: AI維持管理者(四半期の棚卸しのとき)" -->
+<!-- impl IMPL-0708 target=handoff-reference state=delivered check=judge note="3.12.3 要求事項6。指示資産のうち提供者の書式・機能に依存する記述を識別して印を付ける、四半期の棚卸し(3.11.4)の観点と印の付け方の例。.claude/skills/pit/reference/handoff.md の節「指示資産の提供者依存の棚卸し」が書く。識別と印の検査は無く、棚卸しを行う者が目で確かめる。基準: 第3章 3.12.3 の要求事項6 の、特定の提供者の書式・機能に依存する記述を識別し結果を残す定め。確かめる者: AI維持管理者(四半期の棚卸しのとき)" -->
 <!-- impl IMPL-0709 target=pr-checks state=delivered check=machine test=template/scripts/gate/test-check-pr.mjs note="3.12.3 要求事項10 のうち、評価用の基準集合の範囲を狭める変更を統制を緩める向きの変更として扱うこと(3.13.3)。check-pr.mjs(baselineShrinkProblems)が、PR が正解の目録(answers.json)の cases の事例の識別を削る(ファイルごとの削除を含む)とき、同じ PR の docs/exit-rehearsal.json の baselineScope の承認日(at)が基底より後の実在の日で、承認した者(approvedBy)が記入済みでなければ失敗させる。見るのは識別の削除だけ。識別を残した事例の中身の弱めと、識別を持たない事例の削除は確かめない。確かめる者: 技術判断者(中身の弱め。基準集合の範囲の承認は IMPL-0063 が追う)" -->
 <!-- impl IMPL-0710 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-model-adoption.mjs note="3.12.3 要求事項12。基準集合の正解を確定した者と導入を承認した AI運用担当者が同一人物の場合、分離が成り立たないことを単一障害点の項目(受容の対象「基準集合の確定者と導入承認者が同一人物」)として項目5・7 に出し、層1 の品質の残存リスクの受容者が D-0 節15 で期限つきで受容する。期限切れは記載の欠落。同一の判定は名簿の識別の一致までで、別名義の同一人物は閉じない(ADR-0217 決定13)" -->
 <!-- impl IMPL-0711 target=claude-md-resident state=delivered check=manual note="3.12.3 要求事項13 のうち、正解の草案を作る AI へ評価の対象のモデルの出力を渡さないこと、確定する者に確定の前に評価の対象のモデルの出力を示さないこと、草案の一覧の一括承認と抜き取りで確かめた残りを確定に数えないこと。template/CLAUDE.md「判断の確定と委任」の IMPL-0404 の隣の行が書く(claude-md-resident.json の規則)。確かめる者: AI維持管理者(指示資産の四半期の棚卸しのとき、template/CLAUDE.md の該当の行を読む)。所在を読んだ(実行して確かめていない)" -->
@@ -1748,9 +1748,9 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 監視の基準値の作り方を定めた資料は、見つかっていません(2026-11 時点)。統制の定数を契機で自動に変えない定め(3.12.12 の要求事項2)と同じ考え方を当てています。
 :::
 
-<!-- impl IMPL-0408 target=model-quality-monitor state=undelivered check=manual plan=adopter decision=ADR-0104 note="3.12.4 の基準値。品質の監視の基準値を、導入を承認した評価の結果とし、監視の結果から自動で改めない。改めは AI運用担当者の記名と理由・旧い値・新しい値の記録による。基準値を下げる変更を緩める向きとして扱う。準拠テンプレートは AI 実行基盤と品質の監視を持たない。確かめる者: 採用者の AI運用担当者(基準値を定めるとき、改めるとき)" -->
-<!-- impl IMPL-0712 target=model-quality-monitor state=undelivered check=manual plan=adopter decision=ADR-0175 note="可用性と品質の監視の分離。品質の監視は AI 実行基盤に属し、準拠テンプレートは監視を持たない(IMPL-0408 と同じ。ADR-0175)。確かめる者: 採用者の AI運用担当者(監視を設けるとき)" -->
-<!-- impl IMPL-0713 target=model-quality-monitor state=undelivered check=manual plan=adopter decision=ADR-0175 note="採点者の識別を変えた後の監視の結果を変える前の基準値と比べないことと、正解を改めたとき(3.12.3 要求事項16)に改めた正解で現行のモデルを測り直すこと。品質の監視は AI 実行基盤に属する(ADR-0175)。確かめる者: 採用者の AI運用担当者(採点者を変えるとき・正解を改めるとき)" -->
+<!-- impl IMPL-0408 target=model-quality-monitor state=undelivered check=machine plan=adopter decision=ADR-0104 note="3.12.4 の基準値。品質の監視の基準値を、導入を承認した評価の結果とし、監視の結果から自動で改めない。改めは AI運用担当者の記名と理由・旧い値・新しい値の記録による。基準値を下げる変更を緩める向きとして扱う。準拠テンプレートは AI 実行基盤と品質の監視を持たない。決定可能な条件: 監視の基準値が、導入を承認した評価の結果か、記名・理由・旧い値を持つ改めの記録の新しい値と一致すること。確かめる者: 採用者の AI運用担当者(基準値を定めるとき、改めるとき)" -->
+<!-- impl IMPL-0712 target=model-quality-monitor state=undelivered check=machine plan=adopter decision=ADR-0175 note="可用性と品質の監視の分離。品質の監視は AI 実行基盤に属し、準拠テンプレートは監視を持たない(IMPL-0408 と同じ。ADR-0175)。決定可能な条件: 可用性の監視と品質の監視が別に存在し、品質の試行と基準値との比較の記録が日次以上であること。確かめる者: 採用者の AI運用担当者(監視を設けるとき)" -->
+<!-- impl IMPL-0713 target=model-quality-monitor state=undelivered check=machine plan=adopter decision=ADR-0175 note="採点者の識別を変えた後の監視の結果を変える前の基準値と比べないことと、正解を改めたとき(3.12.3 要求事項16)に改めた正解で現行のモデルを測り直すこと。品質の監視は AI 実行基盤に属する(ADR-0175)。決定可能な条件: 比べる監視の結果と基準値の採点者の識別の一致と、正解を改めた日より後の測り直しの記録の存在。確かめる者: 採用者の AI運用担当者(採点者を変えるとき・正解を改めるとき)" -->
 
 ### 3.12.5 障害と切り替え
 
@@ -1765,7 +1765,7 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 | 5 | 復旧後、切り替え期間中に生成された変更を特定できる状態にする |
 | 6 | 切り替えの期間中は、委任([第5章 5.5.4](/process-compass/phase4-process-design/human-ai-boundary/))を協働へ下げる。担い手の識別が変わり、適合性確認(3.4.2)の前提を欠くためである |
 
-<!-- impl IMPL-0826 target=ai-runtime-connection state=undelivered check=manual plan=adopter decision=ADR-0175 note="3.12.5 要求事項1・2 のうち、切替先の限定と切替の発生の通知。切替は AI 実行基盤の運用に属し、準拠テンプレートは AI 実行基盤を持たない(ADR-0175)。切替の期間の記録と保証の開示への集約は IMPL-0726・IMPL-0729 が運び、通知を受けた案件が作業を止めること(要求事項4)は IMPL-0827 が追う。確かめる者: 採用者の AI運用担当者(切替のとき)" -->
+<!-- impl IMPL-0826 target=ai-runtime-connection state=undelivered check=machine plan=adopter decision=ADR-0175 note="3.12.5 要求事項1・2 のうち、切替先の限定と切替の発生の通知。切替は AI 実行基盤の運用に属し、準拠テンプレートは AI 実行基盤を持たない(ADR-0175)。切替の期間の記録と保証の開示への集約は IMPL-0726・IMPL-0729 が運び、通知を受けた案件が作業を止めること(要求事項4)は IMPL-0827 が追う。決定可能な条件: 切り替え先が適合性評価を通過したモデルの一覧に在り、切り替えごとに記録と通知が存在すること。確かめる者: 採用者の AI運用担当者(切替のとき)" -->
 <!-- impl IMPL-0827 target=process-change-skill state=delivered check=manual note="3.12.5 要求事項4。切り替え後に品質監視の結果を確認し、基準を下回る場合は作業を停止すること。品質の監視は採用者の AI 実行基盤にあり(ADR-0104)、準拠テンプレートは持たない。降ろし先は process-change の種別 outage の手順で、切り替えを記録するとき結果を確かめ、基準を下回る、または読めないときは handling を stop で記録する。基準を決めて値を読むのは人で、機械は確かめない(ADR-0222)。確かめる者: AI運用担当者(切り替えを記録するとき)" -->
 <!-- impl IMPL-0828 target=agent-run-record state=delivered check=machine test=template/scripts/gate/test-aggregate-records.mjs note="3.12.5 要求事項5。復旧後、切り替え期間中に生成された変更を特定できる状態にすること。出荷の証跡の集約(保証の開示 項目7)が、切り替えの期間(outage の switched)の件数と、その期間に生成された AI の印のあるコミットの一覧を出す。一覧は長くなりすぎないよう20件までとし、超えた分は件数で示す。AI の印は Co-Authored-By または実行の識別子のトレーラによる。トレーラ Agent-Run の付与は IMPL-0207 が追う(WSL2 の実機で確かめた。2026-11-18)。AI の印の付かないコミットと、--no-verify のコミットは見えない" -->
 
@@ -1824,9 +1824,9 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 - 月次の消費実績を B-2 へ報告する。[第7章 7.7.4](/process-compass/phase4-process-design/exception-escalation/)の閾値を超えた場合は、判定を要さずに上程する
 
 <!-- impl IMPL-0257 target=claude-md-resident state=delivered check=presence note="待つことで費用が増えることを、ゲートの判定や人の承認を急がせる理由にしない。CLAUDE.md の判断の確定と委任の節の行に置く。催促の有無を機械は確かめない。AI維持管理者が、承認の催促に費用を理由として挙げた記録が無いかを抜き取りで確かめる(#358)(単位: 行)" -->
-<!-- impl IMPL-0833 target=ai-runtime-connection state=undelivered check=manual plan=adopter decision=ADR-0175 note="実装の例では接続経路の上で、チーム単位の上限の強制(消費の前)と、提供者が課す利用上限を組織の上限に数えないこと。経路は採用者の AI 実行基盤に属する(ADR-0175)。G-1 での上限到達時の扱いの合意の記録は IMPL-0902 が企画書で受け、月次の消費実績の報告と閾値超過の自動の上程は IMPL-0370(ADR-0096)が追う。確かめる者: 採用者の AI運用担当者(上限を設けるとき)" -->
+<!-- impl IMPL-0833 target=ai-runtime-connection state=undelivered check=machine plan=adopter decision=ADR-0175 note="実装の例では接続経路の上で、チーム単位の上限の強制(消費の前)と、提供者が課す利用上限を組織の上限に数えないこと。経路は採用者の AI 実行基盤に属する(ADR-0175)。G-1 での上限到達時の扱いの合意の記録は IMPL-0902 が企画書で受け、月次の消費実績の報告と閾値超過の自動の上程は IMPL-0370(ADR-0096)が追う。決定可能な条件: チームごとに組織が定めた上限の値が存在し、消費の前に累計と照らして合意した扱いが起動すること。確かめる者: 採用者の AI運用担当者(上限を設けるとき)" -->
 
-<!-- impl IMPL-0902 target=project-brief-template state=delivered check=manual note="3.12.7 の、チーム単位の上限に到達したときの扱いを G-1 で合意して記録すること。templates/06-project-brief.md の節「指標の閾値と予算区分」の行「チーム単位の上限に到達したときの扱い」が置く(提供者の上限への到達時の扱いを含む)。確かめる者: 事業決裁者(G-1 で企画書を判定するとき。所在を読んだ。実行して確かめていない)" -->
+<!-- impl IMPL-0902 target=project-brief-template state=delivered check=judge note="3.12.7 の、チーム単位の上限に到達したときの扱いを G-1 で合意して記録すること。templates/06-project-brief.md の節「指標の閾値と予算区分」の行「チーム単位の上限に到達したときの扱い」が置く(提供者の上限への到達時の扱いを含む)。基準: 第3章 3.12.7 の、組織の上限と提供者の上限のそれぞれに到達した場合の扱いを記録する定め。確かめる者: 事業決裁者(G-1 で企画書を判定するとき。所在を読んだ。実行して確かめていない)" -->
 
 上限到達時に実行を停止する設定は、開発を止める代わりに費用の暴走を防ぐ選択です。どちらを選ぶかは案件ごとの判断であり、本標準は**事前に決めて記録すること**を要求します。決めていない状態で上限に到達すると、その場の判断で上限が引き上げられ、統制が事実上消えます。
 
@@ -1842,7 +1842,7 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 | 4 | 統制の内容を、開発組織の強制層で効かせる |
 | 5 | 統制の変更は、猶予期間を置いて開発組織へ通知する |
 
-<!-- impl IMPL-0716 target=ai-runtime-connection state=undelivered check=manual plan=adopter decision=ADR-0175 note="機密情報の送出を、送出の前に検査すること。実装の例では、検査を接続経路に置く。接続経路は採用者の環境に属する(ADR-0175)。確かめる者: 採用者の AI運用担当者(経路を設けるとき)" -->
+<!-- impl IMPL-0716 target=ai-runtime-connection state=undelivered check=machine plan=adopter decision=ADR-0175 note="機密情報の送出を、送出の前に検査すること。実装の例では、検査を接続経路に置く。接続経路は採用者の環境に属する(ADR-0175)。決定可能な条件: モデルへの送出の前に検査が実行され、組織が登録した機密の型に一致する入力を検出すること。確かめる者: 採用者の AI運用担当者(経路を設けるとき)" -->
 <!-- impl IMPL-0717 target=process-change-skill state=delivered check=manual note="3.12.8 要求事項3 のうち、提供者との契約で入出力の学習利用の有無を確認し記録すること。構成の依存先の欄の data に学習利用の有無を書く手引きを /process-change の種別 settings に足した。学習利用の有無の値は機械で閉じない(自由な文の意味)ので機械は見ない。新しいキーは足さない。確かめる者: AI運用担当者(依存先の欄を書くとき。ADR-0217 決定14)" -->
 
 ### 3.12.9 統制の更新の反映
@@ -1875,8 +1875,8 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 本節は、AI の実行の単位の停止条件の正本です。実行の単位には、自己修正のループ(テストの失敗を AI が直し続ける反復)と、AI の確認側と作成側の往復(レビューの指摘と修正の反復)を含みます。[附属書E](/process-compass/phase4-process-design/developer-guide/) E.7 と[附属書H](/process-compass/phase4-process-design/assurance-case/)は本節を引きます。
 
 <!-- impl IMPL-0272 target=self-heal state=delivered check=machine test=template/scripts/gate/test-self-heal.mjs note="要求事項1(自己修正のループ)。自己修正のループの単位(機能・タスク)ごとに、停止条件を self-heal.mjs の iterate で強制する。iterate はスクリプト自身がテストを実行して結果を判定し、担い手の申告を使わない。強制の範囲は start を呼んだ単位に限る。start を呼ばない自己修正(ロックの外の反復)は検知も遮断もしない(IMPL-0519)。AI のレビューの往復は IMPL-0279。test-self-heal.mjs が固定する" -->
-<!-- impl IMPL-0519 target=self-heal state=undelivered check=manual plan=adopter decision=ADR-0129 note="要求事項1(自己修正のループ)のうち、start を呼ばない反復(ロックの外)。準拠テンプレートは検知も遮断もしない(ロックの外の反復は、テストを先に書く作業と区別できない)。採用者が実行基盤の側で、テストの実行の経路を限る等の手段で強制し、手段の所在を 5.5.4 の登録の根拠に書く(D-0 節12 は構成から出す。IMPL-0834。L2 の範囲では 5.4.5 の条件7。IMPL-1013)。強制できない環境では、要求事項5 により、AI自律レベルを L1 より上へ上げず、E3 を解禁しない。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
-<!-- impl IMPL-0279 target=ai-review-workflow state=undelivered check=manual plan=adopter decision=ADR-0084 note="要求事項1(AI の確認側と作成側の往復)。準拠テンプレートは、AI のレビューの指摘と修正の往復を実行の単位として数えず、停止条件を強制しない(self-heal.mjs はテストの失敗の反復だけを止める)。採用者が接続経路・エージェント実行基盤の上で往復の停止条件を強制する。手段の所在は登録の根拠の4点目(IMPL-0834)。L2 の範囲では 5.4.5 の条件7(IMPL-1013)。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
+<!-- impl IMPL-0519 target=self-heal state=undelivered check=machine plan=adopter decision=ADR-0129 note="要求事項1(自己修正のループ)のうち、start を呼ばない反復(ロックの外)。準拠テンプレートは検知も遮断もしない(ロックの外の反復は、テストを先に書く作業と区別できない)。採用者が実行基盤の側で、テストの実行の経路を限る等の手段で強制し、手段の所在を 5.5.4 の登録の根拠に書く(D-0 節12 は構成から出す。IMPL-0834。L2 の範囲では 5.4.5 の条件7。IMPL-1013)。強制できない環境では、要求事項5 により、AI自律レベルを L1 より上へ上げず、E3 を解禁しない。決定可能な条件: テストの実行の連続失敗・無進捗の回数が、案件の定めた停止条件の値に達したら実行が止まること。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
+<!-- impl IMPL-0279 target=ai-review-workflow state=undelivered check=machine plan=adopter decision=ADR-0084 note="要求事項1(AI の確認側と作成側の往復)。準拠テンプレートは、AI のレビューの指摘と修正の往復を実行の単位として数えず、停止条件を強制しない(self-heal.mjs はテストの失敗の反復だけを止める)。採用者が接続経路・エージェント実行基盤の上で往復の停止条件を強制する。手段の所在は登録の根拠の4点目(IMPL-0834)。L2 の範囲では 5.4.5 の条件7(IMPL-1013)。決定可能な条件: 指摘と修正の往復の連続失敗の回数・無進捗・累積の消費のどれかが、案件の定めた停止条件の値に達したら実行が止まること。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
 <!-- impl IMPL-0273 target=self-heal state=delivered check=machine test=template/scripts/gate/test-self-heal.mjs note="要求事項3。停止は保留として記録し、人へ返す。自動で再開しない。保留の解除(release)は名簿の人の名義に限り、AI の名義と名簿に無い名義を拒否する。保留・解除・解除の拒否を、追跡する置き場のタスクごとのファイル(docs/self-heal/F-NNN-Task-N.tsv の形)に残し、同じ PR でコミットする手順を implement の SKILL.md に置く。書き込みに失敗したら警告を出す。コミットしたかは機械で確かめない" -->
 <!-- impl IMPL-0274 target=profile-generator state=delivered check=manual note="要求事項4 のうち値を定めること。停止条件の値(連続失敗の上限 task.selfHealMaxIterations、無進捗の上限 task.selfHealNoProgressLimit)を構成に持ち、/process-change(種別 settings)で変える。値を上げる向きは緩める向きとして記名を要する。G-1 の時点の記録は IMPL-0280(#314: 機械が確かめるのは降ろし先のファイルの実在までで、規則を運ぶ単位より粗い。単位: ファイルより粗い確認として、presence から manual へ下げた)。確かめる者: AI運用担当者(停止条件の値を /process-change で変えるとき)" -->
 <!-- impl IMPL-0280 target=project-brief-template state=delivered check=machine test=template/scripts/gate/test-brief-thresholds.mjs note="要求事項4 のうち企画承認(G-1)の時点で記録すること。企画書の様式(templates/06-project-brief.md と3つのプロファイル)の「指標の閾値と予算区分」に行「停止条件の値」を置き、G-1 の検査(check-g1.mjs)が行の欠けと空欄・様式の説明のままを、G-1 の前は失敗、G-1 を通過済みは欠落(遡って失敗させない)として出す。G-1 の通過は、基底ブランチの docs/gates/ と記録用ブランチの records/gates/(判定記録の正本)の両方から読み、記録用ブランチの通過の記録は、判定者の記名が人の名簿の人に対応づくものだけを数える(交代の前の責任者・代行者を外さないため席では照らさない。記名の照合は自己申告で、帰属は集約が確かめる)。記録用ブランチを読めないか、対応づかない通過の記録しか無く通過を決められないときは、「G-1 の通過を判定記録で決められない」という失敗として理由と欠けた行を出す(閾値の行・観点3・G-1 の時点の見積り・安全リスクアセスメントの承認も同じ。#359 の独立の突合 高-1)。行の連続失敗・無進捗の上限が構成(task.selfHealMaxIterations・task.selfHealNoProgressLimit)と異なれば、構成の値が効くことを注意に出す。累積消費の上限の中身は確かめない(IMPL-0277)。値の妥当性は G-1 の判定者が確かめる(#359)" -->
@@ -1896,7 +1896,7 @@ AI 同士の誤りの相関、合議の実効の票の少なさ、判定のモ�
 
 <!-- impl IMPL-0275 target=self-heal state=delivered check=machine test=template/scripts/gate/test-self-heal.mjs note="連続失敗回数。iterate が失敗の反復の回数を数え、task.selfHealMaxIterations(既定3回)に達したら保留にする。失敗の内容が毎回変わる振動でも止まる" -->
 <!-- impl IMPL-0276 target=self-heal state=delivered check=machine test=template/scripts/gate/test-self-heal.mjs note="無進捗。iterate が失敗したテストの識別と失敗の理由の要約(node --test の TAP の error、pytest の FAILED の後ろ、go の file.go:N: の行、jest の Expected・Received などを正規化したもの)の組を記録し、同じ組の集合が task.selfHealNoProgressLimit(既定2回)続いたら保留にする。理由が変われば進捗とみなす。jest の ● Console は失敗のテストとして読まない。理由を読めないテストは識別だけで比べ、その旨を出力と記録に出す(3.12.10 の定義より多く止まる向き)。識別を読めない失敗は無進捗に数えない(同一と確かめられない)" -->
-<!-- impl IMPL-0277 target=self-heal state=undelivered check=manual plan=adopter decision=ADR-0084 note="単一タスクの累積消費(トークン量・金額)。準拠テンプレートは消費量を測らない。採用者が接続経路・エージェント実行基盤の上で上限を強制する。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
+<!-- impl IMPL-0277 target=self-heal state=undelivered check=machine plan=adopter decision=ADR-0084 note="単一タスクの累積消費(トークン量・金額)。準拠テンプレートは消費量を測らない。採用者が接続経路・エージェント実行基盤の上で上限を強制する。決定可能な条件: 1タスクの消費の累計が、案件の定めた上限の値に達したら実行が止まること。確かめる者: 採用者(自らの実行層に実装したときに確かめる)" -->
 
 #### 停止したときの扱い
 
@@ -1985,7 +1985,7 @@ AI運用担当者は、3.12.2 の承認済みモデルの一覧を広げ、**依
 
 <!-- impl IMPL-0103 target=process-change-skill state=delivered check=machine test=template/scripts/gate/test-recalibration.mjs note="再評価待ちの能力依存の定数の件数を /process-change の出力と /pit の注記に出す。契機は performer の変化点の記録と暦だけで、値を自動で変えない。再評価の記録(残す・外す・移す)は docs/calibration-register.md に記名で置き、AI の名義は数えない" -->
 
-<!-- impl IMPL-0976 target=process-change-skill state=delivered check=manual note="3.12.12 要求事項4・5。能力が上がったことを理由に定数を短縮・緩和しないこと(recalibration.mjs は capabilityDependent の定数を再評価待ちの件数として数えるだけで、値を自動で変えない)と、判断「移す」の行に移した先の保証を示させること(docs/calibration-register.md の再評価の記録の表の列「移した先の保証」。recalibration.mjs は「移す」と「外す」に移した先の保証が無い行を無視して所見に出す。「外す」の行にも移した先の保証を求めることは IMPL-0980)。IMPL-0103 と同じ降ろし先。実績や手段の変化の十分性は人の判断。確かめる者: AI維持管理者(再評価の記録を記名するとき)(単位: 列)" -->
+<!-- impl IMPL-0976 target=process-change-skill state=delivered check=judge note="3.12.12 要求事項4・5。能力が上がったことを理由に定数を短縮・緩和しないこと(recalibration.mjs は capabilityDependent の定数を再評価待ちの件数として数えるだけで、値を自動で変えない)と、判断「移す」の行に移した先の保証を示させること(docs/calibration-register.md の再評価の記録の表の列「移した先の保証」。recalibration.mjs は「移す」と「外す」に移した先の保証が無い行を無視して所見に出す。「外す」の行にも移した先の保証を求めることは IMPL-0980)。IMPL-0103 と同じ降ろし先。実績や手段の変化の十分性は人の判断。基準: 第3章 3.12.12 の要求事項4・5 の、能力の向上を理由とせず、実績か手段の変化と移した先の保証を示す定め。確かめる者: AI維持管理者(再評価の記録を記名するとき)(単位: 列)" -->
 
 <!-- impl IMPL-0980 target=process-change-skill state=delivered check=machine test=template/scripts/gate/test-recalibration.mjs note="3.12.12 要求事項5 のうち、判断「外す」の再評価の記録でも、外した後に失わない保証(移した先)を示すこと。recalibration.mjs は判断「外す」と「移す」の行で移した先が空なら再評価の記録に数えず、docs/calibration-register.md の説明も「外す」に広げた。移した先が保証を運ぶかの中身は確かめない。外すことを保証ごと不要とする読みは採らない(束 D 突合 2巡目 D2-03 と議長の裁定)" -->
 
@@ -2282,7 +2282,7 @@ graph LR
 
 変化点に数えない事象のうち、提供者の障害・利用上限で AI が使えなかった期間は、D-0 体制図の改訂履歴へ記録します(3.12.5)。記録するのは、期間と、その間の扱い(人へ戻した / 止めた)です。
 
-<!-- impl IMPL-0726 target=config-change-log state=delivered check=manual note="3.13.4 の記録の項目。変化点の記録(構成の changeLog[]。scripts/init/generate-profile.mjs の changeLogEntry)が、種別・日付・変更前後の D-0 の版(d0Before・d0After)、兼務禁止と独立性の再判定の結果(separationRecheck)、無効になった確認(invalidatedChecks)、失効した適合性確認と例外・再確認の期日(expired・recheckDue)、決定した自然人と理由(decidedBy・reason。組織上の任命権者の記名は appointerSigned)の欄を持ち、変更なしを result の no-change として「構成の変更なし」と記録する。欄の中身の十分性は確かめていない。無効になった確認を挙げる処理は IMPL-0723 が追う。確かめる者: 変化点の決定者(/process-change で記録を書くとき)。実行して確かめていない(所在を読んだ)" -->
+<!-- impl IMPL-0726 target=config-change-log state=delivered check=judge note="3.13.4 の記録の項目。変化点の記録(構成の changeLog[]。scripts/init/generate-profile.mjs の changeLogEntry)が、種別・日付・変更前後の D-0 の版(d0Before・d0After)、兼務禁止と独立性の再判定の結果(separationRecheck)、無効になった確認(invalidatedChecks)、失効した適合性確認と例外・再確認の期日(expired・recheckDue)、決定した自然人と理由(decidedBy・reason。組織上の任命権者の記名は appointerSigned)の欄を持ち、変更なしを result の no-change として「構成の変更なし」と記録する。欄の中身の十分性は確かめていない。無効になった確認を挙げる処理は IMPL-0723 が追う。基準: 第3章 3.13.4 の、記録する内容の表(版・再判定の結果・無効になった確認・失効と期日・決定者)と変更なしの記録。確かめる者: 変化点の決定者(/process-change で記録を書くとき)。実行して確かめていない(所在を読んだ)" -->
 
 <!-- impl IMPL-0022 target=config-change-log state=delivered check=presence note="体制の変化点の手続(最初のゲート判定より前に D-0 と構成を改める)と、D-0 の改訂履歴への記録(単位: キー)" -->
 

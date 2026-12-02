@@ -29,7 +29,7 @@ sidebar:
 | 望まない挙動(Unwanted) | もし〈異常条件〉なら、システムは〈防御動作〉しなければならない | エラー・不正入力・障害時の振る舞い |
 | 機能限定(Optional) | 〈機能・構成〉を備える場合、システムは〈動作〉しなければならない | プラン差・フィーチャーフラグ・構成差 |
 
-<!-- impl IMPL-0935 target=spec-write-skill state=delivered check=manual note="すべての受入基準を、成り立つ条件と合否を判定できる動作で書くこと。EARS の5つの型(常時・イベント駆動・状態駆動・望まない挙動・機能限定)は書き方の1つで、実装の例が型で書くことを求める。文末の形は組織が定める。/spec-write の手順3「受入基準を EARS 記法で書く」が5つの型のひな形の表を置き(正本は附属書B と明記)、手順4 が曖昧語を排除し、完了の条件が受入基準ごとの「条件 + 期待動作」を求める。templates/01-feature-spec.md も EARS 記法で書くこと、文末の形は組織が定めることを置く。型への準拠は機械が確かめない。判定は G-2 の判定者(IMPL-0258)。確かめる者: G-2 の判定者(受入基準を判定するとき)。所在を読んだ(実行して確かめていない)" -->
+<!-- impl IMPL-0935 target=spec-write-skill state=delivered check=judge note="すべての受入基準を、成り立つ条件と合否を判定できる動作で書くこと。EARS の5つの型(常時・イベント駆動・状態駆動・望まない挙動・機能限定)は書き方の1つで、実装の例が型で書くことを求める。文末の形は組織が定める。/spec-write の手順3「受入基準を EARS 記法で書く」が5つの型のひな形の表を置き(正本は附属書B と明記)、手順4 が曖昧語を排除し、完了の条件が受入基準ごとの「条件 + 期待動作」を求める。templates/01-feature-spec.md も EARS 記法で書くこと、文末の形は組織が定めることを置く。型への準拠は機械が確かめない。判定は G-2 の判定者(IMPL-0258)。基準: 附属書B「5つのパターン」の、成り立つ条件と合否を判定できる動作。確かめる者: G-2 の判定者(受入基準を判定するとき)。所在を読んだ(実行して確かめていない)" -->
 
 組み合わせも可能です(例: 「管理者モードの間、削除操作のとき、システムは確認ダイアログを表示しなければならない」= 状態駆動+イベント駆動)。
 
@@ -55,8 +55,8 @@ sidebar:
 2. 各基準の〈動作〉と、望まない挙動(Unwanted)パターンの基準を書く
 3. 仕上げに AI へ「この基準をテストコードのテスト名に変換せよ」と指示する。変換できない基準が残っていたら 1 に戻る
 
-<!-- impl IMPL-0937 target=spec-write-skill state=delivered check=manual note="各基準の動作に測定可能な値を入れ、決められない値は G-2 の判定までに価値責任者が決めること。.claude/skills/spec-write/SKILL.md の手順3 と完了の条件が書く。値の有無を機械は確かめない。 確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んで確かめる)" -->
-<!-- impl IMPL-0938 target=spec-write-skill state=delivered check=manual note="正常の振る舞いの基準ごとに異常のときの振る舞いの基準を置くこと。.claude/skills/spec-write/SKILL.md の手順3 と完了の条件が書く(書けない場合の記録は IMPL-0942)。本数を機械は確かめない。 確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んで確かめる)" -->
+<!-- impl IMPL-0937 target=spec-write-skill state=delivered check=judge note="各基準の動作に測定可能な値を入れ、決められない値は G-2 の判定までに価値責任者が決めること。.claude/skills/spec-write/SKILL.md の手順3 と完了の条件が書く。値の有無を機械は確かめない。基準: 附属書B「書き方の手順」の、各基準の動作に入れる測定可能な値(時間・件数・率・表示文言)。確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んで確かめる)" -->
+<!-- impl IMPL-0938 target=spec-write-skill state=delivered check=judge note="正常の振る舞いの基準ごとに異常のときの振る舞いの基準を置くこと。.claude/skills/spec-write/SKILL.md の手順3 と完了の条件が書く(書けない場合の記録は IMPL-0942)。本数を機械は確かめない。基準: 附属書B「書き方の手順」の、正常の基準ごとの異常の基準(置けないときは事実と理由)。確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んで確かめる)" -->
 
 ## 草案を受け取ったときに確かめること
 
@@ -88,8 +88,8 @@ AI が起案した受入基準は、形式が整っていても、作りたか�
 
 このチェックリストに「該当なし」の欄を置きません。当てはまらない項目を、作成者や判定者の判断で外せる形にしないためです([ADR-0028](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/)、[ADR-0036](/process-compass/adr/0036-gate-closure-by-record/))。外すのは、[第8章](/process-compass/phase4-process-design/tailoring-guide/)の規則と、事実の記録に限ります。異常条件が見つからない機能は、手順3 の例外として扱いません。正常系に対応する異常系の基準を書けない場合は、その事実と理由を受入基準の節に書きます。G-2 の判定者は、基準1(検証可能な形式への準拠)の確認で、異常系の基準か、異常条件が見つからない事実の記載のいずれかがあることを確かめます。**記載の当否(異常条件が本当に無いか)は判定しません**。受入基準の内容そのものを G-2 で判定しないためです([第4章 G-2](/process-compass/phase4-process-design/gate-criteria/)、[ADR-0051](/process-compass/adr/0051-usability-out-of-scope/)の決定2)。
 
-<!-- impl IMPL-0941 target=spec-write-skill state=delivered check=manual note="G-2 提出前のセルフチェックに固有の部分。.claude/skills/spec-write/SKILL.md の完了の条件に測定可能な値・異常系・テスト名への変換の3項目を置き、「該当なし」の欄を置かず、外すのは第8章の規則と事実の記録に限ると書く。遵守を機械は確かめない。 確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んで確かめる)" -->
-<!-- impl IMPL-0942 target=feature-spec-template state=delivered check=manual note="正常系に対応する異常系の基準を書けない場合に、その事実と理由を受入基準の節に書くこと。templates/01-feature-spec.md の節「受入基準」の表の後の段落が置く(spec-lint の検出語を含まない形で)。書かれていないことを拒む検査は無い。確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んだ。実行して確かめていない)" -->
+<!-- impl IMPL-0941 target=spec-write-skill state=delivered check=judge note="G-2 提出前のセルフチェックに固有の部分。.claude/skills/spec-write/SKILL.md の完了の条件に測定可能な値・異常系・テスト名への変換の3項目を置き、「該当なし」の欄を置かず、外すのは第8章の規則と事実の記録に限ると書く。遵守を機械は確かめない。基準: 附属書B「チェックリスト」の、測定可能な値・異常系・テスト名への変換の項目。確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んで確かめる)" -->
+<!-- impl IMPL-0942 target=feature-spec-template state=delivered check=judge note="正常系に対応する異常系の基準を書けない場合に、その事実と理由を受入基準の節に書くこと。templates/01-feature-spec.md の節「受入基準」の表の後の段落が置く(spec-lint の検出語を含まない形で)。書かれていないことを拒む検査は無い。基準: 附属書B「チェックリスト」の後の、異常系を書けない場合の事実と理由の記載。確かめる者: 機能仕様の承認者(G-2・G-4 で仕様を判定するとき。所在を読んだ。実行して確かめていない)" -->
 <!-- impl IMPL-0943 target=gate-skill state=delivered check=manual note="G-2 の基準1 の確認で、異常系の基準か、異常条件が見つからない事実の記載の有無を確かめること(記載の当否は判定しない)。.claude/skills/gate/gates/G-2.md の材料の集め方に置く。確かめる者: 当該ゲートの判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
 
 本附属書は、受入基準が言い訳に読み替えられる場合の列挙を、受入基準を書く者に求めません([第1章 1.7.5](/process-compass/phase4-process-design/overview/))。事業ステージ(たとえば「まだ PMF の前だから」)を理由に未完成を許す読み替えは、受入基準の問題ではありません。第8章 軸B(ステージは未達の表示と強制層を動かさない)と [ADR-0050](/process-compass/adr/0050-enforcement-layer-is-not-staged/) が既に塞いでいます。
