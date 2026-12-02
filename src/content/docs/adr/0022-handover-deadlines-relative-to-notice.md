@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-08-06)
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定1・2・4〜10(予告期間の区分、H-1〜H-3、関与の延長の 4 項目)。決定3 は残る。
+
 ## コンテキスト
 
 第2章 2.9.3 は、コンテキスト移管ゲートの期限を絶対日数で定めていた。

@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-17)。[ADR-0132](/process-compass/adr/0132-frame-placement-rule-and-declaration-subject/) の決定5 が保留した「定める」「課す」への動詞の広げ方を、本 ADR で閉じます(置き換えず、足します)。ADR-0132 の決定4 の主語の定義にそろう編集を足します。注意の枠の種類の地位は [ADR-0156](/process-compass/adr/0156-caution-frames-count-as-explanation/) が決めます。[#440](https://github.com/Takenori-Kusaka/process-compass/issues/440) の重の審議の結論です。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定6(3.10.8 の応答率を個人の評価に使わない禁止と、報奨を定めない表明。3.10.8 を引いた)。
+
 ## コンテキスト
 
 ADR-0132 は、注意の枠の中の文と主語の無い文のうち、地位が未決の7文を開示して残しました。7文は「要求として読む」扱いで、本文へ確定しても義務は動きません。新しい義務になるのは、F.7 の挿入した環境と、RRS1・RRS2 の欄の理由の2つだけです。

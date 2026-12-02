@@ -19,6 +19,8 @@ sidebar:
 
 決定1 の最後の箇条(フェーズ5 とフェーズ6 は本文に従属する)は、[ADR-0086](/process-compass/adr/0086-guide-pages-and-remaining-verbal-forms/)の決定1 で置き換えられました。フェーズ5・6 は参考(手引き)です。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定1 のうち、附属書B・D を規定とする割り当て(両方とも参考へ)。
+
 ## コンテキスト
 
 [#310](https://github.com/Takenori-Kusaka/process-compass/issues/310) は、本標準が規格としての書き分けを欠いていると指摘しました。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/302-310-deliberation/`(`survey-310.md`、`council-C-01`〜`05`、`decision.md` の C-7〜C-12)にあります。

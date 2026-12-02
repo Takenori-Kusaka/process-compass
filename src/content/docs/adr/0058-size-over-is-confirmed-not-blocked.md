@@ -11,6 +11,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定1 の「規模の確認」の欄と `size:over` の名、決定2 の行数の式、決定4〜7 のうち欄・内訳・指示資産の 200 行に関わる部分を引きました。超過を失敗にしないこと、区分の下限 R2、読み切れない変更の差し戻しは維持します(2026-12-02)。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定6(能力依存の定数の登録簿と再評価の手続)。周期を緩めないことは 1.7.7 に残る。
+
 ## コンテキスト
 
 準拠テンプレートの利用者から、PR の変更規模の上限エラーがほぼ必ず出るという指摘がありました([#295](https://github.com/Takenori-Kusaka/process-compass/issues/295))。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/phase4-standard/295/` にあります。

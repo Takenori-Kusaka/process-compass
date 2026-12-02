@@ -15,6 +15,8 @@ sidebar:
 | [ADR-0075](/process-compass/adr/0075-acceptance-criteria-coverage-premises-and-ai-findings/) 決定11・12 | 決定11 の根拠(AI の誤りの相関)を物差しにも当てる。附属書H H.4 の合議の行は広げない。決定12 に従い、採点のモデルの系統の違いを求めない |
 | [ADR-0057](/process-compass/adr/0057-organizational-quality-assurance/)(3.12.3 の要求事項5〜10、基準集合の範囲の承認) | 維持する。範囲の承認に加えて、事例ごとの正解の確定を求める |
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定1〜9(3.12.3 の要求事項11〜16、日次の監視の基準値、観点26)。人が決めた正解に照らし、AI どうしの一致を正解にしないことは残る。
+
 ## コンテキスト
 
 [#424](https://github.com/Takenori-Kusaka/process-compass/issues/424) は、#401 の会議体の品質監査・起案の委員の指摘です。調査(`research/424-deliberation/survey-424-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/424-deliberation/`)を経ました。

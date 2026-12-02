@@ -73,6 +73,8 @@ sidebar:
 
 この表に無い ADR が、道具・欄・ラベルの名で経路や検査を書いている所は、実装の例の作りとして読みます。その ADR が求める結果は変えません。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定1 の表の最終行のうち、応答の 3 往復を既定値として残すこと。
+
 ## コンテキスト
 
 - [#474](https://github.com/Takenori-Kusaka/process-compass/issues/474) は、標準が手段まで指定していないかを問うた。ADR-0279 は 9 件に答え、同じ型の全量を束 D12 へ送った。本 ADR は、そのまとまり A の決定である

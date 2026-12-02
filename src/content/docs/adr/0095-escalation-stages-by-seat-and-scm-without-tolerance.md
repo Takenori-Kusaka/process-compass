@@ -15,6 +15,8 @@ sidebar:
 | [ADR-0037](/process-compass/adr/0037-label-points-to-lane-not-role/)(ラベルは次に動く席を指す) | 置き換えず、補う。SC-M の段階1 に `state:needs-owner` を付けるのは、ラベルが判定する席を指すという定義の内側である |
 | [ADR-0094](/process-compass/adr/0094-flow-observation-without-new-seats/)(進行管理の席を設けない) | 補う。ADR-0094 の裁定が 7.6 の段階1 の報告先を価値責任者へ改めるとした点は、独立の突合で取り消され、本 ADR で決めた |
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定6 のうち、D-0 表3 の行「判定者どうしの見解が割れた」(3.10.10)。
+
 ## コンテキスト
 
 [#418](https://github.com/Takenori-Kusaka/process-compass/issues/418) は、#406 の独立の突合が見つけた問題です。第7章 7.6 の段階1 の報告先「プロジェクト責任者」は、本標準に定義の無い語で、9 つの席のどれでもありません。#406 の裁定はこれを価値責任者へ改めるとしましたが、そうすると 2.10.6 で手続を始める者と報告を受ける者が同じになり、確約範囲(SC-M)の変動が価値責任者の単独の判定になります。

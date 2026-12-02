@@ -15,6 +15,8 @@ sidebar:
 | [ADR-0075](/process-compass/adr/0075-acceptance-criteria-coverage-premises-and-ai-findings/) 決定11・12 | 物差しの採点へ当てる。決定12 の当てはめを、系統から提供者・版の違いへ広げる |
 | [ADR-0097](/process-compass/adr/0097-value-types-replace-initial-value/)(組織が定める値の型) | 用いる。一致の読み方は組織が定める値とし、参考の値を置かない |
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定1〜9(3.12.13 の較正)。AI に採点させたとき人の採点と比べた結果か比べていないことを書くことは残る。
+
 ## コンテキスト
 
 [#427](https://github.com/Takenori-Kusaka/process-compass/issues/427) は、#424 / ADR-0104 の後継です。ADR-0104 は、AI の採点の一致を測って記録すること、下限を課さないことを決め、較正の手法を「未定」と書きました。調査(`research/427-deliberation/survey-427-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/427-deliberation/`)を経ました。弁護の委員は ADR-0104 の現状の側に立ちました。

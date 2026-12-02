@@ -17,6 +17,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定3): 決定8 の「機械で判定して出力する」を、記録から6条件のとおりに決め裁量で加減しない、へ改めました。条件3 は、AI のレビューで取り込んだ変更の扱いを補いました。決定12 の Q12 の、一覧を機械で作る部分は、すべて載せること、記録から決め人の判断で外さないことを残して、手段の指定から外しました(2026-12-02)。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定12 の Q14(別の提供者での回帰評価と、提供者依存を評価項目に入れること)。試していないことの開示と期限つきの受容、Q12 は残る。
+
 ## コンテキスト
 
 ### ADR-0056 は主語を取り違えていた
