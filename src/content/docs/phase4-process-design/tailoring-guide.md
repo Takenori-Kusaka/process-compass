@@ -30,7 +30,7 @@ sidebar:
 
 要求事項2の宣言は、[附属書D](/process-compass/phase4-process-design/proposal-template/)の提案書に含めます。宣言のない省略には、後から妥当性を検証する手段がありません。
 
-<!-- impl IMPL-0959 target=profile-generator state=delivered check=judge note="要求事項2の宣言(外した項目・簡略化した項目と理由)を附属書D の提案書に含めること。準拠テンプレートの generate-profile.mjs(renderProfileMd)が、PROCESS-PROFILE.md の「提案書へ写す調整の宣言」の節に、外した・簡略化した・統合したゲートと、practice・constraint の調整を理由とともに並べ、無い構成では「なし」と出す。test-edition-end.mjs が違反と適合の対で固定する。節は材料であり、提案書へ写すのは提案書の起案者(人)、承認者の欄は提案書の決裁者が記名する(節は承認者を書かない)ため check=manual。複製した知識ベースの禁止 c-tailoring-must-be-declared の検査(checkConstraints)は、提案書の有無を検査しない(準拠テンプレートに提案書の様式も検査も無い)。宣言せずに運用しないことの全般は IMPL-0772。基準: 第8章「調整は宣言を伴う」の要求事項2(外した・簡略化した項目と理由)を提案書に含める定め。確かめる者: 採用者の提案書の決裁者(決裁のとき)" -->
+<!-- impl IMPL-0959 target=profile-generator state=delivered check=judge note="要求事項2の宣言(外した項目・簡略化した項目と理由)を附属書D の提案書に含めること。準拠テンプレートの generate-profile.mjs(renderProfileMd)が、PROCESS-PROFILE.md の「提案書へ写す調整の宣言」の節に、外した・簡略化した・統合したゲートと、practice・constraint の調整を理由とともに並べ、無い構成では「なし」と出す。test-edition-end.mjs が違反と適合の対で固定する。節は材料であり、提案書へ写すのは提案書の起案者(人)、承認者の欄は提案書の決裁者が記名する(節は承認者を書かない)。複製した知識ベースの禁止 c-tailoring-must-be-declared の検査(checkConstraints)は、提案書の有無を検査しない(準拠テンプレートに提案書の様式も検査も無い)。宣言せずに運用しないことの全般は IMPL-0772。基準: 第8章「調整は宣言を伴う」の要求事項2(外した・簡略化した項目と理由)を提案書に含める定め。確かめる者: 採用者の提案書の決裁者(決裁のとき)" -->
 
 ## 再テーラリングの契機
 
@@ -932,7 +932,7 @@ ISO 13485 7.3.9 と IEC 62304 8.2.1 の読みに基づきます。査察で承�
 
 <!-- impl IMPL-0838 target=gate-skill state=delivered check=manual note="品質の軸が高の出荷判定へ、限定的な抜き取り確認を加えること。.claude/skills/gate/gates/G-7.md の判定記録の書き方に置く。範囲と件数は判定者が決めて備考に書く。標準は件数を定めない。確かめる者: 当該ゲートの判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
 
-<!-- impl IMPL-0839 target=profile-generator state=delivered check=judge note="規制業の AI 生成箇所のトレーサビリティの必須(軸C)。規則 r-c-regulated が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、人が確かめる(check=manual)。CL1 以上の追跡は IMPL-0760 が追う。基準: 第8章 軸C の、どこを AI が生成し誰が承認したかの追跡(箇所の単位は軸E の説明)。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
+<!-- impl IMPL-0839 target=profile-generator state=delivered check=judge note="規制業の AI 生成箇所のトレーサビリティの必須(軸C)。規則 r-c-regulated が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、確かめる者が読む。CL1 以上の追跡は IMPL-0760 が追う。基準: 第8章 軸C の、どこを AI が生成し誰が承認したかの追跡(箇所の単位は軸E の説明)。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
 
 ## 軸D: 開発形態による調整
 
@@ -1439,7 +1439,7 @@ SaaS の利用権(チャットツール・プロジェクト管理ツールな�
 
 <!-- impl IMPL-0080 target=gate-record-template state=delivered check=presence note="CL2 以上の独立した安全性の評価(構成 independentSafetyAssessment: true)。テンプレ4 の「監査対応書式」の表に「安全性の評価者」「安全性の評価の記録の所在」を置き、出荷の証跡の集約が、G-6 の判定記録ごとに記名の有無と段1(名簿の人で、開発者の席の責任者・作成を指示した者・判定者と別人)、または「該当なし(理由)」を確かめる。記録した段と求める段(CL2 は段2 以上、CL3 は段3 以上)の比較は IMPL-0344、距離そのものは IMPL-0514(#357)。評価の実施と内容は確かめない(#288 第5巡)(単位: 欄)" -->
 
-<!-- impl IMPL-0760 target=profile-generator state=delivered check=judge note="CL1 以上の AI 生成箇所の追跡(成果物のどの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態)。規則 r-e-cl1 が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、人が確かめる(check=manual)。5.8.2 の変更ごとの利用記録とは別の規定である。規制業の同じ必須は IMPL-0839 が追う。基準: 第8章 軸E の、どの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
+<!-- impl IMPL-0760 target=profile-generator state=delivered check=judge note="CL1 以上の AI 生成箇所の追跡(成果物のどの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態)。規則 r-e-cl1 が practice traceability を required にする。準拠テンプレートの generate-profile.mjs(traceabilityText)が、その構成の PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節と CLAUDE.md の構成依存部分へ、追跡の文(規則の名つき)を出す。test-edition-end.mjs が違反と適合の対で固定する。箇所の単位の照合は機械で確かめず、確かめる者が読む。5.8.2 の変更ごとの利用記録とは別の規定である。規制業の同じ必須は IMPL-0839 が追う。基準: 第8章 軸E の、どの箇所を AI が生成し誰が承認したかを箇所の単位で辿れる状態。確かめる者: AI維持管理者(構成を生成したとき、PROCESS-PROFILE.md の「AI 生成箇所の追跡」の節を読む)" -->
 <!-- impl IMPL-0761 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-safety-record.mjs note="CL2 以上の安全適合性の検証記録(附属書F F.7)を出荷判定(G-7)の判定基準にすること。規則 r-e-cl2 が g-ship の safetyVerificationRecord を required にする。F.7 の記録の在否と欄の空は、集約(基準7)が check-safety-record.mjs で数える。適用の条件は、F.2 の Q1 が「はい」、CL2・CL3(記録の区分と構成の回答の高いほう)、または構成のゲート g7 の params.safetyVerificationRecord が required のいずれかの和(束 B26。2026-11-20。構成の回答と導出の値が食い違う構成で、導出の値が要求しているのに適用外と出す経路を閉じた)。欄の検査(F.7 の記載の欠落)の本体は IMPL-1007。記録の在否と欄の空だけを数え、検証の中身は確かめない(出荷判定者が判定する)。集約は基準7 の欠落を例外承認の行で解かない(実装の選択。標準の扱いは第7章 7.3 と ADR-0153 のとおり)。確かめる者: 出荷判定者(検証の中身を判定するとき)" -->
 <!-- impl IMPL-0762 target=autonomy-derivation state=delivered check=manual note="案件の安全重要度ごとの AI自律レベルの上限(CL2 は L2、CL3 は L1 固定)。規則 r-e-cl2・r-e-cl3 の maxAutonomyLevel を、scripts/gate/autonomy.mjs の capFromAnswers が autonomy.maxLevel へ落とし、PROCESS-PROFILE.md に上限を出す。CL0・CL1 は本軸が上限の値を置かない。CL2 の上限 L2 は案件の上限で、安全関連部は CL に依らず附属書F F.3 により L1 固定(IMPL-0919)。確かめる者: AI維持管理者(構成を生成したとき、上限の表示を読む)。所在を読んだ(実行して確かめていない)" -->
 <!-- impl IMPL-0763 target=g5-adapter state=delivered check=machine test=template/scripts/gate/test-adapter.mjs note="CL3 の CI の必須チェックにミューテーション試験(実行前の故障挿入を含む)の段を加えること。CI で回る故障挿入(実行前の挿入)はミューテーション試験の段で受け、独立の段を置かない(附属書F F.5、ADR-0224)。実行時・ハードウェアの挿入は G-7 基準7 の記録(IMPL-0761 ほか)で受ける。規則 r-e-cl3 の注記は「ミューテーション試験(実行前の故障挿入を含む)をCIの必須チェックに加える」で、G-5 の入口の段 mutation がそれを実装する。閾値割れを 7.3 の台帳の行で受ける段の機械は降ろした(ADR-0243。出荷の集約の側も含めて束 U6c で降ろした。IMPL-0560 は一覧の読解を出荷判定者へ求めないことだけを追う)。段のコマンド・必須の判定・閾値の型・出力の約束(束 U4a)と、集約が段のジョブ mutation・regulatory の success を確かめて skipped を通さないこと、構成に閾値が無いことの注意を出荷の集約へ出すこと(束 U4b)は template で降ろし、test-adapter.mjs・test-g5-aggregate.mjs(段のジョブの結線: 呼び出し・env・全履歴)・test-aggregate-wiring.mjs(集約の報告への出力)・test-init-g5.mjs(契約検査の閾値)が確かめる。確かめるのは段の存在・出力の行・閾値との比較・集約の式・段のジョブの結線までで、変異を作るか・閾値の較正・コマンドの実質は確かめない(EV-0339)。同じ PR が集約の定義ごと書き換える悪意は、ワークフローの変更の承認(ADR-0115)が受ける。実物の gate-g5.yml(段のジョブを含む)の GitHub 上での通しは行っていない(集約の式の観測は縮約版。research/326-deliberation/b26-live-check.md)。" -->
@@ -1503,7 +1503,7 @@ SaaS の利用権(チャットツール・プロジェクト管理ツールな�
 
 これらは「取り消し操作を用意した」ことをもって区分を下げられません。取り消しの可否ではなく、**取り消せない時間帯が存在すること**で判定します。
 
-<!-- impl IMPL-0768 target=safety-risk-assessment-guide state=delivered check=judge note="設計による引き下げの対象外の危害。.claude/skills/artifact/artifacts/09-safety-risk-assessment.md の作成の手順11 が、人体への危害(不可逆)・外部へ出た情報・外部との間で確定した取引・第三者の資産や環境への物理的な影響の4種を引き下げの根拠に使わないこと、取り消しの可否でなく取り消せない時間帯の有無で判断することを置く。IMPL-0451 の処理は4種を拒まない。基準: 第8章「設計で下げられない危害」の4種と、取り消せない時間帯の有無。確かめる者: D-0 の安全重要度の判定の記録を書く者と判定者" -->
+<!-- impl IMPL-0768 target=safety-risk-assessment-guide state=delivered check=manual note="設計による引き下げの対象外の危害。.claude/skills/artifact/artifacts/09-safety-risk-assessment.md の作成の手順11 が、人体への危害(不可逆)・外部へ出た情報・外部との間で確定した取引・第三者の資産や環境への物理的な影響の4種を引き下げの根拠に使わないこと、取り消しの可否でなく取り消せない時間帯の有無で判断することを置く。IMPL-0451 の処理は4種を拒まない。確かめる者: D-0 の安全重要度の判定の記録を書く者と判定者" -->
 
 ### 人員が足りない場合
 

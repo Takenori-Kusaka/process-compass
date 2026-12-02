@@ -625,7 +625,7 @@ PR の作成者がコメントの状態のレビューを出せることと、�
 
 <!-- impl IMPL-0148 target=spec-lint state=delivered check=machine test=template/scripts/gate/test-plan-trace.mjs note="G-2・G-4 の前提条件1。spec-lint --gate G-2|G-4 が機能仕様の未確定事項の印([NEEDS CLARIFICATION]。コードブロック・HTML コメント・インラインコードの中を除く)を数え、1件でも残れば失敗する(判定を開始しない)。next.mjs は印が残る機能を G-2・G-4 の判定待ちへ進めず、閉じる一手を出す。test-plan-trace.mjs が試験する。閉じ方が3つのどれに当たるかは判定しない" -->
 
-<!-- impl IMPL-0149 target=gate-skill state=delivered check=judge note="G-2 基準3・前提条件1、G-4 前提条件1。/gate の補助ファイル gates/G-2.md・G-4.md に、前提の各行の案件層の ID の確認(内容は判定しない)、前提の欄の外に事実として書かれた推測を基準3 で扱うこと、spec-lint --gate による未確定事項の件数の確認、引き受けた前提の案件層の ID を判定記録に残す手順を置く。判定は判定者が行う(#314: 機械が確かめるのは降ろし先のファイルの実在までで、規則を運ぶ単位より粗い。単位: ファイルより粗い確認として、presence から manual へ下げた)。基準: 第4章 G-2 の基準3 の前提の行の ID と、「未確定事項」の3つの閉じ方と判定記録に残す ID。確かめる者: 当該ゲートの判定者(判定記録を書くとき)" -->
+<!-- impl IMPL-0149 target=gate-skill state=delivered check=judge note="G-2 基準3・前提条件1、G-4 前提条件1。/gate の補助ファイル gates/G-2.md・G-4.md に、前提の各行の案件層の ID の確認(内容は判定しない)、前提の欄の外に事実として書かれた推測を基準3 で扱うこと、spec-lint --gate による未確定事項の件数の確認、引き受けた前提の案件層の ID を判定記録に残す手順を置く。判定は判定者が行う(#314: 機械が確かめるのは降ろし先のファイルの実在までで、規則を運ぶ単位より粗い。単位: ファイルより粗い確認として、presence から manual へ下げた)。基準: 第4章 G-2 の、前提の行の ID、前提の欄の外に推測を事実として書かないこと、引き受けた前提の ID を判定記録に残すこと。確かめる者: 当該ゲートの判定者(判定記録を書くとき)" -->
 
 <!-- impl IMPL-0150 target=feature-spec-template state=delivered check=presence note="テンプレ1 の前提の欄を「前提 / 案件層の ID / 崩れたときの影響」の表にし、前提の欄に書いたものを確かめていないものとして読む注記、受入基準の識別子の注記、未確定事項の3つの閉じ方を置く。欄の存在は test:fields(template-fields.yaml の t1)が確かめる。記入の中身は確かめない(単位: 欄)" -->
 
