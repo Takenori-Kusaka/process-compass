@@ -33,6 +33,8 @@ CL1 以上・規制業の案件では、ADR-0081 の決定3・4・6 と N-2 は�
 
 補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定7): 「影響」の実装していない所のうち、委任の検査の出力への 1 行と、`/pit` の強調は、課しません(2026-12-02)。
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定1 の同時保有の上限は、確認が追い付いていないと見る条件の例と読みます。決定7 の警告の文の骨子と出す所は、実装の例と読みます(2026-12-02)。
+
 ## コンテキスト
 
 - [#466](https://github.com/Takenori-Kusaka/process-compass/issues/466): 人がボトルネックになる既定の構成への所有者の懸念。標準と準拠テンプレートは、E0(実証なし)の値を既定として置いていた(最小標本数 30・観測の窓 2 か月・同時保有 3 件・抜き取り 5 件など)。既定は、置いた時点で採用者の既定になる

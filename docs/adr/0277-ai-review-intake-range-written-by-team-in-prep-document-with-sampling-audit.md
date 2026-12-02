@@ -36,6 +36,8 @@ sidebar:
 | [ADR-0273](/process-compass/adr/0273-detection-values-set-by-adopter-and-undefined-or-post-incident-warns-only/)(値は採用者、未定義は警告まで) | 両立。書いていない行は今の表のままで、開示の 1 行を出す |
 | ADR-0276 の決定1〜14(決定2 の一部を除く)・#470 | 両立。根拠の段 a・b として使う。行の判定に AI の申告を使わない |
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2・決定3): 決定2・決定5 の、書いていないときに開示の 1 行を出すことを引きました。決定1・決定5 は、保証の主張の条件3 の数え方を決定3 で補いました(2026-12-02)。
+
 ## コンテキスト
 
 - 標準は、AI のレビューの結果を、判定にも取り込みの合否にも数えないと定めていた。人の読みを置き換える範囲は、ADR-0054・0101・0275 が人の確認として固定していた

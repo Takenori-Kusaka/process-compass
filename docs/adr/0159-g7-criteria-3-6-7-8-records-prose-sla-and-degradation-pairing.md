@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-17)。[ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/)・[ADR-0137](/process-compass/adr/0137-period-disclosure-approval-pace-and-degradation-metrics/)・[ADR-0138](/process-compass/adr/0138-handover-items-and-decision-fields-checks/)・[ADR-0153](/process-compass/adr/0153-safety-judgment-and-ship-prohibitions-outside-exception-approval/) は置き換えません。本 ADR は、これらの決定の適用です。重の審議の結論です(Issue [#355](https://github.com/Takenori-Kusaka/process-compass/issues/355) 束2、`research/355-deliberation/b2-decision.md`)。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定7 の 3.11.7 の 4 指標を並べて確かめることを引きました(2026-12-02)。
+
 ## コンテキスト
 
 G-7 の判定基準の表は、基準3・6・7・8 に「記録漏れ 0 件」「欠落がない」「欠落 0 件」を求めます。機械(出荷の証跡の集約)が見るのは、記録の有無と非空までです。表の値と機械の範囲が食い違うまま、表示だけが完備を主張する状態にありました。基準6・7・8 は、実装マークが集約に降ろす計画のまま、降ろし先の手順(`gates/G-7.md`)も無い状態でした。

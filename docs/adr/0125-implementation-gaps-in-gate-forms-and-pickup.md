@@ -19,6 +19,8 @@ sidebar:
 | [ADR-0069](/process-compass/adr/0069-handing-over-judgements-and-contractual-confirmation/) 決定2 | 維持する。席と受信箱に組織の所属を持たせない。名簿の所属で席の責任者を拒む形も採らない(決定5) |
 | [ADR-0099](/process-compass/adr/0099-reachability-forecast-three-bands/) 決定3 | 維持する。費用の入力の無い組は、決定3 の算定できない組とする(決定4) |
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定3 のラベルの名は、その名が指す席への引き渡しと読みます(2026-12-02)。
+
 ## コンテキスト
 
 [#359](https://github.com/Takenori-Kusaka/process-compass/issues/359) は、判定の様式・スキル・次の一手に欄と注記が欠けていて準拠テンプレートへ降りていない規定(17 件)を扱いました。軽の審議で9件を降ろし、方向の一致した3件を予定のまま残しました。起案と反対の2委員の結論が割れた5件(IMPL-0342・0462・0174・0377・0467)は、CLAUDE.md の規定により重の会議体(起案・現場・品質監査・規格・弁護)へ上げました。

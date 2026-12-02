@@ -11,6 +11,8 @@ sidebar:
 
 案内(2026-11-17、#328): 決定3 と影響の節の「語の統一は #328 で扱う」は、[ADR-0142](/process-compass/adr/0142-resolve-name-collisions-by-definition-not-rename/) 決定1 でラベルの名を変えないと決めました。
 
+補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定3・決定4 のラベルの名は、その名が指す席への引き渡しと読みます。写像と受け手は変えていません(2026-12-02)。
+
 ## コンテキスト
 
 [#312](https://github.com/Takenori-Kusaka/process-compass/issues/312) は、席の兼務の境界と既定の写像が章の間で食い違うことを指摘しました。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/312-deliberation/`(`survey-312-1-internal.md`・`survey-312-2-external.md`、意見書5本、`decision.md` の P-1〜P-6、`implementation.md`)にあります。

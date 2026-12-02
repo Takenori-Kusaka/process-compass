@@ -25,6 +25,8 @@ sidebar:
 
 「決めないこと」で #296 T-09 へ送った承認の失効の粒度は、[ADR-0079](/process-compass/adr/0079-coverage-scope-approval-binding-self-heal/)の決定2 で閉じました(差分が同一であることを機械で確かめられない更新は、差分を変える更新として扱う)。第4章 G-6 の条件3(承認の後の push による失効)と条件4(承認者ごとの最後の状態)を降ろした実装は、ADR-0079 の IMPL-0263〜IMPL-0265 です。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定10 のうち、承認までの時間と差分量の比を抽出の条件に加える部分を引きました。決定2・決定5 の「機械が出す欄」「機械が取り出し」と、決定10 の 8 文字は、決定1 で補いました(2026-12-02)。
+
 ## コンテキスト
 
 [#321](https://github.com/Takenori-Kusaka/process-compass/issues/321) は、ゲート判定記録の成立手続を問いました。起票者の訴えは「帳票の手間で統制するのではなく、強制層でマージを止めるべき。帳票の記入を AI に任せられないのは非効率」でした。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/phase4-standard/` にあります。

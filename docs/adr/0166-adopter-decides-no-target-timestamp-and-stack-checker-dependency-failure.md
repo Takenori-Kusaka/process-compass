@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-17)。軽の審議の結論です(Issue #330、`research/330-deliberation/b12-03-ruling-proposal.md` の T-5・T-7)。[ADR-0084](/process-compass/adr/0084-check-strength-plans-and-resident-rules/) 決定4(adopter の型)を補い、置き換えません。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定4 の、分量の上限の未設定を宣言の欠落に数えることと、上限を定めて宣言することを引きました(2026-12-02)。
+
 ## コンテキスト
 
 - IMPL-0239(第4章 G-5 の対象なしによる通過)と IMPL-0234(アダプタを使うジョブの失敗の伝播)は、`plan=scheduled`、`issue=330` の降りていない規定だった

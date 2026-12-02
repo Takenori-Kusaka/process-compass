@@ -11,6 +11,8 @@ sidebar:
 
 補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定6): 決定1 の 2 種の検出は、実装の例です。標準が求めるのは G-6 の判定者の確認までで、機械で検出する場合も G-5 の合否に使いません(2026-12-02)。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定10 のうち、R2 の週次の実行と、R1 の手法を変異試験に限る部分を引きました。R2・R3 へ手順を足さないことは維持します(2026-12-02)。
+
 ## コンテキスト
 
 - 5.8.5 の後段は、検証を弱める変更を差分から機械で検出し、G-6 の必須の確認事項として一覧に示し、G-5 の合否に使わない型を持つ(IMPL-0204)。対象は既存の検証を減らす操作だけで、新しく足したテストの中身と製品のコードの未完了の語は見ていなかった

@@ -11,6 +11,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0280](/process-compass/adr/0280-checks-in-three-kinds-and-failure-table-in-three-columns/) の決定2): 決定1 のうち、`state=undelivered` の `machine` に試験を名指させる部分を、決定可能な条件と確かめる者を注記に求める形へ置き換えました。`delivered` の `machine` の要件は残ります。決定1 の「迷ったら弱い値を書く」は、実行して確かめられる正しさは `machine`、決められなければ `manual` とする規約へ置き換えました(2026-12-02)。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定3・決定4 のうち、分量の上限(IMPL-0312・0222)と機能責任者への委譲(IMPL-0086)を、降りていない規定として表示する部分を引きました(2026-12-02)。
+
 ## コンテキスト
 
 [#314](https://github.com/Takenori-Kusaka/process-compass/issues/314) は、#302〜#310 の審議の積み残しとして、実装マークの検査の手段と、降りていない規定の扱いを問いました。指摘をそのまま条項にせず、調査(内部1本・外部1本)、会議体(起草・現場・品質保証と監査・規格・擁護の5つの立場)、突合の順で扱いました。記録は `research/314-deliberation/`(`survey-314-1-internal.md`、`survey-314-2-external.md`、`council-01`〜`05`、`decision.md` の R-1〜R-6、`implementation.md`)にあります。

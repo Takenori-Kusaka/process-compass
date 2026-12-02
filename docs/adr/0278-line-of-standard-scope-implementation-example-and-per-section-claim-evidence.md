@@ -19,6 +19,8 @@ sidebar:
 
 補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定9): 決定8 の表の IMPL-1074 の行は、対象を失ったので外しました(2026-12-02)。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定6 の、初期化の記録を持つ実装への条件つきの箇条を引きました。開始の境の定めは維持します(2026-12-02)。
+
 ## コンテキスト
 
 - [#474](https://github.com/Takenori-Kusaka/process-compass/issues/474) は、準拠テンプレートの実装の都合が、標準の条項の形を決めている疑いを問うた。第1章 1.10.1 は適用の開始を実装の構成の最初のコミットで定義し、ADR-0200 決定1 は安全関連部の範囲を構成の鍵で宣言させていた。標準は、起票者の提案をそのまま条項にしない。調査・会議体(5 委員を3巡)・突合を経て、確定の裁定(`30-ruling.md`、2026-11-28)を出した。本 ADR は、その進め方の段1(線を本文に置く。何も壊さない段)の決定である

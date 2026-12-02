@@ -11,6 +11,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0225](/process-compass/adr/0225-credential-departure-split-seats-and-natural-persons/)の決定1): 決定2 の表の3 の「共有する場合は、権限の分離が成立していないものとして扱う」の範囲を、兼務を禁止した組の席どうしの共有へ限ります(2026-11-19)。
 
+一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定2 の「clone または worktree」と、決定3 の構成への出力・機械による導出を、実装の例へ移しました。文脈の 3 つの分離と、宣言が D-0 の今の版と一致することは維持します(2026-12-02)。
+
 ## コンテキスト
 
 本標準は「作成者と承認者を分離する」ことを前提に組み立てられています。第3章 3.5 の兼務禁止表、G-6 の判定基準「作成を指示した本人でない」、[ADR-0028](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/)の未達の定義は、いずれもこの前提の上にあります。
