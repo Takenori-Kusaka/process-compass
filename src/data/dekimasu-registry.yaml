@@ -30,11 +30,6 @@ entries:
     class: capability
     basis: ai-context
     text: 後から再構成できる
-  - id: K-003
-    page: phase4-process-design/lifecycle
-    class: capability
-    basis: ai-blind
-    text: 期限を相対の指定へ変えても、検査は機械化できます
   - id: K-004
     page: phase4-process-design/lifecycle
     class: criterion
@@ -75,11 +70,6 @@ entries:
     class: criterion
     basis: ai-blind
     text: AI 実行基盤の構成・費用・統制要件を理解し、全社の規程と開発組織を接続できる
-  - id: K-013
-    page: phase4-process-design/roles-responsibilities
-    class: capability
-    basis: ai-blind
-    text: また、前段の未確定な途中状態が他のロールのコンテキストに混ざり込み、AIの判断が歪む（自動化バイアスや追従バイアス）ことを物理的に遮断できる
   - id: K-016
     page: phase4-process-design/roles-responsibilities
     class: capability

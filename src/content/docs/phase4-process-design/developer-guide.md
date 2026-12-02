@@ -66,7 +66,7 @@ graph LR
 
 ### 並行して実行する場合
 
-複数のエージェントを同時に走らせる場合は、実行主体ごとに作業ツリーを分けます。この要求事項の正本は[第3章 3.5.1](/process-compass/phase4-process-design/roles-responsibilities/)です。あわせて、次を推奨します。
+複数のエージェントを同時に走らせる場合は、実行主体ごとに作業ツリーを分けることを勧めます。手引きは[Label Mailbox](/process-compass/phase5-implementation/label-mailbox/)にあります。あわせて、次を推奨します。
 
 - 共有される設定・登録・経路定義のファイルを、同時に変更する組み合わせを避ける
 - 完了後に、同一機能の重複実装が生じていないかを確認する

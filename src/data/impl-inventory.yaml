@@ -41,7 +41,6 @@ sections:
     status: marked
     ids:
       - IMPL-1029
-      - IMPL-1036
     note: 切り離された検証の3つの手段(人の独立・文脈の分離・入力の分離)と、リスク区分ごとに求める段階の対応の表。語は 3.5.4、テスト生成の段階は 5.8.4(IMPL-0181〜0184)のマークが追う。「AI の確認は人の独立に数えない」は H.4(IMPL-0031)が追う。文の形は「AI の確認は人の独立に数えない」など規定だが、同じ規定の正本は location の節で、本節は投影の再掲である(束 D 突合 D-H01)。ただし変異試験の列の R1「必須。当該範囲を変更するたびに実行する」は、規定の正本が本節(フェーズ5 は手引き)なので本節で IMPL-1029 が追う(束 B22。ADR-0224 決定13)。附属書F F.4 の R1・R2 の欄は、この表を指す(2026-11-19 の裁定。#445)
     location:
       - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.4 独立と分離の語の定義
@@ -748,7 +747,7 @@ sections:
       - IMPL-0328
     location:
       - phase4-process-design/gate-criteria#判定の成立
-      - phase4-process-design/gate-criteria#判定の成立 > 機械が出す欄と人が書く欄
+      - phase4-process-design/gate-criteria#判定の成立 > 強制層の記録から写す欄と人が書く欄
       - phase4-process-design/gate-criteria#判定の成立 > 判定記録を基底ブランチへ入れる操作
       - phase4-process-design/gate-criteria#工程ゲートの判定の語彙
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-2 要件合意(価値責任者・48時間)
@@ -765,7 +764,7 @@ sections:
       - "phase4-process-design/tailoring-guide#軸E: 安全重要度による調整 > 区分ごとの調整"
       - "phase4-process-design/tailoring-guide#軸C: 期待品質・規制による調整"
       - phase4-process-design/roles-responsibilities#3.8 決裁権限マトリクス > 3.8.1 リスク区分
-    note: "この節の IMPL-0068(AI の利用の評価)・IMPL-0328(再提出の期限)のほか、判定の成立 IMPL-0008、機械が出す欄と人が書く欄 IMPL-0125、2値の語彙と条件付き通過を用いない IMPL-0009・IMPL-0537(条件付き通過を用いない。様式に条件付き承認の欄を足してはならない旨は 0537 の note に無く、名指すマークを確かめていない)、確定の形態 IMPL-0170、決断の記録の6欄 IMPL-0171(確認していない事項の空欄と「なし」は機械が検出しない旨を開示済み)、G-8 の3行 IMPL-0052、異議の欄 IMPL-0565、停止の申し立ての解除の記録 IMPL-0059・IMPL-0073、見積りと実績の差 IMPL-0365、到達の見込み IMPL-0378、結果の受け渡し IMPL-0336、監査対応書式 IMPL-0079・IMPL-0080、リスク区分の確定者 IMPL-0696 が追う。非同期コメント期間・提出日時など機械が出す欄の省略は template-fields.yaml の omit が理由を持つ。PR を経ていないコミットで補う判定記録・検証方法と結果を必須欄にしない・期間の開示と評価の様式を別に定めない旨は、許容と課さない明記"
+    note: "この節の IMPL-0068(AI の利用の評価)・IMPL-0328(再提出の期限)のほか、判定の成立 IMPL-0008、強制層の記録から写す欄と人が書く欄 IMPL-0125、2値の語彙と条件付き通過を用いない IMPL-0009・IMPL-0537(条件付き通過を用いない。様式に条件付き承認の欄を足してはならない旨は 0537 の note に無く、名指すマークを確かめていない)、確定の形態 IMPL-0170、決断の記録の6欄 IMPL-0171(確認していない事項の空欄と「なし」は機械が検出しない旨を開示済み)、G-8 の3行 IMPL-0052、異議の欄 IMPL-0565、停止の申し立ての解除の記録 IMPL-0059・IMPL-0073、見積りと実績の差 IMPL-0365、到達の見込み IMPL-0378、結果の受け渡し IMPL-0336、監査対応書式 IMPL-0079・IMPL-0080、リスク区分の確定者 IMPL-0696 が追う。非同期コメント期間・提出日時など強制層の記録から写す欄の省略は template-fields.yaml の omit が理由を持つ。PR を経ていないコミットで補う判定記録・検証方法と結果を必須欄にしない・期間の開示と評価の様式を別に定めない旨は、許容と課さない明記"
     issue: 324
   - key: "phase4-process-design/deliverable-templates#テンプレ5: 運用引き継ぎ文書"
     status: marked
@@ -1323,10 +1322,8 @@ sections:
   - key: phase4-process-design/ears-guide#書き方の手順(タスク「受入基準の形式化」の実施手順)
     status: marked
     ids:
-      - IMPL-0936
       - IMPL-0937
       - IMPL-0938
-      - IMPL-0939
     note: formalize-criteria の語は準拠テンプレート(template/)に0件である。語は標準のプロセスの定義 src/data/processes/integrated.yaml のタスクの識別子で、附属書B の題はタスクの表示名を引く(識別子 formalize-criteria は integrated.yaml にだけある。#328 で題を表示名へ直した)。手順の4ステップをそれぞれ1件のマークで追う。
     issue: 324
   - key: phase4-process-design/ears-guide#草案を受け取ったときに確かめること
@@ -2063,7 +2060,7 @@ sections:
       - IMPL-0441
       - IMPL-0480
       - IMPL-1037
-  - key: phase4-process-design/gate-criteria#判定の成立 > 機械が出す欄と人が書く欄
+  - key: phase4-process-design/gate-criteria#判定の成立 > 強制層の記録から写す欄と人が書く欄
     status: marked
     ids:
       - IMPL-0125
@@ -2262,8 +2259,6 @@ sections:
     status: kb
     ids:
       - IMPL-0269
-      - IMPL-0312
-      - IMPL-1001
     note: 判定基準の表は知識ベースへ降りる(ADR-0048)。基準3 の測る範囲は基準3 の節(IMPL-0245・0259〜0262・0246)。基準6 の参照切れは IMPL-0269(相対リンクと取り込みだけが降りた。#314)、分量の上限の検査は降りていない(IMPL-0312。上限が未設定の状態を宣言の欠落として出さないことは IMPL-1001。上限の規定は 3.11.4 の IMPL-0222)
     issue: 296
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > 判定基準を実装する検査と集約
@@ -3292,7 +3287,6 @@ sections:
       - IMPL-0518
       - IMPL-1063
       - IMPL-1066
-      - IMPL-1097
     note: 第1区分の停止 IMPL-0284、差し戻し率の集計と発火 IMPL-0285、判定不能 IMPL-0286、表示 IMPL-0287・0288、手戻り率の算出と発火 IMPL-0517(降りている)、手戻り率の判定不能・基準値未設定で止めるか IMPL-0291(降りている)、書かれない不採用の後の再作成 IMPL-0518(採用者に委ねる)。登録の根拠の4点目が無い種別の停止(停止の表の8行目)は 3.12.10 の IMPL-0834(降りていない)。理解保持者数の停止は、運用引き継ぎ文書の履歴から1名以下だった時点を導き、回復の後の登録の判定まで解かない(#311 突合 X-2)。原因を特定できない事象の停止は、原因の特定まで解かない(突合 X-3)
     issue: 311
   - key: phase4-process-design/human-ai-boundary#5.4 AI自律レベル > 5.4.7 能力維持措置
@@ -3459,14 +3453,13 @@ sections:
     issue: 324
     note: 緩める向きの記名と理由は IMPL-0097・0098、判断の確定を人に置くことは IMPL-0019。厳しくする向き(引き下げ)の即時適用と5.4.6の検知条件は5.4.6のマークが追う。残りは節の中の未達のマークで開示した
   - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項
-    status: marked
-    ids:
-      - IMPL-0159
-    note: 挙動要約を必須とし、要約を伴わない承認を独立した人の確認に数えない規定は、第4章 G-6 の IMPL-0039・IMPL-0093 が追跡する。3水準の表は説明
-    issue: 292
+    status: none
+    category: elsewhere
+    reason: 挙動要約を必須とし、要約を伴わない承認を独立した人の確認に数えない規定は、第4章 G-6 の IMPL-0039・IMPL-0093 が追跡する。3水準の表は説明
     location:
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日)
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-6 独立レビュー(独立レビュア・応答1営業日 / 判定2営業日)
+    issue: 292
   - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.1 形骸化が生じる条件
     status: none
     category: explanation
@@ -3615,7 +3608,6 @@ sections:
       - IMPL-0169
       - IMPL-0190
       - IMPL-0191
-      - IMPL-1035
       - IMPL-0047
       - IMPL-0192
     note: 要件1・2 の実装は、フェーズ5 欠陥注入の隔離設計の4層のマークで追跡する
@@ -3722,10 +3714,9 @@ sections:
           - IMPL-0174
     issue: 292
   - key: phase4-process-design/human-ai-boundary#5.7 ゲート承認における判断の要求事項 > 5.7.5 形骸化を遅らせる提示の設計
-    status: marked
-    ids:
-      - IMPL-0175
-    note: 摩擦をリスク区分に応じて配分することと総量の管理は、組織の制度設計として扱う(リスク区分ごとの手続の差は第3章・第4章の各マークが追跡する)
+    status: none
+    category: org-design
+    reason: 摩擦をリスク区分に応じて配分することと総量の管理は、組織の制度設計として扱う。リスク区分ごとの手続の差は第3章・第4章の各マークが追跡する
     issue: 292
   - key: phase4-process-design/human-ai-boundary#5.7 ゲート承認における判断の要求事項 > 5.7.6 承認設計の評価指標
     status: none
@@ -3887,7 +3878,6 @@ sections:
       - IMPL-0399
       - IMPL-0400
       - IMPL-0401
-      - IMPL-0402
     rows:
       要求事項1:
         status: marked
@@ -3922,9 +3912,9 @@ sections:
         ids:
           - IMPL-0401
       要求事項9:
-        status: marked
-        ids:
-          - IMPL-0402
+        status: none
+        category: not-imposed
+        reason: 欠番。注意の喚起の働きの件数の観測を、本標準は定めない
     note: 準拠テンプレートは注意を出す部品を同梱しない(ADR-0103)。採用者が部品を置くときに掛かる(plan=adopter)
     issue: 401
   - key: phase4-process-design/human-ai-boundary#5.9 役割境界の見直し
@@ -4499,8 +4489,6 @@ sections:
       - IMPL-0321
       - IMPL-0322
       - IMPL-0325
-      - IMPL-0323
-      - IMPL-0326
     note: 構成の形式の版と移行は IMPL-0321・IMPL-0322、テンプレートの更新と版の切り替えの組は IMPL-0325。版の発行・付番・棚卸しは標準の保守の手続(community/standard-editions)であり、実行主体の挙動ではないため降ろさない
     issue: 313
   - key: phase4-process-design/overview#1.10 適用の開始と適合の主張 > 1.10.4 適用の終了
@@ -4829,20 +4817,15 @@ sections:
           - IMPL-0648
     note: "例外を作成指示者 × 独立レビュアなど他の禁止の組へ広げないことは、3.5 の兼務禁止の組(IMPL-0001)が追う。3名未満の出荷判定者 × 事業決裁者は列挙に無い離脱として記録する(3.5・IMPL-0114)。2つのゲートの比較の表と、代償措置は独立性の回復でないという文は説明。支援と判定の分離は下位の節で登録済み"
     issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 物理隔離（ロール別 clone / worktree）による兼務禁止の強制
+  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 兼務を禁じた役割の作業を分けた文脈で行う(作業領域の分離)
     status: none
     category: elsewhere
     reason: 推奨構成の図(7レーン)と、ロール別に作業領域と認証情報を分ける理由の説明。写像と受信箱のラベルは「ロールとレーンの写像」の IMPL-0013・IMPL-0299 で追う。全ロールが同一の認証情報を共有する構成で分離の不成立を列挙に無い離脱として記録する規定は、3.5.3「文脈の分離が成立する条件」の IMPL-0829(undelivered)が追う
     location:
-      - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 物理隔離（ロール別 clone / worktree）による兼務禁止の強制 > ロールとレーンの写像
+      - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 兼務を禁じた役割の作業を分けた文脈で行う(作業領域の分離) > ロールとレーンの写像
       - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.3 兼務を判定する単位(人と実行主体の文脈) > 文脈の分離が成立する条件
     issue: 312
-  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 物理隔離（ロール別 clone / worktree）による兼務禁止の強制 > 同じロールの中で並行して実行する場合
-    status: marked
-    ids:
-      - IMPL-0646
-    issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 物理隔離（ロール別 clone / worktree）による兼務禁止の強制 > ロールとレーンの写像
+  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 兼務を禁じた役割の作業を分けた文脈で行う(作業領域の分離) > ロールとレーンの写像
     status: marked
     ids:
       - IMPL-0013
@@ -4895,13 +4878,13 @@ sections:
         category: elsewhere
         reason: "作業領域(clone または worktree)を分ける条件。IMPL-0299 が、レーン(作業領域・セッション・認証情報の組)の分け方と、準拠テンプレートの構成がレーンを持たないことを追う"
         location:
-          - "phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 物理隔離（ロール別 clone / worktree）による兼務禁止の強制 > ロールとレーンの写像"
+          - "phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 兼務を禁じた役割の作業を分けた文脈で行う(作業領域の分離) > ロールとレーンの写像"
       分離する対象2:
         status: none
         category: elsewhere
         reason: "セッションを分け、1セッションが複数の役割を担わない条件。IMPL-0299 がレーン(作業領域・セッション・認証情報の組)を追う"
         location:
-          - "phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 物理隔離（ロール別 clone / worktree）による兼務禁止の強制 > ロールとレーンの写像"
+          - "phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.1 兼務を禁じた役割の作業を分けた文脈で行う(作業領域の分離) > ロールとレーンの写像"
       分離する対象3:
         status: marked
         ids:
@@ -5030,7 +5013,7 @@ sections:
       - "phase4-process-design/tailoring-guide#軸A: チーム規模による調整 > 極小規模での事後監査への切替 > AI の確認を独立した人の確認に数えません"
     note: "語の定義の表と2層の独立の組み合わせの表は定義(説明)。独立の2層のうち構成の条件は 3.5 の兼務禁止の組(IMPL-0001・IMPL-0114)、変更ごとの条件は第4章 G-6 の4条件で追う。モデルの系統・提供元の異質性を求めず禁止もしないこと、系統を混ぜることを推奨しないとも書かないことは課さない明記。帰結4 の理由の箇条は根拠の説明 帰結3 のうち、代償措置として記録しても未達の解消に数えないことは第8章の IMPL-0843(構造で運ぶ)が追い、IMPL-0652 は分離した AI の確認を代償措置として記録する手順の文が G-6 の補助ファイルに無いことを追う"
     issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱のラベルによる引き渡し
+  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱による引き渡し
     status: marked
     ids:
       - IMPL-0012
@@ -5086,21 +5069,13 @@ sections:
           - IMPL-0500
     issue: 316
     note: フェーズ5 の受信箱のラベルの頁(手引き)から本文へ上げた節(#316 / ADR-0086 R-1)
-  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱のラベルによる引き渡し > ラベルの語彙
+  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱による引き渡し > 引き渡しの場面と、次に動く席
     status: marked
     ids:
       - IMPL-0302
       - IMPL-0303
     issue: 316
-  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱のラベルによる引き渡し > 状態の遷移
-    status: none
-    issue: 316
-    category: elsewhere
-    reason: 遷移の表。受け手と付与者はラベルの語彙の IMPL-0302、記録の後にラベルを動かす順序は 3.5.5 の IMPL-0012 で追う
-    location:
-      - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱のラベルによる引き渡し > ラベルの語彙
-      - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱のラベルによる引き渡し
-  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱のラベルによる引き渡し > 統制の弱化を検知したときの引き渡し
+  - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.5 受信箱による引き渡し > 統制の弱化を検知したときの引き渡し
     status: marked
     ids:
       - IMPL-0014
@@ -5375,7 +5350,6 @@ sections:
   - key: phase4-process-design/roles-responsibilities#3.10 事前レビュー期間 > 3.10.11 応答を引き出す手段
     status: marked
     ids:
-      - IMPL-0219
       - IMPL-0213
       - IMPL-0999
     note: 応答に対する報奨を定めない表明は課さない明記。応答率と応答の件数・速さを個人の評価指標にしない禁止は IMPL-0999(採用者。評価の基準は採用組織の人事の制度)
@@ -5418,16 +5392,13 @@ sections:
     ids:
       - IMPL-0130
       - IMPL-0145
-      - IMPL-0222
       - IMPL-0223
       - IMPL-0224
-      - IMPL-0225
-      - IMPL-0226
     rows:
       要求事項1:
-        status: marked
-        ids:
-          - IMPL-0222
+        status: none
+        category: not-imposed
+        reason: 欠番。1ファイルあたりの分量の上限を、本標準は定めない
       要求事項2:
         status: marked
         ids:
@@ -5447,9 +5418,9 @@ sections:
         ids:
           - IMPL-0224
       要求事項6:
-        status: marked
-        ids:
-          - IMPL-0225
+        status: none
+        category: not-imposed
+        reason: 欠番。読み込まれたファイルの記録を、本標準は定めない
       要求事項7:
         status: marked
         ids:
@@ -5464,8 +5435,6 @@ sections:
       - IMPL-0004
       - IMPL-0146
       - IMPL-0227
-      - IMPL-0501
-      - IMPL-0502
       - IMPL-0503
       - IMPL-0504
     issue: 292
@@ -5498,13 +5467,10 @@ sections:
           - IMPL-0229
     issue: 292
   - key: phase4-process-design/roles-responsibilities#3.11 AI基盤に関するロール > 3.11.7 生成物の劣化の検知
-    status: marked
-    ids:
-      - IMPL-0230
-      - IMPL-0981
+    status: none
+    category: not-imposed
+    reason: 生成された変更の性質の継続の計測を、本標準は定めない。計測の例は手引き(運用メトリクス)にある
     issue: 292
-    location:
-      - phase4-process-design/human-ai-boundary#5.4 AI自律レベル > 5.4.6 レベルの引き下げ > 計測できない検知条件がある場合
   - key: phase4-process-design/roles-responsibilities#3.11 AI基盤に関するロール > 3.11.8 AI基盤に関する作業の RACI
     status: none
     category: elsewhere
@@ -5738,15 +5704,15 @@ sections:
         category: elsewhere
         reason: 統制の内容を CI の必須検査として反映する規定は、3.12.9 の IMPL-0718 の note(全社の統制の更新を開発組織の CI に反映する順序)で引ける
         location:
-          - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制と CI 検査の同期
+          - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制の更新の反映
       要求事項5:
         status: none
         category: elsewhere
         reason: 統制の変更を猶予期間を置いて通知する規定は、3.12.9 の IMPL-0718 の note(猶予期間・昇格の予定日の通知)で引ける
         location:
-          - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制と CI 検査の同期
+          - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制の更新の反映
     issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制と CI 検査の同期
+  - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制の更新の反映
     status: marked
     ids:
       - IMPL-0718
@@ -6443,7 +6409,6 @@ sections:
       - IMPL-0084
       - IMPL-0085
       - IMPL-0090
-      - IMPL-0086
       - IMPL-0300
       - IMPL-0278
     note: 回答と人数の食い違いの検出は IMPL-0300。規模の規則を名簿の人数から直接導くことは降りていない(IMPL-0278)。10名の境界は
@@ -6643,7 +6608,6 @@ sections:
     status: marked
     ids:
       - IMPL-1064
-      - IMPL-1065
     note: S1 の承認数 0 とコア機能だけの承認は IMPL-1064(実機未確認のため降りていない扱い)、ステージの宣言の真偽は IMPL-1065。R の列の読みは manual(機械で照らすのは S×G-6 の升と導出の一致まで。IMPL-0447)
   - key: "phase4-process-design/tailoring-guide#軸B: 事業ステージによる調整 > S0 の省略が成立する前提"
     status: marked
@@ -6828,7 +6792,6 @@ sections:
       - IMPL-0344
       - IMPL-0514
       - IMPL-0110
-      - IMPL-0347
       - IMPL-0080
       - IMPL-0760
       - IMPL-0761
@@ -6845,7 +6808,6 @@ sections:
     status: marked
     ids:
       - IMPL-0765
-      - IMPL-0766
     location:
       - phase4-process-design/deliverable-templates#AIエージェント安全リスクアセスメント > 適用条件
     note: 第6章の適用条件に当たる案件の安全リスクアセスメントの省略を許容しないことは、IMPL-0454(本表の要否の判定。規則データは要否を適用条件によるとして G-1 の前提条件にする)が追う
@@ -6945,7 +6907,6 @@ sections:
     status: marked
     ids:
       - IMPL-1088
-      - IMPL-1089
   - key: "phase4-process-design/tailoring-guide#軸B: 事業ステージによる調整 > AI のレビューで取り込む範囲を決める > 根拠の段と単調の規則"
     status: none
     category: org-design

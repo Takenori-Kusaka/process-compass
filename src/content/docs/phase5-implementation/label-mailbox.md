@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-本ページは参考(手引き)です。受信箱のラベルによる引き渡しの要求事項の正本は、[第3章 3.5.5](/process-compass/phase4-process-design/roles-responsibilities/)「受信箱のラベルによる引き渡し」です。統制の弱化を検知したときの引き渡しも、同節にあります。ラベルの語彙と状態の遷移は、本ページの実装の例です。エスカレーションの段階とラベルの対応は[第7章 7.6](/process-compass/phase4-process-design/exception-escalation/)、受信箱の確認を自分のロールに限ることは[第3章 3.5.3](/process-compass/phase4-process-design/roles-responsibilities/)によります。本ページは、GitHub の上での実装の形を示します。適合の条件には数えません([第1章 1.8](/process-compass/phase4-process-design/overview/))。
+本ページは参考(手引き)です。受信箱による引き渡しの要求事項の正本は、[第3章 3.5.5](/process-compass/phase4-process-design/roles-responsibilities/)「受信箱による引き渡し」です。統制の弱化を検知したときの引き渡しも、同節にあります。ラベルの語彙と状態の遷移は、本ページの実装の例です。エスカレーションの段階とラベルの対応は[第7章 7.6](/process-compass/phase4-process-design/exception-escalation/)、受信箱の確認を自分のロールに限ることは[第3章 3.5.3](/process-compass/phase4-process-design/roles-responsibilities/)によります。本ページは、GitHub の上での実装の形を示します。適合の条件には数えません([第1章 1.8](/process-compass/phase4-process-design/overview/))。
 
 ## 設計の背景: 割り込み崩壊の防止
 
@@ -193,6 +193,6 @@ done
 
 ## 関連するページ
 
-- [第3章 3.5.5](/process-compass/phase4-process-design/roles-responsibilities/) — 受信箱のラベルによる引き渡し(要求事項の正本)
+- [第3章 3.5.5](/process-compass/phase4-process-design/roles-responsibilities/) — 受信箱による引き渡し(要求事項の正本)
 - [第7章 7.6](/process-compass/phase4-process-design/exception-escalation/) — エスカレーションの段階とラベルの対応
 - [第4章 判定の成立](/process-compass/phase4-process-design/gate-criteria/) — 判定記録とラベルの遷移の順序
