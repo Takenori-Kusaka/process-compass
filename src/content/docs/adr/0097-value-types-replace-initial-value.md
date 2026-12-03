@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-11-04)。次の決定を補います。
 
-一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 2)。置き換える範囲は ADR-0284 の冒頭の表による。
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 2)。置き換えられるのは、ADR-0097 の決定3 のうち 7.6 の「参考の値」です。範囲は ADR-0284 の冒頭の表による。
 
 一部置き換え(→ [ADR-0224](/process-compass/adr/0224-g5-mutation-and-regulatory-stages-required-for-safety-and-regulated/)の決定13): 決定1 の値の型の表の「附属書F の R1〜R3 の列」のうち、ミューテーション試験の R1・R2 の欄を、既定値から外しました(附属書H H.1 の規定による。2026-11-19)。本文は書き換えていません。
 

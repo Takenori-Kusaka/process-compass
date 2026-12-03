@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-11-17)。[ADR-0067](/process-compass/adr/0067-purpose-of-two-approvers/) 決定2(7.9.2 の目的の文)を、本 ADR の決定5 で置き換えます。[ADR-0127](/process-compass/adr/0127-external-reviewer-seats-restriction-scope-and-organizational-distance/) 決定5 のうち、制限の記録の対象の人(`restriction.person`)を全ての発動で必須にする部分を、本 ADR の決定5 で置き換えます(範囲で数える読みは維持します)。[ADR-0133](/process-compass/adr/0133-no-conditions-or-compensating-measures-for-unlisted-deviations/) 決定5 が #356 へ寄せた問いを閉じます(決定5 は変えません)。[ADR-0139](/process-compass/adr/0139-seeded-error-scan-in-ship-path/) 決定4 の6規定の待ちを閉じます(決定は変えません)。採用済みの ADR の本文は書き換えていません。重の審議の結論です(Issue [#356](https://github.com/Takenori-Kusaka/process-compass/issues/356) の B、`research/356-deliberation/b-decision.md`)。
 
-一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 1)。置き換える範囲は ADR-0284 の冒頭の表による。
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 1)。置き換えられるのは、ADR-0161 の決定1(秘匿の不成立を未測定と開示する定め)と決定5(見逃しを範囲で数える定め、7.9.2 の目的の文)です。範囲は ADR-0284 の冒頭の表による。
 
 準拠テンプレートの変更(IMPL-1011・IMPL-0191。強制層)は、本 ADR では行いません。降ろすまで、降りていない規定として台帳に出ます。
 

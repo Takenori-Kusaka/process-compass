@@ -2580,7 +2580,7 @@ sections:
         status: marked
         ids:
           - IMPL-0689
-    note: 不変条件1・3・4は IMPL-0689(降りている。不変条件3の外部との契約を含む。IMPL-0019・IMPL-0097 とも重なる)、不変条件2の出荷の承認の記名は IMPL-0593(降りていない。IMPL-0251 が取り消せない操作の側を追う)
+    note: 不変条件1・3・4は IMPL-0689(降りている。不変条件3の外部との契約を含む。IMPL-0019・IMPL-0097 とも重なる)、不変条件2の出荷の承認の記名は IMPL-0593(降りている。常駐の行。記名の照合は IMPL-0251 の範囲)
   - key: phase4-process-design/human-ai-boundary#5.4 AI自律レベル > 5.4.4 リスク区分による上限
     status: marked
     ids:

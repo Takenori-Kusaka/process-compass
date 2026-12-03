@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-11-04)。次の決定を補います。
 
-一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 2)。置き換える範囲は ADR-0284 の冒頭の表による。
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 2)。置き換えられるのは、ADR-0095 の決定3 の、段階の閾値(15%・25%)です。範囲は ADR-0284 の冒頭の表による。
 
 | 対象の決定 | 本 ADR との関係 |
 | --- | --- |
