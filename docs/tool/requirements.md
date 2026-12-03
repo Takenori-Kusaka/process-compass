@@ -120,7 +120,7 @@ graph LR
 ## スコープ外(v1 では扱わない)
 
 - アカウント・サーバー側の保存(採択物は利用者が持ち帰る)
-- 導入後のメトリクス診断([運用メトリクス](/process-compass/phase6-operation/metrics/)に将来構想として記載)
+- 導入後のメトリクス診断([計測](/process-compass/phase6-operation/metrics/)の頁に将来構想として記載)
 - 自由記述の解釈(LLM 連携による対話的ヒアリングは将来構想)
 - 英語版 UI(サイトの多言語化と同時に検討)
 

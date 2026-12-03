@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-23)。[ADR-0073](/process-compass/adr/0073-corrective-action-by-impact-and-control-effectiveness/)の決定3 のうち、検査の装置の不具合を是正の起点に含める範囲(重大度の限定を持たない部分)と、決定2 の起点「統制の弱化の検知」の範囲(記名の済んだ縮小を含めない)を、本 ADR の決定5 で置き換えます。ADR-0073 のその他の決定は維持し、決定6 は本 ADR の決定4 が補います。[ADR-0050](/process-compass/adr/0050-enforcement-layer-is-not-staged/)の参照の誤りの正誤を、決定11 に記録します。
 
+一部置き換え(→ [ADR-0286](/process-compass/adr/0286-measurement-as-questions-and-results-shown-to-management/) の決定8)。置き換えられるのは、決定1 の置き場と、決定7 の理由の書き方です。検査装置の量に上限を置かない結論と、ルール化の進みを指標としない結論は残ります。範囲は ADR-0286 の冒頭の表による。
+
 一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定9 の (b) のうち、附属書B のチェックリストに「該当なし」の欄を置かないこと。そのチェックリストを引いたので、対象を失う。(a)・(c) と決定1〜8・10・11 は残る。
 
 ## コンテキスト

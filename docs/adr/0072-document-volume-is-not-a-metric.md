@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-23)。[ADR-0047](/process-compass/adr/0047-limit-is-default-not-cutoff/)の決定5 のうち、行数の算定から除く散文を「判断記録・機能仕様・設計文書」の列挙で定める部分を、本 ADR の決定3 で置き換えます。散文の成果物を行数の算定から除外するという ADR-0047 決定5 の趣旨と、ほかの決定は維持します。[ADR-0058](/process-compass/adr/0058-size-over-is-confirmed-not-blocked/)は変えません。
 
+一部置き換え(→ [ADR-0286](/process-compass/adr/0286-measurement-as-questions-and-results-shown-to-management/) の決定8)。置き換えられるのは、決定1・2 の置き場(運用メトリクスの「採用しない指標」の節)と理由の書き方です。判断記録の量・文書の量を指標にしない結論と、決定3〜6 は残ります。範囲は ADR-0286 の冒頭の表による。
+
 ## コンテキスト
 
 [#289](https://github.com/Takenori-Kusaka/process-compass/issues/289) は、文書の量について 2 つの Issue を引き継ぎました。#252 は、実装 10 行に対して文書 21,116 行の実案件から、量の上限か比率の観測を求めました。#272 は、判断記録の本数・行数・参照の回数の観測と、規定を減らす手続を求めました。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/289-deliberation/`(`survey-289-3`、意見書、`decision.md` の D-7〜D-12)にあります。成果物の構造は [ADR-0071](/process-compass/adr/0071-structure-of-principles-decisions-and-gate-records/)に分けました。

@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-04)。次の決定を補います。
 
+一部置き換え(→ [ADR-0286](/process-compass/adr/0286-measurement-as-questions-and-results-shown-to-management/) の決定4・8)。置き換えられるのは、決定4 の置き場(運用メトリクスの「採用しない指標」へ足すこと)です。使った量を成果と呼ばない結論と、決定3 は残ります。範囲は ADR-0286 の冒頭の表による。
+
 | 対象の決定 | 本 ADR との関係 |
 | --- | --- |
 | [ADR-0072](/process-compass/adr/0072-document-volume-is-not-a-metric/)(文書の量を指標にしない) | 置き換えない。ADR-0072 が縛るのは運用メトリクスの指標だけだった。本 ADR は、同じ考え方を 7.7.8 の評価の入力・稟議・対外の表現へ及ぼす |
