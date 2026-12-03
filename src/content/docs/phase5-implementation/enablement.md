@@ -531,7 +531,7 @@ graph TD
 | 4 | 利用が広がっても生成物への信頼は上がらない。**限界を前提とした検証の手順が必要である** |
 | 5 | 最大の負担は「ほぼ正しいが完全には正しくない」出力の判別である |
 
-項目5への対処が、[第5章 5.6](/process-compass/phase4-process-design/human-ai-boundary/)の欠陥注入と[第6章の認知強制機能](/process-compass/phase4-process-design/deliverable-templates/)です。**これらを移行の後半へ回さず、T-1 の時点から適用することを勧めます**。
+項目5への対処が、[第5章 5.6](/process-compass/phase4-process-design/human-ai-boundary/)の見逃しの確かめと[第6章の認知強制機能](/process-compass/phase4-process-design/deliverable-templates/)です。**これらを移行の後半へ回さず、T-1 の時点から適用することを勧めます**。
 
 ## 根拠として用いない数値
 

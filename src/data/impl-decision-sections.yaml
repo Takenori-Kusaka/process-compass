@@ -15,7 +15,7 @@ sections:
     why: G-8(リリース決裁)の判定基準そのもの
   - key: phase4-process-design/human-ai-boundary#5.7 ゲート承認における判断の要求事項 > 5.7.3 選択肢の比較
     why: R1 の決定と例外承認で求める選択肢の比較(見出しの適用範囲)
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 実装上の要求
+  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 見逃しの確かめ
     why: 欠陥注入の走査の実施記録を G-7 の材料へ渡す(第4層。#316 でフェーズ5 から本文へ移した)
   - key: phase4-process-design/roles-responsibilities#3.8 決裁権限マトリクス > 3.8.1 リスク区分 > 区分の下限と確定者
     why: リスク区分(R1〜R3)の一次判定と、引き下げの記名

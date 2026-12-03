@@ -164,8 +164,8 @@ sections:
       - phase4-process-design/human-ai-boundary#5.5 判断の席と、確定の担い手 > 5.5.1 席・責任者・担い手
       - phase4-process-design/human-ai-boundary#5.8 AI が生成した成果物の統制 > 5.8.7 推定による注意の喚起
       - phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止) > 3.5.4 独立と分離の語の定義
-      - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > AIによるレビュー層も対象とする
-      - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 結果の反映
+      - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 見逃しの確かめ
+      - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 見逃しの確かめ
       - phase4-process-design/human-ai-boundary#5.8 AI が生成した成果物の統制 > 5.8.4 テスト生成における分離の段階
     note: '「次のものを数えてはなりません」の7項目の所在: 適合性確認が失効した担い手は IMPL-0030(テーラリングの禁止事項)、合議・多数決・自己修正は IMPL-0153、AI の要約だけの人の承認は IMPL-0220(第4章 ゲート運用の共通ルール)、推定による注意の喚起は IMPL-0398(5.5.1)・IMPL-0399(5.8.7)(両マークの語は「判定・承認に使わない」で、本節の「検出の層に数えない」はこの読み替え)、系統の違いだけを根拠にした独立の表示は IMPL-0158(3.5.4)、役割名(ペルソナ・席名)の付与だけを根拠にした表示は IMPL-0639(3.4.2)、エージェントを分けただけの表示は IMPL-0966(delivered。CLAUDE.md と CR-043 の「独立レビューと呼ばない」)、検出率が未測定の層を確かめた層として示さないことは IMPL-0166・0167(5.6.2)と IMPL-0032。同じセッション・作業領域・認証情報の確認を数えないことは名指すマークが無かったため IMPL-0907(undelivered)を足した。決定論的な検査の条件(期待値の出所・テスト生成の分離)は 5.8.4 の IMPL-0181〜0184。条件4 の「合否条件に入れない」は ai-review-workflow が合否に使わない旨(IMPL-0253)。本標準が評価に用いる物差しを本節の対象にしないことは範囲の限定'
     issue: 324
@@ -173,10 +173,10 @@ sections:
       条件1:
         status: none
         category: elsewhere
-        reason: 欠陥注入による検出率の測定と未測定の開示は、IMPL-0166(AI の層の検出率を人の層と同じ数え方で出し、宣言が無ければ未測定と出す)と IMPL-0167(層ごとの検出率の記録)が名指す。出荷ごとの開示は IMPL-0685(G-7「保証の開示」)、担い手の識別が変わったときの失効と測り直しは 3.4.2 の IMPL-0639・0641
+        reason: 見逃しの確かめと未測定の開示は、IMPL-0166(AI の層の検出率を人の層と同じ数え方で出し、宣言が無ければ未測定と出す)が名指す。出荷ごとの開示は IMPL-0685(G-7「保証の開示」)、担い手の識別が変わったときの失効と測り直しは 3.4.2 の IMPL-0639・0641
         location:
-          - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > AIによるレビュー層も対象とする
-          - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 結果の反映
+          - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 見逃しの確かめ
+          - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 見逃しの確かめ
           - phase4-process-design/roles-responsibilities#3.4 任命基準 > 3.4.2 AI を担い手に置くときの適合性確認
           - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > 保証の開示
         issue: 324
@@ -283,7 +283,7 @@ sections:
       - 'phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 決裁制度への提示'
       - phase4-process-design/assurance-case#H.1 最上位の主張 > 保証の主張の成立条件
       - phase4-process-design/assurance-case#H.6 保証の開示 > 保証の主張の成立判定の出力
-      - phase4-process-design/assurance-case#H.6 保証の開示 > 人の層の値は誰の値か
+      - phase4-process-design/assurance-case#H.6 保証の開示 > 人の層の結果は誰の値か
       - phase4-process-design/assurance-case#H.6 保証の開示 > 組織継続の側の状態の表示
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-8 リリース決裁(事業決裁者・48時間) > 受容の基準との照合と上申
     note: 7項目の出所と読み方。項目4 の「実施」は IMPL-0147、投影として出力し未達と未測定を値として表示することと独立した人の確認の数え方は IMPL-0032、項目1・2・3・6 の出力は G-7 の保証の開示の節(IMPL-0461・0471・0685・0439)、項目6 の人の層は IMPL-0083、項目5・7 の継続の側は IMPL-0051、記載の欠落に数えるものは IMPL-0686・0687。保証の水準を等級で表さないことは IMPL-0905。導出は機械的な集約に限り、AI が作った要約と評価を項目の値にしないことは IMPL-0967(template/CLAUDE.md の常駐の規則)、出所を持たない項目を加えず投影を正本として保管しないことは第6章「決裁制度への提示」の規定1・2の IMPL-0950(undelivered)が追う。開示したことは出荷してよい理由にならず受容は G-8 の記名で残すことは IMPL-0563 の側。項目の過不足を検証していないことは根拠水準マークで開示済み
@@ -327,7 +327,7 @@ sections:
         category: elsewhere
         reason: IMPL-0083 の note が「項目6 の人の層」を名指し、IMPL-0685 が項目6 の未測定の継続期間を名指す
         location:
-          - phase4-process-design/assurance-case#H.6 保証の開示 > 人の層の値は誰の値か
+          - phase4-process-design/assurance-case#H.6 保証の開示 > 人の層の結果は誰の値か
           - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > 保証の開示
         issue: 324
       項目7:
@@ -339,7 +339,7 @@ sections:
           - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > 保証の開示
           - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > 停止の申し立ての保留
         issue: 324
-  - key: phase4-process-design/assurance-case#H.6 保証の開示 > 人の層の値は誰の値か
+  - key: phase4-process-design/assurance-case#H.6 保証の開示 > 人の層の結果は誰の値か
     status: marked
     ids:
       - IMPL-0083
@@ -1378,108 +1378,11 @@ sections:
       - IMPL-1028
     note: "例外承認の記録の区別と突合は IMPL-0625(降りている)、エスカレーションの記録の突合と保管は IMPL-0626(降りていない)。判定が指す記録の保管は第4章 IMPL-0243・0244 の側"
     issue: 324
-  - key: phase4-process-design/exception-escalation#7.9 承認権限の一時制限
+  - key: phase4-process-design/exception-escalation#7.9 欠番
     status: none
     category: explanation
-    reason: "節の導入(第5章 5.6.2 の測定で検出能力の低下が確認された場合の措置を本節が規定する旨)。規定の文は 0 件。行為の規定は 7.9.1 以降の節が持つ"
+    reason: 欠番。権限の扱いは組織が決める(本標準は定めない)。規定の文は 0 件
     issue: 324
-  - key: phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.1 発動の条件
-    status: marked
-    ids:
-      - IMPL-0627
-    note: "発動の条件2行は IMPL-0627(降りていない。#356)。単発の見逃しでは発動しない理由と、医療分野の制度と同型である旨は説明。EV-0064 は暫定の開示"
-    issue: 324
-    rows:
-      発動する状態1:
-        status: marked
-        ids:
-          - IMPL-0627
-      発動する状態2:
-        status: marked
-        ids:
-          - IMPL-0627
-  - key: phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.2 制限の内容
-    status: marked
-    ids:
-      - IMPL-0118
-    note: "独立レビュアを2名必須とする制限・適用の範囲の限定・期間を定めないことは IMPL-0118 が追う。全権の停止を採らない旨は、制限の記録に範囲を必須とする IMPL-0118 の note が運ぶ(範囲を限定しない発動を記録しない)。独立レビュアを2名とする目的と ADR-0067 の読みは説明"
-    issue: 324
-  - key: phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.3 回復の条件
-    status: marked
-    ids:
-      - IMPL-0666
-    location:
-      - "phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.2 制限の内容"
-    note: "解除の条件(注入した欠陥を連続2回検出)は IMPL-0666(降りていない。7.9.1 の IMPL-0627 と同じ降ろし先・同じ issue)。解除の記録(解除の識別子・根拠・記録した者)と、期間の経過で自動的に解除しない扱い(解除されない限り制限が残り続ける)は、7.9.2 の IMPL-0118 の note(解除(event: restriction-release)を記録できる、取り込んだ日に解除されていない制限の範囲)が追う(location)。期間で戻さない理由は説明"
-    issue: 356
-  - key: phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.4 制限された状態での例外決裁
-    status: marked
-    ids:
-      - IMPL-0628
-    note: "追加の要求事項1〜3・5 は IMPL-0628(降りていない)。要求事項4(回収の期限と責任者を定めて台帳へ登録)は 7.3 の IMPL-0601・IMPL-0011 が追う。「別の手続を新設しません」は課さない明記"
-    issue: 324
-    rows:
-      追加の要求事項1:
-        status: marked
-        ids:
-          - IMPL-0628
-      追加の要求事項2:
-        status: marked
-        ids:
-          - IMPL-0628
-      追加の要求事項3:
-        status: marked
-        ids:
-          - IMPL-0628
-      追加の要求事項4:
-        status: none
-        category: elsewhere
-        reason: "回収の期限と回収責任者を定め技術負債台帳へ登録することは、7.3 の IMPL-0011(5要求事項の4)と IMPL-0038(期限の欄)・IMPL-0601(期限が日付であること)が追う"
-        location:
-          - "phase4-process-design/exception-escalation#7.3 例外承認の要求事項"
-      追加の要求事項5:
-        status: marked
-        ids:
-          - IMPL-0628
-  - key: phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.5 例外の枠
-    status: marked
-    ids:
-      - IMPL-0629
-      - IMPL-0630
-      - IMPL-0669
-    note: "要求事項1 は IMPL-0629、要求事項2〜4 は IMPL-0630、要求事項5のうち件数を数えることは IMPL-0669(いずれも降りていない)。要求事項5の B-2 の定例で報告するふるまいは会議の議事にしか現れず、制度設計として扱う(7.4 制約5 の IMPL-0612 と同じ)。比率の上限を規程に書く方式を採らない旨は課さない明記"
-    issue: 324
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0629
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0630
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0630
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0630
-      要求事項5:
-        status: marked
-        ids:
-          - IMPL-0669
-        note: "件数を数える部分は IMPL-0669。B-2 の定例で報告するふるまいは、会議の議事にしか現れない制度設計(探した場所: templates/00-d0-governance.md に B-2 の定例の報告の欄なし。impl-targets.yaml に会議体の定例の降ろし先なし)"
-  - key: phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.6 記録と可視化
-    status: marked
-    ids:
-      - IMPL-1011
-    note: "発動と解除の記録する事項(識別子・対象の人(7.9.1 の2 による発動に限る)・範囲・根拠の所在・記録した者・解除の識別子)と、人が記録し機械が発動しないことは、7.9.2 の IMPL-0118 の note(event: restriction に範囲・対象の人・根拠・記録した者を必須、解除を記録できる、範囲を記録していない旧い発動は判定できない)で引ける。発動の通知(通知先と通知日の記録)は、第3章 3.13.6 の IMPL-0033 の note(通知する者が通知先と通知日を変化点の記録へ書く。未記入の即時通知は記録の欠落)が追う。残りの文のうち、四半期ごとの確認、行使件数の推移を検出率の推移とあわせて確認することは、確認のふるまいで、違反が本標準の求める記録のどれにも現れない制度設計(探した場所: templates/04-gate-record.md、scripts/gate/aggregate-evidence.mjs の制限の読み、impl-targets.yaml)。EV は無し"
-    location:
-      - "phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.2 制限の内容"
-      - "phase4-process-design/roles-responsibilities#3.13 体制の変化点 > 3.13.6 品質保証部門への通知"
-    issue: 356
   - key: phase4-process-design/exception-escalation#7.10 前提の劣化と受容
     status: none
     category: explanation
@@ -2940,183 +2843,23 @@ sections:
     category: explanation
     reason: 形骸化が生じる機序と帰結の説明。規定は 5.6.2 以降に置く
     issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定
-    status: none
-    category: explanation
-    reason: 小節の導入の文。規定は下位の節に置く
-    issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 目的の限定
+  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 見逃しの確かめ
     status: marked
     ids:
       - IMPL-0160
-    issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 事前の周知
-    status: marked
-    ids:
-      - IMPL-0161
-      - IMPL-0162
-      - IMPL-0991
-      - IMPL-1012
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0161
-          - IMPL-0991
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0162
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0161
-          - IMPL-0991
-      要求事項4:
-        status: none
-        category: elsewhere
-        reason: 所在の節のマーク(IMPL-0190・IMPL-0191・IMPL-0047・IMPL-0192)で追う
-        location:
-          - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 実装上の要求
-      周知する内容1:
-        status: marked
-        ids:
-          - IMPL-0161
-      周知する内容2:
-        status: marked
-        ids:
-          - IMPL-0161
-      周知する内容3:
-        status: marked
-        ids:
-          - IMPL-0161
-      周知する内容4:
-        status: marked
-        ids:
-          - IMPL-0161
-      周知する内容5:
-        status: marked
-        ids:
-          - IMPL-0161
-      周知する内容6:
-        status: marked
-        ids:
-          - IMPL-0161
-    issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 注入する欠陥の要件
-    status: marked
-    ids:
-      - IMPL-0163
-      - IMPL-0196
-    rows:
-      要件1:
-        status: none
-        category: elsewhere
-        reason: 所在の節のマーク(IMPL-0190・IMPL-0191・IMPL-0047・IMPL-0192)で追う
-        location:
-          - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 実装上の要求
-      要件2:
-        status: none
-        category: elsewhere
-        reason: 所在の節のマーク(IMPL-0190)で追う
-        location:
-          - phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 実装上の要求
-      要件3:
-        status: marked
-        ids:
-          - IMPL-0163
-      要件4:
-        status: marked
-        ids:
-          - IMPL-0163
-      要件5:
-        status: marked
-        ids:
-          - IMPL-0163
-      要件6:
-        status: marked
-        ids:
-          - IMPL-0163
-      要件7:
-        status: marked
-        ids:
-          - IMPL-0196
-      要件8:
-        status: marked
-        ids:
-          - IMPL-0196
-      要件9:
-        status: marked
-        ids:
-          - IMPL-0196
-    note: 類型の表は例示
-    issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 頻度と集計の単位
-    status: marked
-    ids:
-      - IMPL-0164
       - IMPL-0165
-      - IMPL-0197
-    issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > AIによるレビュー層も対象とする
-    status: marked
-    ids:
       - IMPL-0166
+      - IMPL-0168
+      - IMPL-0047
+      - IMPL-0192
+    note: 実装の例の欠陥注入の隔離と走査は、フェーズ5 欠陥注入の隔離設計の層のマーク(IMPL-0047・IMPL-0192)で追う
     issue: 292
     location:
       - phase4-process-design/assurance-case#H.4 AI による確認の数え方 > 指摘の内容(条件5) > 所在か根拠を欠く指摘
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 結果の反映
-    status: marked
-    ids:
-      - IMPL-0167
-      - IMPL-0168
-    issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 示した箇所の内と外
-    status: marked
-    ids:
-      - IMPL-0387
-      - IMPL-0388
-    issue: 422
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 実装上の要求
-    status: marked
-    ids:
-      - IMPL-0169
-      - IMPL-0190
-      - IMPL-0191
-      - IMPL-0047
-      - IMPL-0192
-    note: 要件1・2 の実装は、フェーズ5 欠陥注入の隔離設計の4層のマークで追跡する
-    issue: 292
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 演習の停止
-    status: marked
-    ids:
-      - IMPL-0193
-      - IMPL-0194
-    issue: 316
-  - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.2 欠陥注入による検出能力の測定 > 注入に気づいたときの手続
-    status: marked
-    ids:
-      - IMPL-0195
-    rows:
-      手続1:
-        status: marked
-        ids:
-          - IMPL-0195
-      手続2:
-        status: marked
-        ids:
-          - IMPL-0195
-      手続3:
-        status: marked
-        ids:
-          - IMPL-0195
-    issue: 316
   - key: phase4-process-design/human-ai-boundary#5.6 判断の深さに関する要求事項 > 5.6.3 見逃しが生じた場合の区分
     status: none
-    category: elsewhere
-    reason: 「判別は直属の上位者ではなく、品質保証の機能が行う」は、7.9.2 の IMPL-0118 が記録した者の記載までを運ぶ。記録した者が品質保証の機能であること(直属の上位者でないこと)を確かめるマークは無く、確かめない(7.9.6 は 7.9.2 と 3.13.6 へ送る節。束 D 突合 2巡目 D2-04)。区分ごとの措置の範囲(個人への措置を行わない、対話による是正、規程に基づく措置)は、組織の規程と品質保証の手続に置く制度設計で、実装へ措置を組み込まない規定は、フェーズ5 欠陥注入の隔離設計の IMPL-0197 が追跡する(束 D 突合 D-O13)
-    location:
-      - phase4-process-design/exception-escalation#7.9 承認権限の一時制限 > 7.9.2 制限の内容
+    category: explanation
+    reason: 「判別は直属の上位者ではなく、品質保証の機能が行う」は、組織の規程と品質保証の手続に置く制度設計で、マークで追わない。区分ごとの措置の範囲(個人への措置を行わない、対話による是正、規程に基づく措置)も同じ
     issue: 292
   - key: phase4-process-design/human-ai-boundary#5.7 ゲート承認における判断の要求事項
     status: none
@@ -3784,11 +3527,10 @@ sections:
     status: marked
     ids:
       - IMPL-0521
-      - IMPL-1003
       - IMPL-1004
       - IMPL-1030
       - IMPL-1005
-    note: 一覧は各条項の記録と表示の規定の所在を示す。主張を妨げることは 1.10.2 の IMPL-0308 で追う。記録から決まる離脱(保持者・層1 の記名者・禁止の組の同じ専用アカウント)を名が数える点は IMPL-0521(delivered。ADR-0147)。秘匿の不成立は IMPL-1003(undelivered。#356)、認証情報の残りは IMPL-1004(undelivered。#446)、解けない記録と氏名の表記の確認は IMPL-1005(delivered。出荷判定者が確かめる)
+    note: 一覧は各条項の記録と表示の規定の所在を示す。主張を妨げることは 1.10.2 の IMPL-0308 で追う。記録から決まる離脱(保持者・層1 の記名者・禁止の組の同じ専用アカウント)を名が数える点は IMPL-0521(delivered。ADR-0147)。認証情報の残りは IMPL-1004(undelivered。#446)、解けない記録と氏名の表記の確認は IMPL-1005(delivered。出荷判定者が確かめる)
     issue: 352
   - key: phase4-process-design/overview#1.10 適用の開始と適合の主張 > 1.10.3 本標準の版
     status: marked
@@ -4403,7 +4145,7 @@ sections:
     status: marked
     ids:
       - IMPL-0665
-    note: "議題の限定(列挙外の事項・報告のみの議題)はcommittee-operation(採用者が実装する。ADR-0175)。工程ゲートの判定を会議体へ持ち込まない定めは、判定記録の様式が判定者を1人とすること(IMPL-0656)が追う。判定者の帯域が不足する場合は第7章 7.5 の措置によるという文は参照"
+    note: "議題の限定(列挙外の事項)はcommittee-operation(採用者が実装する。ADR-0175)。工程ゲートの判定を会議体へ持ち込まない定めは、判定記録の様式が判定者を1人とすること(IMPL-0656)が追う。判定者の帯域が不足する場合は第7章 7.5 の措置によるという文は参照"
     issue: 324
   - key: phase4-process-design/roles-responsibilities#3.8 決裁権限マトリクス > 3.8.1 リスク区分
     status: marked
@@ -4552,7 +4294,6 @@ sections:
     status: marked
     ids:
       - IMPL-0130
-      - IMPL-0145
       - IMPL-0223
       - IMPL-0224
     rows:
@@ -4571,9 +4312,9 @@ sections:
         location:
           - phase4-process-design/roles-responsibilities#3.11 AI基盤に関するロール > 3.11.5 競合の防止
       要求事項4:
-        status: marked
-        ids:
-          - IMPL-0145
+        status: none
+        category: not-imposed
+        reason: 棚卸しの入力のうち、強制層の検査の廃止の候補の見つけ方を、本標準は定めない。実装の例の棚卸しの道具は、見つけ方の1つ
       要求事項5:
         status: marked
         ids:
@@ -5852,7 +5593,7 @@ sections:
       - IMPL-0465
       - IMPL-0466
       - IMPL-1045
-    note: 署名の意味の条項の置き換えの記録(IMPL-1045。undelivered)。サンドボックスの期限と延長(IMPL-0465)と撤退の条件(IMPL-0466)は、試行前チェックリストの様式へ降ろす規定。準拠テンプレートに置き場が無いことは未達として扱う。移行段階の表・EN-1/EN-3 の兼務・既存規程との併存の適用範囲は組織の体制の設計であり、マークを付けない。申請の様式・承認者は採用組織が決める事項で、本標準は定めない
+    note: 署名の意味の条項の置き換えの記録(IMPL-1045。採用者が置き場を用意する)。サンドボックスの期限と延長(IMPL-0465)と撤退の条件(IMPL-0466)は、試行前チェックリストの様式へ降ろす規定。準拠テンプレートに置き場が無いことは未達として扱う(IMPL-0465・0466)。移行段階の表・EN-1/EN-3 の兼務・既存規程との併存の適用範囲は組織の体制の設計であり、マークを付けない。申請の様式・承認者は採用組織が決める事項で、本標準は定めない
     issue: 367
   - key: "phase4-process-design/tailoring-guide#組み合わせ例(3つの典型) > 例1: スタートアップの PoC(2名・S0・標準品質・内製・CL0)"
     status: none

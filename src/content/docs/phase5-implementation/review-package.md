@@ -162,7 +162,7 @@ CI での生成は、[G-5 のパイプライン](/process-compass/phase5-impleme
 
 ## 効果の検証
 
-**導入して終わりにしません**。[第5章 5.6.2](/process-compass/phase4-process-design/human-ai-boundary/)の欠陥注入による検出率で、導入の前後を比較します。
+**導入して終わりにしません**。[第5章 5.6.2](/process-compass/phase4-process-design/human-ai-boundary/)の見逃しの確かめで、導入の前後を比べます(例: 欠陥注入の検出率)。
 
 | 項目 | 内容 |
 | --- | --- |
