@@ -1686,9 +1686,9 @@ EU 域内に関わる案件では、生成された出力を機械可読な形�
 - 本表が要る安全重要度 CL2 以上の案件では、独立した安全性の評価者が本表を読む(適用: 適用条件に当たる CL2 以上の構成)
 - 製品の最悪の帰結を設計で下げた記録(区分の引き下げの根拠)を、本表に書かない。安全重要度の判定の記録へ書く
 
-<!-- impl IMPL-0453 target=g1-check state=delivered check=machine test=template/scripts/gate/test-cl-judgment.mjs note="本表(docs/safety-risk-assessment.md)を置いた案件で、様式の「承認」の欄(準拠テンプレートの欄は承認者・承認日。標準の様式は承認の記録の所在へ改めた。読み替えは IMPL-1049 で降りていない)の承認者が未記入・AI の名義・人の名簿に無い記名・作成者と同じ人、承認日が YYYY-MM-DD でない、承認した版が未記入のものを、G-1 の検査(check-g1.mjs)が失敗させる(G-1 を通過済みの案件は注意)。危険源の洗い出しと SR の評価の中身は確かめない(#373 突合 X-8)" -->
+<!-- impl IMPL-0453 target=g1-check state=delivered check=machine test=template/scripts/gate/test-cl-judgment.mjs note="本表(docs/safety-risk-assessment.md)を置いた案件で、承認する人は表の氏名ではなく、構成の governance.sraApprover(席のロール ID か人の名簿の id。体制の登録)から読む。登録が無い(席の責任者が未記入を含む)・登録された人が AI の名義・人の名簿に無い・作成者と同じ人、様式の「承認」の欄の承認の記録の所在か承認した版が未記入(空・様式の説明のまま。所在の形は問わない)のものを、G-1 の検査(check-g1.mjs)が失敗させる(G-1 を通過済みの案件は注意)。登録を付ける・替える・外す変更は、決定者の記名と理由を要する。機械が確かめるのは承認する役割の人までで、実際にその人が承認したかは所在の先の会社の記録にあり読まない(確かめる者: 出荷判定者)。旧い様式(承認者・承認日の列)は、登録が無い間は旧い列を従来どおり読んで直し方を出し、登録があれば登録から確かめる(旧い列は読まない)。承認日は表が持たず、順序の検査(IMPL-0884)に使わない。危険源の洗い出しと SR の評価の中身は確かめない(#373 突合 X-8)" -->
 
-<!-- impl IMPL-1049 target=safety-risk-assessment-template state=undelivered check=presence plan=scheduled issue=460 review=2027-02 note="テンプレ9 の承認の欄(承認者・承認日)を承認の記録の所在の欄へ改め、check-g1 が承認の記録の所在を読むこと。準拠テンプレートのテンプレ9 は、残留リスクの受容の表を決裁の記録の所在の列へ改めた(2026-12-04。決裁者・日付の列は持たない)。承認の欄は承認者・承認日のまま持つ。check-g1 が、承認者が作成者と別の名簿の人で AI の名義でないことを確かめる入力として読むためである。改めるかは所有者の回答待ちで未決(ADR-0288 決定6)。template-fields.yaml の template 側の欄名も承認者・承認日のまま。#460(単位: 欄)" -->
+<!-- impl IMPL-1049 target=safety-risk-assessment-template state=delivered check=presence note="テンプレ9 の承認の欄は、作成者・承認の記録の所在・承認した版を置く(標準の様式と同じ。承認者・承認日の欄は持たない)。残留リスクの受容の表は決裁の記録の所在の列を持つ。承認する人は、構成の governance.sraApprover(席のロール ID か人の名簿の id)に 1 度だけ登録し、check-g1 が登録された人を確かめる(IMPL-0453)。様式の注記が、機械が確かめるのは承認する役割の人までで、実際の承認は所在の先の記録にあることを置く。登録が無い案件の旧い様式は、旧い列を読んで直し方を出す(単位: 欄)" -->
 
 <!-- impl IMPL-0454 target=gate-skill state=delivered check=manual note="本表の要否(適用条件の4条件のいずれかに当たるか)。構成は4条件の入力を持たず、規則データは要否を「適用条件による」(safetyRiskAssessment: conditional)として出すだけで、準拠テンプレートの検査は要否を判定しない。本表を置かない案件が条件に当たらないことは、機械では確かめない。G-1 の補助ファイル(.claude/skills/gate/gates/G-1.md)が前提条件として挙げる。確かめる者: G-1 の判定者(事業決裁者。G-1 の審議の前に、4条件と本表の有無を照らすとき)(#373 突合 X-7)" -->
 
@@ -1927,7 +1927,7 @@ RRS3 の具体策は、残留リスク一覧の提示、レビュアへの教育
 | | | |
 ```
 
-<!-- impl IMPL-0874 target=safety-risk-assessment-template state=delivered check=presence note="軽量版の様式。制限(3種)、危険源とリスクの表、低減策(RRS1〜RRS3 と低減後 SR)、隔離の対象外、残留リスクの受容、承認(作成者と別の自然人の承認者・承認日・承認した版)の欄を置く。承認の欄の検査は IMPL-0453(旧い承認者・承認日の欄を読む。承認の記録の所在への読み替えは IMPL-1049 が追う)、欄の中身は確かめない(単位: 欄)" -->
+<!-- impl IMPL-0874 target=safety-risk-assessment-template state=delivered check=presence note="軽量版の様式。制限(3種)、危険源とリスクの表、低減策(RRS1〜RRS3 と低減後 SR)、隔離の対象外、残留リスクの受容、承認(作成者・承認の記録の所在・承認した版)の欄を置く。承認の欄の検査は IMPL-0453(承認する人は構成の登録から読む。所在と承認した版の記入を読む)、欄の中身は確かめない(単位: 欄)" -->
 
 ### 完全版で追加する項目
 

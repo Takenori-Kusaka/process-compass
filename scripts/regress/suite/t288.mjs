@@ -470,6 +470,39 @@ fixes(['ADR-0057 決定3', 'ADR-0057 決定12', '標準 G-1']);
   r = run('node', ['scripts/gate/check-g1.mjs']);
   // IMPL-0371:ok(値を書いた企画書は、閾値の行を指摘しない)
   check('check-g1: 閾値の行に値を書いた企画書では、その欄を指摘しない', !r.out.includes('閾値」が未記入'), r.out);
+  // 安全リスクアセスメント表(テンプレ9)の承認者は、表の氏名ではなく構成の登録(governance.sraApprover)から読む。守る決定: 承認は作成者と別の名簿の人で AI の名義でないこと(ADR-0113)を、
+  // 氏名の欄を持たない様式でも、登録された人について確かめる。登録が無ければ確かめたことにしない(ADR-0288 決定6。所有者の回答 2026-12-04)
+  fixes(['ADR-0288 決定6', 'ADR-0113 決定3']);
+  {
+    const cfgOf = () => JSON.parse(read('process.config.json'));
+    const tech = cfgOf().seats.find((s) => s.role === 'tech-lead');
+    const holder = cfgOf().people.find((p) => p.id === tech.accountable || p.name === tech.accountable);
+    const other = cfgOf().people.find((p) => p.id !== holder.id);
+    // 様式 09 の「承認」の表より前はそのまま、表は作成者を入れた 1 行に置き換える
+    const sraDoc = (creator) => {
+      const tpl = read('templates/09-safety-risk-assessment.md');
+      const i = tpl.indexOf('\n## 承認\n', tpl.indexOf('## 5. 残留リスクの受容'));
+      const rows = [
+        '## 承認',
+        '| 作成者 | 承認の記録の所在(承認者は作成者と別の自然人) | 承認した版 |',
+        '| --- | --- | --- |',
+        `| ${creator} | 決裁システム APPR-1(対象の版 1.0) | 1.0 |`,
+      ];
+      return `${tpl.slice(0, i)}${'\n'}${rows.join('\n')}${'\n'}`;
+    };
+    write('docs/safety-risk-assessment.md', sraDoc(other.name));
+    r = run('node', ['scripts/gate/check-g1.mjs']);
+    check('check-g1: 安全リスクアセスメント表の承認者を体制の登録から読めなければ、確かめたことにせず失敗させる(G-1 の前)', !r.ok && r.out.includes('承認者を、体制から読めません'), r.out);
+    const cfg = cfgOf();
+    cfg.governance = { ...cfg.governance, sraApprover: 'tech-lead' };
+    write('process.config.json', JSON.stringify(cfg, null, 2) + '\n');
+    r = run('node', ['scripts/gate/check-g1.mjs']);
+    check('check-g1: 登録された承認者が作成者と別の名簿の人なら、承認の問題を出さず、実際の承認は読まない旨を出す', !r.out.includes('承認者を、体制から読めません') && !r.out.includes('作成者と同じ人') && r.out.includes('承認したかは'), r.out);
+    write('docs/safety-risk-assessment.md', sraDoc(holder.name));
+    r = run('node', ['scripts/gate/check-g1.mjs']);
+    check('check-g1: 登録された承認者が作成者と同じ人なら拒否する', !r.ok && r.out.includes('作成者と同じ人'), r.out);
+    fs.rmSync(path.join(W.DIR, 'docs/safety-risk-assessment.md'));
+  }
   git('checkout', '-q', '--', '.');
   fs.rmSync(path.join(W.DIR, 'docs/quality-assurance-policy.md'));
   const j = JSON.parse(run('node', ['scripts/gate/next.mjs', '--json']).out);
