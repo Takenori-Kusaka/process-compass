@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1029
+status: included
+excludeReason: null
+title: "SR 26-2 Revised Guidance on Model Risk Management"
+url: https://www.federalreserve.gov/supervisionreg/srletters/SR2602.pdf
+canonicalUrl: https://www.federalreserve.gov/supervisionreg/srletters/SR2602.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "米連邦準備制度ほか"
+authors: []
+orgType: government
+region: us
+lang: en
+sourceType: regulation
+published: "2026"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/02-external-oversight.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "SR 11-7 を置き換え、重要性で層分けする、と解説は述べる。原文は未確認。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: medium
+reviewBy: 2027-06

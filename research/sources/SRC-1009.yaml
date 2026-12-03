@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1009
+status: included
+excludeReason: null
+title: "The SPACE of Developer Productivity(Forsgren ら)"
+url: https://queue.acm.org/detail.cfm?id=3454124
+canonicalUrl: https://queue.acm.org/detail.cfm?id=3454124
+ids:
+  arxiv: null
+  doi: null
+publisher: "ACM Queue"
+authors: []
+orgType: academic
+region: global
+lang: en
+sourceType: paper-peer
+published: "2021"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: blocked
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "生産性を 5 次元で捉え、単一の次元で測る誤りを戒める(検索要約による)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

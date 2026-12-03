@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1024
+status: included
+excludeReason: null
+title: "Model types and levels of human interaction with automation(Parasuraman ら)"
+url: https://dblp.uni-trier.de/rec/journals/tsmc/ParasuramanSW00.html
+canonicalUrl: https://dblp.uni-trier.de/rec/journals/tsmc/ParasuramanSW00.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "IEEE Trans. SMC-A(dblp の書誌)"
+authors: []
+orgType: academic
+region: global
+lang: en
+sourceType: paper-peer
+published: "2000"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: abstract
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/02-external-oversight.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "自動化を 4 つの機能ごとの段で表す。書誌のみで本文は未確認。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

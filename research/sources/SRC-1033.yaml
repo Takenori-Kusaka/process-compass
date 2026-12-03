@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1033
+status: included
+excludeReason: null
+title: "Don't Disturb Me: bot との対話(Wessel ら)"
+url: https://arxiv.org/pdf/2103.13950
+canonicalUrl: https://arxiv.org/pdf/2103.13950
+ids:
+  arxiv: null
+  doi: null
+publisher: "arXiv"
+authors: []
+orgType: academic
+region: global
+lang: en
+sourceType: preprint
+published: "2021"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/02-external-oversight.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "bot の通知の多さが熟練者を苛立たせる(検索要約による)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1018
+status: included
+excludeReason: null
+title: "JIS X 0141:2009 測定プロセス"
+url: https://webdesk.jsa.or.jp/preview/pre_jis_x_00141_000_000_2009_j_ed10_ch.pdf
+canonicalUrl: https://webdesk.jsa.or.jp/preview/pre_jis_x_00141_000_000_2009_j_ed10_ch.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "日本規格協会"
+authors: []
+orgType: standards-body
+region: jp
+lang: ja
+sourceType: standard
+published: "2009"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "ISO/IEC 15939:2007 に対応する JIS(検索要約・表紙の記載による)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

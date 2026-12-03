@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1030
+status: included
+excludeReason: null
+title: "Permission modes / Auto mode config(Claude Code)"
+url: https://code.claude.com/docs/en/permission-modes
+canonicalUrl: https://code.claude.com/docs/en/permission-modes
+ids:
+  arxiv: null
+  doi: null
+publisher: "Anthropic"
+authors: []
+orgType: vendor
+region: global
+lang: en
+sourceType: vendor-official
+published: "2026"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/02-external-oversight.md)"
+derivedFrom: []
+selfReported: true
+themes:
+  - TH06
+events: []
+summary: "拒否は全モードで効き、管理者設定は上書きできない(検索要約による)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: fast
+reviewBy: 2027-06

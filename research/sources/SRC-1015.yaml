@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1015
+status: included
+excludeReason: null
+title: "AI Assistant Code Quality 2025 Research(GitClear)"
+url: https://www.gitclear.com/ai_assistant_code_quality_2025_research
+canonicalUrl: https://www.gitclear.com/ai_assistant_code_quality_2025_research
+ids:
+  arxiv: null
+  doi: null
+publisher: "GitClear"
+authors: []
+orgType: startup
+region: global
+lang: en
+sourceType: industry-report
+published: "2025"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: true
+themes:
+  - TH06
+events: []
+summary: "2.1 億行の分析でクローン増・移動減。定義と帰属が不明。ベンダーの自社主張。"
+claims: []
+verification:
+  status: partial
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: fast
+reviewBy: 2027-06

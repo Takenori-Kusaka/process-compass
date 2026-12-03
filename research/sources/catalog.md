@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-件数: 846(included 845、excluded 1)。生成日 2026-12-02。
+件数: 872(included 871、excluded 1)。生成日 2026-12-03。
 
 読み方: ID で `research/sources/SRC-NNNN.yaml` を開くと主張(claims)と検証結果がある。テーマ・Issue から引くときは調査スナップショットの `by-issue.md` / `questions.md` を先に見る。
 
@@ -854,4 +854,30 @@
 | SRC-1006 | 2026-12 | news | us/en | partial | TH06 | Greenlight は平易な規則を形式検証された規則へ変換し、Strands Box が外へ作用する行動を傍受して許否する。規則は Dogwood(一階時相論 | [AWS Greenlight(IEEE Spectrum の記事)](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) |
 | SRC-1007 | 2026 | repo | eu/en | partial | TH06 | AI の評価の枠組み。評価は Task で、データセット(input と target)・ソルバー(単発の生成から多段のエージェントまで)・スコアラー(文字列の | [Inspect AI(UK AI Security Institute の評価の枠組み)の文書](https://inspect.aisi.org.uk/) |
 | SRC-1008 | 2026-03 | public-agency | us/en | partial | TH06 | 配備後の AI の監視を 6 つに分ける(機能・運用・人間要因・セキュリティ・適合・大規模な影響)。作業会合と文献調査に基づく研究の整理で、指針ではない。監視の | [NIST AI 800-4: Challenges to the Monitoring of Deployed AI Systems(CAISI、2026-03)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf) |
+| SRC-1009 | 2021 | paper-peer | global/en | unverified | TH06 | 生産性を 5 次元で捉え、単一の次元で測る誤りを戒める(検索要約による)。 | [The SPACE of Developer Productivity(Forsgren ら)](https://queue.acm.org/detail.cfm?id=3454124) |
+| SRC-1010 | 2023 | paper-peer | global/en | unverified | TH06 | 開発者の体験が成果に効く。聞き取りと系の計測の併用(検索要約による)。 | [DevEx: What Actually Drives Productivity(Noda ら)](https://queue.acm.org/detail.cfm?id=3595878) |
+| SRC-1011 | 2025 | vendor-official | global/en | unverified | TH06 | 4 次元の枠組み(検索要約による)。ベンダーの自社主張。 | [Introducing the DX Core 4](https://getdx.com/news/introducing-the-dx-core-4/) |
+| SRC-1012 | unknown | individual | global/en | partial | TH06 | velocity は較正の道具であり、チームの比較は愚か、と述べる。年は頁から確かめていない。 | [Velocity(XpVelocity、Martin Fowler)](https://martinfowler.com/bliki/XpVelocity.html) |
+| SRC-1013 | 2026-07-29 | individual | global/en | partial | TH06 | 目標化と順位づけを戒める。2026-07-29 は頁の更新日。執筆者・公開日は頁から不明。 | [Don't Compare Team Velocities(Mountain Goat Software)](https://www.mountaingoatsoftware.com/agile/agile-leadership/dont-compare-team-velocities) |
+| SRC-1014 | 2023 | individual | global/en | partial | TH06 | McKinsey の提案は出力・労力に偏り、行動を歪めうる、という意見。 | [Measuring developer productivity(Part 1、Beck・Orosz)](https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity) |
+| SRC-1015 | 2025 | industry-report | global/en | partial | TH06 | 2.1 億行の分析でクローン増・移動減。定義と帰属が不明。ベンダーの自社主張。 | [AI Assistant Code Quality 2025 Research(GitClear)](https://www.gitclear.com/ai_assistant_code_quality_2025_research) |
+| SRC-1016 | 1996 | book | global/en | unverified | TH06 | 動機づけの計測と情報の計測の区別(検索要約による)。1996 初版、2013 版。 | [Measuring and Managing Performance in Organizations(Austin)](https://www.oreilly.com/library/view/measuring-and-managing/9780133488425/) |
+| SRC-1017 | 2017 | standard | global/en | unverified | TH06 | 情報ニーズから測定情報モデルへ(目次・概要の要約のみ)。 | [ISO/IEC/IEEE 15939:2017 Measurement process](https://www.iso.org/standard/71197.html) |
+| SRC-1018 | 2009 | standard | jp/ja | unverified | TH06 | ISO/IEC 15939:2007 に対応する JIS(検索要約・表紙の記載による)。 | [JIS X 0141:2009 測定プロセス](https://webdesk.jsa.or.jp/preview/pre_jis_x_00141_000_000_2009_j_ed10_ch.pdf) |
+| SRC-1019 | 2014 | paper-peer | global/en | unverified | TH06 | 事業目標から測定目標への結び付け(検索要約による)。 | [GQM+Strategies(Basili ら)](https://arxiv.org/pdf/1311.6224) |
+| SRC-1020 | 2019 | standard | global/en | unverified | TH06 | プロセス測定の枠組み(能力水準)。概要のみ。 | [ISO/IEC 33020:2019](https://www.iso.org/standard/78526.html) |
+| SRC-1021 | 2022 | public-agency | jp/ja | partial | TH06 | 5,546 件。生産性・信頼性の低下を示す。発行終了。 | [ソフトウェア開発分析データ集 2022(IPA)](https://www.ipa.go.jp/digital/software-survey/metrics/metrics2022.html) |
+| SRC-1022 | 2026 | industry-report | jp/ja | unverified | TH06 | 新しい開発形態のメトリクス考案の事前サーベイ(検索要約による)。 | [ソフトウェアメトリックス調査 2026(JUAS)](https://juas.or.jp/cms/media/2026/04/26swm.pdf) |
+| SRC-1023 | 2010 | paper-peer | global/en | unverified | TH06 | 満足と偏りは熟練者にも出て、練習では克服されず、注意が中心(抄録のみ)。 | [Complacency and Bias in Human Use of Automation(Parasuraman・Manzey)](https://pubmed.ncbi.nlm.nih.gov/21077562/) |
+| SRC-1024 | 2000 | paper-peer | global/en | unverified | TH06 | 自動化を 4 つの機能ごとの段で表す。書誌のみで本文は未確認。 | [Model types and levels of human interaction with automation(Parasuraman ら)](https://dblp.uni-trier.de/rec/journals/tsmc/ParasuramanSW00.html) |
+| SRC-1025 | unknown | individual | global/en | unverified | TH06 | 成績で正常・きつい・ゆるいを切り替え、ゆるいには承認が要る(検索要約による二次の解説)。 | [Switching Rules (ISO 2859-1)(SQC Online)](https://www.sqconline.com/switching-rules-iso-2859-1) |
+| SRC-1026 | 2026 | standard | global/en | unverified | TH06 | 計数抜取検査の規格。条文は 9.3 項とされる。プレビューは未確認。 | [ISO 2859-1 第 3 版(プレビュー)](https://webstore.ansi.org/preview-pages/ISO/preview_ISO+2859-1-2026.pdf) |
+| SRC-1027 | 2018 | vendor-official | global/en | unverified | TH06 | 予算超過で重要な修正以外を止める例(検索要約による)。 | [Example Error Budget Policy(Google SRE Workbook)](https://sre.google/workbook/error-budget-policy/) |
+| SRC-1028 | 2018 | vendor-official | global/en | unverified | TH06 | 反射的な凍結は常に適切ではない(検索要約による)。 | [Good housekeeping for error budgets(Google Cloud CRE)](https://cloud.google.com/blog/products/devops-sre/good-housekeeping-error-budgetscre-life-lessons) |
+| SRC-1029 | 2026 | regulation | us/en | unverified | TH06 | SR 11-7 を置き換え、重要性で層分けする、と解説は述べる。原文は未確認。 | [SR 26-2 Revised Guidance on Model Risk Management](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.pdf) |
+| SRC-1030 | 2026 | vendor-official | global/en | unverified | TH06 | 拒否は全モードで効き、管理者設定は上書きできない(検索要約による)。 | [Permission modes / Auto mode config(Claude Code)](https://code.claude.com/docs/en/permission-modes) |
+| SRC-1031 | 2026 | vendor-official | global/en | unverified | TH06 | ルールセットで自動レビューを設ける。承認をパスで限る設定(検索要約による)。 | [Configure automatic code review(GitHub Copilot ほか)](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review) |
+| SRC-1032 | 2026 | vendor-official | global/en | unverified | TH06 | CODEOWNERS と独立審査を重ねる(検索要約による)。 | [Governing agents in GitHub Enterprise(Well-Architected)](https://wellarchitected.github.com/library/governance/recommendations/governing-agents/) |
+| SRC-1033 | 2021 | preprint | global/en | unverified | TH06 | bot の通知の多さが熟練者を苛立たせる(検索要約による)。 | [Don't Disturb Me: bot との対話(Wessel ら)](https://arxiv.org/pdf/2103.13950) |
+| SRC-1034 | unknown | vendor-official | global/en | unverified | TH06 | 標準・通常・緊急の変更。承認者は人・チーム・自動規則(検索要約による二次の解説)。 | [ITIL 4 Change enablement の解説(AWS Well-Architected)](https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html) |
 

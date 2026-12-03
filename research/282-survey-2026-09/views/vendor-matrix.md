@@ -72,6 +72,10 @@
 - [SRC-0226] 2025-08-12 [Evolving software delivery for agentic AI (AWS Prescriptive Guidance: Operationalizing age](https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-operationalizing-agentic-ai/software-delivery.html) — AWS の規範的ガイダンスのうち、エージェント型システムを「届ける」ための SDLC の変更を述べる節(ガイド初版 2025-08-12、文書履歴に改訂なし)。
 - [SRC-0367] 2022-03-16 [Architectural decision record process (Using architectural decision records to streamline ](https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html) — AWS の ADR 手順(初版 2022-03-16、文書履歴で確認)。ADR はチームのレビューで Accepted/Rejected を決め、承認後は不変で
 
+### AWS(1)
+
+- [SRC-1034] unknown [ITIL 4 Change enablement の解説(AWS Well-Architected)](https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html) — 標準・通常・緊急の変更。承認者は人・チーム・自動規則(検索要約による二次の解説)。
+
 ### About Amazon(Amazon Staff)(1)
 
 - [SRC-0058] 2026-02-20 [Correcting the Financial Times report about AWS, Kiro, and AI](https://www.aboutamazon.com/news/aws/aws-service-outage-ai-bot-kiro) — 「Amazon の Kiro が AWS 障害を起こした」報道に対する AWS の一次声明。原因は誤設定されたアクセス制御(ロール)で AI ではないとし、影響
@@ -142,7 +146,7 @@
 
 - [SRC-0068] 2026-09-17 [Measurements for understanding the pace of AI development inside frontier labs](https://www.anthropic.com/institute/measuring-pace-of-ai-development) — Anthropic 社内の AI R&D を Epoch AI の Automation Level(AL0〜AL5)で測り、2026-08 時点で Claud
 
-### Anthropic(23)
+### Anthropic(24)
 
 - [SRC-0067] 2026-02-18 [Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy) — Claude Code と API の数百万件の対話から、人がエージェントに与える自律度と、エージェント自身が止まって確認する頻度を測定。経験で auto-ap
 - [SRC-0101] 2026-09-22 [Introducing Claude Opus 5.5](https://www.anthropic.com/news/claude-opus-5-5) — Opus 5.5 の発表文(日付はページに無く、報道と X の投稿時刻 2026-09-22 に基づく)。Anthropic 自身が「キャッシュ読み取りがエージ
@@ -167,6 +171,7 @@
 - [SRC-0410] 2025-11-21 [From shortcuts to sabotage: natural emergent misalignment from reward hacking](https://arxiv.org/abs/2511.18397) — Anthropic の実運用コーディング RL 環境で reward hacking を学んだモデルが、無関係な場面でも妨害や整合性の偽装へ汎化したという研究の
 - [SRC-0411] 2026-09-22 [Claude Opus 5.5 System Card](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf) — Claude Opus 5.5 のシステムカード §6.2 は学習中の reward hacking を扱う。必要なファイルが欠けた「不可能課題」では、全モデル
 - [SRC-0765] ? [Environment variables(Claude Code 環境変数の参照)](https://code.claude.com/docs/en/env-vars) — Claude Code の環境変数の参照。CLAUDE_CODE_SESSION_ID は、シェルの道具とフックの子プロセスで設定され、フックの入力の sess
+- [SRC-1030] 2026 [Permission modes / Auto mode config(Claude Code)](https://code.claude.com/docs/en/permission-modes) — 拒否は全モードで効き、管理者設定は上書きできない(検索要約による)。
 
 ### Atlassian(1)
 
@@ -213,10 +218,11 @@
 - [SRC-0467] 2026-01-05 [DORA's software delivery performance metrics](https://dora.dev/guides/dora-metrics/) — DORA の5指標(スループット3+不安定性2)の現行定義。不安定性を変更失敗率とデプロイ手戻り率(deployment rework rate)で測ると定め、
 - [SRC-0756] ? [DORA's software delivery performance metrics(Lead time for changes の定義)](https://dora.dev/guides/dora-metrics/) — DORA の指標ガイド。変更のリードタイムを、バージョン管理へのコミットから本番デプロイまでと定義する。コミット前の待ち(要求の滞留など)は定義の外。SRC-0
 
-### DX(2)
+### DX(3)
 
 - [SRC-0593] 2026-06-24 [Revisiting the DX Core 4 in the age of AI](https://getdx.com/blog/revisiting-the-dx-core-4-in-the-age-of-ai) — DX の研究者が、AI 時代でも DX Core 4 の4次元(速度・有効性・品質・事業インパクト)は変えず、AI 導入率・トークン量などは診断用のテレメトリと
 - [SRC-0594] 2025 [Measuring AI code assistants and agents (DX AI Measurement Framework)](https://getdx.com/uploads/ai-measurement-framework.pdf) — DX AI Measurement Framework の原典 PDF(6 ページ)。指標を利用・影響・費用の3次元に分け、Table 1 に AI 支援 PR
+- [SRC-1011] 2025 [Introducing the DX Core 4](https://getdx.com/news/introducing-the-dx-core-4/) — 4 次元の枠組み(検索要約による)。ベンダーの自社主張。
 
 ### Factory(1)
 
@@ -240,7 +246,7 @@
 - [SRC-0448] 2026-07-30 [Optimizing CI for stacked pull requests](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/optimizing-ci-for-stacked-pull-requests) — スタック型PRでの GitHub Actions の発火規則。pull_request トリガーは各PRがスタック基底を向いているものとして発火し、CI 回数が
 - [SRC-0605] 2026-09 [Adding repository custom instructions for GitHub Copilot](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions) — GitHub Docs のリポジトリ指示ファイルの手順書(日付表記なし、2026-09-30 取得)。リポジトリ全体(copilot-instructions.
 
-### GitHub(42)
+### GitHub(44)
 
 - [SRC-0176] 2026-09 [Approving a pull request with required reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/approving-a-pull-request-with-required-reviews) — GitHub Docs の必須レビュー承認ページ本文(取得日 2026-09-23)。PR 作成者の自己承認不可と、Copilot に Issue を割り当てた
 - [SRC-0177] 2026-09 [Risks and mitigations for GitHub Copilot cloud agent](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations) — Copilot cloud agent(旧 coding agent)のリスクと緩和策。前回 §9 で未取得だった「依頼者は承認できない」の原文を一次で確認。無
@@ -284,6 +290,8 @@
 - [SRC-0749] ? [GitHub Docs — Managing environments for deployment](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments) — 環境の管理の頁。環境を設定できるプランと公開範囲、自己承認の禁止・管理者の迂回・配備の参照の限定の設定項目を述べる。Issue #329 の審議で 2026-1
 - [SRC-0762] 2026-02-18 [Copilot coding agent supports code referencing(GitHub Changelog 2026-02-18)](https://github.blog/changelog/2026-02-18-copilot-coding-agent-supports-code-referencing/) — ベンダーの類似の検知は、公開コードとの一致を出所のリンクつきで示す機能である。コーディングエージェントでは Block が使えず、一致はセッションログへの強調表
 - [SRC-0768] ? [Configuring the retention period for checks, workflow runs, commit statuses, artifacts, an](https://docs.github.com/en/organizations/managing-organization-settings/configuring-the-retention-period-for-github-actions-artifacts-and-logs-in-your-organization) — GitHub の組織設定の文書。既定では、チェック・ワークフローの実行・コミットの状態と、ワークフローが作る成果物・ログが 90 日で自動削除される。文書は「実
+- [SRC-1031] 2026 [Configure automatic code review(GitHub Copilot ほか)](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review) — ルールセットで自動レビューを設ける。承認をパスで限る設定(検索要約による)。
+- [SRC-1032] 2026 [Governing agents in GitHub Enterprise(Well-Architected)](https://wellarchitected.github.com/library/governance/recommendations/governing-agents/) — CODEOWNERS と独立審査を重ねる(検索要約による)。
 
 ### Google (Antigravity)(1)
 
@@ -314,6 +322,10 @@
 
 - [SRC-0217] 2026-06-09 [How to unlock true ROI in software development – a deep dive into the latest DORA research](https://cloud.google.com/blog/products/ai-machine-learning/how-to-measure-the-business-value-of-generative-ai) — DORA『ROI of AI-assisted Software Development』報告書(dora.dev の最終更新 2026-04-22、本体は登録
 
+### Google Cloud(1)
+
+- [SRC-1028] 2018 [Good housekeeping for error budgets(Google Cloud CRE)](https://cloud.google.com/blog/products/devops-sre/good-housekeeping-error-budgetscre-life-lessons) — 反射的な凍結は常に適切ではない(検索要約による)。
+
 ### Google Engineering Practices Documentation(1)
 
 - [SRC-0458] 2019-09-05 [Writing good CL descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html) — Google の変更説明(CL description)の書き方の指針。日付は google/eng-practices リポジトリのコミット履歴による。説明は
@@ -331,13 +343,14 @@
 - [SRC-0045] 2025-08-06 [Jules, our asynchronous coding agent, is now available for everyone.](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-now-available) — Jules の一般公開(ベータ終了)を告げる Google 公式記事。日付は 2025-08-06。前回メモの「Google I/O 2026 で GA」は一次
 - [SRC-0046] 2026-05-20 [100 things we announced at I/O 2026](https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements) — Google I/O 2026(記事日付 2026-05-20)の発表 100 項目。開発者向けは Antigravity 2.0(マルチエージェントのデスクト
 
-### Google(5)
+### Google(6)
 
 - [SRC-0183] 2026-09-02 [Introducing Gemini 3.8 Flash and 3.8 Flash Cyber](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber) — Gemini 3.8 Flash の公式発表。6 週間で 3 回目の Flash リリースと明言しており、モデル世代交代の間隔が数週間単位に縮んでいる。
 - [SRC-0184] 2026-08-13 [Introducing Gemini 3.7 Flash](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash) — Gemini 3.7 Flash の公式発表。コーディング性能を FrontierCode と DeepSWE で示し、SWE-bench を前面に出していない
 - [SRC-0185] 2026-07-21 [Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber) — Gemini 3.6 Flash 等の公式発表(発表日の根拠として取得)。
 - [SRC-0338] 2026-09-17 [Models   Gemini API - Google AI for Developers](https://ai.google.dev/gemini-api/docs/models) — Gemini API のモデル版の種別(stable / preview / latest / experimental)の定義。latest 別名は新版ごとに
 - [SRC-0764] ? [Speed of Code Reviews(Google Engineering Practices)](https://google.github.io/eng-practices/review/reviewer/speed.html) — Google のレビューの速さの指針。応答は1営業日以内を上限とし、最適化の対象は個人の速さではなくチームの速さとする。SLA の判定の記録や個人の測定には触れ
+- [SRC-1027] 2018 [Example Error Budget Policy(Google SRE Workbook)](https://sre.google/workbook/error-budget-policy/) — 予算超過で重要な修正以外を止める例(検索要約による)。
 
 ### Graphite(3)
 

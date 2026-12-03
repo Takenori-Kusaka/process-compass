@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1016
+status: included
+excludeReason: null
+title: "Measuring and Managing Performance in Organizations(Austin)"
+url: https://www.oreilly.com/library/view/measuring-and-managing/9780133488425/
+canonicalUrl: https://www.oreilly.com/library/view/measuring-and-managing/9780133488425/
+ids:
+  arxiv: null
+  doi: null
+publisher: "O'Reilly(Dorset House)"
+authors: []
+orgType: individual
+region: global
+lang: en
+sourceType: book
+published: "1996"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "動機づけの計測と情報の計測の区別(検索要約による)。1996 初版、2013 版。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

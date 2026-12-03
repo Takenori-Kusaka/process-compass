@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1027
+status: included
+excludeReason: null
+title: "Example Error Budget Policy(Google SRE Workbook)"
+url: https://sre.google/workbook/error-budget-policy/
+canonicalUrl: https://sre.google/workbook/error-budget-policy/
+ids:
+  arxiv: null
+  doi: null
+publisher: "Google"
+authors: []
+orgType: vendor
+region: global
+lang: en
+sourceType: vendor-official
+published: "2018"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/02-external-oversight.md)"
+derivedFrom: []
+selfReported: true
+themes:
+  - TH06
+events: []
+summary: "予算超過で重要な修正以外を止める例(検索要約による)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

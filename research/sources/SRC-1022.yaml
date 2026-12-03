@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1022
+status: included
+excludeReason: null
+title: "ソフトウェアメトリックス調査 2026(JUAS)"
+url: https://juas.or.jp/cms/media/2026/04/26swm.pdf
+canonicalUrl: https://juas.or.jp/cms/media/2026/04/26swm.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "JUAS"
+authors: []
+orgType: nonprofit
+region: jp
+lang: ja
+sourceType: industry-report
+published: "2026"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "新しい開発形態のメトリクス考案の事前サーベイ(検索要約による)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: medium
+reviewBy: 2027-06

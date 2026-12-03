@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1023
+status: included
+excludeReason: null
+title: "Complacency and Bias in Human Use of Automation(Parasuraman・Manzey)"
+url: https://pubmed.ncbi.nlm.nih.gov/21077562/
+canonicalUrl: https://pubmed.ncbi.nlm.nih.gov/21077562/
+ids:
+  arxiv: null
+  doi: null
+publisher: "Human Factors"
+authors: []
+orgType: academic
+region: global
+lang: en
+sourceType: paper-peer
+published: "2010"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: abstract
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/02-external-oversight.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "満足と偏りは熟練者にも出て、練習では克服されず、注意が中心(抄録のみ)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

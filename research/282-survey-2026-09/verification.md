@@ -17,7 +17,7 @@
 ## 集計
 
 <!-- ledger:verification:start -->
-集計(生成日 2026-12-02): verified 670 / partial 167 / unverified 1 / needs-agent 6 / unreachable 1
+集計(生成日 2026-12-03): verified 670 / partial 172 / unverified 22 / needs-agent 6 / unreachable 1
 
 ### 要確認(verified 以外)
 
@@ -198,6 +198,32 @@
 | SRC-1006 | partial | webfetch-summary | 取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる | [AWS Greenlight(IEEE Spectrum の記事)](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) |
 | SRC-1007 | partial | webfetch-summary | 取得は要約つきの取得で、引用は取得した要約の中の文。原文の全体は読んでいない。製品はプレビューで、記述は変わりうる | [Inspect AI(UK AI Security Institute の評価の枠組み)の文書](https://inspect.aisi.org.uk/) |
 | SRC-1008 | partial | webfetch-pdf-download,pdftotext-body | 一次の PDF を取得して本文を読んだ。引用は本文から取った。全文は読んでいない | [NIST AI 800-4: Challenges to the Monitoring of Deployed AI Systems(CAISI、2026-03)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf) |
+| SRC-1009 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [The SPACE of Developer Productivity(Forsgren ら)](https://queue.acm.org/detail.cfm?id=3454124) |
+| SRC-1010 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [DevEx: What Actually Drives Productivity(Noda ら)](https://queue.acm.org/detail.cfm?id=3595878) |
+| SRC-1011 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Introducing the DX Core 4](https://getdx.com/news/introducing-the-dx-core-4/) |
+| SRC-1012 | partial |  | 開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [Velocity(XpVelocity、Martin Fowler)](https://martinfowler.com/bliki/XpVelocity.html) |
+| SRC-1013 | partial |  | 開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [Don't Compare Team Velocities(Mountain Goat Software)](https://www.mountaingoatsoftware.com/agile/agile-leadership/dont-compare-team-velocities) |
+| SRC-1014 | partial |  | 開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [Measuring developer productivity(Part 1、Beck・Orosz)](https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity) |
+| SRC-1015 | partial |  | 開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [AI Assistant Code Quality 2025 Research(GitClear)](https://www.gitclear.com/ai_assistant_code_quality_2025_research) |
+| SRC-1016 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Measuring and Managing Performance in Organizations(Austin)](https://www.oreilly.com/library/view/measuring-and-managing/9780133488425/) |
+| SRC-1017 | unverified |  | 抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [ISO/IEC/IEEE 15939:2017 Measurement process](https://www.iso.org/standard/71197.html) |
+| SRC-1018 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [JIS X 0141:2009 測定プロセス](https://webdesk.jsa.or.jp/preview/pre_jis_x_00141_000_000_2009_j_ed10_ch.pdf) |
+| SRC-1019 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [GQM+Strategies(Basili ら)](https://arxiv.org/pdf/1311.6224) |
+| SRC-1020 | unverified |  | 抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [ISO/IEC 33020:2019](https://www.iso.org/standard/78526.html) |
+| SRC-1021 | partial |  | 開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [ソフトウェア開発分析データ集 2022(IPA)](https://www.ipa.go.jp/digital/software-survey/metrics/metrics2022.html) |
+| SRC-1022 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [ソフトウェアメトリックス調査 2026(JUAS)](https://juas.or.jp/cms/media/2026/04/26swm.pdf) |
+| SRC-1023 | unverified |  | 抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [Complacency and Bias in Human Use of Automation(Parasuraman・Manzey)](https://pubmed.ncbi.nlm.nih.gov/21077562/) |
+| SRC-1024 | unverified |  | 抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [Model types and levels of human interaction with automation(Parasuraman ら)](https://dblp.uni-trier.de/rec/journals/tsmc/ParasuramanSW00.html) |
+| SRC-1025 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Switching Rules (ISO 2859-1)(SQC Online)](https://www.sqconline.com/switching-rules-iso-2859-1) |
+| SRC-1026 | unverified |  | 抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した | [ISO 2859-1 第 3 版(プレビュー)](https://webstore.ansi.org/preview-pages/ISO/preview_ISO+2859-1-2026.pdf) |
+| SRC-1027 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Example Error Budget Policy(Google SRE Workbook)](https://sre.google/workbook/error-budget-policy/) |
+| SRC-1028 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Good housekeeping for error budgets(Google Cloud CRE)](https://cloud.google.com/blog/products/devops-sre/good-housekeeping-error-budgetscre-life-lessons) |
+| SRC-1029 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [SR 26-2 Revised Guidance on Model Risk Management](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.pdf) |
+| SRC-1030 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Permission modes / Auto mode config(Claude Code)](https://code.claude.com/docs/en/permission-modes) |
+| SRC-1031 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Configure automatic code review(GitHub Copilot ほか)](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review) |
+| SRC-1032 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Governing agents in GitHub Enterprise(Well-Architected)](https://wellarchitected.github.com/library/governance/recommendations/governing-agents/) |
+| SRC-1033 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Don't Disturb Me: bot との対話(Wessel ら)](https://arxiv.org/pdf/2103.13950) |
+| SRC-1034 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [ITIL 4 Change enablement の解説(AWS Well-Architected)](https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html) |
 
 ### 除外した出典(却下は成果)
 

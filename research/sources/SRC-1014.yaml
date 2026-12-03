@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1014
+status: included
+excludeReason: null
+title: "Measuring developer productivity(Part 1、Beck・Orosz)"
+url: https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity
+canonicalUrl: https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity
+ids:
+  arxiv: null
+  doi: null
+publisher: "Pragmatic Engineer"
+authors: []
+orgType: individual
+region: global
+lang: en
+sourceType: individual
+published: "2023"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "McKinsey の提案は出力・労力に偏り、行動を歪めうる、という意見。"
+claims: []
+verification:
+  status: partial
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: medium
+reviewBy: 2027-06

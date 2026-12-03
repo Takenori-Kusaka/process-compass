@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1020
+status: included
+excludeReason: null
+title: "ISO/IEC 33020:2019"
+url: https://www.iso.org/standard/78526.html
+canonicalUrl: https://www.iso.org/standard/78526.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "ISO/IEC"
+authors: []
+orgType: standards-body
+region: global
+lang: en
+sourceType: standard
+published: "2019"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: abstract
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "プロセス測定の枠組み(能力水準)。概要のみ。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "抄録・概要・書誌だけを見た。本文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1034
+status: included
+excludeReason: null
+title: "ITIL 4 Change enablement の解説(AWS Well-Architected)"
+url: https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html
+canonicalUrl: https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "AWS"
+authors: []
+orgType: vendor
+region: global
+lang: en
+sourceType: vendor-official
+published: "unknown"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: snippet
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/02-external-oversight.md)"
+derivedFrom: []
+selfReported: true
+themes:
+  - TH06
+events: []
+summary: "標準・通常・緊急の変更。承認者は人・チーム・自動規則(検索要約による二次の解説)。"
+claims: []
+verification:
+  status: unverified
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06

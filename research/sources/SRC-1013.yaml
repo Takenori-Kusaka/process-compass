@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1013
+status: included
+excludeReason: null
+title: "Don't Compare Team Velocities(Mountain Goat Software)"
+url: https://www.mountaingoatsoftware.com/agile/agile-leadership/dont-compare-team-velocities
+canonicalUrl: https://www.mountaingoatsoftware.com/agile/agile-leadership/dont-compare-team-velocities
+ids:
+  arxiv: null
+  doi: null
+publisher: "Mountain Goat Software"
+authors: []
+orgType: consultancy
+region: global
+lang: en
+sourceType: individual
+published: "2026-07-29"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "目標化と順位づけを戒める。2026-07-29 は頁の更新日。執筆者・公開日は頁から不明。"
+claims: []
+verification:
+  status: partial
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: medium
+reviewBy: 2027-06

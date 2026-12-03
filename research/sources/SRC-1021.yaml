@@ -1,0 +1,41 @@
+schemaVersion: 0
+id: SRC-1021
+status: included
+excludeReason: null
+title: "ソフトウェア開発分析データ集 2022(IPA)"
+url: https://www.ipa.go.jp/digital/software-survey/metrics/metrics2022.html
+canonicalUrl: https://www.ipa.go.jp/digital/software-survey/metrics/metrics2022.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "IPA"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: "2022"
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: section
+foundBy:
+  cluster: I474
+  query: "#474 束 D17: 計測と人の判断の調整の設計(research/474-deliberation/d17/01-external-metrics.md)"
+derivedFrom: []
+selfReported: false
+themes:
+  - TH06
+events: []
+summary: "5,546 件。生産性・信頼性の低下を示す。発行終了。"
+claims: []
+verification:
+  status: partial
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "開いて頁を読んだ(頁の一部に基づく)。全文は読んでいない。調査メモ記載の「開いたか」の区別をそのまま写した"
+volatility: slow
+reviewBy: 2027-06
