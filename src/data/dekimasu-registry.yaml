@@ -145,11 +145,6 @@ entries:
     class: criterion
     basis: ai-blind
     text: エージェントが本番環境の資源へ到達できる
-  - id: K-050
-    page: phase4-process-design/exception-escalation
-    class: criterion
-    basis: ai-blind
-    text: 残る予算と期間でステージのゴール(当該ステージの確約範囲 SC-M の完了)に到達できる
   - id: K-051
     page: phase4-process-design/exception-escalation
     class: criterion

@@ -175,7 +175,7 @@ targets:
     kind: template-file
     path: scripts/gate/judgement-records.mjs
     checker: aggregate-evidence
-    description: 必達基準2 の継続・保留の通算の回数(IMPL-0667)、案件に関与していない者による点検の経過(IMPL-0622)、暫定任命の期間中の判定の併記(IMPL-0638)を、判定記録と D-0 から算出する純関数。集約が呼び、test-aggregate-records.mjs が試験する
+    description: 暫定任命の期間中の判定の併記(IMPL-0638)を、判定記録と D-0 から算出する純関数。集約が呼び、test-aggregate-records.mjs が試験する
 
   - id: decision-recheck
     name: 判断記録の再検査
@@ -411,11 +411,6 @@ targets:
     path: docs/vendor-estimates/
     description: 第8章 軸D の受注側の行。顧客へ示した見積りを版ごとに残し書き換えない記録の置き場。受注側の社内の記録であり、準拠テンプレートに置き場は無い(2026-11-04 確認。Issue #414)
 
-  - id: budget-escalation
-    name: 予算の自動的な上程の置き場(予定・採用者)
-    kind: planned
-    path: scripts/budget/escalation.mjs
-    description: 第7章 7.7.4 の自動的な上程。7.7.2 の指標を期ごとに測り、記録した閾値の超過を検知した時点で B-2 または B-1 への判定要求を起票する仕組みの置き場。予算の消化はリポジトリの外の記録に依るため、採用者が実装する(ADR-0096)。準拠テンプレートに実装は無い(2026-11-04 確認。Issue #419)
 
   - id: seeded-error-isolation
     name: 欠陥注入の隔離(第1層・第2層)の置き場(予定)

@@ -226,7 +226,7 @@ const OLD = daysAgo(400);
     check('AI の層: 条件2〜5 の確認(AI維持管理者の確認・席の責任者の承認・四半期内)があれば数える', typeof r.ev.assurance.detection.ai === 'object' && r.ev.assurance.detection.ai.detected === 6, JSON.stringify(r.ev.assurance.detection.ai));
     reset();
   }
-  fixes(['標準 7.7.8', 'ADR-0092 決定2']);
+  fixes(['ADR-0092 決定2']);
   // ============================================================ 8. SG の判定記録の AI の利用の評価(IMPL-0068。Q11)
   // ADR-0092 決定2(2026-11-04): 評価の節は 7 欄になった。入力の判定記録に「上積みとして示した品質の活動」を足す(期待値は変えない)
   const d0v = JSON.parse(read('process.config.json')).d0Version;
