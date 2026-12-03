@@ -992,6 +992,8 @@ forms:
         template: 適用範囲の組織単位
       - standard: 保証の相手
         template: 保証の相手
+      - standard: 記名の記録の所在
+        template: 記名の記録の所在
       - standard: 記名者の権限
         template: 記名者の権限
       - standard: 連署

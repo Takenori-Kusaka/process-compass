@@ -51,6 +51,30 @@ const OLD = daysAgo(400);
   check('連署者と連署日があれば有効', p.valid, JSON.stringify(p.problems));
   p = mod.readPolicy(cfg, { text: POLICY({ power: '連署者: Claude', cosign: 'Claude 2026-09-02' }), today: TODAY });
   check('連署に AI の名義 → 無効', !p.valid && p.problems.some((x) => x.startsWith('連署') && /AI/.test(x)), JSON.stringify(p.problems));
+  // 新しい様式(記名と連署は記録の所在だけ。記名者は構成の governance.qaPolicySigner の登録から読む)。旧い様式の場面(上)は、登録が無い間の読みとして残す。
+  // 守る決定: ADR-0057 決定9(記名者はトップマネジメント。AI の名義を受け付けない。事業決裁者と同一なら項目1 に出す)。連署者の AI の名義は、新しい様式では機械が見分けられない(記録の所在だけ)ため、
+  // 「無効」でなく「確かめていない」へ出す(cosignUnchecked)ことを固定する
+  fixes(['ADR-0057 決定9']);
+  {
+    const NEWFORM = (o = {}) => POLICY(o).replace(/^\| 記名\(記名者\) \|.*\n\| 記名日 \|.*\n/m, '| 記名の記録の所在 | 決裁システム QA-1(対象の版 v1.2) |\n');
+    const reg = (id, extraPeople = []) => ({ ...cfg, people: [...(cfg.people ?? []), ...extraPeople], governance: { ...(cfg.governance ?? {}), qaPolicySigner: id } });
+    const bizSeatPerson = cfg.people.find((x) => x.name === NAMES[1]);
+    const nonBiz = cfg.people.find((x) => x.name !== NAMES[1]);
+    p = mod.readPolicy(reg(nonBiz.id), { text: NEWFORM(), today: TODAY });
+    check('新しい様式: 事業決裁者でない名簿の人を登録 → 有効。文書に氏名・日付は無い', p.valid && p.format === 'new' && p.signer === nonBiz.id && !p.signerIsBizApprover, JSON.stringify(p.problems));
+    p = mod.readPolicy(cfg, { text: NEWFORM(), today: TODAY });
+    check('新しい様式: 登録が無い → 無効(記名者を読めない)', !p.valid && p.problems.some((x) => /体制から読めません/.test(x)), JSON.stringify(p.problems));
+    p = mod.readPolicy(reg('ai-x', [{ id: 'ai-x', name: 'Claude', accounts: [] }]), { text: NEWFORM(), today: TODAY });
+    check('新しい様式: 記名者の登録が AI の名義 → 無効', !p.valid && p.problems.some((x) => /AI/.test(x)), JSON.stringify(p.problems));
+    p = mod.readPolicy(reg(bizSeatPerson.id), { text: NEWFORM(), today: TODAY });
+    check('新しい様式: 登録された記名者 = 事業決裁者 → 有効のまま同一を出す(項目1 の逸脱の入力)', p.valid && p.signerIsBizApprover === true, JSON.stringify(p.problems));
+    p = mod.readPolicy(reg(nonBiz.id), { text: NEWFORM({ power: '連署(事業部長)', cosign: '決裁システム QA-2' }), today: TODAY });
+    check('新しい様式: 権限を連署で補い、連署の所在があれば有効。連署者の名義は確かめていない側へ出す', p.valid && p.cosignUnchecked === true, JSON.stringify(p.problems));
+    p = mod.readPolicy(reg(nonBiz.id), { text: NEWFORM({ power: '連署(事業部長)', cosign: 'Claude' }), today: TODAY });
+    check('新しい様式: 連署の記入が AI の名義でも機械は見分けられない(有効のまま確かめていない側へ。旧い様式の「連署に AI の名義 → 無効」より狭い)', p.valid && p.cosignUnchecked === true, JSON.stringify(p.problems));
+    p = mod.readPolicy(reg(nonBiz.id), { text: NEWFORM({ power: '連署(事業部長)', cosign: 'なし' }), today: TODAY });
+    check('新しい様式: 権限を連署で補うのに連署の所在が「なし」 → 無効', !p.valid && p.problems.some((x) => x.includes('連署')), JSON.stringify(p.problems));
+  }
   p = mod.readPolicy(cfg, { text: POLICY().replace('| 適用範囲の組織単位 | 開発部 |\n', ''), today: TODAY });
   check('適用範囲の組織単位が無い → 無効', !p.valid && p.problems.some((x) => x.includes('適用範囲の組織単位')), JSON.stringify(p.problems));
   // 記名者が事業決裁者の席の責任者と同一 → 項目1 に表示(無効にはしない)
