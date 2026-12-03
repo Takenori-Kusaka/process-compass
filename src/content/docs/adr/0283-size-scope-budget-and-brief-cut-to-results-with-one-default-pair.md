@@ -90,7 +90,7 @@ sidebar:
 ### 6. 変えないもの
 
 - 承認の記録の数え方(束 D13 の場所 4)は変えない。所有者の回答による
-- 出荷の前の人の確認([ADR-0275](/process-compass/adr/0275-ai-review-may-replace-prior-human-review-when-quality-is-secured-and-release-is-confirmed-by-people/) 決定1)、人が必ず決める範囲([ADR-0277](/process-compass/adr/0277-ai-review-intake-range-written-by-team-in-prep-document-with-sampling-audit/))、安全の定め(附属書F、第8章 軸E)は動かさない
+- 出荷の前の人の確認([ADR-0275](/process-compass/adr/0275-medium-change-review-moved-to-before-shipping/) 決定1)、人が必ず決める範囲([ADR-0277](/process-compass/adr/0277-ai-review-intake-range-written-by-team-in-prep-document-with-sampling-audit/))、安全の定め(附属書F、第8章 軸E)は動かさない
 - 「確約範囲」の語が、計画の層とコードの場所の両方に使われていることは、意味を変えずに残した
 
 ## 検討した選択肢
