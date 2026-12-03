@@ -45,7 +45,7 @@ graph LR
 | なぜ自社か | 組織の既存の企画書・稟議の資料 |
 | いくらかかるか | 組織の予算の資料 |
 | いつ何が確かめられるか | 組織の既存の企画書・稟議の資料 |
-| 効果の幅 | 組織の既存の企画書・稟議の資料 |
+| 効果の幅 | 組織の既存の企画書・稟議の資料。参考として、成果の提示で得た自社の実測([第7章 7.7](/process-compass/phase4-process-design/exception-escalation/)) |
 | 止める条件 | 企画承認の資料の止める条件([第7章 7.7](/process-compass/phase4-process-design/exception-escalation/)) |
 | 誰が決めるか | [D-0](/process-compass/phase4-process-design/deliverable-templates/) 表1 決定の権限 |
 

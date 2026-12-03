@@ -136,6 +136,8 @@ sidebar:
 | 判定の健全性 | ゲートの滞留時間、差し戻し率 |
 | 理解の維持 | 対象機能の理解保持者数([第2章 2.9](/process-compass/phase4-process-design/lifecycle/)) |
 
+この 4 組は、「導入の前と比べて良くなったか。悪くなっていないか」を見る見方の例です([計測](/process-compass/phase6-operation/metrics/)の頁の問い)。
+
 **自己申告による生産性の変化を成果指標にしないことを勧めます**。実測と自己評価の間に大きな乖離を示した測定例があります。
 
 ### TG-1 増分展開の可否
@@ -186,7 +188,7 @@ sidebar:
 | 規程への反映 | 品質マネジメントの規程体系へ組み込む。所管部門の承認を得る |
 | 基準の不充足の扱い | [第7章](/process-compass/phase4-process-design/exception-escalation/)の例外承認手続に統合する |
 | 教育 | 新規参加者への教育を定常の手続にする |
-| 測定 | 指標の取得を自動化し、[フェーズ6](/process-compass/phase6-operation/metrics/)の運用へ移す |
+| 測定 | 指標の取得を、[フェーズ6の計測](/process-compass/phase6-operation/metrics/)の問いに合わせて、会社が決めた形で続ける |
 
 ### TG-3 支援組織の撤退可否
 

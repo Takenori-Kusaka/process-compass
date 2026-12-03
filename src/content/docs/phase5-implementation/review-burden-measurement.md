@@ -148,4 +148,4 @@ graph LR
 - [第4章 ゲートと判定基準](/process-compass/phase4-process-design/gate-criteria/) — 分割基準
 - [レビューパッケージ](/process-compass/phase5-implementation/review-package/) — 判定資料の構成
 - [事前レビューの自動化](/process-compass/phase5-implementation/pre-review-automation/) — 機械的な確認の実装
-- [フェーズ6 指標](/process-compass/phase6-operation/metrics/) — 定常運用における指標の取得
+- [フェーズ6 計測](/process-compass/phase6-operation/metrics/) — 問いと見方。「人の確認は効いているか」「どこで待ちが生じているか」の問いで、確認の負荷の偏りと待ちを見る

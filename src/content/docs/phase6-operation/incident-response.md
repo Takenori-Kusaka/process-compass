@@ -129,4 +129,4 @@ graph LR
 - 本フローを実行できる状態は、[開発避難訓練](/process-compass/phase6-operation/incident-drill/)で定期的に確かめる
 - 事象の症状から手順を引く場合は[こんなときどうする](/process-compass/phase6-operation/what-to-do-when/)参照
 - U3・U4 の事象(原因の欠陥が Sev1・Sev2 のものを除く)は[運用作業カタログ](/process-compass/phase6-operation/operations-catalog/)の週次棚卸しでまとめて処理する
-- インシデント件数・MTTR(平均復旧時間)は[運用メトリクス](/process-compass/phase6-operation/metrics/)で追跡する
+- インシデント件数・MTTR(平均復旧時間)は[計測](/process-compass/phase6-operation/metrics/)の頁の問いに当たる数字として追跡する

@@ -1,6 +1,6 @@
 ---
 title: フェーズ6 概要 — プロセス運用
-description: 導入後の定常運用(作業カタログ・インシデント対応・負債返却・改善サイクル・メトリクス)の一覧と読み方
+description: 導入後の定常運用(作業カタログ・インシデント対応・負債返却・改善サイクル・計測)の一覧と読み方
 sidebar:
   order: 1
 ---
@@ -20,7 +20,7 @@ graph LR
   IR --> WB["学びの書き戻し<br>(恒久層へ)"]
   DP --> WB
   DR --> IC["改善サイクル<br>(プロセス自体の適応)"]
-  M["運用メトリクス<br>(19指標・自動集計)"] --> IC
+  M["計測<br>(問いと測り方の例)"] --> IC
 ```
 
 | ページ | 内容 | 対応する参照モデルの作業 |
@@ -32,13 +32,13 @@ graph LR
 | [開発避難訓練](/process-compass/phase6-operation/incident-drill/) | 演習の6類型・inject 設計・評価・改善の追跡 | 監視・インシデント対応 |
 | [負債返却サイクル](/process-compass/phase6-operation/debt-payback/) | トリアージ基準と返却枠の運用 | 負債返却サイクル |
 | [改善サイクル](/process-compass/phase6-operation/improvement-cycle/) | プロセス自体の検査と適応の回し方 | プロセスの振り返り |
-| [運用メトリクス](/process-compass/phase6-operation/metrics/) | 19指標の算出方法と警戒サイン | プロセスの振り返りの入力 |
+| [計測](/process-compass/phase6-operation/metrics/) | 問いと、推奨する見方、測り方の例、数字が歪むときの見分け方 | プロセスの振り返りの入力 |
 | [プロセス内部監査](/process-compass/phase6-operation/process-audit/) | 規程どおりに運用されているかの定期確認 | プロセスの振り返りの入力 |
 
 ## 運用が失敗する典型パターン
 
 - 負債を「記録だけ」して返さない(台帳が墓場になる)→ [返却枠の計画組み込み](/process-compass/phase6-operation/debt-payback/)で防ぐ
 - インシデントの学びが個人の記憶に留まる → [ポストモーテムの書き戻し](/process-compass/phase6-operation/incident-response/)を様式で強制する
-- 指標を「測っているが何も変えない」→ [改善サイクル](/process-compass/phase6-operation/improvement-cycle/)で警戒サインと打ち手を接続する
+- 指標を「測っているが何も変えない」→ [改善サイクル](/process-compass/phase6-operation/improvement-cycle/)で、見た数字と打ち手を接続する
 - 手順を整えたが、いざというときに誰も読めない → [こんなときどうする](/process-compass/phase6-operation/what-to-do-when/)で逆引きにし、[開発避難訓練](/process-compass/phase6-operation/incident-drill/)で引く練習をする
 - リスクを一覧にしたが、対応する規定と結び付いていない → [リスクカタログ](/process-compass/phase6-operation/risk-catalog/)の受け止めの列で空欄を可視化する

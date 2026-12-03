@@ -112,7 +112,7 @@ graph TD
 | 企画 | 予算の承認の遅延による着手の遅れ | 時間・カネ | 事業決裁者 | 受け止めなし(組織の決裁規程に基づく) |
 | 開発 | 優先順位の誤りによる資源配分の失敗 | ヒト・カネ・時間 | 価値責任者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | リリース | 合意の不足によるリリース可否の混乱 | 時間 | 事業決裁者 | [第7章 エスカレーション](/process-compass/phase4-process-design/exception-escalation/)の発火条件 |
-| 継続運用 | 指標の設定の誤りによる誤った判断の継続 | カネ・時間 | 価値責任者 | [運用メトリクス](/process-compass/phase6-operation/metrics/)の警戒サイン、[前提の監視](/process-compass/adr/0018-assumption-ledger/) |
+| 継続運用 | 指標の設定の誤りによる誤った判断の継続 | カネ・時間 | 価値責任者 | [計測](/process-compass/phase6-operation/metrics/)の頁の「数字が歪むとき」、[前提の監視](/process-compass/adr/0018-assumption-ledger/) |
 
 ### ガバナンス・コンプライアンス
 
@@ -239,4 +239,4 @@ graph TD
 - [開発避難訓練](/process-compass/phase6-operation/incident-drill/) — 本カタログを題材にした演習
 - [プロセス内部監査](/process-compass/phase6-operation/process-audit/) — 観点8による網羅性の照合
 - [第7章 例外・エスカレーション](/process-compass/phase4-process-design/exception-escalation/) — 中止判断と滞留の措置
-- [運用メトリクス](/process-compass/phase6-operation/metrics/) — 顕在化の兆候を数値で捉える
+- [計測](/process-compass/phase6-operation/metrics/) — 顕在化の兆候を、問いと数字で捉える
