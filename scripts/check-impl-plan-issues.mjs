@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  countMarks,
   marksWithIssue,
   planIssueFindings,
   renderFindings,
@@ -110,14 +111,24 @@ function main() {
   }
 
   const marks = [];
+  let allMarks = 0;
   for (const file of walk(DOCS)) {
     const rel = path.relative(DOCS, file).split(path.sep).join('/');
     if (rel === LEDGER.split(path.sep).join('/')) continue; // 台帳は生成物
-    marks.push(...marksWithIssue(rel, readFileSync(file, 'utf8')));
+    const text = readFileSync(file, 'utf8');
+    allMarks += countMarks(text);
+    marks.push(...marksWithIssue(rel, text));
+  }
+  if (allMarks === 0) {
+    console.error('実装マークが 1 件も見つかりません(置き場か書式の誤りです)。検出できないため失敗とします');
+    return 2;
   }
   if (marks.length === 0) {
-    console.error('issue= を持つ実装マークが 1 件も見つかりません(置き場か書式の誤りです)。検出できないため失敗とします');
-    return 2;
+    // 実装マークは読めていて、issue= を持つものが無い。計画の Issue に結ぶ予定のマークが残っていない正常な状態
+    console.log(`issue= を持つ実装マークは 0 件です(実装マークは ${allMarks} 件を読みました)。閉じた Issue に結ぶ予定のマークはありません`);
+    const emit0 = argValue('--emit');
+    if (emit0) writeFileSync(emit0, JSON.stringify([], null, 2));
+    return 0;
   }
   const issueArg = argValue('--issue');
   if (issueArg) {

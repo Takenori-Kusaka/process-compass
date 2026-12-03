@@ -210,6 +210,19 @@ test('マークが 1 件も見つからなければ exit=2(置き場や書式の
   assert.equal(run(['--issue', '1'], EMPTY).code, 2);
 });
 
+test('実装マークは読めていて issue= を持つものが 0 件なら exit=0(予定のマークが残っていない正常な状態。置き場の誤りとは分ける)', () => {
+  const NOISSUE = path.join(FIX, 'noissue');
+  mkdirSync(NOISSUE);
+  // issue= を持つマークの行から issue= だけを落とした文書(マークの書式はそのまま)
+  writeFileSync(path.join(NOISSUE, 'a.md'), DOC.replace(/\s+issue=\d+/g, ''));
+  const emit = path.join(FIX, 'noissue-findings.json');
+  const r = run(['--closed-from', path.join(FIX, 'closed.txt'), '--emit', emit], NOISSUE);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /issue= を持つ実装マークは 0 件/);
+  assert.deepEqual(JSON.parse(readFileSync(emit, 'utf8')), []);
+  assert.equal(run(['--issue', '1'], NOISSUE).code, 0);
+});
+
 test('ghStateOf: HTTP 404 だけを実在しないとし、ほかの失敗は例外にする', () => {
   const fail = (stderr) => () => {
     const e = new Error('x');

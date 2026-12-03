@@ -173,3 +173,11 @@ export function issueRefProblem(issue, index) {
   if (e.kind !== 'issue') return `issue=${issue} は Issue ではなくプルリクエストです。計画の担い手は Issue を名指します`;
   return null;
 }
+
+/** 実装マークの数(issue= の有無に依らない)。置き場・書式の誤りと、issue= が 0 件の正常とを分けるために数える。 */
+export function countMarks(text) {
+  const { masked } = maskFences(text.split(/\r?\n/));
+  let n = 0;
+  for (const line of masked) if (MARK_RE.exec(line)) n++;
+  return n;
+}
