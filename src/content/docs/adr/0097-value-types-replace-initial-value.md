@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-04)。次の決定を補います。
 
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 2)。置き換える範囲は ADR-0284 の冒頭の表による。
+
 一部置き換え(→ [ADR-0224](/process-compass/adr/0224-g5-mutation-and-regulatory-stages-required-for-safety-and-regulated/)の決定13): 決定1 の値の型の表の「附属書F の R1〜R3 の列」のうち、ミューテーション試験の R1・R2 の欄を、既定値から外しました(附属書H H.1 の規定による。2026-11-19)。本文は書き換えていません。
 
 一部置き換え(→ [ADR-0273](/process-compass/adr/0273-detection-values-set-by-adopter-and-undefined-or-post-incident-warns-only/)の決定1・決定4、2026-11-28。本文は書き換えていません): 決定2 の表の行 60(検知の値)と行 61(レビューの規模の上限・SLA・同時保有数)のうち、次の 5 つの値は、既定値から「組織が定める値」へ改めました。参考の値は置きません。最小標本数、観測の窓、同時保有の上限、事後の抜き取りの件数、手戻り率の基準値です。採らなかった案「すべての値を組織が定める値にする」は、この範囲で覆ります。範囲の外の値の型は変えません。

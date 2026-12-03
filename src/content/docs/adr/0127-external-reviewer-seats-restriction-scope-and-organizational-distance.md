@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-12)。次の決定を補います。採用済みの ADR の本文は書き換えていません。
 
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 1)。置き換える範囲は ADR-0284 の冒頭の表による。
+
 準拠テンプレートの変更(`scripts/gate/**`・`.claude/**`・`.github/workflows/**`。強制層)は、AI維持管理者の承認待ちです。承認者と承認日は未記入です。
 
 | 対象 | 本 ADR との関係 |
@@ -23,6 +25,8 @@ sidebar:
 | 第6章 テンプレ0 D-0 表1(第3章 3.8.3 の決定者を1名に定める原則) | 受託・委託の席の責任者の任免に限り、組織ごとに決定者を置く形へ改める(決定8) |
 
 一部置き換え(→ [ADR-0161](/process-compass/adr/0161-seeded-error-blinding-by-separating-surfaces-and-counting-misses-by-scope/) 決定5): 決定5 のうち、制限の記録の対象の人(`restriction.person`)を全ての発動で必須にする部分を置き換えます。範囲で数える読みは維持します(2026-11-17)。
+
+補う(→ [ADR-0285](/process-compass/adr/0285-shipping-defined-as-reaching-users-separate-from-deployment/) の決定6): 決定6 の「リリースの権限」に、本番へ入っている変更を利用者へ届くようにする操作の権限を含めました(2026-12-03)。
 
 ## コンテキスト
 

@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-12)。次の決定を補います。採用済みの ADR の本文は書き換えていません。
 
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 6)。置き換える範囲は ADR-0284 の冒頭の表による。
+
 準拠テンプレートの変更(`scripts/gate/**`・`.claude/**`・`.github/workflows/**`。強制層)は、AI維持管理者の承認待ちです。承認者と承認日は未記入です。
 
 | 対象 | 本 ADR との関係 |

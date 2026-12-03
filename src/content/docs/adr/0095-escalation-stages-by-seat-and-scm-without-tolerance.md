@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-04)。次の決定を補います。
 
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 2)。置き換える範囲は ADR-0284 の冒頭の表による。
+
 | 対象の決定 | 本 ADR との関係 |
 | --- | --- |
 | [ADR-0019](/process-compass/adr/0019-scope-commitment-three-layers/)(スコープの 3 層。SC-M の変更は SG または 7.6) | 置き換えず、補う。7.6 の経路で SC-M を動かすときの判定する者と、変動の測り方を定める |

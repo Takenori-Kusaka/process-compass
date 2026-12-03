@@ -83,3 +83,13 @@ exempt:
   - page: phase4-process-design/safety-verification
     heading: CI への組み込み
     reason: 地の文の限定(附属書F の適用の判定が「はい」の案件と CL3 の案件)は、同じ段落の規範の文の中に書いてあり、限定と規範が分かれていない。節の表(実行範囲・判定・対象・記録)は案件を限らない方針であり、見出しへ併記すると表の適用範囲を誤る(束 B22)
+
+  # --- 出荷の定義(#469 / ADR-0285)による新規検出分 ---
+
+  - page: phase4-process-design/gate-criteria
+    heading: 判定記録と配備の順序
+    reason: 地の文に見える限定(安全重要度 CL1 以上・規制業の案件では、すべての配備が出荷)は、規範の文と同じ段落の中に書いている。節全体に掛かる限定ではなく、定義と不変条件の行の中の限定と同じ形である(scope-marking 規則2)
+
+  - page: phase4-process-design/roles-responsibilities
+    heading: 引き渡しの場面と、次に動く席
+    reason: 地の文に見える限定は、規範の箇条の同じ行の中の括弧(出荷の定義による。CL1 以上・規制業ではすべての変更)と、実装マークの注記の中にある。節全体に掛かる限定ではない(scope-marking 規則2)

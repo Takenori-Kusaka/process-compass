@@ -22,6 +22,8 @@ sidebar:
 | [ADR-0272](/process-compass/adr/0272-delegation-path-passable-without-halting-until-evidence-is-ready/) | 関連。同時保有数の扱いは 0272 決定6 |
 | [ADR-0273](/process-compass/adr/0273-detection-values-set-by-adopter-and-undefined-or-post-incident-warns-only/) | 関連。値の扱いと事故の後の警告 |
 
+補う(→ [ADR-0285](/process-compass/adr/0285-shipping-defined-as-reaching-users-separate-from-deployment/) の決定2): 決定1(どの行にも掛かる記名)の語を「出荷の人の記名」へ追従させました(2026-12-03)。
+
 ## コンテキスト
 
 - [#466](https://github.com/Takenori-Kusaka/process-compass/issues/466): 人がボトルネックになる既定の構成への所有者の懸念。第5章 5.4.2 は「2026-08-05 時点のベースラインは L1 です」と書き、L1 は変更ごとに人が確認する。準拠テンプレートは S1 でも全 PR に承認 1 名を求め、標準の表(S1 の非コアの R2 は作成者本人の確認)より厳しかった

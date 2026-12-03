@@ -2044,6 +2044,7 @@ sections:
       - IMPL-1075
       - IMPL-1076
       - IMPL-1077
+      - IMPL-1111
     rows:
       当たる変更1:
         status: marked
@@ -2579,7 +2580,7 @@ sections:
         status: marked
         ids:
           - IMPL-0689
-    note: 不変条件1・3・4は IMPL-0689(降りている。不変条件3の外部との契約を含む。IMPL-0019・IMPL-0097 とも重なる)、不変条件2の本番反映の承認の記名は IMPL-0593(降りていない。IMPL-0251 が取り消せない操作の側を追う)
+    note: 不変条件1・3・4は IMPL-0689(降りている。不変条件3の外部との契約を含む。IMPL-0019・IMPL-0097 とも重なる)、不変条件2の出荷の承認の記名は IMPL-0593(降りていない。IMPL-0251 が取り消せない操作の側を追う)
   - key: phase4-process-design/human-ai-boundary#5.4 AI自律レベル > 5.4.4 リスク区分による上限
     status: marked
     ids:
@@ -2693,6 +2694,7 @@ sections:
     ids:
       - IMPL-0024
       - IMPL-0251
+      - IMPL-1112
       - IMPL-0398
       - IMPL-1050
       - IMPL-1051
@@ -3400,7 +3402,7 @@ sections:
   - key: phase4-process-design/overview#1.4 用語の定義
     status: none
     category: explanation
-    reason: 用語の定義の表。会議体の範囲(チームが自ら開く会合は会議体に当たらない)を定義で閉じた。要求事項を持たない
+    reason: 用語の定義の表。会議体の範囲(チームが自ら開く会合は会議体に当たらない)を定義で閉じた。要求事項を持たない。出荷の定義のみなし(配備した時点で動く変更・CL1 以上と規制業)は、使う条項(第4章 G-6・G-8、第5章 5.4.3・5.5.1、第3章)のマークが追う
     issue: 298
   - key: phase4-process-design/overview#1.5 本標準の構成
     status: none
@@ -4152,6 +4154,7 @@ sections:
     ids:
       - IMPL-0695
       - IMPL-0696
+      - IMPL-1113
     location:
       - phase4-process-design/roles-responsibilities#3.8 決裁権限マトリクス > 3.8.1 リスク区分 > 区分の下限と確定者
     note: リスク区分の3区分の表と、AI に草案を作成させてよいことは説明と許容の文。区分の下限の規則・R1・R2 の確定・自己記載の件数の表示は下位の節(区分の下限と確定者)のマーク(IMPL-0062・0391・0697・0698)が追う
