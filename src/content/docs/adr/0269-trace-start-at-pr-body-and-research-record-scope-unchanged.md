@@ -23,6 +23,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0280](/process-compass/adr/0280-checks-in-three-kinds-and-failure-table-in-three-columns/) の決定4): 決定1 のうち、H.3 の 2 行を分けた理由(止め方の区分が違う)を置き換えました。2 行を保つ理由は、従来の担保と、残す記録が違うことです(2026-12-02)。
 
+一部置き換え(→ [ADR-0288](/process-compass/adr/0288-template-trim-tools-left-out-and-five-provisions-left-to-adopters/) の決定4)。置き換えられるのは、決定3 の末尾(運ぶ手段は束 D1 で決める)と、影響の節の IMPL-1061 の降ろしと #457 を閉じる条件の文です。5.8.2 の読みと、取り込みの後に引けない部分を降りていない規定として表示し続けることは残ります。範囲は ADR-0288 の冒頭の表による。
+
 ## コンテキスト
 
 - [#457](https://github.com/Takenori-Kusaka/process-compass/issues/457): 所有者の意見(2026-11-27。決定ではなく審議の入力)。チケットのように、目的・ゴール・調査・ステップ・インプット・結果を追えること。すべての記録を取るのではないこと

@@ -784,7 +784,7 @@ flowchart LR
 
 <!-- impl IMPL-1095 target=evidence-aggregation state=undelivered check=manual plan=adopter decision=ADR-0278 note="適合の主張と逸脱を伴う適合の主張に、範囲の節ごとの表示(満たす・省略・逸脱)を記録の識別までの所在つきで併記すること。中身を人が確かめていない節を含む主張に「機械で確かめた範囲で」と添えること。証跡の所在は採用者の記録の置き場に依り、実装の例の出力だけでは書けないので、採用者が自ら用意する。確かめる者: 適合の主張を述べる者" -->
 
-<!-- impl IMPL-1096 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-edition-end.mjs note="適用の表明に併記する行へ、未達のゲートの名と、記録の欠落の一覧の所在(内側の品質レポートの「欠落」の節)を出すこと。集約が claim.statementFacts と品質レポートの行で出す。表明の文そのものは表明する者が書く(manual)。確かめる者: 適用の表明を述べる者" -->
+<!-- impl IMPL-1096 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-edition-end.mjs note="適用の表明に併記する行へ、未達のゲートの名と、記録の欠落の一覧の所在(内側の品質レポートの「欠落」の節)を出すこと。集約が claim.statementFacts と品質レポートの行で出す。表明の文そのものは表明する者が書く(manual)。見本へ降ろす予定を外した ADR-0284 決定6 の部分は、ADR-0288 決定5 が置き換えた。確かめる者: 適用の表明を述べる者" -->
 
 :::caution[暫定 EV-0270 / 見直し 2027-05]
 **対象**: 第7章の例外承認を逸脱とせず、主張の名を分けずに件数の併記で開示させ、併記の無いものを本標準に基づく表明・主張として扱わない定め。数え方、独立した人の確認を経ない出荷だけを別に数える分け方、件数・期限・再承認に上限を課さない判断、7.10 と 7.3.2 を含めない判断。

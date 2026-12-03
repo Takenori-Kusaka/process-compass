@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-12-03)。審議は軽です(束 D16 まとまり A。内部の調査、起案 3 本、反対の委員 1 本、議長の裁定、実装を見ていない別の文脈による独立の突合)。記録は `research/474-deliberation/d16/` にあります。裁定の正本は `20-ruling-a.md` で、§6(所有者の回答による改め)が §1〜§3 に優先します。所有者の回答の原文は `41-owner-answers.md` です。
 
+一部置き換え(→ [ADR-0288](/process-compass/adr/0288-template-trim-tools-left-out-and-five-provisions-left-to-adopters/) の決定5)。置き換えられるのは、決定6 のうち、IMPL-1096 を採用者が実装する表示へ移し、見本へ降ろす予定を外した部分です。IMPL-1045・0492 の部分は残ります。範囲は ADR-0288 の冒頭の表による。
+
 一部置き換え(→ [ADR-0286](/process-compass/adr/0286-measurement-as-questions-and-results-shown-to-management/) の決定9)。置き換えられるのは、決定8 の表の「引かないと決めたもの」のうち、3.9.4・7.6 の品質の側の 10%・IMPL-1017 です。IMPL-0833 と IMPL-0400 の行は残ります。範囲は ADR-0286 の冒頭の表による。
 
 次の決定を一部置き換えます。採用済みの ADR の本文は書き換えず、相手の ADR のステータスの節に、本 ADR への注記だけを足します。
