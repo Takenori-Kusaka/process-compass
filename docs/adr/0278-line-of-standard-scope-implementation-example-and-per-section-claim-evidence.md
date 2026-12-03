@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-29)。審議は軽です。確定の裁定は ADR-0200 決定1 を重の審議にかけるとしていました。調査で、決定1 が後の2つの決定と食い違ったまま誰も実行していないと分かったため、食い違いの解消として軽で扱いました(理由は `research/474-deliberation/46-stage1-ruling.md` §2。所有者へ報告します)。記録は `research/474-deliberation/` にあります。次の決定を置き換えます。
 
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 6)。置き換えられるのは、ADR-0278 の決定8 の、IMPL-1096 の予定の文です。範囲は ADR-0284 の冒頭の表による。
+
 | 置き換える対象 | 範囲 | 本 ADR の決定 |
 | --- | --- | --- |
 | [ADR-0068](/process-compass/adr/0068-start-of-application-and-conformance-claim/) 決定1 | 準拠テンプレートの構成の初期化を適用の開始に当てる2文(「準拠テンプレートでは、構成の初期化がこれに当たります。」と「準拠テンプレートでは、境は履歴の1コミットで決まり、後から動かせません。」) | 決定6 |

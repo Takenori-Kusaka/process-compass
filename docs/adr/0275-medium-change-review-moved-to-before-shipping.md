@@ -36,6 +36,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定11 の IMPL-1072 のマークを、対応する義務の文が無いため引きました(2026-12-02)。
 
+一部置き換え(→ [ADR-0285](/process-compass/adr/0285-shipping-defined-as-reaching-users-separate-from-deployment/) の決定4): 決定7(取り込みが本番を直接起動する構成では出荷の前の確認の形を使わない)を置き換えました。決定3 の理由4「作成者が単独で本番へ出せる経路は無い」も置き換えました。この構成でも、取り込んだ時点で出荷とならない変更だけは、条件つきで形を使えます。決定9 へは、取り込んだ時点で出荷となる変更の行を補いました(2026-12-03)。
+
 ## コンテキスト
 
 - [#466](https://github.com/Takenori-Kusaka/process-compass/issues/466): 人がボトルネックになる既定の構成への所有者の懸念。S2 の中くらいの変更(R2)は、作成者が確かめ、別の人が区分を確定し、さらに別の人が中身を読んで承認するまで取り込めなかった

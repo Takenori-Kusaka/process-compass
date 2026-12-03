@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-17)。一部置き換え: [ADR-0090](/process-compass/adr/0090-job-token-and-deploy-credential-binding/) の決定2 のうち、規定を満たさない構成を「未達」とする区分の語を、本 ADR の決定4 で置き換えます。2つの場合の分け方と、記録の3項目は維持します。[ADR-0133](/process-compass/adr/0133-no-conditions-or-compensating-measures-for-unlisted-deviations/) の決定1 の表の「プランに依る統制の扱いは #329 の裁定を待つ」と、決定8 の契機「#329 の裁定」に、本 ADR の決定7 が答えます。[ADR-0134](/process-compass/adr/0134-exception-approval-is-not-deviation-and-lapses-after-due-date/) の決定6(7.3 の対象は、判定基準と、条項が 7.3 を名指した事項に限る)に従い、本 ADR の決定5 で条項が 7.3 を名指します。ADR-0134 は置き換えません。[ADR-0123](/process-compass/adr/0123-default-branch-agnostic-push-trigger/) が範囲の外として申し送った経路に、本 ADR の決定8 が答えます。採用済みの ADR の本文は書き換えません。
 
+一部置き換え(→ [ADR-0285](/process-compass/adr/0285-shipping-defined-as-reaching-users-separate-from-deployment/) の決定3): 決定2「配備は G-8 の判定記録の後」は、出荷にならない配備については置き換えました。出荷は G-8 の判定記録の後に行い、出荷にならない配備は判定記録を待ちません。ADR-0036 の決定は保ちます(2026-12-03)。
+
 ## コンテキスト
 
 [#329](https://github.com/Takenori-Kusaka/process-compass/issues/329) は、G-8 の成立条件と配備の統制が、契約のプランと手動の起動に依ることを問いました。審議は重です。記録は `research/329-deliberation/` にあります。

@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-27)。審議は軽です。記録は `research/458-deliberation/` にあります。次の決定を一部置き換えます。
 
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 6)。置き換えられるのは、ADR-0265 の決定2・7 と、影響の IMPL-1045 の文のうち、試行前チェックリストの行を降ろす予定です。範囲は ADR-0284 の冒頭の表による。
+
 | 対象 | 本 ADR との関係 |
 | --- | --- |
 | [ADR-0116](/process-compass/adr/0116-sandbox-deadline-and-audit-sampling-in-normative-text/) 決定2 の試行前チェックリストの行の文 | 一部置き換え(決定2)。署名の意味の条項の置き換えを、行の文に含める。行の改めは束 D1(template と対) |

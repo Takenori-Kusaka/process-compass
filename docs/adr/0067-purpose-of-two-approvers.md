@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-10-13)。[ADR-0057](/process-compass/adr/0057-organizational-quality-assurance/)を置き換えません。同 ADR の補足が「既存の規定」として扱った2名という値に、目的の記録を足します。
 
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 1)。置き換えられるのは、ADR-0067 の決定2 の、7.9.2 の 2 名の目的の文です。範囲は ADR-0284 の冒頭の表による。
+
 「検討した選択肢」で先送りした「人数ではなく、組織上の距離で強さを上げる」は、[ADR-0088](/process-compass/adr/0088-organizational-distance-steps-and-cl1-stage-relaxation/)の決定1〜3 で扱いました。距離は人数を置き換えず、別の軸として足します。本 ADR の決定1〜5 は維持します。決定5 の帰結であるルールセット `safety` は、ADR-0088 の決定6 で記録しました(2026-10-24)。
 
 一部置き換え(→ [ADR-0161](/process-compass/adr/0161-seeded-error-blinding-by-separating-surfaces-and-counting-misses-by-scope/) 決定5): 決定2 の「検出能力の低下を検知された者の承認を単独では数えない」を、「検出能力の低下が測定された範囲で、承認を単独では数えない」へ置き換えます(2026-11-17)。
