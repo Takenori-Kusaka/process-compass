@@ -189,7 +189,7 @@ export function adopter(ws, { performer = true, riskFloor = true } = {}) {
   write('docs/quality-assurance-policy.md', POLICY({ cycle: { ...CYCLE, trainer: '品質保証部 課長(QA の候補)' } }));
   let brief = read('templates/06-project-brief.md');
   brief = m(brief, '| <価値仮説を支える事実> | <実在の顧客・利用者の観測 / 二次資料 / AI の生成物> | <ヒアリングの記録、利用の記録などの所在。観測でなければ「なし」> |', '| 点検担当者 5 名への聞き取り | 実在の顧客・利用者の観測 | docs/interviews.md |', '企画書の観点3 の裏づけ');
-  for (const k of ['想定する利用者・目的・利用状況・制約', 'この案件に掛かる外枠', 'AI の利用で期待する成果', 'AI を使わない場合との比較の基準値', 'AI の利用の拡大と停止の基準']) brief = m(brief, new RegExp(`^\\| ${k} \\| .*$`, 'm'), `| ${k} | 記入済み |`, `企画書の行「${k}」`);
+  for (const k of ['想定する利用者・目的・利用状況・制約', 'この案件に掛かる外枠', 'AI の利用で期待する成果', 'AI を使わない場合との比較の基準値']) brief = m(brief, new RegExp(`^\\| ${k} \\| .*$`, 'm'), `| ${k} | 記入済み |`, `企画書の行「${k}」`);
   brief = m(brief, /^\| 保証範囲と範囲外 \| .*$/m, '| 保証範囲と範囲外 | 点検の期限の計算と記録の削除 |', '企画書の行「保証範囲と範囲外」');
   brief = m(brief, /^\| 壊してはならない品質条件 \| .*$/m, '| 壊してはならない品質条件 | 下の表による |', '企画書の行「壊してはならない品質条件」');
   brief = m(brief, /^\| QC-01 \| .*$/m, '| QC-01 | 点検の期限は法定の間隔を超えない | 業務規則 |', '企画書の行「QC-01」');

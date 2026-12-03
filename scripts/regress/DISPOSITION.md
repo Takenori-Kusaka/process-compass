@@ -21,7 +21,7 @@
 | `fix288-tpl2/suite/s5-init-pr.mjs` | `suite/s5-init-pr.mjs` | #286。K64 |
 | `fix288-tpl2/suite/verify-n.mjs`(N7 を除く) | `suite/verify-n.mjs` | #286。§8 X-5 で節ごとに決定を足した: 標準 2.8・3.11.3・5.8.2・7.3・G-1・G-7、ADR-0018、ADR-0036 決定1・決定2、ADR-0054 決定9、ADR-0055 決定4、ADR-0078 決定1、K42・K60 |
 | `fix288-tpl2/suite/t288.mjs` | `suite/t288.mjs` | #288。ADR-0057 決定3・8・9・10・12(§8 X-5 で ADR-0057 の全体から改めた)、標準 3.4.3・3.12.11・7.11・G-1、K60 |
-| `fix288-tpl2/suite/t288b.mjs` と `fix288-tpl2/probe-policy.mjs` | `suite/t288b.mjs`、`fixtures/probe-policy.mjs` | #288。ADR-0057 決定9・12、ADR-0054 決定5・9(§8 X-5 で改めた)、標準 3.4.2・3.4.3・3.8.1・3.12.11・7.7.8・7.11・G-1・G-7 |
+| `fix288-tpl2/suite/t288b.mjs` と `fix288-tpl2/probe-policy.mjs` | `suite/t288b.mjs`、`fixtures/probe-policy.mjs` | #288。ADR-0057 決定9・12、ADR-0054 決定5・9(§8 X-5 で改めた)、標準 3.4.2・3.4.3・3.8.1・3.12.11・7.11・G-1・G-7 |
 | `fix288-tpl2/suite/trial.mjs` | `suite/trial.mjs` | #288。ADR-0057 決定9・11・12(§8 X-5 で改めた)、標準 5.6.2 |
 | `fix288-tpl2/suite/lib288.mjs` | `suite/lib288.mjs` | (補助) |
 | `302-310/implC/tpl2-new/suite/lib.mjs`(組C の版) | `suite/lib.mjs` | (補助。場面の記録・fixes・落ちることを期待する印・拒否の理由の照合を足した) |
