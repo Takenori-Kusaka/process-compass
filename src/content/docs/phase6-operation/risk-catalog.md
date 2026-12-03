@@ -88,7 +88,7 @@ graph TD
 | 開発 | 成熟していない技術の採用による停滞 | 時間・モノ | 技術判断者 | ADR による選択肢の比較 |
 | 開発 | テスト設計の不備による不具合の流出 | モノ・時間 | 開発者(検証者) | [テスト有効性の測定](/process-compass/phase5-implementation/test-effectiveness/) |
 | 開発 | AI 生成物を検証せずに取り込む | モノ・時間 | 開発者(検証者) | [AI 出力は未検証の入力](/process-compass/adr/0012-ai-output-as-unverified-input/)、挙動要約 |
-| リリース | 見積りの過小評価による延期 | 時間・カネ | 価値責任者 | [7.7.2 測定する指標](/process-compass/phase4-process-design/exception-escalation/) |
+| リリース | 見積りの過小評価による延期 | 時間・カネ | 価値責任者 | 組織の見積りの決まり |
 | 継続運用 | 技術的負債の累積による改修費の増大 | モノ・カネ・時間 | 技術判断者 | [負債返却サイクル](/process-compass/phase6-operation/debt-payback/)(例: 作業単位の20%) |
 | 継続運用 | 記述の不足による引き継ぎの困難 | ヒト・時間 | 文脈オーナー | 恒久層への[書き戻し](/process-compass/phase5-implementation/context-base/) |
 
@@ -110,7 +110,7 @@ graph TD
 | --- | --- | --- | --- | --- |
 | 企画 | 方針の頻繁な転換による混乱 | ヒト・時間 | 事業決裁者 | [事業意図の記述](/process-compass/phase4-process-design/deliverable-templates/)と変更の記録 |
 | 企画 | 予算の承認の遅延による着手の遅れ | 時間・カネ | 事業決裁者 | 受け止めなし(組織の決裁規程に基づく) |
-| 開発 | 優先順位の誤りによる資源配分の失敗 | ヒト・カネ・時間 | 価値責任者 | [7.7.3 中止の判断基準](/process-compass/phase4-process-design/exception-escalation/) |
+| 開発 | 優先順位の誤りによる資源配分の失敗 | ヒト・カネ・時間 | 価値責任者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | リリース | 合意の不足によるリリース可否の混乱 | 時間 | 事業決裁者 | [第7章 エスカレーション](/process-compass/phase4-process-design/exception-escalation/)の発火条件 |
 | 継続運用 | 指標の設定の誤りによる誤った判断の継続 | カネ・時間 | 価値責任者 | [運用メトリクス](/process-compass/phase6-operation/metrics/)の警戒サイン、[前提の監視](/process-compass/adr/0018-assumption-ledger/) |
 
@@ -132,7 +132,7 @@ graph TD
 | フェーズ | 具体例 | 影響先 | リスクオーナー | 本標準の受け止め |
 | --- | --- | --- | --- | --- |
 | 企画 | 競合の先行によるポジションの喪失 | カネ・時間 | 事業決裁者 | [前提台帳](/process-compass/adr/0018-assumption-ledger/)による前提の失効の検知 |
-| 企画 | 市場の変化により企画時点の前提が崩れる | カネ・時間 | 価値責任者 | 同上、[7.7.3 中止の判断基準](/process-compass/phase4-process-design/exception-escalation/) |
+| 企画 | 市場の変化により企画時点の前提が崩れる | カネ・時間 | 価値責任者 | 同上、[7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | 継続運用 | 為替の変動による費用と売上への影響 | カネ | 事業決裁者 | 受け止めなし(組織の財務機能に基づく) |
 
 ### 顧客・取引先
@@ -169,7 +169,7 @@ graph TD
 | 企画 | 採用予定の技術の陳腐化とサポートの終了 | モノ・カネ | 技術判断者 | ADR の見直し、前提台帳 |
 | 開発 | 依存する OSS の脆弱性の公表と保守の停止 | モノ・時間 | 技術判断者 | [CI ゲート](/process-compass/phase5-implementation/ci-gates/)の依存検査、避難訓練の類型B |
 | 継続運用 | 基盤提供者の方針変更 | モノ・カネ | 技術判断者 | 前提台帳 |
-| 継続運用 | 生成AI の進展による優位性の陳腐化 | カネ・時間 | 事業決裁者 | [7.7.3 中止の判断基準](/process-compass/phase4-process-design/exception-escalation/) |
+| 継続運用 | 生成AI の進展による優位性の陳腐化 | カネ・時間 | 事業決裁者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 
 ## 生成AI起因のリスク
 
@@ -218,7 +218,7 @@ graph TD
 | 行動 | 本標準の受け止め |
 | --- | --- |
 | 逸脱の常態化(normalization of deviance) | [ゲート判定基準](/process-compass/phase4-process-design/gate-criteria/)の4値判定、[未達と省略の区別](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/) |
-| コミットメントの拡大 | [7.7.6 案件に関与していない者による棚卸し](/process-compass/phase4-process-design/exception-escalation/)、[7.7.4 自動的な上程](/process-compass/phase4-process-design/exception-escalation/) |
+| コミットメントの拡大 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | クランチ | [スコープの三層](/process-compass/adr/0019-scope-commitment-three-layers/)、[レビュー負荷の測定](/process-compass/phase5-implementation/review-burden-measurement/) |
 | 非難文化 | 責めを問わないポストモーテム、[欠陥注入の測定を個人にしない](/process-compass/phase5-implementation/seeded-error-safety/) |
 | 帰属の誤り | [改善サイクル](/process-compass/phase6-operation/improvement-cycle/)の3区分(システム起因・リスク認識の不足・意図的な違反) |

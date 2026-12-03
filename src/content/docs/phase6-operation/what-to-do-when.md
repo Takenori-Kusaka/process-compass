@@ -36,7 +36,7 @@ sidebar:
 | リリース直前に重大な不具合が出た | 出荷判定を「未達」として記録する。**「省略」と区別する** | 出荷判定者 | [ADR-0028](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/)、[ゲート判定基準](/process-compass/phase4-process-design/gate-criteria/) |
 | 期日に間に合わないと分かった | 増員と残業より先に**スコープの削減を検討する** | 価値責任者 | [スコープの三層](/process-compass/adr/0019-scope-commitment-three-layers/) |
 | 期日制約でどうしても手順を縮めたい | ファストトラックを申請する。後回しにできる対象は限定される | 事業決裁者 | [7.4 ファストトラック](/process-compass/phase4-process-design/exception-escalation/) |
-| ここまで投じたので中止できない | 中止の判断基準に当てはめる。判断は当事者以外が行う | 事業決裁者 | [7.7.3 中止の判断基準](/process-compass/phase4-process-design/exception-escalation/) |
+| ここまで投じたので中止できない | 止める条件に当てはめる。投資の継続を決める人が判断する | 事業決裁者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | レビューが追いつかず滞留している | 負荷を測り、束ねる単位を小さくする | 技術判断者 | [レビュー負荷の測定](/process-compass/phase5-implementation/review-burden-measurement/)、[スタック PR](/process-compass/phase5-implementation/stacked-pr/) |
 
 ### 遅延は人の問題ではありません
@@ -100,7 +100,7 @@ sidebar:
 | 外部 API・SaaS が仕様変更または停止した | 前提の失効として扱い、影響範囲を出す | 技術判断者 | [前提台帳](/process-compass/adr/0018-assumption-ledger/) |
 | 苦情が急増した・炎上した | 事実と未確定を分けた暫定の回答を出す | 事業決裁者 | [避難訓練の類型D](/process-compass/phase6-operation/incident-drill/) |
 | 規制・業界基準への非準拠を指摘された | 出荷を止める判断を先に行う | 出荷判定者 | [安全性の検証](/process-compass/phase4-process-design/safety-verification/) |
-| 企画の前提が市場の変化で崩れた | 前提台帳を更新し、中止の判断基準に当てはめる | 事業決裁者 | [7.7.3 中止の判断基準](/process-compass/phase4-process-design/exception-escalation/) |
+| 企画の前提が市場の変化で崩れた | 前提台帳を更新し、止める条件に当てはめる | 事業決裁者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 
 ## 表に載っていないとき
 

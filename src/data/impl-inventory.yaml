@@ -544,13 +544,6 @@ sections:
       - IMPL-0397
     note: D-0 表1 の列の決まりは IMPL-0358、テンプレ6 観点3 の出所の区分は IMPL-0359、D-0 の検査は IMPL-0360、観点3 の G-1 の検査は IMPL-0397(ADR-0091、#411)
     issue: 409
-  - key: "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > フローの観測と見込みの報告の行"
-    status: none
-    category: elsewhere
-    reason: 表1 の行と実行の担い手の権限の限りは、第2章 2.10.6 の IMPL-0367(D-0 の様式の行と注記)で追う
-    location:
-      - "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.6 期日に間に合わない見込みが立った場合"
-    issue: 406
   - key: "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > 平常時と障害時を分ける"
     status: marked
     ids:
@@ -743,7 +736,6 @@ sections:
   - key: "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
     status: marked
     ids:
-      - IMPL-0068
       - IMPL-0328
     location:
       - phase4-process-design/gate-criteria#判定の成立
@@ -758,13 +750,11 @@ sections:
       - phase4-process-design/human-ai-boundary#5.7 ゲート承認における判断の要求事項 > 5.7.1 ゲートごとに求める水準
       - phase4-process-design/human-ai-boundary#5.7 ゲート承認における判断の要求事項 > 5.7.2 決断の記録の構造
       - phase4-process-design/exception-escalation#7.11 停止の申し立て > 保留の範囲と強制の方法
-      - phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.9 見積りの記録と、予算の案の示し方
-      - phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.3 中止の判断基準
       - "phase4-process-design/tailoring-guide#軸D: 開発形態による調整 > 判定の結果を受け取る者を決める"
       - "phase4-process-design/tailoring-guide#軸E: 安全重要度による調整 > 区分ごとの調整"
       - "phase4-process-design/tailoring-guide#軸C: 期待品質・規制による調整"
       - phase4-process-design/roles-responsibilities#3.8 決裁権限マトリクス > 3.8.1 リスク区分
-    note: "この節の IMPL-0068(AI の利用の評価)・IMPL-0328(再提出の期限)のほか、判定の成立 IMPL-0008、強制層の記録から写す欄と人が書く欄 IMPL-0125、2値の語彙と条件付き通過を用いない IMPL-0009・IMPL-0537(条件付き通過を用いない。様式に条件付き承認の欄を足してはならない旨は 0537 の note に無く、名指すマークを確かめていない)、確定の形態 IMPL-0170、決断の記録の6欄 IMPL-0171(確認していない事項の空欄と「なし」は機械が検出しない旨を開示済み)、G-8 の3行 IMPL-0052、異議の欄 IMPL-0565、停止の申し立ての解除の記録 IMPL-0059・IMPL-0073、見積りと実績の差 IMPL-0365、到達の見込み IMPL-0378、結果の受け渡し IMPL-0336、監査対応書式 IMPL-0079・IMPL-0080、リスク区分の確定者 IMPL-0696 が追う。非同期コメント期間・提出日時など強制層の記録から写す欄の省略は template-fields.yaml の omit が理由を持つ。PR を経ていないコミットで補う判定記録・検証方法と結果を必須欄にしない・期間の開示と評価の様式を別に定めない旨は、許容と課さない明記"
+    note: "この節の IMPL-0328(再提出の期限)のほか、判定の成立 IMPL-0008、強制層の記録から写す欄と人が書く欄 IMPL-0125、2値の語彙と条件付き通過を用いない IMPL-0009・IMPL-0537(条件付き通過を用いない。様式に条件付き承認の欄を足してはならない旨は 0537 の note に無く、名指すマークを確かめていない)、確定の形態 IMPL-0170、決断の記録の6欄 IMPL-0171(確認していない事項の空欄と「なし」は機械が検出しない旨を開示済み)、G-8 の3行 IMPL-0052、異議の欄 IMPL-0565、停止の申し立ての解除の記録 IMPL-0059・IMPL-0073、結果の受け渡し IMPL-0336、監査対応書式 IMPL-0079・IMPL-0080、リスク区分の確定者 IMPL-0696 が追う。非同期コメント期間・提出日時など強制層の記録から写す欄の省略は template-fields.yaml の omit が理由を持つ。PR を経ていないコミットで補う判定記録・検証方法と結果を必須欄にしない・期間の開示と評価の様式を別に定めない旨は、許容と課さない明記"
     issue: 324
   - key: "phase4-process-design/deliverable-templates#テンプレ5: 運用引き継ぎ文書"
     status: marked
@@ -775,111 +765,28 @@ sections:
     note: "理解保持者の表に確認した者と確認日の列を置く規定は IMPL-0066。保持者の数を確認の記録から数えることは第3章 3.4.3 の IMPL-0061(本人以外の確認者と確認日がある行だけ数える)"
     issue: 324
   - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief)"
-    status: none
-    category: explanation
-    reason: "企画承認(G-1)の判定基準4項目と欄を対応させる旨の導入の文。規定の文は無い"
-    issue: 324
-  - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 企画で評価する6つの観点"
-    status: marked
-    ids:
-      - IMPL-0790
-      - IMPL-0791
-    note: "6観点の欄とその順序は IMPL-0790、因果の物語を書かせない規定は IMPL-0791。観点6 を 7.7.3 の必達基準5項目の具体化とする規定は中止条件の欄(様式の節)の側。観点1・2 が 7.7.3 の評点基準と揃うことは理由の説明"
-    issue: 324
-    rows:
-      観点1:
-        status: marked
-        ids:
-          - IMPL-0790
-          - IMPL-0791
-      観点2:
-        status: marked
-        ids:
-          - IMPL-0790
-          - IMPL-0791
-      観点3:
-        status: marked
-        ids:
-          - IMPL-0790
-      観点4:
-        status: marked
-        ids:
-          - IMPL-0790
-      観点5:
-        status: marked
-        ids:
-          - IMPL-0790
-      観点6:
-        status: marked
-        ids:
-          - IMPL-0790
-  - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 事業リスクと安全リスクを混ぜない"
     status: marked
     ids:
       - IMPL-0792
+      - IMPL-0795
+    note: "企画承認の資料に盛り込むものの文。事業リスクと安全リスクを混ぜない旨は IMPL-0792、AI の利用のリスクを含める旨は IMPL-0795。価値と裏づけ・品質の約束と保証範囲・案件を止める条件・範囲の3層・判定に使う値の欄は、様式の節と G-1 の各基準の IMPL が追う。投資の評価の項目・計算・承認の基準は組織の決まりに任せ、課さない明記"
     issue: 324
   - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 様式"
     status: marked
     ids:
-      - IMPL-0793
-      - IMPL-0794
-      - IMPL-0795
-      - IMPL-0796
-    location:
-      - phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.9 見積りの記録と、予算の案の示し方
-      - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-1 企画承認(事業決裁者・既存規程または D-0 の記名による)
-      - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.10 実行の強制停止(サーキットブレーカー)
-      - "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 品質の約束と AI の利用の評価を企画の時点で書く理由"
-      - "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > AI が生成した顧客の声を、観測に数えない"
-      - "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 期待効果を単一の金額で書かない理由"
-    note: "総費用の内訳の5区分・AI の利用の3行・品質の約束の4欄と識別子は IMPL-0069・IMPL-0057、見積りの記録・予算の案・G-1 の時点の見積りの列は IMPL-0364・IMPL-0366、エスカレーション閾値と自動的な上程の閾値は IMPL-0371、停止条件の値は IMPL-0280、観点3 の裏づけの表は IMPL-0359・IMPL-0397、期待効果の幅は IMPL-0797(期待効果の節)が追う。この節の記入の禁止文は IMPL-0793(一般語のみ・「ない」のみの検査は IMPL-0801 で降りていない)、収益で説明しない案件の類型は IMPL-0794、AI 利用リスクの1行以上は IMPL-0795、コア機能の候補は IMPL-0796。中止条件・スコープ3層・マイルストーン・スコープ外の欄の存在は必須欄の対応表(template-fields.yaml)が検査する。スコープ3層の個数と計画容量の規定(第2章 2.10.2)は第2章のマークの側で、この節では名指しを確かめていない"
-    issue: 324
-  - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 期待効果を単一の金額で書かない理由"
-    status: marked
-    ids:
-      - IMPL-0797
-      - IMPL-0798
-    note: "単一の年額を要求しない規定と3点の欄は IMPL-0797、外部の比率を補正値に用いない規定は IMPL-0798(降りていない)。研究の数値は説明(注記の枠の中)"
-    issue: 324
-  - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 市場規模を書かせない理由"
-    status: marked
-    ids:
-      - IMPL-0799
-    note: "表明である(第1章 1.7.2。#440 の裁定)。本標準は欄を定めず、採用者が欄を足すことを禁じない。#324 の裁定 T9 の「表明と決まれば not-imposed へ改める」は、様式に欄を置かない事実を IMPL-0799 が presence で確かめ続けるため、#440 の重の裁定 5.6 で置き換えた(理由は research/440-deliberation/chair-on-crosscheck-heavy-2.md)"
-    issue: 440
-  - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 記述の充足をどう検査するか"
-    status: marked
-    ids:
-      - IMPL-0800
-      - IMPL-0801
-      - IMPL-0878
-    location:
-      - phase4-process-design/human-ai-boundary#5.7 ゲート承認における判断の要求事項 > 5.7.4 記述の質を機械的に判定しない
-    note: "観点1・2 の空欄は IMPL-0800、一般語・「ない」のみの検査は IMPL-0801(降りていない)。前案件の記述との同一の検査は IMPL-0878(降りていない。他案件の企画書を入力に要し、準拠テンプレートに入力の置き場が無い。check=machine は足さない)。記述の質を機械的に判定して承認可否を決めてはならない旨(5.7.4)は、検査が空欄・一般語・「ない」の形式に限られることで守られる(5.7.4 の IMPL-0173 が、記述の実質性を機械で判定して承認の可否を決めない旨を /gate の G-1 の補助ファイルと check-g1 の注記に置く。束 C の突合 1巡目 C1-26)"
-    issue: 324
-  - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 誰がいつ書くか"
-    status: marked
-    ids:
-      - IMPL-0949
-    note: "観点1・2 の空欄検査(G-1 の審議開始前)は、「記述の充足をどう検査するか」の IMPL-0800 が check-g1.mjs を名指して追う。表の担い手と時期の割当(観点1〜5 は価値責任者、観点6 は価値責任者と事業決裁者の合議、判定は事業決裁者)と、AI の担い手がしてよいこと・してはならないことは、手引き 06 の「観点ごとに、誰が何を書くか」が運ぶ(IMPL-0949。合議があったことを記録する欄は無い)。D-0 の承認後に着手することは G-1 の前提条件(第4章 G-1 の IMPL-0679)が追い、D-0 の承認の欄は「テンプレ0 > 記録としての要求事項」の IMPL-0782 が追う(0782 の note は着手の順序を名指さない)"
-    location:
-      - "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 記述の充足をどう検査するか"
-      - "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > 記録としての要求事項"
-      - "phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-1 企画承認(事業決裁者・既存規程または D-0 の記名による)"
-    issue: 324
-  - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 品質の約束と AI の利用の評価を企画の時点で書く理由"
-    status: marked
-    ids:
       - IMPL-0069
       - IMPL-0057
-    note: "総費用の内訳の5区分と品質条件の識別子は IMPL-0069、品質の約束と保証範囲の4欄と AI の利用の3行は IMPL-0057。比較の基準値を導入の時点で記録し、見積りを実績と書かない規定は IMPL-0057・IMPL-0069 の欄で追う。自己申告の速度・利用量を成果としない根拠(19% の無作為化実験。根拠の水準は E2)と、測る位置をリリースと安定性の側に置く旨は理由の説明"
+    location:
+      - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-1 企画承認(事業決裁者・既存規程または D-0 の記名による)
+      - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.10 実行の強制停止(サーキットブレーカー)
+      - "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > AI が生成した顧客の声を、観測に数えない"
+    note: "品質の約束の4欄と AI の利用の効果を比べる指標と値の2行は IMPL-0057、壊してはならない品質条件の識別子は IMPL-0069、エスカレーション閾値は IMPL-0371、停止条件の値は IMPL-0280、価値の裏づけの表は IMPL-0359・IMPL-0397 が追う。中止条件・スコープ3層・AI のレビューで取り込む範囲の欄の存在は必須欄の対応表(template-fields.yaml)が検査する。様式は見出しだけの例で、組織の既存の企画書の様式に書いてよい"
     issue: 324
   - key: "phase4-process-design/deliverable-templates#テンプレ6: 企画書(intent-brief) > 決裁制度への提示"
     status: marked
     ids:
-      - IMPL-0802
       - IMPL-0950
-    note: "規定3〜6 は様式の「稟議へ数値を出すとき」の節と見積りの記録のコメントが運ぶ(IMPL-0802)。規定1・2 は投影そのものの扱いで、様式にも手引き 06 にも運ぶ文が無く、IMPL-0950 が降りていない規定として追う(判定表の順 5 の試し c は成り立つ。束 C の突合 1巡目 C1-15)。承認レビューの写しが投影でない旨は説明。投影の構成は附属書G(手引き)"
+    note: "規定1・2 は投影そのものの扱い、規定3 は企画書の記述を稟議のために書き換えない旨。様式の節「稟議へ数値を出すとき」の表と文が運ぶ(IMPL-0950。対応づけと保管を拒む検査は無い)。承認レビューの写しが投影でない旨は説明。投影の構成は附属書G(手引き)"
     issue: 324
     rows:
       規定1:
@@ -893,19 +800,7 @@ sections:
       規定3:
         status: marked
         ids:
-          - IMPL-0802
-      規定4:
-        status: marked
-        ids:
-          - IMPL-0802
-      規定5:
-        status: marked
-        ids:
-          - IMPL-0802
-      規定6:
-        status: marked
-        ids:
-          - IMPL-0802
+          - IMPL-0950
   - key: "phase4-process-design/deliverable-templates#テンプレ7: 実装計画(plan)"
     status: none
     category: elsewhere
@@ -1468,276 +1363,13 @@ sections:
     note: 決裁結果への他の案件の一覧・移動元の責任者への通知・実施できなくなる事項の記録は IMPL-0668(降りていない。判定記録の様式に他の案件の欄が無い)。伝達の手段(様式・ツール)は第8章で定める旨は範囲の注記
     issue: 324
   - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断
-    status: none
-    category: explanation
-    reason: "節の導入(予算の構成と中止の判断基準を規定する旨と、終了の手続を持たない組織では成果の出ない案件が資源を消費し続けるという理由)。行為の規定は 7.7.1 以降の節が持つ"
-    issue: 324
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.1 予算の構成
     status: marked
     ids:
-      - IMPL-0569
-      - IMPL-0570
-      - IMPL-0969
-    location:
-      - 'phase4-process-design/lifecycle#2.4 ステージ移行ゲート'
-    note: 消化率の分母と提供者の上限の報告は R3a、未測定の報告は R3b(どちらも plan=scheduled。同じ降ろし先の IMPL-0370 が plan=adopter・ADR-0096 であることは議長の裁定 T3)。配賦の時点(SG の判定と同時に次ステージ分を確定すること)は 第2章 2.4 の IMPL-0846 が gate-skill の delivered で追う。案件の全期間分を一括で配賦しないことは IMPL-0846 も gates/SG.md も名指さず、追っていない(束 D 突合 D-O05 で制度設計から改めた)。4区分の表と配賦の単位は説明。事業仮説・価値仮説の検証費用を期間予算の内訳として明示することは IMPL-0969(undelivered)
-    issue: 324
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.2 測定する指標
-    status: marked
-    ids:
-      - IMPL-0619
-    location:
-      - "phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.4 自動的な上程"
-      - "phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-1 企画承認(事業決裁者・既存規程または D-0 の記名による)"
-    note: "指標を継続して測定し判定と上程の入力とすることは、7.7.4 の IMPL-0370 の note(7.7.2 の指標を期ごとに測り)が追う(location。降りていない。adopter)。閾値を G-1 の判定者が記名して記録することは G-1 の IMPL-0371 が追う(location)。単位あたり値の分母の規則は IMPL-0619(降りていない)"
-    issue: 324
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.3 中止の判断基準
-    status: marked
-    ids:
-      - IMPL-0378
-      - IMPL-0379
-      - IMPL-0380
-      - IMPL-0381
-      - IMPL-0377
-      - IMPL-0499
-      - IMPL-0620
-    note: "必達基準5項目の具体化は IMPL-0379、必達基準2 は IMPL-0378・0380・0381・0377・0499、中止の判断の運用(二者択一にしない・丙の継続・受容を入力にしない)は IMPL-0620(降りていない)。必達基準1 の観測データを実在の顧客・利用者に限ることはテンプレ6 の IMPL-0397 が追う。評点基準(複数案件の優先順位付けに用いる)は判断の観点の列挙で、規定の文は「1項目の低評価では中止としません」の許容。区分の表は IMPL-0378 の note が追う。EV-0200・0201 の根拠水準マークは暫定の開示"
-    issue: 324
-    rows:
-      必達基準1:
-        status: marked
-        ids:
-          - IMPL-0379
-      必達基準2:
-        status: marked
-        ids:
-          - IMPL-0378
-          - IMPL-0381
-          - IMPL-0377
-          - IMPL-0499
-      必達基準3:
-        status: marked
-        ids:
-          - IMPL-0379
-      必達基準4:
-        status: marked
-        ids:
-          - IMPL-0379
-      必達基準5:
-        status: marked
-        ids:
-          - IMPL-0379
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.4 自動的な上程
-    status: marked
-    ids:
-      - IMPL-0370
-    note: 機械の上程は IMPL-0370(降りていない。予算の消化がリポジトリの外の記録に依るため採用者が実装する。ADR-0096)。7.6 との判定要求の併合、B-2・B-1 を置かない体制の上程先、機械の上程が降りるまでの起票の担い手は、会議体と人の手続であり実行層へ降ろさない(#419)。閾値の記録の検出は G-1 の IMPL-0371
-    issue: 419
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.5 継続と判定する場合の要求事項
-    status: marked
-    ids:
-      - IMPL-0621
-      - IMPL-0667
-      - IMPL-1026
-    note: "要求事項1〜3 は IMPL-0621、要求事項4(同一の必達基準の不合格に3回を超えて継続と判定しない上限)は IMPL-0667(いずれも降りていない)。要求事項4の回数の欄は、7.7.3 の IMPL-0378 の note(7.7.5 の回数)と IMPL-0380(SG への引き継ぎ)が追う"
-    issue: 324
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0621
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0621
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0621
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0667
-          - IMPL-1026
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.6 案件に関与していない者による棚卸し
-    status: marked
-    ids:
-      - IMPL-0622
-      - IMPL-1027
-    note: "年1回以上の点検・実施者・結果の提出は IMPL-0622(降りていない)。棚卸しの判定記録の「AI の利用の評価」の節は IMPL-0068(テンプレ4)が追う。理由(当事者は中止を提起しにくい)は説明"
-    issue: 324
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.7 中止と判定した場合の要求事項
-    status: marked
-    ids:
-      - IMPL-0623
-    note: "要求事項1〜4 は IMPL-0623(降りていない)。「要求事項2を後日の検討に委ねてはなりません」はこの規定の強調。中止の実績が0件の会議体が警戒サインに当たる旨は第3章 3.9.4 の側"
-    issue: 324
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0623
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0623
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0623
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0623
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.8 AI の利用の評価と総費用
-    status: marked
-    ids:
-      - IMPL-0361
-      - IMPL-0362
-      - IMPL-0363
       - IMPL-0624
       - IMPL-0633
-    note: "評価の欄(単位・下流の指標と基準値・総費用の内訳・評価に用いなかった入力・判定・縮小・停止の基準での継続)は、テンプレ4 の IMPL-0068 が追う(行は location の所在の節)。上積み(要求事項11・12)は IMPL-0361・0363、行わない品質の活動の台帳への記録(13)は IMPL-0362、判断点での比較(6)は IMPL-0624、利用者ごとの集計を評価に使わない(15)は IMPL-0633(降りていない)。要求事項7 は縮小を即時に適用してよいという許容。要求事項9 は組織全体の決定の権限者を層1 に書かせる文で、組織の決定の所在(制度設計)。全社の AI 投資の配分は本標準の範囲外と明記している(課さない明記)。EV-0194・0192・0188・0189・0074 は暫定の開示"
+      - IMPL-0969
+    note: "AI の利用の費用と効果の 6(AI の利用を広げる判断で 1 の評価を見る)は IMPL-0624、5(利用者ごとの集計を人の評価・順位・目標に使わない)は IMPL-0633、顧客の仮説を確かめる費用を予算に示すことは IMPL-0969。1〜4 の評価の入力と費用の数え方は評価を行う人の判断で、記録に現れないため実行層へ降ろさない。止める条件を始める前に書く・条件に当たったら上げる・決定を 3.7.3 の判定記録に残すは、G-1 の判定記録と 3.7.3 の判定記録の様式が運ぶ(人の手続)。予算の配賦・予実の管理・見積り・再稟議・内部監査は組織の決まりに任せ、課さない明記。EV-0194・0074 は暫定の開示"
     issue: 324
-    rows:
-      要求事項1:
-        status: none
-        category: elsewhere
-        reason: "テンプレ4 の節「AI の利用の評価」の「評価の単位」の欄と、SG・棚卸しの判定記録に限る適用が、IMPL-0068 の note(評価の単位)で引ける"
-        location:
-          - "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
-      要求事項2:
-        status: none
-        category: elsewhere
-        reason: "IMPL-0068 の note(下流の指標と比較の基準値)で引ける。企画書の側の3行は G-1 基準1 の判定基準の表"
-        location:
-          - "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0361
-      要求事項4:
-        status: none
-        category: elsewhere
-        reason: "IMPL-0068 の note(総費用の内訳の転記)で引ける。見積りの区分を「見積り」と書く扱いはテンプレ4 の欄の注記"
-        location:
-          - "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
-      要求事項10:
-        status: none
-        category: elsewhere
-        reason: "IMPL-0068 の note(SG と棚卸しの判定記録で、節の欠落と空欄を検査が出す)で引ける"
-        location:
-          - "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
-      要求事項5:
-        status: none
-        category: elsewhere
-        reason: "IMPL-0068 の note(判定)で引ける。判定する者が B-2 の決定者であることはテンプレ4 の節の冒頭"
-        location:
-          - "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
-      要求事項6:
-        status: marked
-        ids:
-          - IMPL-0624
-      要求事項7:
-        status: none
-        category: explanation
-        reason: "席の責任者は B-2 の判定を待たず自席の縮小を即時に適用してよい、という許容の文(「適用してよい」)。縮小は統制を厳しくする向きの変更の説明で、実行主体に守らせる文は無い"
-      要求事項8:
-        status: none
-        category: elsewhere
-        reason: "IMPL-0068 の note(縮小・停止の基準に当たる状態での継続)で引ける。テンプレ4 の欄が 7.7.5 の要求事項の充足を書かせる"
-        location:
-          - "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
-      要求事項9:
-        status: none
-        category: org-design
-        reason: "組織全体の AI の利用の拡大・縮小・停止の決定を、層1 の項目4 の権限者が行う定め。違反(別の者が決める)は組織の意思決定に現れ、本標準が求める記録のどれにも現れない。探した場所: templates/11-quality-assurance-policy.md(項目4 は権限者を書く欄で、決定の記録を求めない)、scripts/gate/aggregate-evidence.mjs(組織全体の拡大・縮小の決定を読まない)、impl-targets.yaml(合う降ろし先なし)"
-      要求事項11:
-        status: marked
-        ids:
-          - IMPL-0361
-          - IMPL-0363
-      要求事項12:
-        status: marked
-        ids:
-          - IMPL-0361
-      要求事項13:
-        status: marked
-        ids:
-          - IMPL-0362
-      要求事項14:
-        status: none
-        category: elsewhere
-        reason: "IMPL-0068 の note(下流の指標と比較の基準値)と、テンプレ4 の欄「基準値の置き方(導入前の実測 / 過去案件の実績 / 見積り / 基準値なし)」で引ける。人だけで行う案の値を基準値にしない(7.7.9 要求事項9)は 7.7.9 の側"
-        location:
-          - "phase4-process-design/deliverable-templates#テンプレ4: ゲート判定記録"
-      要求事項15:
-        status: marked
-        ids:
-          - IMPL-0633
-  - key: phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.9 見積りの記録と、予算の案の示し方
-    status: marked
-    ids:
-      - IMPL-0364
-      - IMPL-0365
-      - IMPL-0366
-      - IMPL-0376
-      - IMPL-0968
-    note: 企画書の見積りの記録と予算の案は IMPL-0364、判定記録の見積りと実績の差は IMPL-0365、当初値の空欄と書き換えの検査は IMPL-0366(#416 で降りた)、SG の判定記録の見積りと実績の差の空欄の検出は IMPL-0376(ADR-0093)
-    issue: 407
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0364
-          - IMPL-0365
-          - IMPL-0366
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0365
-          - IMPL-0376
-      要求事項5:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項6:
-        status: marked
-        ids:
-          - IMPL-0968
-        note: 様式の「見積りの記録」の注意が運ぶ。評価に使っていないかは内部監査の観点20 が人事評価の規程の写しで確かめる
-      要求事項7:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項8:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項9:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項10:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項11:
-        status: marked
-        ids:
-          - IMPL-0364
-      要求事項12:
-        status: marked
-        ids:
-          - IMPL-0364
   - key: phase4-process-design/exception-escalation#7.8 記録の要求事項
     status: marked
     ids:
@@ -2009,6 +1641,7 @@ sections:
     status: marked
     ids:
       - IMPL-0008
+      - IMPL-0249
       - IMPL-0425
       - IMPL-0426
       - IMPL-0441
@@ -2280,10 +1913,10 @@ sections:
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > リスク区分の下限の照合
     status: none
     category: elsewhere
-    reason: 区分の下限の照合と確定者の記名は第3章 3.8.1 の IMPL-0062、下限の規則を既定ブランチから読むことは「積み重ねた変更とゲート」の IMPL-0249 で追う
+    reason: 区分の下限の照合と確定者の記名は第3章 3.8.1 の IMPL-0062、下限の規則を既定ブランチから読むことは「判定の成立」の IMPL-0249 で追う
     location:
       - phase4-process-design/roles-responsibilities#3.8 決裁権限マトリクス > 3.8.1 リスク区分 > 区分の下限と確定者
-      - phase4-process-design/gate-criteria#タスクの分割基準 > 積み重ねた変更とゲート
+      - phase4-process-design/gate-criteria#判定の成立
     issue: 294
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > 検査対象が存在しない場合の扱い
     status: marked
@@ -2816,135 +2449,33 @@ sections:
   - key: phase4-process-design/gate-criteria#タスクの分割基準
     status: none
     category: explanation
-    reason: 節の導入の文。分割の基準を、生成側の都合ではなくレビューする側の帯域で決めること、規範をレビュー可能性に置き行数をその代理指標として扱うことを述べる。規定の文は下位の節にあり、そこで追う
+    reason: 節の導入の文。分割の基準を、生成側の都合ではなくレビューする側が確認できる量で決めることを述べる。規定の文は下位の節にあり、そこで追う
     issue: 324
   - key: phase4-process-design/gate-criteria#タスクの分割基準 > 規範
     status: marked
     ids:
       - IMPL-0576
-    issue: 324
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > 行数を代理指標として扱う根拠と、その限界
-    status: none
-    category: explanation
-    reason: 行数を代理指標とする根拠と限界の説明(追試の紹介、出典の注意、理論的根拠を引用しない旨)。「この節の数値を守れば品質が上がる基準として提示しません」は本標準の提示の姿勢の表明であり、実行主体の挙動を縛る文ではない
-    issue: 324
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > レビュー可能性の担保水準(L0〜L2)
-    status: none
-    category: elsewhere
-    reason: 水準は自己申告でなく条件の充足を記録で示し、示せない場合の既定は L0、記録の読みは宣言を構成へ反映する変化点の決定者が行う、という規定は、基準値を超えた変更の扱いの節の IMPL-0101(構成 task.assurance の水準・根拠・見直し日を /process-change で変える。L0 から L1・L2 へ上げるのは緩める向き)と IMPL-0102(L2 の宣言の根拠が条件の充足を記録で示しているかを変化点の決定者が確かめる)が追う。課さない明記を含む(L2 の採点の運用が稼働していることを機械で検証することを課さない。ADR-0124 決定6)
-    location:
-      - phase4-process-design/gate-criteria#タスクの分割基準 > 基準値を超えた変更の扱い
-    issue: 324
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > 行数上限が成立しない類型
-    status: marked
-    ids:
-      - IMPL-0577
-    issue: 324
-    note: 3点を満たす変更に行数上限を適用しない部分のうち、基底の生成の印で識別できるものは IMPL-0049(基準値を超えた変更の扱いの節)が追う。3点を満たすことを確かめる部分は降りていない
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
-    status: marked
-    ids:
-      - IMPL-0049
-      - IMPL-0136
       - IMPL-0578
-      - IMPL-0579
-    location:
-      - phase4-process-design/gate-criteria#タスクの分割基準 > 基準値を超えた変更の扱い
     issue: 324
-    note: 基準値の超過時の扱いと記録は IMPL-0049・0136。超過したレビューの判定完了時間と規模の記録、既存のテストの削除・書き換えの一覧は、基準値を超えた変更の扱いの節のマークで追う。上限を遮断として運用しない(ADR-0047・0058)は IMPL-0049 の size:over の扱いが運ぶ
   - key: phase4-process-design/gate-criteria#タスクの分割基準 > 基準値を超えた変更の扱い
     status: marked
     ids:
-      - IMPL-0270
-      - IMPL-0271
+      - IMPL-0049
       - IMPL-0100
-      - IMPL-0101
-      - IMPL-0102
-      - IMPL-0494
-      - IMPL-0281
-    note: 規模の観測の内訳と倍率は IMPL-0270、文書の置き場の反転は IMPL-0271。ファイル数だけの超過の軽減と /pit の注記は課さない明記
-    rows:
-      要求事項1:
-        status: none
-        category: elsewhere
-        reason: IMPL-0049 が、基準値の超過を失敗にせず size:over を出して区分の下限を R2 へ引き上げると名指す
-        location:
-          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
-      要求事項2:
-        status: none
-        category: elsewhere
-        reason: 読み切れない変更を分割して対処せず差し戻すことは IMPL-0578・0136 が追う
-        location:
-          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0101
-          - IMPL-0102
-          - IMPL-0494
-      要求事項4:
-        status: none
-        category: elsewhere
-        reason: ファイル数の基準値の超過を同じ扱いにすることは IMPL-0049(基準値の超過の扱い)が追う
-        location:
-          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
-      要求事項5:
-        status: marked
-        ids:
-          - IMPL-0281
-      要求事項6:
-        status: none
-        category: elsewhere
-        reason: 基底の構成が未設定の初回の判定は IMPL-0049 の検査が行う
-        location:
-          - phase4-process-design/gate-criteria#タスクの分割基準 > L0 の既定値
-      要求事項7:
-        status: marked
-        ids:
-          - IMPL-0270
-      要求事項8:
-        status: marked
-        ids:
-          - IMPL-0271
+    note: 大きい変更を失敗にせず区分の下限 R2 へ引き上げることは IMPL-0049、R3 の記載のまま取り込まれた超過を記載の欠落に数えることは IMPL-0100。既存のテストの削除・書き換えの一覧は、第4章「確認の範囲と深さ」の要求事項2 の IMPL-0385 が追う
     issue: 296
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > 上限を緩和できる手段と、できない手段
-    status: marked
-    ids:
-      - IMPL-0580
-    issue: 324
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > 上限を自組織の実測で較正する
-    status: marked
-    ids:
-      - IMPL-0581
-    issue: 324
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > 上限を自組織の実測で較正する > 較正の歯止め
-    status: none
-    issue: 316
-    category: explanation
-    reason: 較正の判断の手続(人の判断・根拠・周期・場の分離)。人の判断の手続の説明で、実行主体の挙動を制約しない
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > 分割しすぎない
-    status: marked
-    ids:
-      - IMPL-0582
-    issue: 324
   - key: phase4-process-design/gate-criteria#タスクの分割基準 > 積み重ねた変更とゲート
     status: marked
     ids:
       - IMPL-0247
       - IMPL-0248
-      - IMPL-0249
       - IMPL-0250
       - IMPL-0254
       - IMPL-0255
       - IMPL-0491
       - IMPL-0498
-    note: G-5 の起動を絞らないことは IMPL-0247、既定ブランチ以外へ取り込むマージをしないことは、拒否の設定を課さず(ADR-0124 決定4)、人の手順は IMPL-0254、マージの後の検出は IMPL-0248、AI の担い手の拒否は IMPL-0255、AI の担い手への指示文の行は IMPL-0491(拒否しない経路を開示する。ADR-0126 決定2)、既定ブランチの先端から読むことは IMPL-0249、層ごとの承認が無い合わさった差分への承認を層ごとに数えないことは IMPL-0250(/gate の注記。#359)と IMPL-0498(集約。承認の無い層が先頭の祖先なら数えない。ADR-0218)。手動のスタックと GitHub 標準のスタックの機構の別は説明(EV-0139)
+    note: G-5 の起動を絞らないことは IMPL-0247、既定ブランチ以外へ取り込むマージをしないことは、拒否の設定を課さず(ADR-0124 決定4)、人の手順は IMPL-0254、マージの後の検出は IMPL-0248、AI の担い手の拒否は IMPL-0255、AI の担い手への指示文の行は IMPL-0491(拒否しない経路を開示する。ADR-0126 決定2)、層ごとの承認が無い合わさった差分への承認を層ごとに数えないことは IMPL-0250(/gate の注記。#359)と IMPL-0498(集約。承認の無い層が先頭の祖先なら数えない。ADR-0218)。既定ブランチの先端から読むことは「判定の成立」の IMPL-0249
     issue: 294
-  - key: phase4-process-design/gate-criteria#タスクの分割基準 > この基準の見直し
-    status: none
-    category: explanation
-    reason: 本標準の基準の見直しの契機と手続(2027-08 の棚卸し、基準の変更は本文を直接書き換えず ADR を起票する)。本標準の改訂の手続であり、案件の実行主体の挙動を縛る文ではない(起草・保守の規則。第1章 1.7.7 の先例)
-    issue: 324
   - key: phase4-process-design/gate-criteria#レビュー SLA と滞留の措置
     status: none
     category: explanation
@@ -4074,96 +3605,13 @@ sections:
     note: "適用の契機(結果責任者・文脈オーナー・理解保持者の交代)と完了の定義は IMPL-0885・IMPL-0886(降りている。process-change の種別 accountable と運用引き継ぎ文書の手引きが運ぶ。記録の置き場は採用者が決める)。前任者がいる間に記録へ残すことは IMPL-0889、理解保持者を交代の前に2名以上にすることは IMPL-0890(人が数える。ADR-0222)、保持者の数え方は IMPL-0891(運用引き継ぎ文書が運ぶ。IMPL-0066 が本人の確認を受け付けない)、確かめる事柄と確かめた人・方法・結果の記録は IMPL-0896、確かめが終わるまで A を空席にしないことは IMPL-0898。確かめの不合格を後任者の人事評価に使わない旨は制度設計である。縛る相手は人事の席で、本標準が求める記録のどれにも現れないため、マークを付けない。異動の予告・引き継ぎの期限・様式・日程を組織の決まりに委ねる旨は、課さないことの明記である。"
     issue: 324
   - key: phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制
-    status: none
-    category: not-imposed
-    reason: 節全体の導入。本標準が本節のために新しい会議体・ゲート・様式を定めないことの表明で、課さない明記である。実行主体を縛る文ではない(束 D 突合 D-O18)
-    issue: 345
-  - key: phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.1 スコープの3層
-    status: marked
-    ids:
-      - IMPL-0970
-    note: スコープを単一の一覧として扱ってはならない旨の禁止は、様式の3層の表を運ぶ 2.10.2 の IMPL-0373 が追う。SC-M の 60% 以内と、作業単位へ分けていない要求を SC-M として確定しないことは IMPL-0970(企画書の様式の「次ステージのスコープ3層」)。3層の定義と動かすときの手続の表、SC-B の 20% 程度は価値責任者とステージ移行ゲートの判定者(人)が合意し調整する事項で、60%・20% は EV-0150(束 D 突合 D-O04)
-    issue: 298
-  - key: phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.2 規模の合意
-    status: marked
-    ids:
-      - IMPL-0373
-      - IMPL-0374
-      - IMPL-0375
-      - IMPL-0971
-    rows:
-      要求事項1:
-        status: marked
-        ids:
-          - IMPL-0373
-      要求事項2:
-        status: marked
-        ids:
-          - IMPL-0373
-      要求事項3:
-        status: marked
-        ids:
-          - IMPL-0971
-      要求事項4:
-        status: marked
-        ids:
-          - IMPL-0373
-          - IMPL-0374
-          - IMPL-0375
-      要求事項5:
-        status: marked
-        ids:
-          - IMPL-0373
-          - IMPL-0374
-          - IMPL-0375
-      要求事項6:
-        status: marked
-        ids:
-          - IMPL-0373
-    note: 記録の欄は企画書の様式の IMPL-0373、実測スループットと完了に当たらない個数の集計は IMPL-0374(降りていない)。規模の合意そのものは人が行う(#417 で 1件の定義・観測の窓・完了の条件の記録と要求事項5 を足した)
-    issue: 417
-  - key: phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.3 スコープを確定する時期
-    status: none
-    category: elsewhere
-    reason: SG の「継続」の判定と同時に次ステージの SC-M・SC-P・SC-B を確定させること、S0 の初回は G-1 で確定させることは、2.10.2 の IMPL-0375(SG の補助ファイルが次ステージのスコープ3層の確定を判定記録へ書かせる)と IMPL-0373(企画書の様式のスコープ3層)が追う。場を別に設けないことは本標準の表明(束 D 突合 D-O11)
-    location:
-      - phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.2 規模の合意
-    issue: 298
-  - key: phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.4 進捗の観測
     status: marked
     ids:
       - IMPL-0282
-      - IMPL-0283
-    note: 完了率の申告で測らないことは AI の担い手が担当者の場合にも掛かる(IMPL-0282、降りていない)。滞留の観測と非同期の通知は実行層の仕組みが担う(IMPL-0283、降りていない)。ゲート滞留時間と混ぜない旨の注記は説明(突合 X-11)
-    issue: 298
-  - key: "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.5 棚卸しとスコープの調整"
-    status: marked
-    ids:
-      - IMPL-0851
-      - IMPL-0954
-    note: "SC-P へ項目を追加する調整の上限(個数の合計が計画容量を超える追加をしない。「実測なし」の間は置かない)は IMPL-0851(降りていない)。(1)「棚卸しのための会議体を定めません」は課さない明記。(2) 調整の権限の表の行1〜3(価値責任者の単独判定。調整の記録のみ)は、調整の記録の置き場が標準にも準拠テンプレートにも無く、IMPL-0954 が追う(降りていない。判定表の注: 記録を標準が求めていれば試し a は「はい」)。表の「SC-M を増減する」は SG(IMPL-0846)と 7.6 の判定記録が追う。一覧と現状の非同期の確認に 3.10 を掛けないことは課さない明記(ADR-0178)。(4) 契約で固定した範囲に触れる調整を B-2 の裁定へ回す限定は 2.10.8 の経路(IMPL-0852)。(5)「計画範囲と調整枠の増減を、計画に反する変更として扱ってはなりません」は評価の向きの禁止で、人の席が担い、実行層に置き場を持たない(理由は置き場の有無で、AI の担い手を縛らないことではない。探した場所: flow-observation(予定)・project-brief-template・evidence-aggregation・gate-record-template。2026-11-15)。登録は区分済みの none / org-design から改めた(#324 の裁定 decision.md 2章 #8)"
-    issue: 443
-  - key: "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.6 期日に間に合わない見込みが立った場合"
-    status: marked
-    ids:
-      - IMPL-0367
-      - IMPL-0899
-    location:
-      - "phase4-process-design/exception-escalation#7.3 例外承認の要求事項"
-      - "phase4-process-design/exception-escalation#7.6 エスカレーションの基準 > 発火条件"
-      - "phase4-process-design/exception-escalation#7.6 エスカレーションの基準 > エスカレーションレポートの様式"
-    note: "D-0 表1 の行と担い手の権限は IMPL-0367。見込みの評価・手続の開始・選択の順序は IMPL-0899(降りていない。予定の降ろし先 handoff-reference(手引き)。評価と順序の記録は課さないと決めた(ADR-0178))。手順の権限の割当は 7.3・7.6 の節のマークが追う。手順1 で不足するときの 7.6 のエスカレーションレポート(選択肢3案の起票)は降りており、7.6「エスカレーションレポートの様式」の IMPL-0617 が追う(IMPL-0899 から外した。束 C の突合 1巡目 C1-11)。"
-    issue: 443
-  - key: "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.7 通常運転と例外の境界"
-    status: none
-    category: elsewhere
-    reason: "通常運転と例外の対応の表。規定は 2.10.1・2.10.5・2.10.6 と第7章 7.3・7.4・7.6 の各節にあり、この表は再掲(先例: 附属書H H.3 検証の主張と条項の対応)。表の行(SC-P・SC-B の増減、滞留、SC-M の増減)の規定は 2.10.4・2.10.5・2.10.6 のマーク(IMPL-0851・0954・0899 ほか)が、判定基準を満たさないまま進める行と期日の短縮の行は第7章 7.3・7.4 の節のマークが追う"
-    location:
-      - "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.5 棚卸しとスコープの調整"
-      - "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.6 期日に間に合わない見込みが立った場合"
-      - "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.8 合意した範囲から外れた変更の扱い"
-      - phase4-process-design/exception-escalation#7.3 例外承認の要求事項
-      - phase4-process-design/exception-escalation#7.4 ファストトラック(期日制約下の例外)
+      - IMPL-0373
+      - IMPL-0375
+      - IMPL-1110
+    note: 3層の様式の行と、確約範囲の量の根拠とした実績の欄は IMPL-0373(企画書の様式)、SG の継続での3層の確定は IMPL-0375(SG の補助ファイル)。完了率の申告で測らないことは IMPL-0282(降りている。報告の値を機械は確かめない)。AI の担い手が作業の割当と範囲の層を変えないことは IMPL-1110(降りていない。採用者が実装する)。期日に間に合わないことを理由に判定基準を下げるのは 7.3 の例外承認に限ることは、第7章 7.3 のマークが追う。量の数え方と計画の手法は組織が決める(課さない)
     issue: 324
   - key: "phase4-process-design/lifecycle#2.10 スコープの確約と進捗の統制 > 2.10.8 合意した範囲から外れた変更の扱い"
     status: marked
@@ -5302,9 +4750,7 @@ sections:
       - IMPL-0257
       - IMPL-0833
       - IMPL-0902
-    location:
-      - phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.4 自動的な上程
-    note: "待つことで費用が増えることを急がせる理由にしない定めは IMPL-0257。接続経路の上での上限の強制と提供者の上限を数えない定めは IMPL-0833(undelivered)。上限到達時の扱いを G-1 で合意して記録する定めは、企画書の様式に欄が無く IMPL-0902(undelivered)が追う。月次の消費実績の B-2 への報告と閾値を超えたときの自動的な上程は 7.7.4 の IMPL-0370 が追う(location)。末尾の2段落(停止設定の選択と 3.12.10 との区別)は説明"
+    note: "待つことで費用が増えることを急がせる理由にしない定めは IMPL-0257。接続経路の上での上限の強制と提供者の上限を数えない定めは IMPL-0833(undelivered)。上限到達時の扱いを G-1 で合意して記録する定めは、企画書の様式に欄が無く IMPL-0902(undelivered)が追う。月次の消費実績の B-2 への報告と、合意した範囲を超えたときの伝達は、人の手続であり実行層へ降ろさない。末尾の2段落(停止設定の選択と 3.12.10 との区別)は説明"
     issue: 294
   - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.8 セキュリティとデータ保護
     status: marked
@@ -6229,7 +5675,6 @@ sections:
       - IMPL-0513
       - IMPL-0122
       - IMPL-0382
-      - IMPL-0383
       - IMPL-0750
       - IMPL-0751
       - IMPL-0752
@@ -6238,11 +5683,8 @@ sections:
       - IMPL-0904
     location:
       - "phase4-process-design/tailoring-guide#軸D: 開発形態による調整 > 保証の開示を納品ごとに受け渡す"
-      - phase4-process-design/exception-escalation#7.7 予算統制と中止の判断 > 7.7.9
-        見積りの記録と、予算の案の示し方
     note: 納品ごとの保証の開示と委任の適用の合意の行は IMPL-0757(保証の開示を納品ごとに受け渡す)、判定の結果を受け取る者は
-      IMPL-0121、強制層の所有は IMPL-0339 が追う。本標準が定めないことの一覧は課さない明記。顧客へ示した見積りの行(7.7.9
-      の要求事項1)は 7.7.9 の IMPL-0364〜0366・0376 と IMPL-0383、知財潔白性の検査と結果責任は
+      IMPL-0121、強制層の所有は IMPL-0339 が追う。本標準が定めないことの一覧は課さない明記。知財潔白性の検査と結果責任は
       IMPL-0751・0752 が追う。実測の裏づけなしの固定を企画書に書き事業決裁者が記名で受容する文は IMPL-0903(企画書の行と
       様式 08 第14項の欄が運ぶ。記名の有無は確かめない)、知財潔白性の要求を AI を利用する場合に限って課さない文は
       IMPL-0904(手引き 08 の手順 3 が運ぶ。降りている。様式 08 第7項にこの禁止の文は無い)が追う
