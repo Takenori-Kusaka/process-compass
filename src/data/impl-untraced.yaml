@@ -136,7 +136,7 @@ files:
     why: review-queue-control.yml(降ろし先 review-queue-control)が呼ぶ、レビューの滞留の通知とリスク区分の一次判定のラベルの本体。規定は IMPL-0680・0681・0682・0979・0136・0212 で追う
   - path: scripts/gate/flow-observation.mjs
     reason: library
-    why: flow-observation.yml(降ろし先 flow-observation)が呼ぶ、滞留期間の観測と通知の本体。規定は IMPL-0283 で追う
+    why: flow-observation.yml(降ろし先 flow-observation)が呼ぶ、滞留期間の観測と通知の本体。標準の規定を持たない、準拠テンプレートの任意の道具
   - path: .github/workflows/pre-review.yml
     reason: infra
     why: pre-review-automation(降ろし先 pre-review-automation)の pre-review.mjs を定期に呼ぶ workflow。起票と通知と月次の集計の契機だけを持つ。必須チェックにしない(ADR-0200 決定4)。規定は IMPL-0571・0210・0213・0215・0216 で追う
