@@ -945,7 +945,7 @@ B-3 と B-4 は工程ゲートを**置き換えません**。工程ゲートの�
 | 判定期限 | 上程から10営業日以内 |
 | 記録 | 判定記録、配分した予算枠、次回判定日 |
 
-B-1 は、成果の提示([第7章 7.7](/process-compass/phase4-process-design/exception-escalation/))を、案件の採否と予算枠を決める投資の判断の材料にできます。
+B-1 は、成果の提示([第7章 7.7](/process-compass/phase4-process-design/exception-escalation/))を、案件の採否と予算枠を決める投資の判断の材料にすることが推奨されます。
 
 <!-- impl IMPL-0659 target=d0-template state=delivered check=manual note="3.7.4 B-1 の決定者・判定期限(上程から10営業日以内)・記録。templates/00-d0-governance.md 節10 末尾の表「会議体の運用」の B-1 の行が受ける。権限の出所は節11。確かめる者: 体制図(D-0)を承認する席の責任者(承認のとき)と、採用者の内部監査" -->
 
