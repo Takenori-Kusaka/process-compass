@@ -40,7 +40,7 @@ graph TD
 
 本標準は、振り返りのたびに規定や判断記録を一定の件数以上削ることを課しません。件数の義務は、削るものが無い回に形式的な削除を生み、件数の根拠もありません([ADR-0072](/process-compass/adr/0072-document-volume-is-not-a-metric/))。
 
-## 三識データを用いた振り返り
+## 計測の数字を用いた振り返り
 
 内側ループに、チームの問いと責任者の問い([計測](/process-compass/phase6-operation/metrics/)の頁)の確認を組み込みます。四半期の振り返りを待たず、採用組織が定めた周期で回します。周期を、本標準は定めません([第1章 1.2](/process-compass/phase4-process-design/overview/))。
 

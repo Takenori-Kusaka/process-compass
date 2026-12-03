@@ -2466,8 +2466,10 @@ sections:
     issue: 324
   - key: phase4-process-design/gate-criteria#AI 品質指標の扱い
     status: none
-    category: explanation
-    reason: 節の導入の文(AI が関与した成果物の品質を比率で扱うときの指標の定義・閾値・合否条件への使用を規定する、と範囲を述べる)。規定は下位の節(合否条件にしてよい指標、してはならない指標)にある。閾値の設定と較正は第5章 5.4.6 へ移した
+    category: elsewhere
+    reason: 節の導入の文のうち、最小標本数に満たない値を判断に用いてはならない定めは、5.4.6「閾値の設定と較正」の要求事項2 を当てたもの。一発承認率は IMPL-0268(降りている。見本の機能)が運ぶ。AI 生成行の短期書き換え率は、定義を本標準が持たず(表に名と扱いだけが残る)、集計の降ろし先も無い。新しいマークは足さない。それ以外の導入の文は範囲を述べる説明
+    location:
+      - phase4-process-design/human-ai-boundary#5.4 AI自律レベル > 5.4.6 レベルの引き下げ > 閾値の設定と較正
     issue: 324
   - key: phase4-process-design/human-ai-boundary#5.4 AI自律レベル > 5.4.6 レベルの引き下げ > 閾値の設定と較正
     status: marked
@@ -4245,7 +4247,7 @@ sections:
       - IMPL-0706
     note: 超過の検知と通知の実施は降りていない(第7章 7.5 の滞留の措置と同じ型。IMPL-0706 の note に確かめていないと書いた)
     issue: 324
-  - key: phase4-process-design/roles-responsibilities#3.9 会議体の運用規律 > 3.9.4 会議体の健全性指標
+  - key: phase4-process-design/roles-responsibilities#3.9 会議体の運用規律 > 3.9.4 会議体が効いているかを見る
     status: marked
     ids:
       - IMPL-0707
