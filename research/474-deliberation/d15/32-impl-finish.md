@@ -26,4 +26,4 @@
 - 通過: lint:refs・impl・evidence・scope・provisions・dekimasu・tone・citations・sources・test:fields・test:template・test:criteria・lint:ci・skills・figures・brand・test:engine・impl・plan-issues・ci-wiring・edition ほか。textlint(変えた md 26 本)0 エラー。台帳 3 種を再生成
 - template の全試験: 末尾に記す
 - template の全試験(scripts/gate と scripts/*/ の test-*.mjs。test-check-pr を除く): FAIL 無し(node 26)
-- test-check-pr: Windows(node 26)で 335 場面と付随の確認が期待と一致した(終了コード 0)。完走に約 10 分かかる。回帰の全量(regress)だけが未実行で、議長が WSL で流す
+- test-check-pr: 最後まで通った(335 場面と付随の確認が期待と一致。終了コード 0)。初めは 300 秒で打ち切られたと記したが、止めたつもりのプロセスが完走していた(訂正)
