@@ -19,6 +19,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定2): 実績が無い間は確約範囲を置かない部分。契約で固定した範囲の扱いは残る。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3): 決定1 のうち、受注側の見積りを版ごとに残すことと、発注側が見積り値の出所を企画書に書くこと。受注側の価格・様式を規律しないことは残る。
+
 ## コンテキスト
 
 [#414](https://github.com/Takenori-Kusaka/process-compass/issues/414) は、#407 / ADR-0093 の会議体の現場の委員が残した 2 点です。この論点は ADR-0091 決定5 → #407 → #414 と 2 回送られていました。調査(`research/414-deliberation/survey-414-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/414-deliberation/`)を経ました。

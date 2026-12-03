@@ -29,13 +29,13 @@ sidebar:
 | [ADR-0031](/process-compass/adr/0031-market-hypothesis-by-structure-not-fields/) 決定4〜6 | 企画書の観点2 の「現在の代替手段」の行、観点5 のリスクを観点6 へ写すこと、市場規模・チャネル・課金モデルの欄を設けないこと。決定3 のうち、検証活動の費用を期間予算の内訳とする部分は、7.7 の「予算に示す」になる。決定1・2・7・8 は残る | 決定3・4 |
 | [ADR-0093](/process-compass/adr/0093-estimate-records-and-budget-options/) 決定1・2・4 | 見積りを記録として課すこと、担い手の構成を見積りの前提に書くこと、費用を見積りの幅の上側で示すこと。決定3 のうち、人だけで行う場合の見積りとの差額を AI の効果として示さないことと、品質の基準と検証の費用を減らした案を安い案として示さないことは残る。決定5 は残る | 決定3 |
 | [ADR-0096](/process-compass/adr/0096-quality-escalation-by-seat-and-single-budget-request/) 決定3 | 予算の判定要求を 1 本にまとめる上程の定め。条件に当たったら見送らずに上げることは残る。決定1・2 は残る | 決定3 |
-| [ADR-0100](/process-compass/adr/0100-vendor-estimates-and-contract-fixed-scope/) 決定1 | 受注側が顧客へ示した見積りを、版ごとに残して書き換えないこと(第8章 軸D の行ごと引いた)。受注側の価格・様式を規律しないことは残る | 決定3 |
-| [ADR-0078](/process-compass/adr/0078-rejudge-on-change-and-irreversible-operation/) 決定5 | 費用の統制の定めのうち、7.7.1・7.7.4・7.7.8 に置いた部分(組織の上限、消化率、未測定の報告、自動の上程) | 決定3 |
+| [ADR-0100](/process-compass/adr/0100-vendor-estimates-and-contract-fixed-scope/) 決定1 | 受注側が顧客へ示した見積りを、版ごとに残して書き換えないこと(第8章 軸D の行ごと引いた)。発注側が見積り値の出所を企画書に書くこと。受注側の価格・様式を規律しないことは残る | 決定3 |
+| [ADR-0078](/process-compass/adr/0078-rejudge-on-change-and-irreversible-operation/) 決定5 | 費用の統制の定めのうち、7.7.1・7.7.4・7.7.8 に置いた部分(消化率、自動の上程)。第3章 3.12.2・3.12.7 に置いた部分(組織の上限を G-1 で定めること、提供者の上限の扱い、未測定と示すこと)は残る | 決定3 |
 | [ADR-0097](/process-compass/adr/0097-value-types-replace-initial-value/) 決定3 | 7.7.4 を組織が定める値とすること、企画書へ 7.7.4 の閾値の行を足すこと。7.6 の部分は残る | 決定3 |
 | [ADR-0057](/process-compass/adr/0057-organizational-quality-assurance/) 補足の決定 S10、Q10・Q11 の欄 | 総費用の内訳(5 区分)と、判定記録の AI の利用の評価の節、企画書の「拡大と停止の基準」の行。下流の指標で AI の利用を評価することは残る | 決定3・4 |
 | [ADR-0099](/process-compass/adr/0099-reachability-forecast-three-bands/) | 到達の見込みの算定と 3 区分(全体) | 決定3 |
 | [ADR-0092](/process-compass/adr/0092-quality-uplift-shown-within-ai-evaluation/) 決定2 | 上積みを事前に登録した項目で示す形。決定3(人の確認を経ていない AI の生成物を証拠に数えない)、決定4(量を評価の入力にしない)、決定5 は残る | 決定3 |
-| [ADR-0079](/process-compass/adr/0079-coverage-scope-approval-binding-self-heal/) 決定5 | 超過の理由の内訳と、倍率の分布を出荷の集約が出すこと | 決定1 |
+| [ADR-0079](/process-compass/adr/0079-coverage-scope-approval-binding-self-heal/) 決定5 | 超過の理由の内訳を出荷の集約が出すこと(倍率の分布は ADR-0281 が置き換え済み) | 決定1 |
 
 [ADR-0217](/process-compass/adr/0217-b20-exception-use-display-and-record-checks/) のうち、引いた欄(予算の区分、続ける回数)を読む記録の検査は、対象を失います。
 
@@ -112,7 +112,7 @@ sidebar:
 
 - 採用者への新しい義務は、次の 2 点である。ほかには課さない
   - 1 点目は、委任の規模の条件である。組織が根拠を付けて既定値より引き上げた値を委任にも効かせていた場合、既定値で縛られる
-  - 2 点目は、第1章 1.7.7 の箇条である。実績から値を自動で更新せず、実績が良いことだけを理由に緩めない定めが、旧い歯止めの適用先 5 か所から、値の全般へ掛かる
+  - 2 点目は、第1章 1.7.7 の箇条である。実績から値を自動で更新せず、実績が良いことだけを理由に緩めない定めは、値の全般へ掛かる。これまでは、変更の大きさと、決定1 に挙げた 4 か所だけに掛かっていた
   - 値の全般には、カバレッジの基準値や 7.6 の閾値も含む。範囲を狭めないのは、狭めると歯止めの無い値が生じるためである
 - 4 か所のうち、割合・個数・パーセンタイル・回数・区分・水準の宣言・観測の開示・見積りの記録・投資の評価の欄の義務が無くなる
 - 引いた所の仕事は、会社の決まりへ移る。会社が決まりを持たないときは、残した結果を案件の中で満たす

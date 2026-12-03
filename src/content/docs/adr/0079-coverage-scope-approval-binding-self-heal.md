@@ -17,7 +17,7 @@ sidebar:
 
 一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定6 のうち、登録簿の RC-11 を広げた部分。
 
-一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定1): 決定5 の、超過の理由の内訳と倍率の分布を出荷の集約が出すこと。
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定1): 決定5 の、超過の理由の内訳を出荷の集約が出すこと(倍率の分布は ADR-0281 が置き換え済み)。
 
 ## コンテキスト
 

@@ -124,7 +124,7 @@ sidebar:
 判断基準を事前に記録させるのは、**経路の選択を事後の裁量にすると、最も軽い経路が選ばれるため**です。
 
 <!-- impl IMPL-0604 target=claude-md state=delivered check=manual note="CLAUDE.md の節「基準を満たさないまま進めるとき」が、経路は3つ(例外承認・前提の受容・未解決事項)で、どれを使うかをその場の判断で決めないことを書く。事象と経路の対応と、例外承認と前提の受容が事後と事前で分かれることは .claude/skills/gate/reference/exception-paths.md の表と段落。確かめる者: 各ロールの席の責任者(CLAUDE.md を読むとき)" -->
-<!-- impl IMPL-0605 target=project-brief-template state=delivered check=judge note="案件が事象を送る経路の判断基準を G-1 の時点で記録すること。templates/06-project-brief.md の節「G-1 で定めて記録する例外の統制」の行「事象を送る経路の判断基準」が置く。書かれていない企画書を拒む検査は無い。基準: 第7章 7.3.1 の、事象を送る経路の判断基準を G-1 で記録すること。確かめる者: 事業決裁者(G-1 で企画書を判定するとき。所在を読んだ。実行して確かめていない)" -->
+<!-- impl IMPL-0605 target=project-brief-template state=delivered check=judge note="案件が事象を送る経路の判断基準を G-1 の時点で記録すること。templates/06-project-brief.md の節「G-1 で定めて記録する例外の統制」の行「事象を送る経路の判断基準」が置く。書かれていない企画書を拒む検査は無い。基準: 第7章 7.3.1 の、事象を送る経路の判断基準を G-1 で記録すること。確かめる者: 採用者の事業決裁者(G-1 で、組織の予算の資料を見るとき)" -->
 
 ### 7.3.2 未解決事項
 
@@ -250,7 +250,7 @@ G-4 と G-5 を短縮できない理由は、この2つを外すと「何を作�
 
 次の条件に該当した時点で、報告します。判断を待ってから報告するのではありません。
 
-閾値は組織が定める値です([第1章 1.7.7](/process-compass/phase4-process-design/overview/))。企画承認(G-1)の判定者(事業決裁者)が確定し、記名して記録しなければなりません。閾値の記録の無い案件は、G-1 の判定基準4(判定に使う値)を満たしません([第4章 G-1](/process-compass/phase4-process-design/gate-criteria/))。次の表の値は参考の値であり、要求事項ではありません。
+閾値は組織が定める値です([第1章 1.7.7](/process-compass/phase4-process-design/overview/))。企画承認(G-1)の判定者(事業決裁者)が確定し、記名して記録しなければなりません。閾値の記録の無い案件は、G-1 の判定基準4(指標の閾値と停止条件)を満たしません([第4章 G-1](/process-compass/phase4-process-design/gate-criteria/))。次の表の値は参考の値であり、要求事項ではありません。
 
 | 区分 | 段階1 | 段階2 | 段階3 |
 | --- | --- | --- | --- |
