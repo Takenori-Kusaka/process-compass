@@ -130,7 +130,7 @@ Seeded-Error-Expires: 2026-08-20
 | リリース凍結期間である | 対象リポジトリの全体 |
 | 未回収の注入が期限を超過している | 全社。回収まで新規の注入を行わない |
 
-停止は自動で発火させ、停止の解除は人間の操作に基づきます。**引き上げは判定を要し、引き下げは自動で行う**という扱いの違いは、向きの定め([第1章 1.7.7](/process-compass/phase4-process-design/overview/)の「緩める・締める」)と、[第5章 5.4](/process-compass/phase4-process-design/human-ai-boundary/)の自律レベルによります。
+停止は自動で発火させ、停止の解除は人間の操作に基づきます。**引き上げは判定を要し、引き下げは自動で行う**という扱いの違いは、向きの定め([第1章 1.7.7](/process-compass/phase4-process-design/overview/)の「緩める・締める」)に沿う扱いで、[第5章 5.4](/process-compass/phase4-process-design/human-ai-boundary/)の自律レベルと同じ設計です。
 
 この例は、緊急時に演習を止める判断を、対応にあたる担当者へ求めない構成です。判断の余地を残すと、最も余裕のない時点で余分な操作が発生します。
 
