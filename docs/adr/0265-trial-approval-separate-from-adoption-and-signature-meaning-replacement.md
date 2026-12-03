@@ -15,6 +15,8 @@ sidebar:
 
 次の決定は置き換えません。ADR-0116 決定1・4・6、[ADR-0057](/process-compass/adr/0057-organizational-quality-assurance/)、[ADR-0013](/process-compass/adr/0013-enablement-by-bounded-trial/)、[ADR-0175](/process-compass/adr/0175-assign-445-450-undelivered-to-adopter-or-template/)、[ADR-0264](/process-compass/adr/0264-gate-record-by-property-and-reference-attribution/)。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定3(免除の期限の後も、期限内の署名は署名の時点の文書で読むこと)と、決定5 のうち、試行前チェックリストの全項目の確認。決定1・2・4・6・7 は残る。
+
 ## コンテキスト
 
 - [#458](https://github.com/Takenori-Kusaka/process-compass/issues/458): 附属書D が「出荷判定の規程の改定を要する」とする一方、第8章はサンドボックスによる置き換えを認めており、食い違う。層1 を試行の前に得るかが附属書D・テンプレ11・I.12 から読めない。試行の中止を誰が適用できるかが書かれていない。発端は外部の資料の査読

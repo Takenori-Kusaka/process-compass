@@ -15,6 +15,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定5 の倍率の分布と、決定6 の分量の上限の表示を引きました。決定1 の契約検査は実装の例と読みます(2026-12-02)。
 
+一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定6 のうち、登録簿の RC-11 を広げた部分。
+
 ## コンテキスト
 
 [#296](https://github.com/Takenori-Kusaka/process-compass/issues/296) は、固定定数の棚卸し(#295)の後継として、本文の固定値と、その値を支える規範・実装の食い違いをまとめた Issue です。指摘をそのまま条項にせず、調査2本と会議体5名の意見書で扱いました。記録は `research/296-deliberation/`(`decision.md` の L-1〜L-11)にあります。本 Issue は値を動かす材料を持ちません。値を動かさず、根拠水準を開示し、方法と記録を求める形を基本にしました。

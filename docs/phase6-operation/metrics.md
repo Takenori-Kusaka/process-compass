@@ -149,10 +149,6 @@ graph TD
 | [プロセス内部監査](/process-compass/phase6-operation/process-audit/) | 抽出数と頻度 |
 | [第5章 5.6.2](/process-compass/phase4-process-design/human-ai-boundary/) | 注入する欠陥の難度 |
 
-### 能力依存の定数の登録簿
-
-能力依存の定数の登録簿と、その再評価の要求事項の正本は、[第3章 3.12.12](/process-compass/phase4-process-design/roles-responsibilities/)です。準拠テンプレートでは、`/process-change`(種別 performer)の出力と `/pit` が「再評価待ちの定数 N 件」を注記し、再評価の記録の置き場は `docs/calibration-register.md` です。
-
 ## 分類別の指標と警戒サイン
 
 ### 流れ(速度と滞留)
