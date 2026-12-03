@@ -64,7 +64,7 @@ graph TD
 | [ピットイン方式参照モデル](/process-compass/phase4-process-design/process-model/) | 構造の機械可読表現(フェーズ・ゲート・ロール・成果物の識別子と関係) | 全章、テーラリング知識ベース、プロセス提案ツール |
 | [社会実装計画](/process-compass/phase5-implementation/enablement/) | 移行段階、判定ゲート、支援体制、教育計画 | フェーズ6 |
 | [会社の決まりと AI の道具の当て方](/process-compass/phase5-implementation/company-rules-and-tools/) | 会社の決まりや AI の道具が、本標準とかみ合うかを見る手引き | 第2章 2.9、第3章 3.10・3.12、第6章の企画承認の資料、第7章 7.7、第8章 |
-| [メトリクス](/process-compass/phase6-operation/metrics/) | 三識メトリクス、ゲートの健全性 | 第5章の見直し、第8章の調整 |
+| [メトリクス](/process-compass/phase6-operation/metrics/) | 経営層・責任者・チームの問いと見方、測り方の例、数字が歪むとき | 第5章の見直し、第8章の調整 |
 
 ## 記号の索引
 
