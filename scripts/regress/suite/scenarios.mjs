@@ -182,7 +182,7 @@ write('src/app.js', '//\n');
 const dlg2 = contract('--delegation', '--base', 'declared');
 check('--delegation: 規則の対象外のファイルを含む変更は該当しない', !dlg2.ok && dlg2.out.includes('対象外'), dlg2.out);
 fs.rmSync(path.join(DIR, 'src'), { recursive: true, force: true });
-accepted('確約範囲・コア指定のパスを足す(厳しくする向き・記名なし)', change({ kind: 'mode', date: DAY, summary: 'コア指定を登録', delegation: { protectedPaths: ['src/core/**'] } }), '確約範囲・コア指定のパス: 追加');
+accepted('確約範囲・コア指定のパスを足す(厳しくする向き・記名なし)', change({ kind: 'mode', date: DAY, summary: 'コア指定を登録', delegation: { protectedPaths: ['src/core/**'] } }), '保護するパス: 追加', { changed: [{ by: '#474・標準 5.5.4', on: '2026-12-04', from: '表示の語が「確約範囲・コア指定のパス」(語の改めだけ。挙動は同じ)' }] });
 refused('確約範囲・コア指定のパスを外す(記名なし)', change({ kind: 'mode', delegation: { protectedPaths: [] } }), '決定した者の記名');
 resetTo('delegated');
 
@@ -365,7 +365,7 @@ const blockedChange = change({
   people: PEOPLE3.slice(0, 2),
   seats: { 'qa-gatekeeper': { accountable: null }, 'ai-ops': { accountable: null } },
 });
-accepted('CL1 で3名 → 2名(拒否せず反映)', blockedChange, '[出荷不可]', '出荷できない状態の発生', '出荷できない(第5章 5.5.7、ADR-0028)');
+accepted('CL1 で3名 → 2名(拒否せず反映)', blockedChange, '[出荷不可]', '出荷できない状態の発生', '出荷できない(第5章 5.5.7)', { changed: [{ by: 'ADR-0288 決定8・標準 5.5.7', on: '2026-12-04', from: '通知文の末尾に標準の ADR 番号(ADR-0028)を含む(文の外し。挙動は同じ)' }] });
 check('構成に shipBlocked が立つ(記名なし・向きは発生)', cfg().shipBlocked?.reason && cfg().shipBlocked.since && cfg().changeLog.at(-1).direction === 'arising' && cfg().answers['q-team-size'] === 'size-1-2', JSON.stringify(cfg().shipBlocked));
 const sbContract = contract();
 check('契約検査は通し、出荷できない状態を表示する', sbContract.ok && sbContract.out.includes('出荷できない状態です'), sbContract.out);

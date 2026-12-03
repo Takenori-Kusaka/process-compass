@@ -201,7 +201,7 @@ resetTo('s5');
 // ------------------------------------------------------------------ 軽: 規則の警告(t5-13・t5-25)
 fixes(["K65"]);
 const t513 = change({ kind: 'mode', date: DAY, summary: '確約範囲と重なる規則', delegation: { rules: [RULE, { ...RULE, id: 'DR-005', paths: ['src/core/i18n/**'] }] }, decidedBy: '佐藤 花子', reason: 'x', ruleApprovedBy: '佐藤 花子' });
-accepted('t5-13 確約範囲の内側を指す規則 → 警告', t513, '[警告]', '確約範囲・コア指定のパスに重なります');
+accepted('t5-13 確約範囲の内側を指す規則 → 警告', t513, '[警告]', '保護するパスに重なります', { changed: [{ by: '#474・標準 5.5.4', on: '2026-12-04', from: '表示の語が「確約範囲・コア指定のパス」(語の改めだけ。挙動は同じ)' }] });
 resetTo('s5');
 const t525 = change({ kind: 'mode', date: DAY, summary: '強制層', delegation: { rules: [RULE, { ...RULE, id: 'DR-9', paths: ['.github/**', 'scripts/gate/**'] }] }, decidedBy: '佐藤 花子', reason: 'x', ruleApprovedBy: '佐藤 花子' });
 accepted('t5-25 強制層を指す規則 → 警告', t525, '[警告]', '強制層・構成の正本・判定の記録に当たります');
