@@ -2960,7 +2960,6 @@ sections:
       - IMPL-0511
       - IMPL-1019
       - IMPL-1061
-      - IMPL-1062
     note: 成果物から生成時の指示資産の版を参照できる状態は、フェーズ5 エージェントの操作の統制の IMPL-1019 が追跡する。AI が関わったことの印は IMPL-0176、実行の識別子は実装の例で IMPL-0207
     issue: 292
   - key: phase4-process-design/human-ai-boundary#5.8 AI が生成した成果物の統制 > 5.8.3 AI に担わせない領域
@@ -4371,7 +4370,7 @@ sections:
   - key: phase4-process-design/roles-responsibilities#3.11 AI基盤に関するロール > 3.11.7 生成物の劣化の検知
     status: none
     category: not-imposed
-    reason: 生成された変更の性質の継続の計測を、本標準は定めない。計測の例は手引き(運用メトリクス)にある
+    reason: "生成された変更の性質の継続の計測を、本標準は定めない。計測の例は手引き(計測: 問いと見方)にある"
     issue: 292
   - key: phase4-process-design/roles-responsibilities#3.11 AI基盤に関するロール > 3.11.8 AI基盤に関する作業の RACI
     status: none
