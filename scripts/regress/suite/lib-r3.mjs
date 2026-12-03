@@ -174,8 +174,7 @@ export function adopter(ws, { performer = true, riskFloor = true } = {}) {
 
   // ---------------------------------------------------------------- docs(退避物に無い段の作り直し)
   let d0 = read('docs/D-0-governance.md');
-  d0 = m(d0, /^approver:.*$/m, 'approver: 審査 花子', 'D-0 の前付け approver');
-  d0 = m(d0, /^approved_at:.*$/m, `approved_at: ${TODAY}`, 'D-0 の前付け approved_at');
+  d0 = m(d0, /^\| 承認の記録の所在 \|.*$/m, '| 承認の記録の所在 | 決裁記録 APPR-001(対象の版 1.0) |', 'D-0 の承認の記録の所在');
   d0 = m(d0, /^approval_scope:.*$/m, 'approval_scope: all', 'D-0 の前付け approval_scope');
   d0 = m(d0, /^next_review:.*$/m, 'next_review: 2027-03-31', 'D-0 の前付け next_review');
   d0 = m(d0, /^- 品質保証の方針と受容の基準\(テンプレ11\)の版:.*$/m, '- 品質保証の方針と受容の基準(テンプレ11)の版: v1.2(記名日 2026-09-01)', 'D-0 冒頭の層1 の版');

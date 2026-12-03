@@ -125,8 +125,7 @@ export function workspace(name) {
         // #411(ADR-0091): 表1 の「市場・顧客仮説の検証の実施」の行は空にしない
         .replace('| 市場・顧客仮説の検証の実施 | | | | | |', '| 市場・顧客仮説の検証の実施 | 価値責任者 | | | | 価値責任者 |')
         .replace(/^version:.*$/m, `version: ${version}`)
-        .replace(/^approver:.*$/m, 'approver: 山田 太郎')
-        .replace(/^approved_at:.*$/m, 'approved_at: 2026-09-30')
+        .replace(/^\| 承認の記録の所在 \|.*$/m, '| 承認の記録の所在 | 決裁記録 APPR-001(対象の版 1.0) |')
         .replace(/^approval_scope:.*$/m, 'approval_scope: all')
         .replace(/^next_review:.*$/m, 'next_review: 2027-03-31')
     );

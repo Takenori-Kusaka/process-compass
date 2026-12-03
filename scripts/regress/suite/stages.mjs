@@ -89,8 +89,7 @@ for (const n of [1, 5, 15]) {
   write(
     'docs/D-0-governance.md',
     clRecord(read('docs/D-0-governance.md'), { judge: NAMES[0] })
-      .replace(/^approver:.*$/m, `approver: ${NAMES[0]}`)
-      .replace(/^approved_at:.*$/m, `approved_at: ${TODAY}`)
+      .replace(/^\| 承認の記録の所在 \|.*$/m, '| 承認の記録の所在 | 決裁記録 APPR-001(対象の版 1.0) |')
       .replace(/^approval_scope:.*$/m, 'approval_scope: all')
       .replace(/^next_review:.*$/m, 'next_review: 2027-03-31')
   );

@@ -169,8 +169,7 @@ function setup(ws, n) {
   check(`${ws}: 任免が通る`, f.ok, f.out);
   fs.rmSync(path.join(W.DIR, 'change.json'), { force: true });
   let d0 = read('docs/D-0-governance.md')
-    .replace(/^approver:.*$/m, `approver: ${NAMES[assign['biz-approver']]}`)
-    .replace(/^approved_at:.*$/m, `approved_at: ${TODAY}`)
+    .replace(/^\| 承認の記録の所在 \|.*$/m, '| 承認の記録の所在 | 決裁記録 APPR-001(対象の版 1.0) |')
     .replace(/^approval_scope:.*$/m, 'approval_scope: all')
     .replace(/^next_review:.*$/m, 'next_review: 2027-03-31')
     .replace(/^- 品質保証の方針と受容の基準\(テンプレ11\)の版:.*$/m, '- 品質保証の方針と受容の基準(テンプレ11)の版: v1.2(記名日 2026-09-01)');

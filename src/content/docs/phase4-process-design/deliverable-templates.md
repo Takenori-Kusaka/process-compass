@@ -589,9 +589,9 @@ D-0 は監査の対象です。記録として成立するために、次を満�
 
 例: Git 上で管理する構成では、要求事項1を所有者定義による承認、要求事項2をマージ日時、要求事項3を申請様式への明記、要求事項4を版管理で満たす([フェーズ5](/process-compass/phase5-implementation/ci-gates/)参照)。
 
-<!-- impl IMPL-0782 target=d0-template state=delivered check=presence note="D-0 の記録としての要求事項。節11 に承認者(frontmatter の approver)・承認日(approved_at)・承認の範囲(approval_scope)・次回見直し(next_review)の欄を、節13 に改訂履歴(体制の変化点の記録。構成の変更なしを含む)を置く。D-0 の承認と期限は gate-entry-workflow が PR と週次で見る。承認者・承認日は frontmatter から読む実装であり、本文の様式の承認の記録の所在を読む経路は降りていない(IMPL-1047)。変更の履歴の保持は版管理による(単位: 欄)" -->
+<!-- impl IMPL-0782 target=d0-template state=delivered check=presence note="D-0 の記録としての要求事項。節11 に承認の記録の所在・承認の範囲(approval_scope)・次回見直し(next_review)の欄を、節13 に改訂履歴(体制の変化点の記録。構成の変更なしを含む)を置く。承認者の氏名と承認日の欄は置かない。D-0 の承認と期限は gate-entry-workflow が PR と週次で見る。変更の履歴の保持は版管理による(単位: 欄)" -->
 
-<!-- impl IMPL-1047 target=d0-template state=undelivered check=presence plan=scheduled issue=460 review=2027-02 note="D-0 の様式の承認の欄(frontmatter の approver・approved_at)を、承認の記録の所在(決裁の仕組みの識別子、または PR の承認への参照)を受ける形へ改め、D-0 の検査(check-d0)が所在の参照で承認を受けること。準拠テンプレートの D-0 と check-d0 は、承認者・承認日を frontmatter から読む。IMPL-0679・IMPL-0782 は降りているが、所在の参照の経路は未達。束 D1。#460(単位: 欄)" -->
+<!-- impl IMPL-1047 target=d0-template state=delivered check=machine test=template/scripts/gate/test-d0-approval.mjs note="D-0 の承認の欄は承認の記録の所在(決裁の仕組みの識別子、または PR の承認への参照)で受ける。準拠テンプレートの D-0 は承認者の氏名・承認日の欄を持たない。D-0 の検査(check-d0)が、所在の欄が空でないこと、承認する役割(表1 の決定者の席の責任者)が構成に記入済みで、人の名簿の人で、AI の名義でないことを確かめる(体制の登録から確かめる)。確かめるのは誰が承認する役割かまでで、実際に誰が承認したかは所在の先(会社の記録)にあり、検査は読まない(出力にもそう表示する)。所在の先の記録の実在・版の一致・承認者本人かは確かめない(自己申告の存在までは前と同じ強さ)。旧い様式(approver・approved_at の行)は注意にとどめて読み、直し方を出す。D-0 の氏名と日付の突き合わせ(承認者の欄と席の責任者の一致)は、欄が無い様式では恒真になるため無くなった。#460。束 D19(単位: 欄)" -->
 
 ## テンプレ1: 機能仕様書(spec)
 

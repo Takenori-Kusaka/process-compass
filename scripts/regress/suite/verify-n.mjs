@@ -36,7 +36,7 @@ gen('--answers', 'process.config.json');
 const people = [{ id: 'p1', name: NAMES[0], accounts: [rosterAccount('acct-1')] }];
 check('任免(1名で全席)', fill(W, people, Object.fromEntries(SEATS.map((s) => [s, { accountable: NAMES[0] }]))).ok);
 // #373(ADR-0113 決定1・決定4): D-0 を承認するときに、節16 の安全重要度の判定の記録も判定者(事業決裁者の席の責任者)が記入する
-write('docs/D-0-governance.md', clRecord(read('docs/D-0-governance.md'), { judge: NAMES[0] }).replace(/^approver:.*$/m, `approver: ${NAMES[0]}`).replace(/^approved_at:.*$/m, `approved_at: ${TODAY}`).replace(/^approval_scope:.*$/m, 'approval_scope: all').replace(/^next_review:.*$/m, 'next_review: 2027-03-31'));
+write('docs/D-0-governance.md', clRecord(read('docs/D-0-governance.md'), { judge: NAMES[0] }).replace(/^\| 承認の記録の所在 \|.*$/m, '| 承認の記録の所在 | 決裁記録 APPR-001(対象の版 1.0) |').replace(/^approval_scope:.*$/m, 'approval_scope: all').replace(/^next_review:.*$/m, 'next_review: 2027-03-31'));
 fs.rmSync(path.join(DIR, 'change.json'), { force: true });
 commit('docs: 体制を記入し、D-0 を承認する');
 
