@@ -63,7 +63,7 @@ graph TD
 | [附属書I 採用判断の手引き](/process-compass/phase4-process-design/adoption-guide/) | 採用を判断する者の18の問いへの本標準の回答(5要素)、即時保留・不採用の条件と当たらないことを示す規定。要求事項ではない | 採用者の採否の判定、[附属書D](/process-compass/phase4-process-design/proposal-template/) |
 | [ピットイン方式参照モデル](/process-compass/phase4-process-design/process-model/) | 構造の機械可読表現(フェーズ・ゲート・ロール・成果物の識別子と関係) | 全章、テーラリング知識ベース、プロセス提案ツール |
 | [社会実装計画](/process-compass/phase5-implementation/enablement/) | 移行段階、判定ゲート、支援体制、教育計画 | フェーズ6 |
-| [会社の決まりと AI の道具の当て方](/process-compass/phase5-implementation/company-rules-and-tools/) | 会社の決まりや AI の道具が、本標準とかみ合うかを見る手引き | 第2章 2.9、第3章 3.10・3.12、第8章 |
+| [会社の決まりと AI の道具の当て方](/process-compass/phase5-implementation/company-rules-and-tools/) | 会社の決まりや AI の道具が、本標準とかみ合うかを見る手引き | 第2章 2.9、第3章 3.10・3.12、第6章の企画承認の資料、第7章 7.7、第8章 |
 | [メトリクス](/process-compass/phase6-operation/metrics/) | 三識メトリクス、ゲートの健全性 | 第5章の見直し、第8章の調整 |
 
 ## 記号の索引
