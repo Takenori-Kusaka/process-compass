@@ -1343,7 +1343,7 @@ AI運用担当者の職掌は、3.12 によります。
 
 追加の権限を絞るのではなく、**削除の権限を集約する**構成にしています。追加を制限すると現場が迂回し、共有されない個人設定が増えるためです。
 
-強制層の検査も同じです。**足す側を軽く、外す側を重くする非対称は、意図した設計です**。検査を外す変更は統制を緩める向きの変更であり、記名と理由を要します。体制の変化点の緩める向き([ADR-0055](/process-compass/adr/0055-team-change-points/) 決定5)と同じ非対称です。不可逆の操作に当たる削除は、[Label Mailbox](/process-compass/phase5-implementation/label-mailbox/) 4.2 原則4 の上申も要します。第4章 G-5 の判定基準を実装する検査は、[第8章](/process-compass/phase4-process-design/tailoring-guide/)の調整によってだけ外せます。外した検査が誰にも気づかれないまま統制が失われる経路を塞ぐためです。本標準は、検査の総数を増やさない形(ratchet)と、外す手続の軽減を課しません([ADR-0074](/process-compass/adr/0074-no-cap-on-inspection-apparatus/))。
+強制層の検査も同じです。**足す側を軽く、外す側を重くする非対称は、意図した設計です**。検査を外す変更は統制を緩める向きの変更であり、記名と理由を要します。向きの読み方は[第1章 1.7.7](/process-compass/phase4-process-design/overview/)の「緩める・締める」によります。不可逆の操作に当たる削除は、[Label Mailbox](/process-compass/phase5-implementation/label-mailbox/) 4.2 原則4 の上申も要します。第4章 G-5 の判定基準を実装する検査は、[第8章](/process-compass/phase4-process-design/tailoring-guide/)の調整によってだけ外せます。外した検査が誰にも気づかれないまま統制が失われる経路を塞ぐためです。本標準は、検査の総数を増やさない形(ratchet)と、外す手続の軽減を課しません([ADR-0074](/process-compass/adr/0074-no-cap-on-inspection-apparatus/))。
 
 <!-- impl IMPL-0146 target=claude-md-resident state=delivered check=presence note="準拠テンプレートの CLAUDE.md に、指示資産と CI の検査(ワークフロー・検査のスクリプト・アダプタ)の統合・削除を AI維持管理者へ集約し、AI は候補の提示までとする規則を置く。外す PR の記録は pr-rules、基準を実装する検査の集約からの除外は契約検査が止める(単位: 行)" -->
 
@@ -1707,7 +1707,7 @@ graph LR
 | 無効になった確認の特定 | 文脈オーナー | 仕掛かり中の成果物のうち、作成を指示した者と確認する者の関係が変わったものを挙げ、確認のやり直しの要否を決める |
 | 移行 | 席の責任者 | 新任の責任者は暫定任命(3.4.1)とする。確認済みの者による併記を置けない場合は、その判定を未達として表示する。新しい担い手は、適合性確認(3.4.2)まで協働を上限とする |
 
-決定の段階では、統制を緩める向きと厳しくする向きで扱いを分けます。[第5章 5.4.5・5.4.6](/process-compass/phase4-process-design/human-ai-boundary/)と同じ非対称です。**人の離脱で成立しなくなった統制は、どちらの向きの決定でもなく、未達の発生として扱います**。
+決定の段階では、統制を緩める向きと厳しくする向きで扱いを分けます。向きの読み方は[第1章 1.7.7](/process-compass/phase4-process-design/overview/)の「緩める・締める」によります。**人の離脱で成立しなくなった統制は、どちらの向きの決定でもなく、未達の発生として扱います**。
 
 | 向き | 例 | 扱い |
 | --- | --- | --- |
