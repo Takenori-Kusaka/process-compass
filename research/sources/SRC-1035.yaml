@@ -1,0 +1,97 @@
+schemaVersion: 0
+id: SRC-1035
+status: included
+excludeReason: null
+title: "ISO/IEC/IEEE 24765:2017 Systems and software engineering — Vocabulary(NASA ソフトウェア工学ハンドブックが置く複写。語 3.1113 deployment・3.3382 release・3.1101 delivery・transition)"
+url: https://swehb.nasa.gov/download/attachments/16450104/c071952_ISO_IEC_IEEE_24765_2017.pdf?api=v2
+canonicalUrl: https://swehb.nasa.gov/download/attachments/16450104/c071952_iso_iec_ieee_24765_2017.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: ISO/IEC JTC 1/SC 7 と IEEE Computer Society(複写の所在は NASA)
+authors: []
+orgType: standards-body
+region: global
+lang: en
+sourceType: standard
+published: 2017-09
+publishedBasis: pdf
+version: 2017 (E)
+updated: null
+accessed: 2026-12-04
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#469 EV-0451 の原文の確認(SEVOCAB の release・deployment)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: ソフトウェア技術の語彙の規格(2017 年版)の release・deployment・delivery・transition の項。NASA の公開の頁に置かれた PDF の複写で読んだ(iso.org・SEVOCAB の検索結果の頁ではない)。release は 6 つの定義を持ち、deployment は「システムを運用に入れ、切り替えの問題を解く、プロジェクトの局面」である。利用者に届くことでリリースを定める定義は無い。
+claims:
+  - id: c1
+    text: deployment は、システムを運用に入れ、切り替え(cutover)の問題を解く、プロジェクトの局面と定義される。release を参照する(cf. release)。本番の環境へ入れることか利用者に届くことかは定義に書かれていない。
+    quote: "phase of a project in which a system is put into operation and cutover issues are resolved"
+    locator: 3.1113 deployment(p.127)
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: context
+  - id: c2
+    text: release の定義 2 は、新規または変更された構成品目の集まりで、試験され、一緒に live 環境へ入れられるもの(IEEE 828-2012 と ISO/IEC 19770-1 が出典)。定義 3 は、変更の結果として live 環境へ配備された、新規または変更された構成品目の集まり(ISO/IEC 19770-5 が出典)。ここでは release が live 環境へ入れることと結び付く。
+    quote: "collection of new or changed configuration items that are tested and introduced into a live environment together"
+    locator: 3.3382 release 定義2・定義3(p.371)
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: qualifies
+  - id: c3
+    text: release の定義 1・4・5 は、構成品目の特定の版が「特定の目的のために利用可能にされたもの」「より広い共同体に正式に利用可能にされたソフトウェア版」「引き渡された版」と定める。定義が複数あり、利用者に届く時点を指す定義(4)と、live 環境へ入れることを指す定義(2・3)が併存する。
+    quote: "software version that is made formally available to a wider community"
+    locator: 3.3382 release 定義1・4・5(p.371)
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: qualifies
+  - id: c4
+    text: delivery は、システムまたは構成要素を、その顧客または意図した利用者へ release すること。release を、利用者へ届けることとして使っている。
+    quote: "release of a system or component to its customer or intended user"
+    locator: 3.1101 delivery(p.123 付近)
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: context
+  - id: c5
+    text: transition は、新規または変更されたサービス・システム・構成要素を、環境へ(または環境から)移す活動と定義される。
+    quote: "activities involved in moving a new or changed service, system, or component to or from an environment"
+    locator: transition 定義1
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: context
+  - id: c6
+    text: release の注記は、リリース管理が、リリースの許容できる品質水準の定義、リリースを承認する権限、リリースの手順を含むと述べる。
+    quote: "Release management includes defining acceptable quality levels for release, authority to authorize the release, and release procedures."
+    locator: 3.3382 release Note 1 to entry
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "2026-12-04 に #469 の確認の担当が、PDF(4.6 MB)を pdftotext で抽出して語の項を読んだ。複写は規格の正規の入手経路(iso.org・IEEE)ではなく NASA の頁に置かれたもの。2017 年版(E)の表紙と各頁の頭書きで版を確かめた。SEVOCAB の公開検索(pascal.computer.org)は検索の窓口の頁だけ取得でき、語の結果は取得できなかった。2022 年の再確認後の版との差は確かめていない。機械の照合(verify)は流していない。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1036
+status: included
+excludeReason: null
+title: "ISO/IEC 20000-1:2018 Information technology — Service management — Part 1(公開プレビュー。目次と序文のみ)"
+url: https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec20000-1%7Bed3.0%7Den.pdf
+canonicalUrl: https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec20000-1{ed3.0}en.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: ISO/IEC JTC 1/SC 40(プレビューは VDE Verlag)
+authors: []
+orgType: standards-body
+region: global
+lang: en
+sourceType: standard
+published: 2018-09
+publishedBasis: pdf
+version: Edition 3
+updated: null
+accessed: 2026-12-04
+access: paywall
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#469 EV-0451 の原文の確認(20000-1 の release and deployment management)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: IT サービス管理の規格の公開プレビュー。目次と序文だけで、8.5.3 の要求文と箇条 3 の release・deployment の定義は読めない。読めたのは、8.5.3 の題と、第 3 版が「リリース方針の要求をやめ、リリースの種類と頻度を定める要求へ替えた」という序文の記述だけ。
+claims:
+  - id: c1
+    text: 箇条 8.5.3 の題は「Release and deployment management」で、release と deployment を一つの箇条にまとめている。要求文は公開のプレビューに無く、読めていない。
+    quote: "8.5.3 Release and deployment management"
+    locator: Contents
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: context
+  - id: c2
+    text: 第 3 版の序文は、リリース方針の文書化の要求を除き、リリースの種類と頻度を定める要求へ替えたと述べる。
+    quote: "removed requirement for a release policy and replaced with a requirement to define release types and frequency"
+    locator: Foreword(Major changes h) 4)
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [469]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-04
+  humanChecked: false
+  note: "2026-12-04 に #469 の確認の担当が、VDE のプレビュー PDF(492 行の抽出)を読んだ。要求文・箇条 3 の定義は含まれない。ISO の OBP(iso.org/obp)・iteh・BSI の対応表は取得できなかった(403 または本文なし)。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

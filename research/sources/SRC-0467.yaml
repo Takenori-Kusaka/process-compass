@@ -49,6 +49,15 @@ claims:
     rqs: [TH11-Q3]
     issues: []
     stance: context
+  - id: c3
+    text: DORA の指標の定義は deployment(デプロイ)を数え、release を定義しない。デプロイ頻度は、一定の期間のデプロイの数、またはデプロイの間の時間。変更のリード時間は、バージョン管理へのコミットから本番へのデプロイまでの時間。ページに release の語は現れない。
+    quote: "The number of deployments over a given period or the time between deployments."
+    locator: Deployment frequency の定義(2026-12-04 に #469 の確認の担当が再取得)
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [469]
+    stance: context
 verification:
   status: verified
   method: [mech-fetch]
