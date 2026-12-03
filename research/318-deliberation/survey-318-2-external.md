@@ -44,7 +44,7 @@
 ### 1.2 二次資料の食い違い(注意)
 
 - https://presencis.com/regulations/iso-26262/article-2-safety-management/ — 二次。「Review: ASIL A〜C は Independent person、ASIL D は Independent team」とする表を載せるが、上の表1 とも一致しない
-- https://www.kuglermaag.com/functional-safety/fsa/ — 二次。「ASIL C は別チーム、ASIL D は別部門または社外」
+- https://www.kuglermaag.com/functional-safety/fsa/ 保存版 https://web.archive.org/web/20240812014926/https://www.kuglermaag.com/functional-safety/fsa/ — 二次。「ASIL C は別チーム、ASIL D は別部門または社外」
 - https://dvcon-proceedings.org/wp-content/uploads/institutionalizing-a-certified-iso26262-safety-process-experiences-and-lessons-learned.pdf — 二次。「I1: by a different person, I2: by a person from a different team, I3: by a person from a different department or organization」
 - 示唆: 二次資料は表を単純化・誤記している。本標準で引くときは表1 の行(成果物)ごとの区別を落とさない
 

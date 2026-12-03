@@ -176,7 +176,7 @@ EU AI Act 14 条の人による監督は高リスク AI システムの要件で
 **日本: 金融庁・FISC**
 - [一次] 金融庁「AI ディスカッションペーパー(第1.0版)」(2025-03-04): 生成 AI のユースケースに「システム開発/テスト」を挙げる。ハルシネーションの影響はゼロにならないため「人間がチェックするプロセスの導入」が重要とする一方、AI に極めて高精度の要求水準を課すことは適切でないとも考えられる、と書く — [金融庁 AIDP 第1.0版](https://www.fsa.go.jp/news/r6/sonota/20250304/aidp.pdf)、[概要資料](https://www8.cao.go.jp/cstp///ai/ai_kankeishoutyou/2kai/shiryo2.pdf)
 - [二次] 第1.1版は 2026-03-03 公表。DP は監督上の着眼点でも、金融機関に求める具体的な対応でもないと自ら断る — [Askhub](https://askhub.jp/blog/knowledge/financial-ai-guidelines)、[PwC Japan](https://www.pwc.com/jp/ja/services/data-analytics-ai/responsible-ai/ai-risk-management-for-financial-institutions.html)
-- [一次] FISC「金融機関による AI の業務への利活用に関する安全対策の観点からの考察」(2024-09-24): 安全対策基準に AI の基準項目を追加する改訂を予告 — [FISC 考察](https://www.fisc.or.jp/document/public/file/ai_opinion_20240924.pdf)
+- [一次] FISC「金融機関による AI の業務への利活用に関する安全対策の観点からの考察」(2024-09-24): 安全対策基準に AI の基準項目を追加する改訂を予告 — [FISC 考察](https://www.fisc.or.jp/document/public/file/ai_opinion_20240924.pdf) 保存版 https://web.archive.org/web/20250430212746/https://www.fisc.or.jp/document/public/file/ai_opinion_20240924.pdf
 - [二次] 同考察の対応策②は、AI のアウトプットの妥当性・法令適合性・正確性の確認方法の規定を求める。モニタリングについて「人手による十分なモニタリングは困難」と認める — [Claude Media](https://claude-media.com/articles/claude-fisc-financial-ai-safety-considerations)
 - [二次・未読] FISC 安全対策基準は第13版(2025-03-21)で AI の基準小項目を新設、第14版でも AI の安全対策が改訂対象。**本文は有償で、外部からは検証できない** — [TIMEWELL](https://timewell.jp/columns/financial-institutions-generative-ai-data-location-2026)(2026-09-06)
 

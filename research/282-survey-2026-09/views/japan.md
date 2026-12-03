@@ -187,7 +187,7 @@ region=jp のカード 184件を組織種別ごとに並べる。
 | SRC-0901 | 2019-12-01 | SQiP ソフトウェア品質保証部長の会(日本科学技術連盟 SQiP の下に置かれたコミュニティ) | 2009 年 11 月発足の品質保証部門長の会(10 年で 78 社 104 名)が、10 期分の討議を振り返った 32 ページの記念誌。品質保証部門長を「品質の最終責任者」と位置づけ、組織・出荷許可 |  | [SQiP ソフトウェア品質保証部長の会 10 年を振り返る](https://www.juse.jp/sqip/bucho/10th/kinenshi.pdf) |
 | SRC-0960 | 2019-12 | SQiP ソフトウェア品質保証部長の会 企画委員(日本科学技術連盟 SQiP) | 【同じ文書】SRC-0901 と同じ PDF(部長の会10年誌)を別の担当が読んだカード。主張は別に記録したが、独立した根拠に数えない(#461 verify-01 所見 L6)。日本のソフトウェア品 |  | [SQiP ソフトウェア品質保証部長の会 10 年を振り返る](https://www.juse.jp/sqip/bucho/10th/kinenshi.pdf) |
 | SRC-0961 | 2019 | SQiP ソフトウェア品質保証部長の会(日本科学技術連盟) | SIer・IT メーカー系 5 社の品質保証部門の担当者が、アジャイル開発に品質管理を適用するときの悩みを整理した 13 枚のスライド。品質保証部門の悩みを「品質の見方」と「QA 部門の役割」に分け、 |  | [QA部門とアジャイル アジャイルな開発アプローチに品質管理を適用したいQA部門の悩み(第10期ソフトウェア品質保証部長の会 第4グループ)](https://www.juse.or.jp/sqip/community/bucyo/10/files/shiryou_seika5.pdf) |
-| SRC-0962 | 2024 | 日本科学技術連盟 SQiP | 検索結果の要約でしか確認できていない手がかり。本文の取得は www 無しの URL で 404 になり、別の URL(library/download/index.cgi/B1-3.pdf?id=S2 |  | [ソフトウェア品質シンポジウム 2024 B1-3 発表資料(スクラムにおける品質保証部門の関与。DXイノベーションセンター 開発・品質管理部 湯川 純・細谷 泰夫)](https://juse.jp/sqip/symposium/2024/timetable/files/B1-3_happyou.pdf) |
+| SRC-0962 | 2024 | 日本科学技術連盟 SQiP | 検索結果の要約でしか確認できていない手がかり。本文の取得は www 無しの URL で 404 になり、別の URL(library/download/index.cgi/B1-3.pdf?id=S2 |  | [ソフトウェア品質シンポジウム 2024 B1-3 発表資料(スクラムにおける品質保証部門の関与。DXイノベーションセンター 開発・品質管理部 湯川 純・細谷 泰夫)](https://juse.jp/sqip/symposium/2024/timetable/files/B1-3_happyou.pdf) 保存版 https://web.archive.org/web/20250806211737/https://www.juse.jp/sqip/symposium/2024/timetable/files/B1-3_happyou.pdf |
 
 ## individual(39)
 

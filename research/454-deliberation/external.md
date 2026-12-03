@@ -92,6 +92,6 @@
 | SRC-TBD-9 | ISO/IEC 25010:2023(製品品質モデル) | https://www.iso.org/standard/78176.html | standard | 2023 | 2026-11-27 | snippet | false | 下位特性は Sonar 解説(https://www.sonarsource.com/resources/library/iso-iec-25010-explained/)で確認。access: paywall |
 | SRC-TBD-10 | ISO/IEC 5055:2021(自動のソースコード品質の測定) | https://www.iso.org/standard/80623.html | standard | 2021 | 2026-11-27 | snippet | false | access: paywall。CISQ 解説 https://www.it-cisq.org/?p=1055 |
 | SRC-TBD-11 | ISO/IEC/IEEE 29119-4:2021(試験技法) | https://www.bsigroup.com/ | standard | 2021 | 2026-11-27 | snippet | false | 十分性・オラクルの直接の規定は未確認。access: paywall。URL は検索結果の BSI 製品ページに差し替えること |
-| SRC-TBD-12 | Checked coverage: an indicator for oracle quality(Schuler・Zeller) | https://www.st.cs.uni-saarland.de/publications/details/schuler-stvr-2013 | paper-peer | 2013 | 2026-11-27 | abstract | false | ICST 2011 版 https://www.st.cs.uni-saarland.de/publications/files/schuler-icst-2011.pdf。相関係数は未確認 |
+| SRC-TBD-12 | Checked coverage: an indicator for oracle quality(Schuler・Zeller) | https://www.st.cs.uni-saarland.de/publications/details/schuler-stvr-2013 | paper-peer | 2013 | 2026-11-27 | abstract | false | ICST 2011 版 https://www.st.cs.uni-saarland.de/publications/files/schuler-icst-2011.pdf 。相関係数は未確認 |
 
 既存 SRC の再利用: SRC-0022(LLM 生成テストの網羅・変異スコア)、SRC-0311(SpecBench)、SRC-0342・0571(Sonar 新規コード)、SRC-0407(METR)、SRC-0409(ImpossibleBench)、SRC-0411・0312(不可能課題・出口)、SRC-0476(GitClear 2026)。

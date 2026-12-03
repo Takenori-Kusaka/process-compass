@@ -152,3 +152,18 @@ https://github\.com/hokuto-fg/loan-approval
 
 # 同上。tr.linkedin.com は curl でも 999(自動の取得の拒否)を返す。書き方の誤りを直した後も残るため、URL を指定して除外する
 ^https://tr\.linkedin\.com/in/nida-baser
+
+# 2026-12-04 の棚卸し(#475)。検査と同じ UA の curl で確かめ直し、404 が続いたもの。調査メモには取得時の記録として残す。保存版(web.archive.org)がある 5 URL は、調査メモの元の URL の直後へ併記した。旧 URL は `^` 始まりで除外する(`^` が無いと保存版の URL まで除外される)。保存版が無い lhpes・quora と、書き誤りのミラー(github.wyh1030873310.workers.dev)は、保存版を探したが無かった
+^https://juse\.jp/sqip/symposium/2024/timetable/files/B1-3_happyou\.pdf
+^https://www\.kuglermaag\.com/functional-safety/(fsa|hara)/
+^https://vercel\.com/blog/58-percent-of-prs-in-our-largest-monorepo-merge-without-human-review
+^https://www\.fisc\.or\.jp/document/public/file/ai_opinion_20240924\.pdf
+^https://www\.lhpes\.com/blog/coverage-closure-metrics-field-defects
+^https://github\.com/quora/model-deprecation-tracker
+^https://github\.wyh1030873310\.workers\.dev/
+
+# 同上。削除済みの一時リポジトリ(pit-in-trial-go-tmp)の実行記録。#437 と同じく先頭一致で除外する
+^https://github\.com/Takenori-Kusaka/pit-in-trial-go-tmp/actions/runs/
+
+# 同上。deloitte.wsj.com は curl でも 401(自動の取得の拒否)を返す。記事は人が読める。URL を指定して除外する
+^https://deloitte\.wsj\.com/cfo/coso-releases-generative-ai-internal-control-guidance-e007beea

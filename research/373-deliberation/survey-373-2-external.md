@@ -38,10 +38,10 @@
 
 ### 1.1 業界の実務(二次)
 
-- Kugler Maag「HARA」(https://www.kuglermaag.com/functional-safety/hara/ 。本日は証明書の不一致で本文を取得できず、検索結果の抜粋で読んだ。取得日 2026-11-05)
+- Kugler Maag「HARA」(https://www.kuglermaag.com/functional-safety/hara/ 、保存版 https://web.archive.org/web/20240620184455/https://www.kuglermaag.com/functional-safety/hara/ 。本日は証明書の不一致で本文を取得できず、検索結果の抜粋で読んだ。取得日 2026-11-05)
   - 抜粋: "Ultimately, a HARA depends on the people who carry it out, however, despite the specifically prescribed method. To prevent misinterpretation and cheating, ISO requires HARA reviews and confirmations from an independent body."
   - 示唆: 実務家は、HARA を I3 にする理由を「**判定者の解釈と不正(低く付ける動機)を防ぐ**」と説明している。本件の「低い判定で独立の要求を逃れる循環」と同じ問題意識
-- Kugler Maag「FSA」(#318 で読んだ。https://www.kuglermaag.com/functional-safety/fsa/ 、二次): 「ASIL C は別チーム、ASIL D は別部門または社外」。評価者の資格証は ISO では求められない(検索結果の抜粋)
+- Kugler Maag「FSA」(#318 で読んだ。https://www.kuglermaag.com/functional-safety/fsa/ 、保存版 https://web.archive.org/web/20240812014926/https://www.kuglermaag.com/functional-safety/fsa/ 、二次): 「ASIL C は別チーム、ASIL D は別部門または社外」。評価者の資格証は ISO では求められない(検索結果の抜粋)
 - DNV「Automotive safety concept development and review」(https://www.dnv.com/services/automotive-safety-concept-development-and-review/ 。検索結果に出たのみで本文未読): 第三者機関が HARA・安全コンセプトのレビューをサービスとして提供している
 - 推測(未確認): 自動車の OEM・Tier1 では、I3 の確認者は品質・機能安全の専門部門(社内の別部門)か、外部の評価機関が担う。社内の別部門が無い小規模な供給者は外部に委ねる
 
@@ -197,5 +197,5 @@
 | Intertek「IEC 61508-1 clause 8」 | https://www.intertek.com/blog/2026/05-26-functional-safety-iec-61508-1-clause-8/ | 二次 | 2026-11-05 |
 | MathWorks「EN 50716」 | https://ch.mathworks.com/company/technical-articles/build-railway-applications-en-50716.html | 二次 | 2026-11-05 |
 | AdaCore「Railway Software」第2章 | https://learn-latest.adacore.com/booklets/adacore-technologies-for-railway-software/chapters/cenelec.html | 二次 | 2026-11-05 |
-| Kugler Maag「HARA」 | https://www.kuglermaag.com/functional-safety/hara/ | 二次(抜粋のみ) | 2026-11-05 |
+| Kugler Maag「HARA」 | https://www.kuglermaag.com/functional-safety/hara/ 保存版 https://web.archive.org/web/20240620184455/https://www.kuglermaag.com/functional-safety/hara/ | 二次(抜粋のみ) | 2026-11-05 |
 | CSA Engineering「EN 50716 project organisation」 | https://www.csa.ch/en/blog/the-new-en-50716-rules-for-project-organisation | 二次 | #318 で取得 |
