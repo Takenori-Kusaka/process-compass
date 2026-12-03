@@ -52,17 +52,17 @@
     "test:edition": "node scripts/test-edition.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/starlight": "^0.42.8",
-    "astro": "^7.4.4",
-    "astro-mermaid": "^2.2.0",
-    "mermaid": "^12.2.0",
-    "sharp": "^0.35.3"
+    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.13",
+    "astro-mermaid": "^2.2.1",
+    "mermaid": "^12.4.0",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "starlight-links-validator": "^0.27.0",
-    "textlint": "^15.8.0",
-    "textlint-rule-preset-ja-technical-writing": "^12.0.2",
+    "starlight-links-validator": "^0.27.1",
+    "textlint": "^16.1.3",
+    "textlint-rule-preset-ja-technical-writing": "^12.1.0",
     "yaml": "^2.9.0"
   },
   "overrides": {
