@@ -11,6 +11,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0225](/process-compass/adr/0225-credential-departure-split-seats-and-natural-persons/)の決定1・決定7): 決定4 の「揃える向きの決定は #446 の審議」を閉じます(2026-11-19)。1.10.2 の側を、兼務を禁止した組の席どうしと別の自然人どうしの2行に直し、3.5.3 は変えません。
 
+一部置き換え(→ [ADR-0289](/process-compass/adr/0289-approver-name-fields-removed-approving-roles-read-from-governance-registry/) の決定2): 決定1 のうち、層1 の記名者のために構成へ欄を足さない部分を置き換えました(2026-12-04)。記名者は構成の登録(`governance.qaPolicySigner`)から確かめます。保持者の数のために欄を足さないことと、決定2〜4 は残ります。
+
 ## コンテキスト
 
 [#354](https://github.com/Takenori-Kusaka/process-compass/issues/354) の項目2 は、第1章 1.10.2 の表が挙げる列挙に無い離脱のうち、準拠テンプレートの述べられる名(`claimStatus`)が数えない5つの扱いを問いました。

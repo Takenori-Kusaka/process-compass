@@ -14,6 +14,8 @@ sidebar:
 
 ADR-0084 が退けた理由は、検査(`npm run check`)をオフラインで実行し、同じ結果を出すことでした。この原則は保ちます。
 
+補い(→ [ADR-0289](/process-compass/adr/0289-approver-name-fields-removed-approving-roles-read-from-governance-registry/) の決定4): 決定1 の実装が持つ「`issue=` を持つマークが 1 件も無ければ失敗」の扱いを狭めました(2026-12-04)。実装マークを 1 件も読めないときは失敗のままです。読めていて `issue=` を持つものが無いときは、0 件を報告して合格にします。
+
 ## コンテキスト
 
 [#439](https://github.com/Takenori-Kusaka/process-compass/issues/439) は、閉じた #359 を `issue=` に持つ未達の実装マークが残ることを指摘しました。実行で確かめると、該当は 7 件ではなく 14 件(閉じた Issue 4 件: #359・#358・#289・#290)でした。

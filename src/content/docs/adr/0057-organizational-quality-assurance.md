@@ -21,6 +21,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3・決定4): 補足の決定 S10(総費用の内訳 5 区分と、判定記録の AI の利用の評価の節)と、Q10・Q11 の欄のうち企画書の「拡大と停止の基準」の行。下流の指標で AI の利用を評価することは残る。
 
+一部置き換え(→ [ADR-0289](/process-compass/adr/0289-approver-name-fields-removed-approving-roles-read-from-governance-registry/) の決定1): 補足の決定 S34 のうち、D-0 の frontmatter の承認者(`approver`)を承認権限者に固定する部分(2026-12-04)。D-0 は承認者の氏名と承認日の欄を持たず、承認する役割を表1 の決定者の席の責任者から確かめます。変化点の決定者の氏名で承認者を上書きしないことと、変化点の決定者を表8 と `last_change_decided_by` に残すことは残ります。
+
 ## コンテキスト
 
 ### ADR-0056 は主語を取り違えていた
