@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-08-06)
 
-一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定4): 企画の評価の 6 観点と順、期待効果を幅で示すこと、稟議に幅の下限を使うこと。品質の約束と保証範囲、止める条件を企画の資料に書くことは残る。
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定4): 企画の評価の 6 観点と順、期待効果を幅で示すこと。品質の約束と保証範囲、止める条件を企画の資料に書くことは残る。
 
 ## コンテキスト
 

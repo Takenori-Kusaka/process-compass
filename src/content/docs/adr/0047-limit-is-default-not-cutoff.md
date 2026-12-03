@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-08-14)。一部置き換え(→ ADR-0058 の決定1・決定3、→ ADR-0072 の決定3): 決定1(超過を通す唯一の経路を例外承認とする)と、決定2 のうち超過レビューを例外承認を経たものに限る部分を[ADR-0058](/process-compass/adr/0058-size-over-is-confirmed-not-blocked/)で置き換えました(2026-10-11)。決定5 のうち、行数の算定から除く散文を「判断記録・機能仕様・設計文書」の列挙で定める部分を[ADR-0072](/process-compass/adr/0072-document-volume-is-not-a-metric/)の決定3 で置き換えました(2026-10-23)。その他の決定は維持します。
 
-一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定1): 決定2〜5(超過の記録を較正の母集団に含めること、較正の手順、観測の無い四半期の扱い、散文を算定から除くこと)。決定1 のうち、超えただけで失敗にしないことは残る。
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定1): 決定2〜5(超過の記録を較正の母集団に含めること、較正の手順、観測の無い四半期の扱い、散文を算定から除くこと)。決定1 は ADR-0058 が置き換え済みです。
 
 ## コンテキスト
 

@@ -114,7 +114,7 @@ SG-2 を設けない場合、プロジェクト体制のまま運用が継続し
 
 ステージ移行ゲートの判定は、ステアリングコミッティ(B-2)が行います。会議体の構成・判定の語彙・判定期限は、[第3章 3.7](/process-compass/phase4-process-design/roles-responsibilities/)によります。ステージ移行ゲートの前提条件(D-0 の次回レビュー期日)は、2.8「前提条件の統制」によります。
 
-次ステージの予算は、ステージ移行ゲートの判定と同時に確定させます。AI の利用の費用と効果、案件を止める条件は、[第7章 7.7](/process-compass/phase4-process-design/exception-escalation/)によります。
+AI の利用の費用と効果、案件を止める条件は、[第7章 7.7](/process-compass/phase4-process-design/exception-escalation/)によります。
 
 <!-- impl IMPL-0846 target=gate-skill state=delivered check=manual note="ステージ移行ゲートの補助ファイル gates/SG.md が、判定の値(SG-0 と SG-1 は3値、SG-2 は定常運用へ移行 / 改善継続)と判定者(B-2)を表で置き、材料の集め方3 で次ステージの予算を SG の判定と同時に確定させると置く。保留のまま継続しない扱いは 3.7.3 の IMPL-0657 が、AI が顧客を模して生成した出力を実証データに数えない扱いは第6章 D-0 の IMPL-0359 が追う。確かめる者: B-2 の決定者(SG の判定記録を書くとき)。所在を読んだ(実行して確かめていない)" -->
 

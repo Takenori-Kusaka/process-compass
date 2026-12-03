@@ -20,6 +20,8 @@ sidebar:
 | [ADR-0026](/process-compass/adr/0026-evidence-level-marking/)(根拠水準のマーク) | 置き換えない。マークは根拠の水準、型は値の強さであり、別の軸とする |
 | [ADR-0047](/process-compass/adr/0047-limit-is-default-not-cutoff/)(規模の上限は既定であって遮断ではない) | 置き換えない。既定値の先例として引く |
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3): 決定3 のうち、7.7.4 を組織が定める値とすることと、企画書へ 7.7.4 の閾値の行を足すこと。7.6 の部分は残る。
+
 ## コンテキスト
 
 [#419](https://github.com/Takenori-Kusaka/process-compass/issues/419) の論点の 1 つです。#418 の会議体の規格の委員が、第1章 1.7 に「初期値」の定義が無いことを指摘しました。調査(`research/419-deliberation/survey-419-*.md`)と 5 委員の会議体(`research/419-deliberation/`)を経ました。
