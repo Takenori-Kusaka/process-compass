@@ -1322,7 +1322,7 @@ AI のレビューで取り込む範囲を決めた案件は、それも書き�
 
 <!-- impl IMPL-0805 target=ai-sla-template state=delivered check=judge note="テンプレ8 第5項。監査の範囲・事前通知の期間・提示を求める記録(ゲート判定記録・判断記録・指標の算出根拠)の欄。templates/08-ai-sla.md の節「5. 監査」が置き、必須欄の検査(t8『## 5. 監査』)は節の見出しの存在だけを確かめる。欄と記入の中身は確かめない。基準: 第6章 テンプレ8 第5項の、監査の範囲・事前通知の期間・提示を求める記録。確かめる者: 委託契約の調達・法務の担当者と出荷判定者(G-7 でテンプレ8 を突合するとき)" -->
 
-<!-- impl IMPL-1048 target=ai-sla-template state=undelivered check=presence plan=scheduled issue=460 review=2027-02 note="テンプレ8 第15項の合意の表(役割・氏名・日付)を、合意の記録の所在の欄へ改めること。準拠テンプレートのテンプレ8 は氏名と日付の欄を持つ。束 D1。#460(単位: 欄)" -->
+<!-- impl IMPL-1048 target=ai-sla-template state=delivered check=presence note="テンプレ8 第15項の合意の表を、合意の記録の所在の欄(役割・合意の記録の所在)へ改めること。準拠テンプレートのテンプレ8 は氏名と日付の欄を持たない。単位: 欄" -->
 
 <!-- impl IMPL-0957 target=ai-sla-template state=delivered check=judge note="テンプレ8 第7項の「禁止するライセンス」「納品時に提出する記録」「検査で指摘が出た場合の措置」の3行と、検査を AI の利用の有無によらず全件へ適用する旨の注記。templates/08-ai-sla.md の「7. 知財の扱い」が3行と注記の文を置く。必須欄の検査(t8)は第7項の見出しの存在までで、3行の中身は確かめない。基準: 第6章 テンプレ8 第7項の、禁止するライセンス・納品時の記録・指摘が出た場合の措置。確かめる者: 委託契約の調達・法務の担当者と出荷判定者(G-7 でテンプレ8 を突合するとき。所在を読んだ。実行して確かめていない)" -->
 
@@ -1688,7 +1688,7 @@ EU 域内に関わる案件では、生成された出力を機械可読な形�
 
 <!-- impl IMPL-0453 target=g1-check state=delivered check=machine test=template/scripts/gate/test-cl-judgment.mjs note="本表(docs/safety-risk-assessment.md)を置いた案件で、様式の「承認」の欄(準拠テンプレートの欄は承認者・承認日。標準の様式は承認の記録の所在へ改めた。読み替えは IMPL-1049 で降りていない)の承認者が未記入・AI の名義・人の名簿に無い記名・作成者と同じ人、承認日が YYYY-MM-DD でない、承認した版が未記入のものを、G-1 の検査(check-g1.mjs)が失敗させる(G-1 を通過済みの案件は注意)。危険源の洗い出しと SR の評価の中身は確かめない(#373 突合 X-8)" -->
 
-<!-- impl IMPL-1049 target=safety-risk-assessment-template state=undelivered check=presence plan=scheduled issue=460 review=2027-02 note="テンプレ9 の承認の欄(承認者・承認日)と残留リスクの受容の表(決裁者・日付)を、承認の記録の所在・決裁の記録の所在の欄へ改め、check-g1 が承認の記録の所在を読むこと。準拠テンプレートのテンプレ9 は承認者・承認日・決裁者・日付の欄を持ち、template-fields.yaml の template 側の欄名もそれに合わせている。束 D1。#460(単位: 欄)" -->
+<!-- impl IMPL-1049 target=safety-risk-assessment-template state=undelivered check=presence plan=scheduled issue=460 review=2027-02 note="テンプレ9 の承認の欄(承認者・承認日)と残留リスクの受容の表(決裁者・日付)を、承認の記録の所在・決裁の記録の所在の欄へ改め、check-g1 が承認の記録の所在を読むこと。準拠テンプレートのテンプレ9 は承認者・承認日・決裁者・日付の欄を持ち、template-fields.yaml の template 側の欄名もそれに合わせている。束 D1。#460(単位: 欄)。2026-12-04 時点: 残留リスクの受容の表は、決裁の記録の所在へ改めた。承認の欄(承認者・承認日)は未了" -->
 
 <!-- impl IMPL-0454 target=gate-skill state=delivered check=manual note="本表の要否(適用条件の4条件のいずれかに当たるか)。構成は4条件の入力を持たず、規則データは要否を「適用条件による」(safetyRiskAssessment: conditional)として出すだけで、準拠テンプレートの検査は要否を判定しない。本表を置かない案件が条件に当たらないことは、機械では確かめない。G-1 の補助ファイル(.claude/skills/gate/gates/G-1.md)が前提条件として挙げる。確かめる者: G-1 の判定者(事業決裁者。G-1 の審議の前に、4条件と本表の有無を照らすとき)(#373 突合 X-7)" -->
 

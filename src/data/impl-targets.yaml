@@ -376,10 +376,10 @@ targets:
     description: 実装の例。R2 の変更の変異試験を週次で走らせる(本標準は求めない。ADR-0243・ADR-0281)。schedule と workflow_dispatch で、週次の型(PIT_IN_MUTATION_MODE=weekly。scripts/gate/mutation-stage.mjs の weeklyModeOf。schedule・workflow_dispatch のときだけ有効)の段 mutation を走らせる。必須の判定をせず、commands.mutation が空なら注意で終了 0(既定は空で何も測らない)、閾値割れも終了 0 で段の出力の1行とジョブの要約へ出す。コマンドの終了コードが 0 でない・出力の行が壊れているときだけ失敗する。gate-g5 の集約に入れず、ジョブの名も gate-g5 にしない。比較の起点は置かない。実際の GitHub 上の cron・週次の所要時間と費用は確かめていない。定期実行が止まったことの検知は無い。test-adapter.mjs が段の挙動と workflow の形を確かめる
 
   - id: pre-review-automation
-    name: 意見を集める場の受付・判定資料の起票・締切の通知・応答の揃いの確認(見本)
+    name: 意見を集める場の上程の様式と応答の揃いの確認(見本)
     kind: template-file
     path: scripts/gate/pre-review.mjs
-    description: フェーズ5「意見を集める場の自動化」の置き場。Issue の様式 .github/ISSUE_TEMPLATE/pre-review.yml で起票した上程を、workflow pre-review.yml が定期に読み、判定資料の Issue の起票(草案の印つき)・締切の通知・通知と応答の一覧・意見の欄の注意を行う。期間と通知の時点は見本の選択で、標準は定めない。いずれも観測と通知で合否を持たない。判定資料の所在が PR を指すときの意見を聞く担当(見本の語は必須応答の者)の記載(CODEOWNERS から導出。IMPL-0217)も持つ。判定へ進めない場合の応答の宣言行の検査(IMPL-0214)は別に用意し、既定の必須ステータスチェックにはしない。実物の GitHub では確かめていない
+    description: フェーズ5「意見を集める場の自動化」の置き場(実装の例)。Issue の様式 .github/ISSUE_TEMPLATE/pre-review.yml で起票した上程を、scripts/gate/pre-review.mjs の下位命令 responded(workflow pre-review-responded.yml が呼ぶ)が、様式の欄の見出しで探し(ラベルに依らない)、判定の記録と結び、応答の宣言行の揃いを確かめ、CODEOWNERS から意見を聞く担当(見本の語は必須応答の者。IMPL-0217)を導出して検査の出力に出す(IMPL-0214)。判定資料の自動の起票・締切の通知・未応答の催促は持たない。期間と通知の時点は採用者が決め、人が行う。この検査は既定の必須ステータスチェックにしない。実物の GitHub では確かめていない
 
   - id: review-order
     name: 確認を求める項目の並びの周期的な変更
