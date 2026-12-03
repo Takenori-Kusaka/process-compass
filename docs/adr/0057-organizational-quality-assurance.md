@@ -19,6 +19,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定12 の Q14(別の提供者での回帰評価と、提供者依存を評価項目に入れること)。試していないことの開示と期限つきの受容、Q12 は残る。補足の決定 S11 のうち基準集合の範囲の起案と承認、S21、S30 も、第3章 3.12.3 の要求事項10 を引いたので対象を失った。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3・決定4): 補足の決定 S10(総費用の内訳 5 区分と、判定記録の AI の利用の評価の節)と、Q10・Q11 の欄のうち企画書の「拡大と停止の基準」の行。下流の指標で AI の利用を評価することは残る。
+
 ## コンテキスト
 
 ### ADR-0056 は主語を取り違えていた

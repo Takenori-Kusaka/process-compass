@@ -15,6 +15,8 @@ sidebar:
 | [ADR-0094](/process-compass/adr/0094-flow-observation-without-new-seats/)(進行管理の席を設けない) | 補う。品質側の期限超過率の材料の集計と、機械の上程が降りるまでの 7.7.4 の起票を、D-0 表1「フローの観測と見込みの報告」の担い手に任せる。担い手は他の席の状態ラベルを遷移させないため、ラベルの付与とレポートの項目5 は価値責任者が行う |
 | [ADR-0055](/process-compass/adr/0055-team-change-points/) 決定7(品質保証部門の設置を要求しない) | 置き換えず、7.6 を揃える。7.6 の品質側の表だけが部門を必須の宛先にしていた |
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3): 決定3(予算の判定要求を 1 本にまとめる上程の定め)。決定1・2 は残る。
+
 ## コンテキスト
 
 [#419](https://github.com/Takenori-Kusaka/process-compass/issues/419) は、#418 の会議体が範囲の外とした論点です。調査(`research/419-deliberation/survey-419-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/419-deliberation/`)を経ました。

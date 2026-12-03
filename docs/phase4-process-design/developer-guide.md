@@ -127,7 +127,7 @@ graph LR
 自動検証(G-5)の失敗をエージェントへ入力し、修正させる往復は、[第3章 3.12.10](/process-compass/phase4-process-design/roles-responsibilities/)の実行の単位です。停止条件(連続失敗回数・無進捗・単一タスクの累積消費)と、その参考の値と、停止したときの扱い(停止を失敗として記録して人へ返すこと、同一のタスクで停止が繰り返されたら実装計画へ差し戻すこと)は、同節によります。本項は、その回し方の例を示します。
 
 - 停止の記録(消費量・最後の失敗内容・発火した条件)は、3.12.10 の閾値の較正の入力になる
-- 消費した実行費用は、[第7章 7.7.2](/process-compass/phase4-process-design/exception-escalation/)の AI実行予算の消化率に含まれる
+- 消費した実行費用は、[第3章 3.12.7](/process-compass/phase4-process-design/roles-responsibilities/)の月次の消費実績に含まれる
 
 上限を設けない自己修正ループは、費用を消費しながら同種の失敗を反復します。
 

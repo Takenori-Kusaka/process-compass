@@ -11,6 +11,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1): 決定1 のうち、ラベルの名の断りを標準の語彙の説明として第3章に書く部分を改めました。ラベルの名を変えないことは維持します(2026-12-02)。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定1): 決定2(担保水準と AI自律レベルの記号の読み分け)は、担保水準を引いたので対象を失う。ほかは残る。
+
 ## コンテキスト
 
 - [#328](https://github.com/Takenori-Kusaka/process-compass/issues/328): 独立レビュアと出荷判定者を別のレーン(Review・Ship)に置いた後も、開発者への差し戻しのラベルは `state:qm-blocked` の名のままである。ADR-0082 は名を変えずにレーンを足し、語の統一を #328 へ送った

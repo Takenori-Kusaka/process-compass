@@ -11,6 +11,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定6 が範囲を定めた、承認様式の周期的な変更を求めなくなりました(2026-12-02)。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定2): 完了の述語と、調整の記録をテンプレ4 で運ぶこと。
+
 ## コンテキスト
 
 - #359 の残り(`issue=443` の 11 件)のうち、表示が実態と合わない項目、置き場が標準に無い項目、準拠テンプレートが読めない入力(会計・層の帰属)に依る項目が混ざっていた
