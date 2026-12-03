@@ -279,14 +279,13 @@ check('D-0 の版が上がり、改訂履歴に「決定なし(発生)」が出�
 commit('chore: 2名');
 git('tag', 'two');
 
-// K15: 後から通知を記録する(過去の記録は書き換えない)。通知の対象として、承認権限の一時制限の発動を使う
-refused('一時制限の発動に根拠の区分(cause)が無い', change({ kind: 'notice', date: DAY, summary: '注入欠陥を連続2回見逃した', event: 'restriction', restriction: { id: 'r1', person: '佐藤 花子', paths: ['src/**'], basis: 'docs/measurements/injected-defects.md', recordedBy: '山田 太郎' } }), 'restriction.cause');
-accepted('承認権限の一時制限の発動を記録する(通知は未記入)', change({ kind: 'notice', date: DAY, summary: '注入欠陥を連続2回見逃した', event: 'restriction', restriction: { id: 'r1', cause: '7.9.1-2', person: '佐藤 花子', paths: ['src/**'], basis: 'docs/measurements/injected-defects.md', recordedBy: '山田 太郎' } }), '[即時通知]');
-check('一時制限の発動が、未記入の通知として残る', contract().out.includes('即時通知が未記録') && cfg().changeLog.at(-1).notice.reasons[0].includes('7.9'), contract().out);
+// K15: 後から通知を記録する(過去の記録は書き換えない)。通知の対象として、出荷判定者の席の責任者の交代を使う(承認権限の一時制限は、第7章 7.9 を引いたため本標準は記録させない)
+accepted('出荷判定者の席の責任者の交代を記録する(通知は未記入)', change({ kind: 'accountable', date: DAY, summary: '出荷判定者と AI運用担当者を入れ替える', seats: { 'qa-gatekeeper': { accountable: '佐藤 花子' }, 'ai-ops': { accountable: '山田 太郎' } }, decidedBy: '佐藤 花子', reason: '分担の見直し' }), '[即時通知]');
+check('出荷判定者の交代が、未記入の通知として残る', contract().out.includes('即時通知が未記録') && cfg().changeLog.at(-1).notice.reasons.includes('出荷判定者の席の責任者の交代'), contract().out);
 const idx = cfg().changeLog.length - 1;
-refused('通知先が出荷判定者の席の責任者でない', change({ kind: 'notice', summary: '通知した', noticeFor: idx, notice: { to: '佐藤 花子', at: DAY } }), '出荷判定者の席の責任者');
+refused('通知先が出荷判定者の席の責任者でない', change({ kind: 'notice', summary: '通知した', noticeFor: idx, notice: { to: '山田 太郎', at: DAY } }), '出荷判定者の席の責任者');
 refused('通知の対象でない記録を指す', change({ kind: 'notice', summary: '通知した', noticeFor: 0, notice: { to: '山田 太郎', at: DAY } }), '即時通知の記録が済んでいない変化点の添字ではありません');
-accepted('通知を後から記録する(種別 notice)', change({ kind: 'notice', date: DAY, summary: '出荷判定者の席の責任者へ知らせた', noticeFor: idx, notice: { to: '山田 太郎', at: DAY } }), '構成の変更なし');
+accepted('通知を後から記録する(種別 notice)', change({ kind: 'notice', date: DAY, summary: '出荷判定者の席の責任者へ知らせた', noticeFor: idx, notice: { to: '佐藤 花子', at: DAY } }), '構成の変更なし');
 check('過去の記録は変わらず、未記入の通知が無くなる', !contract().out.includes('即時通知が未記録') && contract().ok && read('docs/D-0-governance.md').includes('山田 太郎 / 2026-10-01'), contract().out);
 resetTo('two');
 
