@@ -13,6 +13,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定13(基準集合の正解を確定した者と導入を承認した者の同一を、単一障害点の項目として出すこと)。正解の確定を 3.12.3 が求めなくなったので、対象を失う。ほかは残る。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3): 引いた欄(予算の区分、続ける回数)を読む記録の検査は、対象を失う。ほかは残る。
+
 ## コンテキスト
 
 - #355 は3つの未達を挙げた。第7章の例外の行使を集約が見ていないこと。期限の延長と類似検知の超過が欠落にならないこと。開示の表示が試験で固定されていないこと

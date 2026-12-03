@@ -17,6 +17,8 @@ sidebar:
 | ADR-0094 決定4(量は完了スループットと作業単位の滞留期間の対で見る) | 決定4 のうち、完了スループットの対の指標を滞留期間とした部分を置き換える。対は、閉じたが完了に当たらない作業単位の個数と 1 件の定義の記録とする。到達と停滞の対の観測(2.10.4)は維持する |
 | [ADR-0097](/process-compass/adr/0097-value-types-replace-initial-value/)(値の扱いの 3 型) | 維持する。60%・20% は既定値のまま。分母が定まり、既定値として計算できるようになる |
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定2): 規模を作業単位の個数で合意し、工数の見積りで合意しないこと。語の定義は残る。
+
 ## コンテキスト
 
 [#417](https://github.com/Takenori-Kusaka/process-compass/issues/417) は、#406 / ADR-0094 の会議体が範囲の外とした流れの測定の 3 点です。調査(`research/417-deliberation/survey-417-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/417-deliberation/`)を経ました。

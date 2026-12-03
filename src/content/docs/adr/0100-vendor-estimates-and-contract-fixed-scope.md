@@ -17,6 +17,8 @@ sidebar:
 | [ADR-0099](/process-compass/adr/0099-reachability-forecast-three-bands/) | 補う。「本件で決めないこと」の委託が主の案件の見込みを、実測の主体の定め(委託先の交代で実測が存在しない状態に戻る)で閉じる |
 | [ADR-0095](/process-compass/adr/0095-escalation-stages-by-seat-and-scm-without-tolerance/)(7.6) | 維持する。7.6 は SC-M に限ったまま変えない |
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定2): 実績が無い間は確約範囲を置かない部分。契約で固定した範囲の扱いは残る。
+
 ## コンテキスト
 
 [#414](https://github.com/Takenori-Kusaka/process-compass/issues/414) は、#407 / ADR-0093 の会議体の現場の委員が残した 2 点です。この論点は ADR-0091 決定5 → #407 → #414 と 2 回送られていました。調査(`research/414-deliberation/survey-414-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/414-deliberation/`)を経ました。

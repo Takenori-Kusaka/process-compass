@@ -75,6 +75,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定1 の表の最終行のうち、応答の 3 往復を既定値として残すこと。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定2): 決定1 の表の最終行のうち、滞留の 85 パーセンタイルを既定値として残すこと。
+
 ## コンテキスト
 
 - [#474](https://github.com/Takenori-Kusaka/process-compass/issues/474) は、標準が手段まで指定していないかを問うた。ADR-0279 は 9 件に答え、同じ型の全量を束 D12 へ送った。本 ADR は、そのまとまり A の決定である

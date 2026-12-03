@@ -18,6 +18,8 @@ sidebar:
 
 補い(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定2): 決定7 の IMPL-0159 は引いたため、未達の表示の対象ではありません(2026-12-02)。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3): 決定2(上積みを事前に登録した項目で示す形)。決定3・4・5 は残る。
+
 ## コンテキスト
 
 [#408](https://github.com/Takenori-Kusaka/process-compass/issues/408) で、所有者は次のように提起しました。AI が無かった頃は、人が処理しきれない細部で顧客への影響の小さいところが「絶対やったほうがいいけれど、やれないところ」として処理されてきた(設計の細部までのドキュメント化、ドキュメントや実装の細かいレビュー)。同じ予算の規模でも、AI との協働でここをフォローアップできている。その成果を示す必要がある。

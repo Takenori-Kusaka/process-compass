@@ -18,6 +18,8 @@ sidebar:
 | [ADR-0097](/process-compass/adr/0097-value-types-replace-initial-value/)(値の扱いの 3 型) | 補う。区分の規則は型の外(置き換えを認めない)、端の取り方は既定値とする |
 | [ADR-0019](/process-compass/adr/0019-scope-commitment-three-layers/)(スコープ 3 層) | 補う。ステージのゴールを SC-M の完了と明記する |
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3): 到達の見込みの算定と 3 区分(全体)。
+
 ## コンテキスト
 
 [#415](https://github.com/Takenori-Kusaka/process-compass/issues/415) は、#407 / ADR-0093 の会議体の起案の委員が残した論点です。調査(`research/415-deliberation/survey-415-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体(`research/415-deliberation/`)を経ました。

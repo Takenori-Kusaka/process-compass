@@ -21,6 +21,8 @@ sidebar:
 
 補い(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定6): 決定2 の検証の弱体化の検出は、実装の例です。標準が求めるのは G-6 の判定者の確認までです(2026-12-02)。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定1): 決定6(L2 の採点の稼働の機械の検証を課さないこと)は、担保水準を引いたので対象を失う。ほかは残る。
+
 ## コンテキスト
 
 [#360](https://github.com/Takenori-Kusaka/process-compass/issues/360) は、PR 単位の検査・ルールセット・AI レビュー・カバレッジのアダプタに欠けがある 10 件の実装マークを扱いました。Issue 本文のマークの番号は、付け直しの後の番号とずれていました(`research/360-deliberation/intake.md`)。軽の2委員の結論が割れ、go の扱いで ADR どうしの食い違いが重大度「高」と出たため、重へ上げました。

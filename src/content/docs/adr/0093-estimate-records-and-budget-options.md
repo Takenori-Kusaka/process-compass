@@ -16,6 +16,8 @@ sidebar:
 | [ADR-0080](/process-compass/adr/0080-method-neutrality-and-relation-to-existing-methods/) M-4(手法・構成を名指さない) | 維持する。特定の構成(ハーネス)を予算の前提の区分にしない |
 | [ADR-0091](/process-compass/adr/0091-customer-voice-without-new-seats/)・[ADR-0092](/process-compass/adr/0092-quality-uplift-shown-within-ai-evaluation/) | 両者から渡された条件を満たす。G-1・G-2 は、本 ADR が判定基準を変えず記録の欄だけを足すことで代えない。検証費用を残すことと、品質の上積みを案の軸にも予算の削減の根拠にもしないことは、決定3 で満たす |
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定3): 決定1・2・4(見積りの記録、担い手の構成を前提に書くこと、費用を見積りの幅の上側で示すこと)。決定3 のうち、人だけで行う場合の見積りとの差額を AI の効果として示さないことと、品質の基準と検証の費用を減らした案を安い案として示さないことは残る。決定5 は残る。
+
 ## コンテキスト
 
 [#407](https://github.com/Takenori-Kusaka/process-compass/issues/407) で、所有者は、過去の類似案件の実績から見積もりの精度を上げ、顧客へ予算の規模を段で示したいと提起しました。段は、(a) 人だけ + 外部委託の従来の予算、(b) それを優先度で絞った予算、(c) 全員が AI を常時使いハーネス付きで作業した場合の削減後の予算、(d) さらに絞った予算です。

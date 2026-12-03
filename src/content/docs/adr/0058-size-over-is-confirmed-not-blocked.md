@@ -13,6 +13,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) の決定1): 決定6(能力依存の定数の登録簿と再評価の手続)。周期を緩めないことは 1.7.7 に残る。
 
+一部置き換え(→ [ADR-0283](/process-compass/adr/0283-size-scope-budget-and-brief-cut-to-results-with-one-default-pair/) の決定1): 決定2・4・5(算定の式と別集計、超過の観測の開示、担保水準の宣言)。決定1・3・7 は残る。
+
 ## コンテキスト
 
 準拠テンプレートの利用者から、PR の変更規模の上限エラーがほぼ必ず出るという指摘がありました([#295](https://github.com/Takenori-Kusaka/process-compass/issues/295))。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/phase4-standard/295/` にあります。
