@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-12-03)。審議は重です(束 D13 の内部の調査 8、外部の調査、5 委員の会議体、議長の裁定の案、独立の突合、所有者の回答 4 問)。本 ADR は、その裁定の後半の実装です。記録は `research/474-deliberation/d13/` と `d15/` にあります。裁定の正本は `d13/20-ruling-draft.md` の §3・§5・§6・§7 と `d15/20-ruling.md` です。所有者の回答(`d13/41-owner-answers.md`)が違う所は、回答が優先します。
 
-一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 5・7)。置き換えられるのは、ADR-0283 の決定6 の末尾と決定5 の、「変更の大きさ・範囲と進捗には指針の領域を足していない」です。範囲は ADR-0284 の冒頭の表による。
+一部置き換え(→ [ADR-0284](/process-compass/adr/0284-missed-defect-check-to-purpose-and-guard-and-small-trims/) の決定 5・7)。置き換えられるのは、ADR-0283 の決定6 の末尾(「確約範囲」の語を分けなかったこと)と、決定5 の「変更の大きさ・範囲と進捗には指針の領域を足していない」です。範囲は ADR-0284 の冒頭の表による。
 
 次の決定を一部置き換えます。採用済みの ADR の本文は書き換えず、相手の ADR のステータスの節に、本 ADR への注記だけを足します。
 
