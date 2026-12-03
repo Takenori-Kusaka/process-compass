@@ -80,41 +80,6 @@ entries:
     class: other
     basis: ai-context
     text: 品質を保証できる
-  - id: K-028
-    page: phase4-process-design/gate-criteria
-    class: capability
-    basis: ai-blind
-    text: 変更規模は測りやすく、レビュー依頼の時点で自動的に判定できる
-  - id: K-029
-    page: phase4-process-design/gate-criteria
-    class: criterion
-    basis: ai-blind
-    text: 変更の影響範囲を機械的に提示できる
-  - id: K-030
-    page: phase4-process-design/gate-criteria
-    class: criterion
-    basis: ai-blind
-    text: かつ、確認すべき範囲を実行可能な保証で限定できる
-  - id: K-031
-    page: phase4-process-design/gate-criteria
-    class: capability
-    basis: ai-blind
-    text: L2 が机上の設計ではないことは、公開された一次事例で確認できます
-  - id: K-032
-    page: phase4-process-design/gate-criteria
-    class: criterion
-    basis: ai-blind
-    text: 変換の正しさをテストが検出でき、そのテストが信頼できる
-  - id: K-033
-    page: phase4-process-design/gate-criteria
-    class: criterion
-    basis: ai-blind
-    text: 担保範囲を機械的に画定できる
-  - id: K-034
-    page: phase4-process-design/gate-criteria
-    class: capability
-    basis: ai-context
-    text: スタックの基底は、既定ブランチ以外にも設定できます
   - id: K-035
     page: phase4-process-design/gate-criteria
     class: criterion
