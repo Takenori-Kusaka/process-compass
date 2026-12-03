@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-04)。次の決定を補います。
 
+一部置き換え(→ [ADR-0286](/process-compass/adr/0286-measurement-as-questions-and-results-shown-to-management/) の決定6・8)。置き換えられるのは、決定3 の「運用メトリクスの採用しない指標にも足す」置き場と、決定4 の velocity を採用しない指標に足すことです。席を設けないこと、velocity を定めないこと、利用者ごとの AI の利用量を評価に使わせない結論は残ります。範囲は ADR-0286 の冒頭の表による。
+
 | 対象の決定 | 本 ADR との関係 |
 | --- | --- |
 | [ADR-0080](/process-compass/adr/0080-method-neutrality-and-relation-to-existing-methods/)(チームの中の分担と、事業ステージより短い期間の計画の方法を定めない) | 置き換えず、補う。本標準が定めた活動(滞留の通知、見込みの評価)の実行者を記録させることは、チームの中の分担を定めることに当たらない。スプリントの容量の計画の方法は定めない |

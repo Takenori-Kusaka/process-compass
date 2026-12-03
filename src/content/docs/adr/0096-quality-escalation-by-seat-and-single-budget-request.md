@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-11-04)。次の決定を補います。
 
+一部置き換え(→ [ADR-0286](/process-compass/adr/0286-measurement-as-questions-and-results-shown-to-management/) の決定9)。置き換えられるのは、期限超過率の基準の既定値(10%)です。起票する者・判定する者・写しの宛先は残ります。範囲は ADR-0286 の冒頭の表による。
+
 | 対象の決定 | 本 ADR との関係 |
 | --- | --- |
 | [ADR-0095](/process-compass/adr/0095-escalation-stages-by-seat-and-scm-without-tolerance/)(段階の判定する者を席で書く) | 置き換えず、補う。決定1・2(席で書く、起票した者は判定しない)と決定4(兼務の開示)を、品質側の表と「上位」の各所へ広げる。決定7 が #419 へ送った 3 点のうち 2 点を本 ADR が受ける(残る 1 点は ADR-0097) |
