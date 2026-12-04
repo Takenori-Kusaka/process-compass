@@ -35,7 +35,7 @@ sidebar:
 | [ADR-0288](/process-compass/adr/0288-template-trim-tools-left-out-and-five-provisions-left-to-adopters/) 「塞げないもの」の第1項 | **閉じる**。所在の参照を置き場へ置くと記録を 1 件と数え、欠落の行が出ない点は、決定3(C2)で直した。本文は書き換えない |
 | ADR-0278 決定3 | **保つ**。第6章の冒頭の文が、本章が各項目に定める条件を要求に含むと明示した(読みの明示。置き換えない) |
 | [ADR-0098](/process-compass/adr/0098-flow-measurement-by-work-unit-count/) 決定3 | 対象が無くなった。テンプレ7 の見積の 8時間の記入を引き、EV-0087 を外した(決定4)。本文は書き換えない |
-| [ADR-0040](/process-compass/adr/0040-template-required-fields-subset/) | **保つ**。第6章の「様式の正本」を「項目の正本」と言い換えても、必須欄の両方向の検査の根拠は動かない(`60-c4-impl-m1.md` で ADR-0040 を読んで確かめた) |
+| [ADR-0040](/process-compass/adr/0040-template-forms-as-subset-of-standard/) | **保つ**。第6章の「様式の正本」を「項目の正本」と言い換えても、必須欄の両方向の検査の根拠は動かない(`60-c4-impl-m1.md` で ADR-0040 を読んで確かめた) |
 
 ## コンテキスト
 
