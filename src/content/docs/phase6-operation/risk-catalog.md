@@ -29,7 +29,7 @@ sidebar:
 | カネ | 予算・費用・売上・賠償への影響 | 追加費用、売上の未達、罰金、賠償 |
 | 時間 | 日程・意思決定の速度への影響 | 遅延、手戻り、判定の滞留 |
 
-**「信用」は独立した影響先として置きません**。信用の毀損は最終的にカネ(売上と賠償)へ現れるためです。この扱いを[ADR-0024](/process-compass/adr/0024-decision-as-risk-acceptance/)の考え方と一致させています。
+**「信用」は独立した影響先として置きません**。信用の毀損は最終的にカネ(売上と賠償)へ現れるためです。
 
 ## 分類の3階層
 
@@ -84,10 +84,10 @@ graph TD
 
 | フェーズ | 具体例 | 影響先 | リスクオーナー | 本標準の受け止め |
 | --- | --- | --- | --- | --- |
-| 企画 | 要求の曖昧さと範囲の膨張 | 時間・カネ | 価値責任者 | [EARS による記述](/process-compass/phase4-process-design/ears-guide/)、[スコープの三層](/process-compass/adr/0019-scope-commitment-three-layers/) |
+| 企画 | 要求の曖昧さと範囲の膨張 | 時間・カネ | 価値責任者 | [EARS による記述](/process-compass/phase4-process-design/ears-guide/)、[第2章 2.10 スコープの確約と進捗の統制](/process-compass/phase4-process-design/lifecycle/) |
 | 開発 | 成熟していない技術の採用による停滞 | 時間・モノ | 技術判断者 | ADR による選択肢の比較 |
 | 開発 | テスト設計の不備による不具合の流出 | モノ・時間 | 開発者(検証者) | [テスト有効性の測定](/process-compass/phase5-implementation/test-effectiveness/) |
-| 開発 | AI 生成物を検証せずに取り込む | モノ・時間 | 開発者(検証者) | [AI 出力は未検証の入力](/process-compass/adr/0012-ai-output-as-unverified-input/)、挙動要約 |
+| 開発 | AI 生成物を検証せずに取り込む | モノ・時間 | 開発者(検証者) | [第5章 5.8.1 未検証の入力として扱う](/process-compass/phase4-process-design/human-ai-boundary/)、挙動要約 |
 | リリース | 見積りの過小評価による延期 | 時間・カネ | 価値責任者 | 組織の見積りの決まり |
 | 継続運用 | 技術的負債の累積による改修費の増大 | モノ・カネ・時間 | 技術判断者 | [負債返却サイクル](/process-compass/phase6-operation/debt-payback/)(例: 作業単位の20%) |
 | 継続運用 | 記述の不足による引き継ぎの困難 | ヒト・時間 | 文脈オーナー | 恒久層への[書き戻し](/process-compass/phase5-implementation/context-base/) |
@@ -112,7 +112,7 @@ graph TD
 | 企画 | 予算の承認の遅延による着手の遅れ | 時間・カネ | 事業決裁者 | 受け止めなし(組織の決裁規程に基づく) |
 | 開発 | 優先順位の誤りによる資源配分の失敗 | ヒト・カネ・時間 | 価値責任者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | リリース | 合意の不足によるリリース可否の混乱 | 時間 | 事業決裁者 | [第7章 エスカレーション](/process-compass/phase4-process-design/exception-escalation/)の発火条件 |
-| 継続運用 | 指標の設定の誤りによる誤った判断の継続 | カネ・時間 | 価値責任者 | [計測](/process-compass/phase6-operation/metrics/)の頁の「数字が歪むとき」、[前提の監視](/process-compass/adr/0018-assumption-ledger/) |
+| 継続運用 | 指標の設定の誤りによる誤った判断の継続 | カネ・時間 | 価値責任者 | [計測](/process-compass/phase6-operation/metrics/)の頁の「数字が歪むとき」、[前提の台帳(テンプレ10)](/process-compass/phase4-process-design/deliverable-templates/)による前提の監視 |
 
 ### ガバナンス・コンプライアンス
 
@@ -131,7 +131,7 @@ graph TD
 
 | フェーズ | 具体例 | 影響先 | リスクオーナー | 本標準の受け止め |
 | --- | --- | --- | --- | --- |
-| 企画 | 競合の先行によるポジションの喪失 | カネ・時間 | 事業決裁者 | [前提台帳](/process-compass/adr/0018-assumption-ledger/)による前提の失効の検知 |
+| 企画 | 競合の先行によるポジションの喪失 | カネ・時間 | 事業決裁者 | [前提の台帳(テンプレ10)](/process-compass/phase4-process-design/deliverable-templates/)による前提の失効の検知 |
 | 企画 | 市場の変化により企画時点の前提が崩れる | カネ・時間 | 価値責任者 | 同上、[7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | 継続運用 | 為替の変動による費用と売上への影響 | カネ | 事業決裁者 | 受け止めなし(組織の財務機能に基づく) |
 
@@ -139,7 +139,7 @@ graph TD
 
 | フェーズ | 具体例 | 影響先 | リスクオーナー | 本標準の受け止め |
 | --- | --- | --- | --- | --- |
-| 企画 | 聞き取りの対象の偏りによる要求の誤認 | カネ・時間 | 価値責任者 | [事業性評価](/process-compass/adr/0016-business-appraisal-in-intent-brief/) |
+| 企画 | 聞き取りの対象の偏りによる要求の誤認 | カネ・時間 | 価値責任者 | [第2章](/process-compass/phase4-process-design/lifecycle/)の開発企画フェーズの事業性の評価 |
 | 開発 | 委託先の納期の遅延と品質の不足 | 時間・モノ・カネ | 価値責任者 | 受け止めは部分的(成果物の受入は G ゲートで判定) |
 | 開発 | 外部 API・SaaS の仕様変更と障害 | モノ・時間 | 技術判断者 | 前提台帳、[開発避難訓練](/process-compass/phase6-operation/incident-drill/)の類型B |
 | 継続運用 | 苦情の急増による対応稼働の圧迫 | カネ・ヒト | 事業決裁者 | [インシデント対応](/process-compass/phase6-operation/incident-response/)の初動の緊急度の判定 |
@@ -178,17 +178,17 @@ graph TD
 | 利用シーン | 具体例 | 影響先 | リスクオーナー | 本標準の受け止め |
 | --- | --- | --- | --- | --- |
 | 社内利用 | 指示に機密・顧客の情報を入力し外部へ出す | カネ・モノ | AI 運用担当者 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/)の境界設定 |
-| 社内利用 | 生成コードの誤りと脆弱性に気づかず本番へ反映する | モノ・時間 | 開発者(検証者) | [AI 出力は未検証の入力](/process-compass/adr/0012-ai-output-as-unverified-input/)、独立レビュー |
+| 社内利用 | 生成コードの誤りと脆弱性に気づかず本番へ反映する | モノ・時間 | 開発者(検証者) | [第5章 5.8.1 未検証の入力として扱う](/process-compass/phase4-process-design/human-ai-boundary/)、独立レビュー |
 | 社内利用 | 誤った情報を事実として判断に使う | カネ・時間 | 価値責任者 | [レビューパッケージ](/process-compass/phase5-implementation/review-package/)(結論でなく手がかりを渡す) |
 | 社内利用 | エージェントの自律的な操作による事故 | モノ・カネ | AI 運用担当者 | [自律レベルの規定](/process-compass/phase4-process-design/human-ai-boundary/)、[実行の追跡](/process-compass/phase5-implementation/agent-trace-control/) |
 | 開発 | RAG・学習データ経由で秘密が出力へ混入する | カネ・モノ | 文脈オーナー | [コンテキスト基盤](/process-compass/phase5-implementation/context-base/)の格納方針 |
 | 開発 | モデル提供者の仕様変更・提供終了・値上げ | モノ・カネ・時間 | AI 運用担当者 | [計算資源の戦略](/process-compass/phase5-implementation/compute-strategy/) |
-| 提供 | 生成した内容が知的財産権を侵害する | カネ・モノ | 事業決裁者 | [知財クリアランスは証跡であって保証ではない](/process-compass/adr/0021-ip-clearance-evidence-not-guarantee/) |
+| 提供 | 生成した内容が知的財産権を侵害する | カネ・モノ | 事業決裁者 | [知財潔白性の検査](/process-compass/phase4-process-design/gate-criteria/)(証跡であって保証ではない) |
 | 提供 | 偏りのある出力による信用の毀損 | カネ・モノ | 価値責任者 | [非機能検証](/process-compass/phase5-implementation/nonfunctional-verify/) |
 | 提供 | 自社サービスが偽情報の生成に悪用される | カネ・モノ・時間 | 事業決裁者 | 受け止めなし(提供機能の設計課題として扱う) |
-| 提供 | 生成AI 機能の誤作動時の責任の所在が不明 | 時間・カネ | 事業決裁者 | [5章 役割境界](/process-compass/phase4-process-design/human-ai-boundary/)、[決定はリスク受容](/process-compass/adr/0024-decision-as-risk-acceptance/) |
+| 提供 | 生成AI 機能の誤作動時の責任の所在が不明 | 時間・カネ | 事業決裁者 | [5章 役割境界](/process-compass/phase4-process-design/human-ai-boundary/) |
 | 事業戦略 | 活用しないことによる相対的な生産性の低下 | カネ・時間 | 事業決裁者 | [イネーブルメント計画](/process-compass/phase5-implementation/enablement/) |
-| 事業戦略 | 使いこなす練度の不足による誤用 | ヒト・時間 | 価値責任者 | [限定試行による習得](/process-compass/adr/0013-enablement-by-bounded-trial/) |
+| 事業戦略 | 使いこなす練度の不足による誤用 | ヒト・時間 | 価値責任者 | [限定試行による習得](/process-compass/phase5-implementation/enablement/) |
 | 規制 | 各国の AI 規制への未対応 | カネ・時間 | 事業決裁者 | 受け止めなし(組織の法務機能に基づく) |
 | セキュリティ | 高度化した攻撃の標的になる | モノ・カネ | 技術判断者 | 避難訓練の類型A・C |
 
@@ -217,9 +217,9 @@ graph TD
 
 | 行動 | 本標準の受け止め |
 | --- | --- |
-| 逸脱の常態化(normalization of deviance) | [ゲート判定基準](/process-compass/phase4-process-design/gate-criteria/)の4値判定、[未達と省略の区別](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/) |
+| 逸脱の常態化(normalization of deviance) | [ゲート判定基準](/process-compass/phase4-process-design/gate-criteria/)の4値判定(未達と省略の区別) |
 | コミットメントの拡大 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
-| クランチ | [スコープの三層](/process-compass/adr/0019-scope-commitment-three-layers/)、[レビュー負荷の測定](/process-compass/phase5-implementation/review-burden-measurement/) |
+| クランチ | [第2章 2.10 スコープの確約と進捗の統制](/process-compass/phase4-process-design/lifecycle/)、[レビュー負荷の測定](/process-compass/phase5-implementation/review-burden-measurement/) |
 | 非難文化 | 責めを問わないポストモーテム、[欠陥注入の測定を個人にしない](/process-compass/phase5-implementation/seeded-error-safety/) |
 | 帰属の誤り | [改善サイクル](/process-compass/phase6-operation/improvement-cycle/)の3区分(システム起因・リスク認識の不足・意図的な違反) |
 | 同調 | [独立レビュー](/process-compass/phase4-process-design/review-guide/)、[非割込型の申し送り](/process-compass/phase5-implementation/label-mailbox/) |

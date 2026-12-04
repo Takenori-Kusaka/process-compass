@@ -33,8 +33,8 @@ sidebar:
 
 | こんなとき | まず何をするか | 決める人 | 参照 |
 | --- | --- | --- | --- |
-| リリース直前に重大な不具合が出た | 出荷判定を「未達」として記録する。**「省略」と区別する** | 出荷判定者 | [ADR-0028](/process-compass/adr/0028-unmet-gate-distinct-from-omitted/)、[ゲート判定基準](/process-compass/phase4-process-design/gate-criteria/) |
-| 期日に間に合わないと分かった | 増員と残業より先に**スコープの削減を検討する** | 価値責任者 | [スコープの三層](/process-compass/adr/0019-scope-commitment-three-layers/) |
+| リリース直前に重大な不具合が出た | 出荷判定を「未達」として記録する。**「省略」と区別する** | 出荷判定者 | [ゲート判定基準](/process-compass/phase4-process-design/gate-criteria/) |
+| 期日に間に合わないと分かった | 増員と残業より先に**スコープの削減を検討する** | 価値責任者 | [第2章 2.10 スコープの確約と進捗の統制](/process-compass/phase4-process-design/lifecycle/) |
 | 期日制約でどうしても手順を縮めたい | ファストトラックを申請する。後回しにできる対象は限定される | 事業決裁者 | [7.4 ファストトラック](/process-compass/phase4-process-design/exception-escalation/) |
 | ここまで投じたので中止できない | 止める条件に当てはめる。投資の継続を決める人が判断する | 事業決裁者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
 | レビューが追いつかず滞留している | 負荷を測り、束ねる単位を小さくする | 技術判断者 | [レビュー負荷の測定](/process-compass/phase5-implementation/review-burden-measurement/)、[スタック PR](/process-compass/phase5-implementation/stacked-pr/) |
@@ -54,7 +54,7 @@ sidebar:
 | こんなとき | まず何をするか | 決める人 | 参照 |
 | --- | --- | --- | --- |
 | 承認者が不在で先へ進めない | 滞留の措置を適用する。待ち続けない | 価値責任者 | [7.5 判定の滞留に対する措置](/process-compass/phase4-process-design/exception-escalation/) |
-| 中核の開発者が抜けた | 引き継ぎの期限を通知日からの相対で決める | 技術判断者 | [ADR-0022](/process-compass/adr/0022-handover-deadlines-relative-to-notice/) |
+| 中核の開発者が抜けた | 引き継ぎの期限を通知日からの相対で決める | 技術判断者 | [第2章 2.9 担当の交代](/process-compass/phase4-process-design/lifecycle/) |
 | 任命基準を満たす人がいない | 期限付きの暫定任命とし、期限を記録する | 価値責任者 | [3.4 任命基準](/process-compass/phase4-process-design/roles-responsibilities/) |
 | 独立レビュアを立てられない | 兼務の可否を確認する。禁止の組み合わせは崩さない | 技術判断者 | [3.5 兼務ルール](/process-compass/phase4-process-design/roles-responsibilities/) |
 | 規模が小さく手順が重すぎる | テーラリングで縮約する。**縮約した事実を記録する** | 価値責任者 | [第8章 テーラリングガイド](/process-compass/phase4-process-design/tailoring-guide/) |
@@ -85,19 +85,19 @@ sidebar:
 
 | こんなとき | まず何をするか | 決める人 | 参照 |
 | --- | --- | --- | --- |
-| 生成されたコードの挙動を説明できない | 取り込まない。説明できるまで差し戻す | 開発者(検証者) | [ADR-0012](/process-compass/adr/0012-ai-output-as-unverified-input/) |
+| 生成されたコードの挙動を説明できない | 取り込まない。説明できるまで差し戻す | 開発者(検証者) | [第5章 5.8.1 未検証の入力として扱う](/process-compass/phase4-process-design/human-ai-boundary/) |
 | 機密の情報を指示に入力してしまった | 事象として即時に報告する。入力の取り消しを待たない | AI 運用担当者 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/) |
 | エージェントが想定外の操作をした | 実行の記録から範囲を確定する。権限を先に絞る | AI 運用担当者 | [エージェント実行の追跡](/process-compass/phase5-implementation/agent-trace-control/) |
 | AI の要約を信じて判断してしまった | 判断の前提を記録し、一次資料と突き合わせる | 価値責任者 | [レビューパッケージ](/process-compass/phase5-implementation/review-package/) |
 | AI が同じ誤りを繰り返す | 個別に直さず、恒久層のコンテキストへ書き戻す | 文脈オーナー | [コンテキスト基盤](/process-compass/phase5-implementation/context-base/) |
-| 生成物の権利関係が不安 | 証跡を残す。**証跡は保証ではない**ことを前提に判断する | 事業決裁者 | [ADR-0021](/process-compass/adr/0021-ip-clearance-evidence-not-guarantee/) |
+| 生成物の権利関係が不安 | 証跡を残す。**証跡は保証ではない**ことを前提に判断する | 事業決裁者 | [知財潔白性の検査](/process-compass/phase4-process-design/gate-criteria/) |
 
 ## 外から来た
 
 | こんなとき | まず何をするか | 決める人 | 参照 |
 | --- | --- | --- | --- |
 | 依存ライブラリの重大な脆弱性が公表された | 使用の有無ではなく**どの環境にどの版があるか**を先に確定する | 技術判断者 | [避難訓練の類型B](/process-compass/phase6-operation/incident-drill/) |
-| 外部 API・SaaS が仕様変更または停止した | 前提の失効として扱い、影響範囲を出す | 技術判断者 | [前提台帳](/process-compass/adr/0018-assumption-ledger/) |
+| 外部 API・SaaS が仕様変更または停止した | 前提の失効として扱い、影響範囲を出す | 技術判断者 | [前提の台帳(テンプレ10)](/process-compass/phase4-process-design/deliverable-templates/) |
 | 苦情が急増した・炎上した | 事実と未確定を分けた暫定の回答を出す | 事業決裁者 | [避難訓練の類型D](/process-compass/phase6-operation/incident-drill/) |
 | 規制・業界基準への非準拠を指摘された | 出荷を止める判断を先に行う | 出荷判定者 | [安全性の検証](/process-compass/phase4-process-design/safety-verification/) |
 | 企画の前提が市場の変化で崩れた | 前提台帳を更新し、止める条件に当てはめる | 事業決裁者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
