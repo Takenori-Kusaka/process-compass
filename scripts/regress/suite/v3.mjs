@@ -77,7 +77,7 @@ check('K60 D-0 の改訂履歴に「組織上の任命権者の記名で行っ�
     d0t.slice(0, 300),
     { changed: [{ by: 'ADR-0289 決定1', on: '2026-12-04', from: 'frontmatter の approver が承認権限者の氏名、approved_at が変化点の日付と一致(欄を無くしたため、行が無いことと席の責任者から読めることを確かめる)' }] }
   );
-  check('K65/J 承認権限者を構成の席から読んで D-0 の検査が通る(決定者の席が空なら通らない)', checkD0().ok, checkD0().out, { changed: [{ by: 'ADR-0289 決定1', on: '2026-12-04', from: 'D-0 の検査は frontmatter の approver と席の責任者の一致を見た' }] });
+  check('K65/J 承認権限者を構成の席から読んで D-0 の検査が通る', checkD0().ok, checkD0().out, { changed: [{ by: 'ADR-0289 決定1', on: '2026-12-04', from: 'D-0 の検査は frontmatter の approver と席の責任者の一致を見た' }] });
 }
 check('契約検査', contract().ok, contract().out);
 check('D-0 の検査', checkD0().ok, checkD0().out);
