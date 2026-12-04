@@ -471,8 +471,8 @@ fixes(['ADR-0057 決定3', 'ADR-0057 決定12', '標準 G-1']);
   // IMPL-0371:ok(値を書いた企画書は、閾値の行を指摘しない)
   check('check-g1: 閾値の行に値を書いた企画書では、その欄を指摘しない', !r.out.includes('閾値」が未記入'), r.out);
   // 安全リスクアセスメント表(テンプレ9)の承認者は、表の氏名ではなく構成の登録(governance.sraApprover)から読む。守る決定: 承認は作成者と別の名簿の人で AI の名義でないこと(ADR-0113)を、
-  // 氏名の欄を持たない様式でも、登録された人について確かめる。登録が無ければ確かめたことにしない(ADR-0288 決定6。所有者の回答 2026-12-04)
-  fixes(['ADR-0288 決定6', 'ADR-0113 決定3']);
+  // 氏名の欄を持たない様式でも、登録された人について確かめる。登録が無ければ確かめたことにしない(ADR-0289 決定2。所有者の回答 2026-12-04)
+  fixes(['ADR-0289 決定2', 'ADR-0113 決定3']);
   {
     const cfgOf = () => JSON.parse(read('process.config.json'));
     const tech = cfgOf().seats.find((s) => s.role === 'tech-lead');
@@ -501,6 +501,26 @@ fixes(['ADR-0057 決定3', 'ADR-0057 決定12', '標準 G-1']);
     write('docs/safety-risk-assessment.md', sraDoc(holder.name));
     r = run('node', ['scripts/gate/check-g1.mjs']);
     check('check-g1: 登録された承認者が作成者と同じ人なら拒否する', !r.ok && r.out.includes('作成者と同じ人'), r.out);
+    // 登録があるとき、承認の記録の所在の記入を要する。登録だけを済ませ、表は旧い様式のまま旧い欄(承認者・承認日)を空にしても、承認の記録が無いまま通らない
+    // (ADR-0289 決定2。変更の前は「承認者が未記入」で止まっていた)。旧い欄が記入済みでも、所在の列が無ければ未記入の扱い(旧い欄は読まない)
+    const sraDocOld = (creator, approver, day) => {
+      const tpl = read('templates/09-safety-risk-assessment.md');
+      const i = tpl.indexOf('\n## 承認\n', tpl.indexOf('## 5. 残留リスクの受容'));
+      const rows = ['## 承認', '| 作成者 | 承認者(作成者と別の自然人) | 承認日 | 承認した版 |', '| --- | --- | --- | --- |', `| ${creator} | ${approver} | ${day} | 1.0 |`];
+      return `${tpl.slice(0, i)}\n${rows.join('\n')}\n`;
+    };
+    write('docs/safety-risk-assessment.md', sraDocOld(other.name, '', ''));
+    r = run('node', ['scripts/gate/check-g1.mjs']);
+    check('check-g1: 登録あり × 旧い様式 × 旧い欄(承認者・承認日)が空 → 承認の記録の所在が無いので止まる(G-1 の前)', !r.ok && r.out.includes('「承認の記録の所在」の列がありません'), r.out);
+    write('docs/safety-risk-assessment.md', sraDocOld(other.name, holder.name, '2026-10-01'));
+    r = run('node', ['scripts/gate/check-g1.mjs']);
+    check('check-g1: 登録あり × 旧い様式 × 旧い欄が記入済みでも、所在の列が無ければ未記入の扱いで止まる(旧い欄を読まない)', !r.ok && r.out.includes('「承認の記録の所在」の列がありません') && r.out.includes('書き換えてください'), r.out);
+    const noReg = cfgOf();
+    delete noReg.governance.sraApprover;
+    write('process.config.json', JSON.stringify(noReg, null, 2) + '\n');
+    write('docs/safety-risk-assessment.md', sraDocOld(other.name, '', ''));
+    r = run('node', ['scripts/gate/check-g1.mjs']);
+    check('check-g1: 登録なし × 旧い様式 × 旧い欄が空(氏名なし・所在なし)→ 止まる', !r.ok && r.out.includes('承認者が未記入'), r.out);
     fs.rmSync(path.join(W.DIR, 'docs/safety-risk-assessment.md'));
   }
   git('checkout', '-q', '--', '.');

@@ -75,6 +75,27 @@ const OLD = daysAgo(400);
     p = mod.readPolicy(reg(nonBiz.id), { text: NEWFORM({ power: '連署(事業部長)', cosign: 'なし' }), today: TODAY });
     check('新しい様式: 権限を連署で補うのに連署の所在が「なし」 → 無効', !p.valid && p.problems.some((x) => x.includes('連署')), JSON.stringify(p.problems));
   }
+  // 登録があるとき、記名の記録の所在の記入を要する(ADR-0289 決定2)。登録だけを済ませ、層1 は旧い様式のまま記名・記名日を空にしても、記名の記録が無いまま有効にならない
+  // (変更の前は「記名が無い」で無効だった)。登録が無い・記名なし・所在なしも同じ。記名者を体制の登録から確かめたときだけ signerVerified になる
+  fixes(['ADR-0057 決定9', 'ADR-0289 決定2']);
+  {
+    const regOf = (id, extraPeople = []) => ({ ...cfg, people: [...(cfg.people ?? []), ...extraPeople], governance: { ...(cfg.governance ?? {}), qaPolicySigner: id } });
+    const nonBiz = cfg.people.find((x) => x.name !== NAMES[1]);
+    const blankOld = POLICY().replace(/^\| 記名\(記名者\) \|.*\n\| 記名日 \|.*\n/m, '| 記名(記名者) | |\n| 記名日 | |\n');
+    p = mod.readPolicy(regOf(nonBiz.id), { text: blankOld, today: TODAY });
+    check('旧い様式 × 登録あり × 記名・記名日が空 → 所在の行が無いので無効(登録だけで有効にならない)', !p.valid && p.problems.some((x) => /記名の記録の所在の行がありません/.test(x)), JSON.stringify(p.problems));
+    p = mod.readPolicy(regOf(nonBiz.id), { text: POLICY(), today: TODAY });
+    check('旧い様式 × 登録あり × 記名・記名日が記入済みでも、所在の行が無ければ無効(旧い行を読まない)', !p.valid && p.problems.some((x) => /記名の記録の所在の行がありません/.test(x) && /書き換えてください/.test(x)), JSON.stringify(p.problems));
+    p = mod.readPolicy(cfg, { text: blankOld, today: TODAY });
+    check('旧い様式 × 登録なし × 記名・記名日が空(記名なし・所在なし)→ 無効', !p.valid && p.problems.some((x) => /記名/.test(x)), JSON.stringify(p.problems));
+    p = mod.readPolicy(regOf(nonBiz.id), { text: POLICY().replace(/^\| 記名\(記名者\) \|.*\n\| 記名日 \|.*\n/m, '| 記名の記録の所在 | |\n'), today: TODAY });
+    check('新しい様式 × 登録あり × 所在が空 → 無効', !p.valid && p.problems.some((x) => /記名の記録の所在が未記入/.test(x)), JSON.stringify(p.problems));
+    p = mod.readPolicy(regOf(nonBiz.id), { text: POLICY().replace(/^\| 記名\(記名者\) \|.*\n\| 記名日 \|.*\n/m, '| 記名の記録の所在 | 決裁システム QA-1(対象の版 v1.2) |\n'), today: TODAY });
+    const none = mod.readPolicy(cfg, { text: POLICY().replace(/^\| 記名\(記名者\) \|.*\n\| 記名日 \|.*\n/m, '| 記名の記録の所在 | 決裁システム QA-1(対象の版 v1.2) |\n'), today: TODAY });
+    const ai = mod.readPolicy(regOf('ai-y', [{ id: 'ai-y', name: 'Claude', accounts: [] }]), { text: POLICY().replace(/^\| 記名\(記名者\) \|.*\n\| 記名日 \|.*\n/m, '| 記名の記録の所在 | 決裁システム QA-1(対象の版 v1.2) |\n'), today: TODAY });
+    check('表示: 記名者を体制の登録から確かめたときだけ signerVerified。登録が無い・AI の名義の登録では確かめていない', p.valid && p.signerVerified === true && none.signerVerified === false && ai.signerVerified === false, JSON.stringify([p.signerVerified, none.signerVerified, ai.signerVerified]));
+  }
+  fixes(['ADR-0057 決定9']);
   p = mod.readPolicy(cfg, { text: POLICY().replace('| 適用範囲の組織単位 | 開発部 |\n', ''), today: TODAY });
   check('適用範囲の組織単位が無い → 無効', !p.valid && p.problems.some((x) => x.includes('適用範囲の組織単位')), JSON.stringify(p.problems));
   // 記名者が事業決裁者の席の責任者と同一 → 項目1 に表示(無効にはしない)

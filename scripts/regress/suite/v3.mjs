@@ -75,9 +75,9 @@ check('K60 D-0 の改訂履歴に「組織上の任命権者の記名で行っ�
     'K65/J D-0 に承認者・承認日の行を書かない。承認権限者は構成の事業決裁者の席の責任者(任命権者でも決定者でもない)、最後の変化点の決定者は任命権者',
     !/^approver:/m.test(d0t) && !/^approved_at:/m.test(d0t) && !d0t.includes('組織 任命者(承認者') && Boolean(bizName) && bizName !== '組織 任命者' && /^last_change_decided_by: 組織 任命者$/m.test(d0t) && /^\| 承認の記録の所在 \|/m.test(d0t),
     d0t.slice(0, 300),
-    { changed: [{ by: 'ADR-0288 決定6', on: '2026-12-04', from: 'frontmatter の approver が承認権限者の氏名、approved_at が変化点の日付と一致(欄を無くしたため、行が無いことと席の責任者から読めることを確かめる)' }] }
+    { changed: [{ by: 'ADR-0289 決定1', on: '2026-12-04', from: 'frontmatter の approver が承認権限者の氏名、approved_at が変化点の日付と一致(欄を無くしたため、行が無いことと席の責任者から読めることを確かめる)' }] }
   );
-  check('K65/J 承認権限者を構成の席から読んで D-0 の検査が通る(決定者の席が空なら通らない)', checkD0().ok, checkD0().out, { changed: [{ by: 'ADR-0288 決定6', on: '2026-12-04', from: 'D-0 の検査は frontmatter の approver と席の責任者の一致を見た' }] });
+  check('K65/J 承認権限者を構成の席から読んで D-0 の検査が通る(決定者の席が空なら通らない)', checkD0().ok, checkD0().out, { changed: [{ by: 'ADR-0289 決定1', on: '2026-12-04', from: 'D-0 の検査は frontmatter の approver と席の責任者の一致を見た' }] });
 }
 check('契約検査', contract().ok, contract().out);
 check('D-0 の検査', checkD0().ok, checkD0().out);
@@ -252,7 +252,7 @@ fs.rmSync(path.join(DIR, 'docs/D-0-governance.md'));
 refused('s15b D-0 を消したまま変化点', change({ kind: 'accountable', date: DAY, summary: 'x', seats: { 'tech-lead': { accountable: 'd' } }, decidedBy: '山田 太郎', reason: 'r' }), 'D-0 体制図(docs/D-0-governance.md)がありません');
 resetTo('s5');
 accepted('厳しくする向きの変化点(決定を要しない)で版が上がる', change({ kind: 'mode', date: DAY, summary: '協働へ', seats: { 'dev-verifier': { mode: 'collab' } }, notice: { to: '鈴木 一郎', at: DAY } }));
-check('K65/J 決定を要しない変化点では、最後の変化点の決定者の欄にその旨(承認者の行は書かない)', /^last_change_decided_by: 決定を要しない変化点/m.test(read('docs/D-0-governance.md')) && !/^approver:/m.test(read('docs/D-0-governance.md')), read('docs/D-0-governance.md').slice(0, 250), { changed: [{ by: 'ADR-0288 決定6', on: '2026-12-04', from: '!/^approver: 決定を要しない変化点/(approver の行がある前提)' }] });
+check('K65/J 決定を要しない変化点では、最後の変化点の決定者の欄にその旨(承認者の行は書かない)', /^last_change_decided_by: 決定を要しない変化点/m.test(read('docs/D-0-governance.md')) && !/^approver:/m.test(read('docs/D-0-governance.md')), read('docs/D-0-governance.md').slice(0, 250), { changed: [{ by: 'ADR-0289 決定1', on: '2026-12-04', from: '!/^approver: 決定を要しない変化点/(approver の行がある前提)' }] });
 check('D-0 の検査(承認権限者を席から読む)', checkD0().ok, checkD0().out);
 // 旧い様式の D-0(frontmatter に approver・approved_at の行を持つ)。変化点で版を上げても、承認者を変化点の決定者の氏名で上書きせず、移行の手順を表示する(#288 第5巡 J と ADR-0288)
 resetTo('s5');
@@ -262,7 +262,7 @@ resetTo('s5');
   write('docs/D-0-governance.md', read('docs/D-0-governance.md').replace(/^version:.*$/m, (v) => `${v}\napprover: 旧い 承認者\napproved_at: 2026-01-01`));
   const legacy = change({ kind: 'mode', date: DAY, summary: '協働へ', seats: { 'dev-verifier': { mode: 'collab' } }, notice: { to: '鈴木 一郎', at: DAY } });
   const d0l = read('docs/D-0-governance.md');
-  check('K65/J 旧い様式の D-0 は、変化点で承認者が承認権限者、承認日が変化点の日付に更新され、決定者の氏名で上書きされない', legacy.ok && new RegExp(`^approver: ${bizName}$`, 'm').test(d0l) && new RegExp(`^approved_at: ${DAY}$`, 'm').test(d0l) && !/^approver: 決定を要しない/m.test(d0l), legacy.out + d0l.slice(0, 300), { inputs: [{ by: 'ADR-0288 決定6', on: '2026-12-04', what: 'D-0 の frontmatter へ approver・approved_at の行を足した(旧い様式)', without: '新しい様式では行を書かない(上の場面)' }] });
+  check('K65/J 旧い様式の D-0 は、変化点で承認者が承認権限者、承認日が変化点の日付に更新され、決定者の氏名で上書きされない', legacy.ok && new RegExp(`^approver: ${bizName}$`, 'm').test(d0l) && new RegExp(`^approved_at: ${DAY}$`, 'm').test(d0l) && !/^approver: 決定を要しない/m.test(d0l), legacy.out + d0l.slice(0, 300), { inputs: [{ by: 'ADR-0289 決定1', on: '2026-12-04', what: 'D-0 の frontmatter へ approver・approved_at の行を足した(旧い様式)', without: '新しい様式では行を書かない(上の場面)' }] });
   check('K65/J 旧い様式の D-0 の変化点で、新しい様式への移行の手順が出る', /旧い様式/.test(legacy.out) && legacy.out.includes('承認の記録の所在'), legacy.out);
 }
 resetTo('s5');
