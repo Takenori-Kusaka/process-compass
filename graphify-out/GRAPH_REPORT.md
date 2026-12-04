@@ -1,7 +1,7 @@
 # Graph Report - process-compass  (2026-12-04)
 
 ## Corpus Check
-- 4274 files · ~2,805,957 words
+- 4274 files · ~2,806,033 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 84 file(s) not represented in the graph (top: .jsonl 50, (none) 10, .tsv 10)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dd9807c3`
+- Built from commit: `e476e9bd`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -10276,21 +10276,21 @@
 5. `scripts` - 44 edges
 6. `3. 項目ごとの判定` - 32 edges
 7. `independence` - 30 edges
-8. `workspace()` - 28 edges
-9. `rosterAccount()` - 28 edges
+8. `rosterAccount()` - 28 edges
+9. `workspace()` - 28 edges
 10. `checker()` - 27 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `1.5 判定者の案` --references--> `clRecord()`  [INFERRED]
-  research/474-deliberation/d20/30-b-survey.md → scripts/regress/suite/lib.mjs
-- `6. 議長への勧め` --references--> `clRecord()`  [INFERRED]
-  research/474-deliberation/d20/30-b-survey.md → scripts/regress/suite/lib.mjs
-- `7. 確かめたこと・確かめていないこと` --references--> `clRecord()`  [INFERRED]
-  research/474-deliberation/d20/30-b-survey.md → scripts/regress/suite/lib.mjs
-- `本体の側で要る直し` --references--> `clRecord()`  [INFERRED]
-  research/474-deliberation/d20/50-b-impl-1.md → scripts/regress/suite/lib.mjs
-- `5. 見本の様式の欄の登録と回帰` --references--> `clRecord()`  [INFERRED]
-  src/content/docs/adr/0290-safety-criticality-judge-name-field-removed-judge-derived-from-decider-seat.md → scripts/regress/suite/lib.mjs
+- `既存の決定と試験の材料(確かめること 4)` --references--> `regressAccountId()`  [INFERRED]
+  research/430-delivery/crosscheck.md → scripts/regress/lib/account-id.mjs
+- `試験スクリプト` --references--> `rosterAccount()`  [INFERRED]
+  research/376-deliberation/survey-376-3-probe.md → scripts/regress/lib/account-id.mjs
+- `決定2: `LIMIT_RE` を、語彙を限定して拡張する` --references--> `clauseScopes()`  [INFERRED]
+  research/phase4-standard/council2-02-drafter.md → scripts/build-template-kb.mjs
+- `1.1 (a) 要求文の中の逃げ道の句 — 既にある規範(逐語)` --references--> `ambiguousTerms()`  [INFERRED]
+  research/290-deliberation/survey-290-3-escape-clause.md → scripts/build-template-kb.mjs
+- `低` --references--> `ambiguousTerms()`  [INFERRED]
+  research/sweep-2026-11-12-edits/review-batch1.md → scripts/build-template-kb.mjs
 
 ## Import Cycles
 - None detected.
@@ -50138,24 +50138,24 @@ Cohesion: 0.50
 Nodes (3): A3 判定表: phase4-process-design/tailoring-guide.md(#468 #474), 件数, 確かめ
 
 ## Knowledge Gaps
-- **216 isolated node(s):** `ADR-0113`, `ADR-0290`, `ADR-0171`, `ADR-0171`, `ADR-0113` (+211 more)
+- **216 isolated node(s):** `ADR-0075`, `ADR-0085`, `ADR-0109`, `ADR-0110`, `ADR-0123` (+211 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 97696 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **310 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `エージェント型開発の現在地 更新調査メモ(2026-08-04 時点)` connect `エージェント型開発の現在地 更新調査メモ(2026-08-04 時点)` to `20260710-jp-governance.md`?**
+- **Why does `marksWithIssue()` connect `check-impl-plan-issues.mjs` to `#354 の残り3マーク(IMPL-0120・IMPL-0309・IMPL-0986)の起案(束 B12・軽・起案委員)`, `#445〜#450 降ろし方の案(軽の審議・起案と内部の調査)`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
-- **What connects `ADR-0113`, `ADR-0290`, `ADR-0171` to the rest of the system?**
+- **What connects `ADR-0075`, `ADR-0085`, `ADR-0109` to the rest of the system?**
   _216 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `ウォーターフォール開発プロセス 調査メモ` be split into smaller, more focused modules?**
   _Cohesion score 0.125 - nodes in this community are weakly interconnected._
-- **Why does `出典台帳(research/sources/)` connect `index` to `research/ — 調査メモ置き場`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `エージェント型開発の現在地 更新調査メモ(2026-08-04 時点)` be split into smaller, more focused modules?**
   _Cohesion score 0.0625 - nodes in this community are weakly interconnected._
 - **Should `プロセス表示のスキーマ駆動化: 既存 OSS / DSL 調査` be split into smaller, more focused modules?**
   _Cohesion score 0.08 - nodes in this community are weakly interconnected._
 - **Should `2. やめる候補の上位 10 件(効果 × 確かさの順)` be split into smaller, more focused modules?**
   _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._
+- **Should `日本企業のガバナンス・決裁ゲートの実態 調査メモ` be split into smaller, more focused modules?**
+  _Cohesion score 0.06060606060606061 - nodes in this community are weakly interconnected._
