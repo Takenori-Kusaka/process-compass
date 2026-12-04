@@ -97,7 +97,8 @@ export function workspace(name) {
     const rel = 'docs/D-0-governance.md';
     if (!fs.existsSync(path.join(DIR, rel))) return;
     const text = read(rel);
-    if (!/^\| 判定者 \| <氏名/m.test(text)) return;
+    // 判定者の行が無い様式(ADR-0290)では、判定日が様式のまま(<YYYY-MM-DD>)のときに未記入と読む。旧い様式は判定者の行の初期の文で読む
+    if (!/^\| 判定者 \| <氏名/m.test(text) && !/^\| 判定日 \| <YYYY/m.test(text)) return;
     const who = deciderName();
     if (who) write(rel, clRecord(text, { judge: who, cls: cfgCl() }));
   };
@@ -152,7 +153,6 @@ export function clRecord(text, { judge, cls = 'CL0', confirmer = '未達', step 
     対策を入れる前の最悪の帰結: '業務の集計の誤りで、作業が半日止まる',
     '1つ上の区分に当たらない理由': '個人の権利・利益に影響する判定を扱わない',
     '附属書F F.2 の回答': 'いいえ。人身への危害が生じうる制御を持たない',
-    判定者: judge,
     判定日: '2026-09-30',
     確認者: confirmer,
     確認者の段: step,
@@ -161,6 +161,8 @@ export function clRecord(text, { judge, cls = 'CL0', confirmer = '未達', step 
     区分の引き下げの根拠: '該当なし',
   };
   let out = text;
+  // ADR-0290: 判定者の行が無い様式が標準(判定者は記録の時点の決定者の席の責任者から導く)。行がある旧い様式の文書を作る場面だけ、judge を行へ書く
+  if (/^\| 判定者 \| .*\|$/m.test(out)) out = out.replace(/^\| 判定者 \| .*\|$/m, `| 判定者 | ${judge ?? ''} |`);
   for (const [k, v] of Object.entries(rows)) {
     const re = new RegExp(`^\\| ${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\| .*\\|$`, 'm');
     if (!re.test(out)) throw new Error(`lib.mjs: D-0 の節16 の欄「${k}」の置き換えが空振りした(様式の欄の名が変わった)`);

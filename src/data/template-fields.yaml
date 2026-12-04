@@ -188,8 +188,7 @@ forms:
         template: '| 1つ上の区分に当たらない理由 |'
       - standard: '| 附属書F F.2 の回答 |'
         template: '| 附属書F F.2 の回答 |'
-      - standard: '| 判定者 |'
-        template: '| 判定者 |'
+      # 判定者の行は置かない(判定者は記録の時点の決定者の席の責任者から導く。ADR-0290)。確認者は氏名を書く
       - standard: '| 判定日 |'
         template: '| 判定日 |'
       - standard: '| 確認者 |'

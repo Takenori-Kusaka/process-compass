@@ -35,30 +35,41 @@ const next = () => {
     return { project: [], notes: [], raw: r.out };
   }
 };
-const setRecord = (opts) => write('docs/D-0-governance.md', clRecord(read('docs/D-0-governance.md'), { judge: NAMES[0], ...opts }));
+// ADR-0290: 標準の様式は判定者の行を持たない。opts に judge を渡す場面だけ、旧い様式の判定者の行を置いて作る(旧い様式の文書は、いままでどおり席と照らす)
+const setRecord = (opts) => {
+  let text = read('docs/D-0-governance.md');
+  if ('judge' in opts && !/^\| 判定者 \|/m.test(text)) text = text.replace(/^(\| 判定日 \|)/m, '| 判定者 | 旧様式 |\n$1');
+  write('docs/D-0-governance.md', clRecord(text, opts));
+};
+// 判定の記録の不備を作る道具(ADR-0290 の前は判定者の欄を空にしていた)。最悪の帰結の欄を空にする
+const emptyWorst = () => write('docs/D-0-governance.md', read('docs/D-0-governance.md').replace(/^\| 対策を入れる前の最悪の帰結 \| .*\|$/m, '| 対策を入れる前の最悪の帰結 | |'));
 const errLines = (out) => out.split('\n').filter((l) => /::error::/.test(l)).join('\n');
 
 // ---------------------------------------------------------------- 仮の判定と G-1 の前提条件(決定4)
-fixes(['ADR-0113 決定4', 'ADR-0113 決定1', '標準 2.8']);
+fixes(['ADR-0113 決定4', 'ADR-0113 決定1', 'ADR-0290 決定1', '標準 2.8']);
 check('仮の判定: 準備(3名・MVP・CL0。節16 は様式のまま)', init('cl0', { record: false }).ok);
 refused('仮の判定: 節16 が様式のままの D-0 は、D-0 の検査が失敗する', checkD0(), '初期化の回答 q-criticality は仮の判定です');
 {
   const j = next();
-  const stage = (j.project ?? []).find((s) => /安全重要度の判定の記録と記名が無い/.test(s.stage ?? ''));
-  check('仮の判定: /pit は判定の記録と記名が無いことを人の判断待ちに出す', Boolean(stage) && stage.kind === 'human-wait', JSON.stringify(j.project ?? j.raw).slice(0, 1500));
+  const stage = (j.project ?? []).find((s) => /安全重要度の判定の記録が無い/.test(s.stage ?? ''));
+  check('仮の判定: /pit は判定の記録が無いことを人の判断待ちに出す', Boolean(stage) && stage.kind === 'human-wait', JSON.stringify(j.project ?? j.raw).slice(0, 1500), {
+    changed: [{ by: 'ADR-0290 決定1', on: '2026-12-04', from: '人の判断待ちの題が「安全重要度の判定の記録と記名が無い」(判定者の氏名の行を無くした。題は「安全重要度の判定の記録が無い(仮の判定)」)' }],
+  });
 }
 setRecord({});
-check('仮の判定: 判定の欄と判定者(D-0 表1 の決定者)の記名を書くと、D-0 の検査が通る', checkD0().ok, checkD0().out);
+check('仮の判定: 判定の欄を書くと(判定者の行は置かない。記録の時点の決定者の席の責任者が導ける)、D-0 の検査が通る', checkD0().ok, checkD0().out);
 // 議長の裁定 J-12・X-2: 判定者の記名は、記録を入れたコミットの時点の決定者と照らす(自己申告の判定日では決まらない)
-fixes(['ADR-0113 決定1', 'ADR-0111 決定6']);
+fixes(['ADR-0113 決定1', 'ADR-0111 決定6', 'ADR-0290 決定4']);
 setRecord({ judge: NAMES[1] });
-refused('仮の判定: まだコミットしていない記録の判定者が、現在の決定者でなければ D-0 の検査が失敗する', checkD0(), '記録の時点(未コミット。現在の構成)', '決定者(山田 太郎)ではありません');
+refused('旧い様式の判定者の行: まだコミットしていない記録の判定者が、現在の決定者でなければ D-0 の検査が失敗する', checkD0(), '記録の時点(未コミット。現在の構成)', '決定者(山田 太郎)ではありません');
 git('add', '-A');
 git('commit', '-q', '-m', 'docs: 佐藤が判定者として記名した記録');
-refused('仮の判定: 記録を入れたコミットの時点で決定者でなかった人(佐藤)の記名は、D-0 の検査が失敗する', checkD0(), '記録を入れたコミット', '決定者(山田 太郎)ではありません');
+refused('旧い様式の判定者の行: 記録を入れたコミットの時点で決定者でなかった人(佐藤)の記名は、D-0 の検査が失敗する', checkD0(), '記録を入れたコミット', '決定者(山田 太郎)ではありません');
 fixes(['ADR-0113 決定4', 'ADR-0113 決定1', '標準 2.8']);
 setRecord({ judge: 'Claude' });
-refused('仮の判定: 判定者に AI の名義を書いた記録は、D-0 の検査が失敗する', checkD0(), '安全重要度の判定の判定者の記名を受け付けられません');
+refused('旧い様式の判定者の行: 判定者に AI の名義を書いた記録は、D-0 の検査が失敗する', checkD0(), '安全重要度の判定の判定者の席の責任者を受け付けられません', {
+  changed: [{ by: 'ADR-0290 決定4', on: '2026-12-04', from: '拒否の理由の文が「安全重要度の判定の判定者の記名を受け付けられません」(旧い様式の判定者の行の AI の名義を拒むことは同じ。入力は、行を足した旧い様式の文書で作る)' }],
+});
 setRecord({ confirmer: NAMES[0], step: '段1', basis: '別の自然人', confirmedAt: '2026-09-30' });
 refused('仮の判定: 確認者が判定者と同じ人なら、D-0 の検査が失敗する', checkD0(), '判定者と同じ人です');
 setRecord({ cls: 'CL1' });
@@ -69,8 +80,9 @@ fixes(['ADR-0113 決定4', '標準 2.8']);
 // 旧い構成は、G-1 の判定日時と、判定記録を入れたコミットの時刻の両方が境界(2026-11-05)より前の構成。止めた時計(2026-10-01)の
 // コミットは境界の前にある。緩い扱いは CL0 で規制業でなく F.2 の Q1 が「いいえ」の案件に限る(議長の裁定 X-1・X-3)
 const G1_FORM = '# ゲート判定記録\n\n| 項目 | 値 |\n| --- | --- |\n| ゲート | G-1 企画承認 |\n| 対象 | P-001 |\n| 判定者 | 山田 太郎 |\n| 判定日時 | 2026-09-01 10:00 |\n| 結果 | 通過 |\n';
-check('旧い構成: 準備(CL0。判定者の欄を空にした記録)', init('cl0').ok);
-setRecord({ judge: '' });
+check('旧い構成: 準備(CL0。最悪の帰結の欄を空にした記録)', init('cl0').ok);
+setRecord({});
+emptyWorst();
 write('docs/gates/g1-P-001-2026-09-01.md', G1_FORM);
 refused('旧い構成: G-1 の判定記録をまだコミットしていなければ旧い構成に数えず、D-0 の検査が失敗する', checkD0(), '初期化の回答 q-criticality は仮の判定です');
 git('add', '-A');
@@ -85,7 +97,9 @@ refused('旧い構成: F.2 の Q1 が「はい」なら旧い構成でも緩い�
   git('add', '-A');
   git('commit', '-q', '-m', 'docs: fixture');
   const a = run('node', ['scripts/gate/aggregate-evidence.mjs']);
-  check('旧い構成: F.2 の Q1 が「はい」の旧い構成で判定者の記名が欠ければ、出荷の集約が欠落に数える(記録を消して止めを外す経路を塞ぐ)', a.out.split('\n').some((l) => /::error::安全重要度の判定の確認/.test(l) && /判定者本人が書ける欠落/.test(l)), a.out.split('\n').slice(-12).join('\n'));
+  check('旧い構成: F.2 の Q1 が「はい」の旧い構成で判定の記録の欄が欠ければ、出荷の集約が欠落に数える(記録を消して止めを外す経路を塞ぐ)', a.out.split('\n').some((l) => /::error::安全重要度の判定の確認/.test(l) && /判定の記録を書く人が直せる欠落/.test(l)), a.out.split('\n').slice(-12).join('\n'), {
+    changed: [{ by: 'ADR-0290 決定1', on: '2026-12-04', from: '判定者の欄を空にした記録を、出荷の集約が「判定者本人が書ける欠落」に数える(判定者の欄が無いので、最悪の帰結の欄を空にした記録で作る。欠落に数えることは同じ)' }],
+  });
 }
 
 // ---------------------------------------------------------------- 確認の未達と出荷(決定2)

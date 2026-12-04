@@ -15,6 +15,8 @@ sidebar:
 - 裁定: `70-ruling-roles.md`。設計: `61-design-roles.md`。意見: `62`〜`65`。内部の調査: `13-option-d.md`
 - 実装の記録: `47-impl-4a.md`・`48-impl-4b.md`・`49-impl-4c.md`
 
+「残る点」の最初の項目のうち、安全重要度の判定者の氏名の欄は、[ADR-0290](/process-compass/adr/0290-safety-criticality-judge-name-field-removed-judge-derived-from-decider-seat/) で無くしました(2026-12-04)。確認者と体制の変化点の決定者の氏名は、残ります。
+
 次の決定を一部置き換え、または閉じます。採用済みの ADR の本文は書き換えず、相手の ADR のステータスの節に、本 ADR への注記を足します(index.md の運用ルール4・5)。
 
 | 対象 | 範囲(残る部分) | 本 ADR の決定 |
