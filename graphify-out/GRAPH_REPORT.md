@@ -1,7 +1,7 @@
 # Graph Report - process-compass  (2026-12-04)
 
 ## Corpus Check
-- 4274 files · ~2,806,033 words
+- 4274 files · ~2,806,045 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 84 file(s) not represented in the graph (top: .jsonl 50, (none) 10, .tsv 10)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e476e9bd`
+- Built from commit: `59c7af35`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -50145,7 +50145,7 @@ Nodes (3): A3 判定表: phase4-process-design/tailoring-guide.md(#468 #474), �
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `marksWithIssue()` connect `check-impl-plan-issues.mjs` to `#354 の残り3マーク(IMPL-0120・IMPL-0309・IMPL-0986)の起案(束 B12・軽・起案委員)`, `#445〜#450 降ろし方の案(軽の審議・起案と内部の調査)`?**
+- **Why does `fresh()` connect `run.mjs` to `#319 落ちる場面の分類(草案)`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **What connects `ADR-0075`, `ADR-0085`, `ADR-0109` to the rest of the system?**
   _216 weakly-connected nodes found - possible documentation gaps or missing edges._
