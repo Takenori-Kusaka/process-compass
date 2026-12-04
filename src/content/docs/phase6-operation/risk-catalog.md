@@ -139,9 +139,9 @@ graph TD
 
 | フェーズ | 具体例 | 影響先 | リスクオーナー | 本標準の受け止め |
 | --- | --- | --- | --- | --- |
-| 企画 | 聞き取りの対象の偏りによる要求の誤認 | カネ・時間 | 価値責任者 | [企画書(第6章 テンプレ6)](/process-compass/phase4-process-design/deliverable-templates/)の「価値と裏づけ」と、[第4章 G-1](/process-compass/phase4-process-design/gate-criteria/) |
+| 企画 | 聞き取りの対象の偏りによる要求の誤認 | カネ・時間 | 価値責任者 | 受け止めは部分的([企画書(第6章 テンプレ6)](/process-compass/phase4-process-design/deliverable-templates/)の「価値と裏づけ」で裏づけの出所を区分し、[第4章 G-1](/process-compass/phase4-process-design/gate-criteria/)で判定する。聞き取りの対象の偏りそのものは見ない) |
 | 開発 | 委託先の納期の遅延と品質の不足 | 時間・モノ・カネ | 価値責任者 | 受け止めは部分的(成果物の受入は G ゲートで判定) |
-| 開発 | 外部 API・SaaS の仕様変更と障害 | モノ・時間 | 技術判断者 | [第4章 G-2 基準3 前提の登録](/process-compass/phase4-process-design/gate-criteria/)、[開発避難訓練](/process-compass/phase6-operation/incident-drill/)の類型B |
+| 開発 | 外部 API・SaaS の仕様変更と障害 | モノ・時間 | 技術判断者 | 受け止めは部分的([第4章 G-2 基準3](/process-compass/phase4-process-design/gate-criteria/)で前提を登録する。失効の検知は持たない)、[開発避難訓練](/process-compass/phase6-operation/incident-drill/)の類型B |
 | 継続運用 | 苦情の急増による対応稼働の圧迫 | カネ・ヒト | 事業決裁者 | [インシデント対応](/process-compass/phase6-operation/incident-response/)の初動の緊急度の判定 |
 | 継続運用 | 計算資源の提供元の障害・値上げ | モノ・カネ | AI 運用担当者 | [計算資源の戦略](/process-compass/phase5-implementation/compute-strategy/)の代替の確保 |
 

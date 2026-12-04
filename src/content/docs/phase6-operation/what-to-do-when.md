@@ -54,7 +54,7 @@ sidebar:
 | こんなとき | まず何をするか | 決める人 | 参照 |
 | --- | --- | --- | --- |
 | 承認者が不在で先へ進めない | 滞留の措置を適用する。待ち続けない | 価値責任者 | [7.5 判定の滞留に対する措置](/process-compass/phase4-process-design/exception-escalation/) |
-| 中核の開発者が抜けた | 前任者がいる間に、記録に無い背景・採らなかった案・勘所を残させる。後任者が前任者へ問い合わせずに判断できると確かめるまで、結果責任者を空席にしない | 価値責任者 | [第2章 2.9 担当の交代](/process-compass/phase4-process-design/lifecycle/) |
+| 中核の開発者が抜けた | 前任者が残っていれば、記録に無い背景・採らなかった案・勘所・約束と権限を残させる。抜けた後は、後任者が前任者へ問い合わせずに判断できると、前任者でも後任者でもない人が確かめるまで、別の理解保持者が受け持ち、結果責任者を空席にしない | 価値責任者 | [第2章 2.9 担当の交代](/process-compass/phase4-process-design/lifecycle/) |
 | 任命基準を満たす人がいない | 期限付きの暫定任命とし、期限を記録する | 価値責任者 | [3.4 任命基準](/process-compass/phase4-process-design/roles-responsibilities/) |
 | 独立レビュアを立てられない | 兼務の可否を確認する。禁止の組み合わせは崩さない | 技術判断者 | [3.5 兼務ルール](/process-compass/phase4-process-design/roles-responsibilities/) |
 | 規模が小さく手順が重すぎる | テーラリングで縮約する。**縮約した事実を記録する** | 価値責任者 | [第8章 テーラリングガイド](/process-compass/phase4-process-design/tailoring-guide/) |
@@ -97,7 +97,7 @@ sidebar:
 | こんなとき | まず何をするか | 決める人 | 参照 |
 | --- | --- | --- | --- |
 | 依存ライブラリの重大な脆弱性が公表された | 使用の有無ではなく**どの環境にどの版があるか**を先に確定する | 技術判断者 | [避難訓練の類型B](/process-compass/phase6-operation/incident-drill/) |
-| 外部 API・SaaS が仕様変更または停止した | 前提の失効として扱い、影響範囲を出す | 技術判断者 | [第4章 G-2 基準3 前提の登録](/process-compass/phase4-process-design/gate-criteria/) |
+| 外部 API・SaaS が仕様変更または停止した | 前提の失効として扱い、影響範囲を出す | 技術判断者 | [第4章 G-2 基準3](/process-compass/phase4-process-design/gate-criteria/)(前提の登録。失効の検知と影響範囲の出し方は持たない) |
 | 苦情が急増した・炎上した | 事実と未確定を分けた暫定の回答を出す | 事業決裁者 | [避難訓練の類型D](/process-compass/phase6-operation/incident-drill/) |
 | 規制・業界基準への非準拠を指摘された | 出荷を止める判断を先に行う | 出荷判定者 | [安全性の検証](/process-compass/phase4-process-design/safety-verification/) |
 | 企画の前提が市場の変化で崩れた | 前提台帳を更新し、止める条件に当てはめる | 事業決裁者 | [7.7 案件を止める条件](/process-compass/phase4-process-design/exception-escalation/) |
