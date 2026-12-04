@@ -17,6 +17,8 @@ sidebar:
 
 いずれも公開されており、リンクも通っていました。**読まれる場所に無かっただけです**。
 
+本規約が追跡する降ろし先は、実装の例(準拠テンプレート)の様式・スキル・検査です。`delivered` は、実装の例にその規定を受ける実装があることを示します。採用者が本標準に従っていることの根拠にはなりません([第1章 1.7.8](/process-compass/phase4-process-design/overview/))。
+
 本規約は、規定と降ろし先の対応をマークして追跡可能にする書式を定めます。
 
 ## 何を追跡するか
@@ -49,7 +51,7 @@ sidebar:
 | --- | --- |
 | 識別子 | `IMPL-` + 4桁の連番。**再利用しない**。マークを削除しても番号を空けたままにする |
 | `target` | 降ろし先の識別子。`src/data/impl-targets.yaml` に登録されたものだけを使う |
-| `state` | `delivered`(降りている)または `undelivered`(降りていない) |
+| `state` | `delivered`(実装の例に降りている)または `undelivered`(降りていない) |
 | `check` | 規定の中身を何が確かめるか。`machine`・`presence`・`judge`・`manual` のいずれか(次節)。**必須**。欠けたマークを検査が落とす |
 | `test` | `check=machine` だけに書く。違反と適合の対を持つ試験のファイル(リポジトリの直下からのパス)。**`state=delivered` の `machine` では必須**(`state=undelivered` の `machine` は次節) |
 | `plan` | `state=undelivered` だけに書く。`scheduled`(降ろす予定)または `adopter`(採用者が自ら実装する)。**`undelivered` では必須**(「降りていない規定の扱い」) |

@@ -15,6 +15,10 @@ sidebar:
 - 裁定: `70-ruling-roles.md`。設計: `61-design-roles.md`。意見: `62`〜`65`。内部の調査: `13-option-d.md`
 - 実装の記録: `47-impl-4a.md`・`48-impl-4b.md`・`49-impl-4c.md`
 
+「残る点」の最初の項目のうち、安全重要度の判定者の氏名の欄は、[ADR-0290](/process-compass/adr/0290-safety-criticality-judge-name-field-removed-judge-derived-from-decider-seat/) で無くしました(2026-12-04)。確認者と体制の変化点の決定者の氏名は、残ります。
+
+一部置き換え(→ [ADR-0291](/process-compass/adr/0291-standard-text-without-maker-records-and-remaining-stage-closures/) の決定3): 決定1 の、立ち上げの順序の検査に D-0 の版を定めた変化点の日を使う部分を改めました(2026-12-04)。版を上げた変化点があれば D-0 の日付を比べず「確認できない」と出します。そのため「確かめなくなる点」4 は、初版から新しい様式の全体へ広がります。「残る点」の偽の失敗は無くなります。
+
 次の決定を一部置き換え、または閉じます。採用済みの ADR の本文は書き換えず、相手の ADR のステータスの節に、本 ADR への注記を足します(index.md の運用ルール4・5)。
 
 | 対象 | 範囲(残る部分) | 本 ADR の決定 |
