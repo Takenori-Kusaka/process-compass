@@ -77,7 +77,7 @@ sidebar:
   - (3)出荷判定者の署名の意味を定め、残存リスクの受容を事業決裁者の記名へ
   - (4)トップマネジメントが品質保証の方針と受容の基準を記名し、組織として品質を保証すると主張できる形へ
 
-3点目は、出荷判定の規程の改定を要します。品質保証部門の署名が何を意味するかを改める変更だからです([附属書H](/process-compass/phase4-process-design/assurance-case/))。4点目は、トップマネジメントの記名を要します([第6章](/process-compass/phase4-process-design/deliverable-templates/) テンプレ11)。この4点が、品質管理部門・プロセス部門への提案時の最大の論点になります。
+3点目は、出荷判定の規程が定める署名の意味の置き換えを要します。品質保証部門の署名が何を意味するかを改める変更だからです([附属書H](/process-compass/phase4-process-design/assurance-case/))。置き換えの手段(改定・免除)は、組織が決めます。4点目は、トップマネジメントの記名を要します([第6章](/process-compass/phase4-process-design/deliverable-templates/) テンプレ11)。この4点が、品質管理部門・プロセス部門への提案時の最大の論点になります。
 
 ## A.6 前提と限界
 
