@@ -13,6 +13,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0279](/process-compass/adr/0279-standard-asks-for-results-and-drops-per-change-ai-name-pair-condition-and-machine-means/) の決定5): 決定18(IMPL-0200 を undelivered のまま実測を待つ)を、採用者が作る定めとして一部置き換えました(2026-12-02)。
 
+一部置き換え(→ [ADR-0289](/process-compass/adr/0289-approver-name-fields-removed-approving-roles-read-from-governance-registry/) の決定3): 決定6 のうち、企画書の `project_id` と構成の `projectId` の一致の照合を、企画書に `project_id` を書いたときだけに狭めました(2026-12-04)。標準の様式(テンプレ6)に案件 ID の欄が無いためです。案件の記録の実在の検査は残ります。
+
 ## コンテキスト
 
 - 暫定のライセンスの許可は、期限までのすべての PR に効く。許可を出す者は法務またはその委任先で、第7章の決定者(D-0 節3)と別である

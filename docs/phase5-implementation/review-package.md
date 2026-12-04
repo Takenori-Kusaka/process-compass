@@ -7,6 +7,8 @@ sidebar:
 
 独立レビュー(G-6)の実施手順は[附属書C](/process-compass/phase4-process-design/review-guide/)に定めています。このページは、その実施を支援する**レビューパッケージ**の生成方法を定義します。
 
+レビューパッケージ(読み手に合わせて情報を整える段)は手引きです。作ることを、本標準は課しません。用いる場合は、注意喚起部を仕様との突合(パス1)を終えるまで開きません([第3章 3.5.3](/process-compass/phase4-process-design/roles-responsibilities/))。
+
 ## なぜ必要か
 
 [第8章 軸A](/process-compass/phase4-process-design/tailoring-guide/)は、1〜2名の体制では独立レビューを外部(他チーム・別部門・社外)へ依頼することを唯一の必須要件としています。一方[第4章](/process-compass/phase4-process-design/gate-criteria/)は、応答1営業日・判定2営業日の SLA を課しています。
