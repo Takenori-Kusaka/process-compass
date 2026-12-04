@@ -56,9 +56,10 @@
 - ページには必ず frontmatter の `title` と `description` を書く。並び順は `sidebar.order` で制御
 - 内部リンクは base パス `/process-compass/` を含める(例: `/process-compass/vision/01-goal/`)
 
-## 準拠テンプレート(submodule)
+## 準拠テンプレート(実装の例。submodule)
 
 - `template/` = [pit-in-template](https://github.com/Takenori-Kusaka/pit-in-template)。Template repository として公開済み
+- 位置づけ: 本標準の実装の一例であり、規範ではない。使うことは、本標準に従う要件でも十分な条件でもない(第1章 1.7.8)。標準の定めを、見本の都合で決めない
 - 初期化: `git submodule update --init --recursive`
 - テーラリングエンジン(`src/lib/tailoring-engine.mjs`)と規則データ(`src/data/tailoring/`)を複製して使う。**正本はこちら側**
 - 規則データを変えたら `npm run template:kb` で複製を更新する。乖離は `npm run check` が検出する
@@ -111,6 +112,7 @@
 - 降ろし先は `src/data/impl-targets.yaml` に登録したものだけを使う。検査は降ろし先の実在まで確かめる
 - マークを足したら `npm run impl:write` で台帳(`community/implementation-ledger.md`)を再生成する。台帳は自動生成。手で編集しない
 - **降りていない規定(`state=undelivered`)は消さずに表示し続ける**。未達のゲートと同じ扱い
+- `state=delivered` は、実装の例(準拠テンプレート)に規定を受ける実装があることを示す。採用者が本標準に従っていることの根拠にならない
 
 ## 適用範囲の書き方(#226)
 
@@ -124,8 +126,9 @@
 
 - `template/templates/*.md` は標準の第6章の**部分集合**。全文一致は求めない。**必須欄の存在だけを検査する**
 - 必須欄は `src/data/template-fields.yaml` で管理する。検査は「標準側に実在するか」と「テンプレート側に存在するか」の**両方向**
+- 項目の正本は標準の第6章。見本の様式は雛形の1つである
 - 欄を落とすときは同ファイルの `omit` へ理由を書く。**標準と逆の指示を書く形は omit で登録できない**
-- 要求事項ではなく手引きとして書かれた附属書は降ろさない。ただし附属書内の「してはならない」の規範は降ろす
+- 要求事項ではなく手引きとして書かれた附属書は、見本の様式へ写さない。ただし附属書内の「してはならない」の規範は写す
 
 ## プロジェクト運営(Issue 駆動)
 

@@ -129,7 +129,7 @@ AI の利用の成果の提示、費用と効果、中止の判断は、[第7章
 | 判断の対象 | 投資を継続するか、次ステージへ進むか | この成果物を次工程へ進めてよいか |
 | 頻度 | 案件あたり3回 | 開発サイクルごと |
 | 判定者 | 会議体(投資判断・事業決裁) | 単独の判定者 |
-| 期限 | 会議体の開催周期 | 24〜72時間 |
+| 期限 | 会議体の判定期限([第3章 3.7.4](/process-compass/phase4-process-design/roles-responsibilities/)) | 各ゲートの判定期限([第4章「ゲート運用の共通ルール」](/process-compass/phase4-process-design/gate-criteria/)) |
 
 各ステージでの工程ゲートの状態は、[第8章 軸B](/process-compass/phase4-process-design/tailoring-guide/)によります。本節に表を置きません。同じ規定を2か所に書かないためです(第1章 1.7)。ステージが上がるほど、適用するゲートが増えます。
 

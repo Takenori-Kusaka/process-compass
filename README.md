@@ -35,7 +35,7 @@ F1 のピット作業は、18〜20名が2秒以下で終わります。レース
 
 ### 試してみる
 
-[**pit-in-template**](https://github.com/Takenori-Kusaka/pit-in-template) から新しいリポジトリを作り、Claude Code で `/process-init` を実行してください。5つの質問に答えると、あなたのチーム規模・事業ステージに合ったゲート構成・成果物・ブランチ保護が揃います。
+[**pit-in-template**](https://github.com/Takenori-Kusaka/pit-in-template) は、本標準の実装の一例です。使うだけでは、本標準に従ったとは言えません。試すときは、新しいリポジトリをこのテンプレートから作り、Claude Code で `/process-init` を実行してください。設問に答えると、チーム規模と事業ステージから導出した構成(有効なゲート・成果物・ブランチ保護)が出ます。
 
 このリポジトリからは `template/` としてサブモジュール参照しています。
 
