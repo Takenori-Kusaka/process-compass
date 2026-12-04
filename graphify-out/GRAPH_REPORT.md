@@ -1,7 +1,7 @@
 # Graph Report - process-compass  (2026-12-04)
 
 ## Corpus Check
-- 4274 files · ~2,806,045 words
+- 4274 files · ~2,806,057 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 84 file(s) not represented in the graph (top: .jsonl 50, (none) 10, .tsv 10)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `59c7af35`
+- Built from commit: `aa625cf3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -50145,17 +50145,17 @@ Nodes (3): A3 判定表: phase4-process-design/tailoring-guide.md(#468 #474), �
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `fresh()` connect `run.mjs` to `#319 落ちる場面の分類(草案)`?**
+- **Why does `evaluate()` connect `test-tailoring-engine.mjs` to `proposal-logic.md`, `#355 束 B13 受付の案: S0・標準品質・CL0 で G-7 を省く構成と、附属書F F.2 の Q1 が「はい」の案件`, `stage-table.mjs`, `R-4 記録・開示・ADR`, `#374 内部調査: CL0 の S1 で G-7 を「簡略」とするときの中身`, `調査 318-1: 内部の事実(独立の強さ、S0 の残り、下限、CL2 のルールセット)`, `推す案(項目ごと)`, `#466 内部調査 02: 事業ステージ連動の現状(2026-11-27)`, `1.1 第8章 軸D の全文(逐語)`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **What connects `ADR-0075`, `ADR-0085`, `ADR-0109` to the rest of the system?**
   _216 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `ウォーターフォール開発プロセス 調査メモ` be split into smaller, more focused modules?**
   _Cohesion score 0.125 - nodes in this community are weakly interconnected._
+- **Why does `総論 — 9件を3つの型に分ける` connect `#238: 判定基準の実物が案件へ降りていない` to `#239: 適用範囲マークの仕組みが動いているのに届いていない`, `#241: 投資対効果の様式が収益前提になっている`, `#245: 中核の価値仮説に根拠を付ける工程が、着手決裁の前に無い`, `#246: 「利用者が、それを見て使い方に気づけるか」を問う工程が無い`, `総論 — 9件を3つの型に分ける`, `#247: 変更規模の数値を合否条件にすると、較正手続に必要な実測が採れない`, `#244: 決裁の場で「伝わるか」を扱う規定が無い`, `#240: 着手決裁が降りるまでの活動量に上限が無い`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `エージェント型開発の現在地 更新調査メモ(2026-08-04 時点)` be split into smaller, more focused modules?**
   _Cohesion score 0.0625 - nodes in this community are weakly interconnected._
+- **Why does `Issue #309 調査: 受発注での指示の経路(発注側の判定者と受注側の担い手。37 号告示との関係)` connect `Issue #309 調査: 受発注での指示の経路(発注側の判定者と受注側の担い手。37 号告示との関係)` to `1.1 第8章 軸D の全文(逐語)`, `2. 世の中がどうなっているか(原典の逐語)`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `プロセス表示のスキーマ駆動化: 既存 OSS / DSL 調査` be split into smaller, more focused modules?**
   _Cohesion score 0.08 - nodes in this community are weakly interconnected._
-- **Should `2. やめる候補の上位 10 件(効果 × 確かさの順)` be split into smaller, more focused modules?**
-  _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._
-- **Should `日本企業のガバナンス・決裁ゲートの実態 調査メモ` be split into smaller, more focused modules?**
-  _Cohesion score 0.06060606060606061 - nodes in this community are weakly interconnected._
