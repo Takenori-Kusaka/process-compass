@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1046
+status: included
+excludeReason: null
+title: "Aircraft maintenance checks(Wikipedia。C チェックと D チェック)"
+url: https://en.wikipedia.org/wiki/Aircraft_maintenance_checks
+canonicalUrl: https://en.wikipedia.org/wiki/Aircraft_maintenance_checks
+ids:
+  arxiv: null
+  doi: null
+publisher: "Wikipedia"
+authors: []
+orgType: community
+region: global
+lang: en
+sourceType: community
+published: unknown
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "航空機の重整備は、C チェックが約 20〜24 か月ごとに 1〜4 週、D チェックが約 6〜10 年ごとに半年〜1 年、機体を運航から外して点検する。航空会社は D チェックを数年前から計画する。MSG-3 や FAA の通達の原文は未読。"
+claims:
+  - id: c1
+    text: "C チェックは約 20〜24 か月ごと、または飛行時間か製造者の定めで行い、1〜4 週は運航から外れる。"
+    quote: "This check puts the aircraft out of service for 1 to 4 weeks."
+    locator: "C check"
+    quant: null
+    evidenceKind: review
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "D チェックは約 6〜10 年ごとで、機体をほぼ分解して点検する。航空会社は年単位で前から計画する。"
+    quote: "most airlines plan D checks for their aircraft years in advance"
+    locator: "D check"
+    quant: null
+    evidenceKind: review
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

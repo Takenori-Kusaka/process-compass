@@ -1,0 +1,70 @@
+schemaVersion: 0
+id: SRC-1040
+status: excluded
+excludeReason: duplicate
+title: "The Scrum Guide(2020 年版)"
+url: https://scrumguides.org/scrum-guide.html
+canonicalUrl: https://scrumguides.org/scrum-guide.html#dup-1040
+ids:
+  arxiv: null
+  doi: null
+publisher: "Ken Schwaber and Jeff Sutherland"
+authors: []
+orgType: community
+region: global
+lang: en
+sourceType: individual
+published: 2020-11
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "Scrum Guide 2020 は、完成の定義を満たさないものはインクリメントに入らず、スプリントのレビューにも出せないとする。区切りの前に品質をまとめて上げる期間という概念は無い。"
+claims:
+  - id: c1
+    text: "完成の定義を満たさない作業は、インクリメントに入らない。"
+    quote: "Work cannot be considered part of an Increment unless it meets the Definition of Done."
+    locator: "Increment"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "完成の定義を満たさない項目は、リリースもスプリントレビューでの提示もできない。"
+    quote: "it cannot be released or even presented at the Sprint Review."
+    locator: "Increment(Definition of Done)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c3
+    text: "スプリントは 1 か月以下の固定長で、中止できるのはプロダクトオーナーだけである。"
+    quote: "Only the Product Owner has the authority to cancel the Sprint."
+    locator: "Sprint"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

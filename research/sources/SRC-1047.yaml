@@ -1,0 +1,52 @@
+schemaVersion: 0
+id: SRC-1047
+status: included
+excludeReason: null
+title: "METI 資料: 火力発電設備の定期事業者検査と時期変更(検索結果の抜粋のみ)"
+url: https://www.meti.go.jp/policy/safety_security/industrial_safety/oshirase/2015/04/270403-5.pdf
+canonicalUrl: https://www.meti.go.jp/policy/safety_security/industrial_safety/oshirase/2015/04/270403-5.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "経済産業省"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: 2015-04
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: blocked
+readLevel: snippet
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "検索結果の抜粋だけを見た。火力設備のボイラーとタービンは、電気事業法第 55 条により、開放点検等を伴う定期事業者検査を義務づけられる。使用頻度の低い設備には時期の変更の承認の道がある。本文は読んでおらず、知見の根拠には使わない。"
+claims:
+  - id: c1
+    text: "電気事業法第 55 条は、火力設備に開放点検等を伴う定期事業者検査を義務づける。(抜粋のみ)"
+    quote: "開放点検等を伴う定期的な検査（定期事業者検査）を義務づけている"
+    locator: "検索結果の抜粋"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: unreachable
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。抜粋のみで本文は未読。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

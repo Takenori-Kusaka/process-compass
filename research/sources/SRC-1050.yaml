@@ -1,0 +1,52 @@
+schemaVersion: 0
+id: SRC-1050
+status: included
+excludeReason: null
+title: "ISO 9001:2015 7.1.6 組織の知識(二次の解説サイトが引く条文)"
+url: https://qms-certification.com/item-7-1-6-organizational-knowledge-of-iso-9001
+canonicalUrl: https://qms-certification.com/item-7-1-6-organizational-knowledge-of-iso-9001
+ids:
+  arxiv: null
+  doi: null
+publisher: "qms-certification.com(規格は ISO/TC 176)"
+authors: []
+orgType: consultancy
+region: global
+lang: en
+sourceType: individual
+published: unknown
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: secondary
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "7.1.6 は、プロセスの運用と適合に要る知識を定め、維持し、必要な範囲で使えるようにすることを求める。変化への対処では、現在の知識を考え、追加の知識をどう得るかを定める。結果を求め、手順は定めない。規格の原文は未読。"
+claims:
+  - id: c1
+    text: "組織は、プロセスの運用と製品・サービスの適合に要る知識を定め、維持し、必要な範囲で使えるようにする。(二次の引用)"
+    quote: "This knowledge must be maintained and be available to the extent necessary."
+    locator: "7.1.6(二次の引用)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

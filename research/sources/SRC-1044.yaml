@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1044
+status: included
+excludeReason: null
+title: "Google SRE Book: Accelerating SREs to On-Call and Beyond"
+url: https://sre.google/sre-book/accelerating-sre-on-call/
+canonicalUrl: https://sre.google/sre-book/accelerating-sre-on-call/
+ids:
+  arxiv: null
+  doi: null
+publisher: "Google"
+authors: []
+orgType: vendor
+region: us
+lang: en
+sourceType: vendor-official
+published: 2016
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "オンコール前の理解の確かめ。メンターが宿題の答えを確かめ、チームによっては最後の試験を置く。影の当番と、逆の影の当番(経験者が見守る)で観察する。試験の予告の有無は書かれていない。"
+claims:
+  - id: c1
+    text: "宿題の答えはメンターが確かめ、満足な答えが次の段階へ進む印になる。"
+    quote: "Satisfactory answers, checked by a student's mentor, are a sign that learning should continue to the next phase."
+    locator: "Learning checklist"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "チームによっては、最後に試験を置く。"
+    quote: "Some teams create a final exam of sorts that tests their students one last time"
+    locator: "On-call readiness"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

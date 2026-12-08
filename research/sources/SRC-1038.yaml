@@ -1,0 +1,79 @@
+schemaVersion: 0
+id: SRC-1038
+status: included
+excludeReason: null
+title: "アジャイル開発外部委託モデル契約書(ひな型、2020年版。docx の本文を抽出)"
+url: https://www.ipa.go.jp/digital/model/ug65p90000001ldr-att/000081486.docx
+canonicalUrl: https://www.ipa.go.jp/digital/model/ug65p90000001ldr-att/000081486.docx
+ids:
+  arxiv: null
+  doi: null
+publisher: "IPA(経済産業省と共同)"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: 2020-03-31
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: full
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "ひな型は、リファクタリングと文書作成をプロダクトバックログの要求事項に含め(第2条・第9条)、受注者に完成義務を負わせず(第5条)、月次の業務の報告を発注者が確認する(第10条)。整備や理解の回復の作業は、バックログの項目として準委任の対価の中で扱える。"
+claims:
+  - id: c1
+    text: "発注者の要求事項(バックログ)に、リファクタリングと文書作成などの関連業務が含まれる。整備の作業を契約の外へ出さずに、優先順位をつけて入れられる。"
+    quote: "甲は、開発対象プロダクトに関する甲の要求事項（開発する機能のほか、非機能要件への対応、リファクタリング、文書作成等の関連業務を含む。）及びその優先順位について乙と協議を行い"
+    locator: "第2条第3項"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "準委任であり、受注者は開発対象プロダクトの完成義務を負わない。"
+    quote: "本契約は準委任契約であり、乙が開発対象プロダクトの完成義務を負うものではないことを確認する。"
+    locator: "第5条第1項"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c3
+    text: "文書の作成を求めるときは、要求事項の一つとしてバックログに加える。"
+    quote: "甲は、乙に対して仕様書等の開発対象プロダクトに係る文書の作成を求める場合には、要求事項の一つとしてプロダクトバックログに加える。"
+    locator: "第9条"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c4
+    text: "発注者が確認するのは、月ごとの業務の概要と稼働時間数などの報告である。成果物の検収ではない。異議が無いまま点検期間が過ぎると、確認したものとみなす。"
+    quote: "乙は、当月に実施した本件業務について、その概要や稼働時間数等、甲乙間で予め協議の上取り決めた事項を、翌月【　】日までに甲に報告する。"
+    locator: "第10条第1項"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

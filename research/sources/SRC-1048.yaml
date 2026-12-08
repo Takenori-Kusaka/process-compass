@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1048
+status: included
+excludeReason: null
+title: "AHRQ Health Literacy Universal Precautions Toolkit: Tool 5 Teach-Back"
+url: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
+canonicalUrl: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "AHRQ"
+authors: []
+orgType: government
+region: us
+lang: en
+sourceType: public-agency
+published: unknown
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "teach-back は、患者に自分の言葉で言い直してもらい、説明側の伝え方を確かめる方法。患者の記憶の試験ではない。show-me は実演で確かめる。はい・いいえで答える問いは避ける。"
+claims:
+  - id: c1
+    text: "teach-back は、必要なことを自分の言葉で言ってもらい理解を確かめる方法。show-me は具体的な手順ができるかを確かめる。"
+    quote: "The teach-back method is a way of checking understanding by asking patients to state in their own words what they need to know or do about their health."
+    locator: "Overview"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "確かめているのは、説明者の説明の出来であり、相手を試すのではない。"
+    quote: "you are checking how well you explained something, not testing the patient."
+    locator: "Try the teach-back method"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

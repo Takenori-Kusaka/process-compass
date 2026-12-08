@@ -1,0 +1,52 @@
+schemaVersion: 0
+id: SRC-1039
+status: included
+excludeReason: null
+title: "情報システム・モデル取引・契約書 第二版(IPA の公開ページ。見出しと文書名のみ)"
+url: https://www.ipa.go.jp/digital/model/model20201222.html
+canonicalUrl: https://www.ipa.go.jp/digital/model/model20201222.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "IPA(経済産業省と共同)"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: 2020-12-22
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "第二版の公開ページ。受託開発(一部企画を含む)と保守運用の文書名、民法改正に伴う報酬請求権・中途解除の見直し項目が挙がる。検収・多段階契約・完成責任の本文は、このページに無く、本調査では読めていない。"
+claims:
+  - id: c1
+    text: "第二版の文書は、受託開発(一部企画を含む)と保守運用を対象に含む。検収や多段階契約の本文は、ページには無い。"
+    quote: "情報システム・モデル取引・契約書（受託開発（一部企画を含む）、保守運用）＜第二版＞"
+    locator: "関連文書の一覧"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

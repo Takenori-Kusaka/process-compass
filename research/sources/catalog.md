@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-件数: 872(included 871、excluded 1)。生成日 2026-12-03。
+件数: 889(included 886、excluded 3)。生成日 2026-12-08。
 
 読み方: ID で `research/sources/SRC-NNNN.yaml` を開くと主張(claims)と検証結果がある。テーマ・Issue から引くときは調査スナップショットの `by-issue.md` / `questions.md` を先に見る。
 
@@ -880,4 +880,21 @@
 | SRC-1032 | 2026 | vendor-official | global/en | unverified | TH06 | CODEOWNERS と独立審査を重ねる(検索要約による)。 | [Governing agents in GitHub Enterprise(Well-Architected)](https://wellarchitected.github.com/library/governance/recommendations/governing-agents/) |
 | SRC-1033 | 2021 | preprint | global/en | unverified | TH06 | bot の通知の多さが熟練者を苛立たせる(検索要約による)。 | [Don't Disturb Me: bot との対話(Wessel ら)](https://arxiv.org/pdf/2103.13950) |
 | SRC-1034 | unknown | vendor-official | global/en | unverified | TH06 | 標準・通常・緊急の変更。承認者は人・チーム・自動規則(検索要約による二次の解説)。 | [ITIL 4 Change enablement の解説(AWS Well-Architected)](https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html) |
+| SRC-1035 | 2017-09 | standard | global/en | partial | TH12 | ソフトウェア技術の語彙の規格(2017 年版)の release・deployment・delivery・transition の項。NASA の公開の頁に置か | [ISO/IEC/IEEE 24765:2017 Systems and software engineering — Vocabulary(NASA ソフトウェア工学ハンドブックが](https://swehb.nasa.gov/download/attachments/16450104/c071952_ISO_IEC_IEEE_24765_2017.pdf?api=v2) |
+| SRC-1036 | 2018-09 | standard | global/en | partial | TH12 | IT サービス管理の規格の公開プレビュー。目次と序文だけで、8.5.3 の要求文と箇条 3 の release・deployment の定義は読めない。読めたの | [ISO/IEC 20000-1:2018 Information technology — Service management — Part 1(公開プレビュー。目次と序文のみ)](https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec20000-1%7Bed3.0%7Den.pdf) |
+| SRC-1037 | 2020-03-31 | public-agency | jp/ja | verified | TH12 | アジャイル開発版モデル契約は、成果物の完成に対価を払う請負ではなく、業務の遂行に対価を払う準委任を前提とする。2025-04 の更新は国際仲裁の解説の追記と文書 | [アジャイル開発版 情報システム・モデル取引・契約書(IPA の公開ページ)](https://www.ipa.go.jp/digital/model/agile20200331.html) |
+| SRC-1038 | 2020-03-31 | public-agency | jp/ja | verified | TH12 | ひな型は、リファクタリングと文書作成をプロダクトバックログの要求事項に含め(第2条・第9条)、受注者に完成義務を負わせず(第5条)、月次の業務の報告を発注者が確 | [アジャイル開発外部委託モデル契約書(ひな型、2020年版。docx の本文を抽出)](https://www.ipa.go.jp/digital/model/ug65p90000001ldr-att/000081486.docx) |
+| SRC-1039 | 2020-12-22 | public-agency | jp/ja | partial | TH12 | 第二版の公開ページ。受託開発(一部企画を含む)と保守運用の文書名、民法改正に伴う報酬請求権・中途解除の見直し項目が挙がる。検収・多段階契約・完成責任の本文は、こ | [情報システム・モデル取引・契約書 第二版(IPA の公開ページ。見出しと文書名のみ)](https://www.ipa.go.jp/digital/model/model20201222.html) |
+| SRC-1040 | 2020-11 | individual | global/en | 除外(duplicate) | TH12 | Scrum Guide 2020 は、完成の定義を満たさないものはインクリメントに入らず、スプリントのレビューにも出せないとする。区切りの前に品質をまとめて上げ | [The Scrum Guide(2020 年版)](https://scrumguides.org/scrum-guide.html) |
+| SRC-1041 | unknown | vendor-official | us/en | 除外(duplicate) | TH12 | 誤差予算を使い切ったときの方針の例。直前 4 週の窓で予算を超えたら変更とリリースを止め、P0 とセキュリティの修正だけを許す。出口は SLO の範囲に戻ること | [Google SRE Workbook: Example Error Budget Policy](https://sre.google/workbook/error-budget-policy/) |
+| SRC-1042 | 2016 | vendor-official | us/en | verified | TH12 | 誤差予算は、製品側と SRE が四半期ごとに共同で定める。実測は中立の監視が行い、使い切ればリリースを止める。政治を交渉から除く仕組みとして説明される。 | [Google SRE Book: Embracing Risk(誤差予算の節)](https://sre.google/sre-book/embracing-risk/) |
+| SRC-1043 | 2016 | vendor-official | us/en | verified | TH12 | 運用の引き受けの前に、SRE が成熟度を確かめる PRR を行う。引き受けは責任の段階的な移転で、開発側は一定期間の支えを続ける。引き受けない選択肢と、文書・相 | [Google SRE Book: Evolving SRE Engagement Model(Production Readiness Review)](https://sre.google/sre-book/evolving-sre-engagement-model/) |
+| SRC-1044 | 2016 | vendor-official | us/en | verified | TH12 | オンコール前の理解の確かめ。メンターが宿題の答えを確かめ、チームによっては最後の試験を置く。影の当番と、逆の影の当番(経験者が見守る)で観察する。試験の予告の有 | [Google SRE Book: Accelerating SREs to On-Call and Beyond](https://sre.google/sre-book/accelerating-sre-on-call/) |
+| SRC-1045 | unknown | community | global/en | partial | TH12 | CCPM は各作業の余裕をプロジェクトの末尾のバッファへ集め、消費を進捗の関数として fever chart で見る。消費が大きければ回復計画を実行する。バッフ | [Critical chain project management(Wikipedia。バッファと fever chart の節)](https://en.wikipedia.org/wiki/Critical_chain_project_management) |
+| SRC-1046 | unknown | community | global/en | partial | TH12 | 航空機の重整備は、C チェックが約 20〜24 か月ごとに 1〜4 週、D チェックが約 6〜10 年ごとに半年〜1 年、機体を運航から外して点検する。航空会社 | [Aircraft maintenance checks(Wikipedia。C チェックと D チェック)](https://en.wikipedia.org/wiki/Aircraft_maintenance_checks) |
+| SRC-1047 | 2015-04 | public-agency | jp/ja | unreachable | TH12 | 検索結果の抜粋だけを見た。火力設備のボイラーとタービンは、電気事業法第 55 条により、開放点検等を伴う定期事業者検査を義務づけられる。使用頻度の低い設備には時 | [METI 資料: 火力発電設備の定期事業者検査と時期変更(検索結果の抜粋のみ)](https://www.meti.go.jp/policy/safety_security/industrial_safety/oshirase/2015/04/270403-5.pdf) |
+| SRC-1048 | unknown | public-agency | us/en | verified | TH12 | teach-back は、患者に自分の言葉で言い直してもらい、説明側の伝え方を確かめる方法。患者の記憶の試験ではない。show-me は実演で確かめる。はい・い | [AHRQ Health Literacy Universal Precautions Toolkit: Tool 5 Teach-Back](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) |
+| SRC-1049 | 2017-11 | standard | global/en | partial | TH12 | 取得プロセスの成果は、合意に適合する製品・サービスの受入れと、合意に定めた取得者の義務の履行。受入れは合意の定めに従い、その後に合意を閉じる。移行・保守への引き | [ISO/IEC/IEEE 12207:2017 の 6.1 合意プロセス(複写の本文。取得と供給)](https://pdfcoffee.com/iso12207-2017-pdf-free.html) |
+| SRC-1050 | unknown | individual | global/en | partial | TH12 | 7.1.6 は、プロセスの運用と適合に要る知識を定め、維持し、必要な範囲で使えるようにすることを求める。変化への対処では、現在の知識を考え、追加の知識をどう得る | [ISO 9001:2015 7.1.6 組織の知識(二次の解説サイトが引く条文)](https://qms-certification.com/item-7-1-6-organizational-knowledge-of-iso-9001) |
+| SRC-1051 | unknown | vendor-official | us/en | unreachable | TH12 | DiRT は、技術・プロセス・人を対象に、実際の事象と架空の事象を定期に調整して起こす演習と説明される(検索結果の抜粋のみ)。予告しない点は二次の記事に拠り、原 | [Google Cloud blog: SRE principles in practice for business continuity(DiRT の説明の抜粋のみ)](https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity) |
 

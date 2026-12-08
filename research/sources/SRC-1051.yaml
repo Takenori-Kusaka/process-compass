@@ -1,0 +1,52 @@
+schemaVersion: 0
+id: SRC-1051
+status: included
+excludeReason: null
+title: "Google Cloud blog: SRE principles in practice for business continuity(DiRT の説明の抜粋のみ)"
+url: https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity
+canonicalUrl: https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity
+ids:
+  arxiv: null
+  doi: null
+publisher: "Google Cloud"
+authors: []
+orgType: vendor
+region: us
+lang: en
+sourceType: vendor-official
+published: unknown
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-09
+access: blocked
+readLevel: snippet
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "DiRT は、技術・プロセス・人を対象に、実際の事象と架空の事象を定期に調整して起こす演習と説明される(検索結果の抜粋のみ)。予告しない点は二次の記事に拠り、原典の ACM Queue(Krishnan 2012)は 403 で読めていない。"
+claims:
+  - id: c1
+    text: "DiRT は、技術・プロセス・人を対象に、実際と架空の事象を定期に調整して行う。(抜粋のみ)"
+    quote: "a regular, coordinated set of both real and fictitious incidents and outages across the company to test everything from our technical systems to processes and people"
+    locator: "検索結果の抜粋"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: unreachable
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。抜粋のみで本文は未読。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

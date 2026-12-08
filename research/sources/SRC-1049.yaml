@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1049
+status: included
+excludeReason: null
+title: "ISO/IEC/IEEE 12207:2017 の 6.1 合意プロセス(複写の本文。取得と供給)"
+url: https://pdfcoffee.com/iso12207-2017-pdf-free.html
+canonicalUrl: https://pdfcoffee.com/iso12207-2017-pdf-free.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "ISO/IEC/IEEE(複写の所在は pdfcoffee)"
+authors: []
+orgType: standards-body
+region: global
+lang: en
+sourceType: standard
+published: 2017-11
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "取得プロセスの成果は、合意に適合する製品・サービスの受入れと、合意に定めた取得者の義務の履行。受入れは合意の定めに従い、その後に合意を閉じる。移行・保守への引き渡しの条文は未読。"
+claims:
+  - id: c1
+    text: "取得プロセスの成果に、合意に適合する製品・サービスの受入れがある。"
+    quote: "d) A product or service complying with the agreement is accepted."
+    locator: "6.1.1.2"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "受入れは合意の定めに従って行い、その後に合意を閉じる。"
+    quote: "Accept the product or service from the supplier, or other party, as directed by the agreement."
+    locator: "6.1.1.3"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

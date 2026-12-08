@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1045
+status: included
+excludeReason: null
+title: "Critical chain project management(Wikipedia。バッファと fever chart の節)"
+url: https://en.wikipedia.org/wiki/Critical_chain_project_management
+canonicalUrl: https://en.wikipedia.org/wiki/Critical_chain_project_management
+ids:
+  arxiv: null
+  doi: null
+publisher: "Wikipedia"
+authors: []
+orgType: community
+region: global
+lang: en
+sourceType: community
+published: unknown
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "CCPM は各作業の余裕をプロジェクトの末尾のバッファへ集め、消費を進捗の関数として fever chart で見る。消費が大きければ回復計画を実行する。バッファは遅れを吸うもので、計画した休止や整備の期間とは別物である(別物という整理は調査者の読み)。Goldratt の原典は未読。"
+claims:
+  - id: c1
+    text: "作業ごとの余裕は、プロジェクトの末尾のバッファへ集める。"
+    quote: "is gathered in a buffer at the end of the project."
+    locator: "Planning"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "バッファの消費は、進捗の関数として fever chart に示して監視する。"
+    quote: "A fever chart or similar graph can be created and posted to show the consumption of buffer as a function of project completion."
+    locator: "Monitoring"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

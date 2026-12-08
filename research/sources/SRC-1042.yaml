@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1042
+status: included
+excludeReason: null
+title: "Google SRE Book: Embracing Risk(誤差予算の節)"
+url: https://sre.google/sre-book/embracing-risk/
+canonicalUrl: https://sre.google/sre-book/embracing-risk/
+ids:
+  arxiv: null
+  doi: null
+publisher: "Google"
+authors: []
+orgType: vendor
+region: us
+lang: en
+sourceType: vendor-official
+published: 2016
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "誤差予算は、製品側と SRE が四半期ごとに共同で定める。実測は中立の監視が行い、使い切ればリリースを止める。政治を交渉から除く仕組みとして説明される。"
+claims:
+  - id: c1
+    text: "予算は両チームが共同で定め、実測は中立の第三者(監視)が行う。"
+    quote: "The actual uptime is measured by a neutral third party: our monitoring system."
+    locator: "Error budget"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "予算を使い切るほど SLO 違反が起きれば、リリースを一時的に止める。"
+    quote: "releases are temporarily halted"
+    locator: "Error budget"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

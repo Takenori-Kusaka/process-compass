@@ -1,0 +1,79 @@
+schemaVersion: 0
+id: SRC-1041
+status: excluded
+excludeReason: duplicate
+title: "Google SRE Workbook: Example Error Budget Policy"
+url: https://sre.google/workbook/error-budget-policy/
+canonicalUrl: https://sre.google/workbook/error-budget-policy/#dup-1041
+ids:
+  arxiv: null
+  doi: null
+publisher: "Google"
+authors: []
+orgType: vendor
+region: us
+lang: en
+sourceType: vendor-official
+published: unknown
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "誤差予算を使い切ったときの方針の例。直前 4 週の窓で予算を超えたら変更とリリースを止め、P0 とセキュリティの修正だけを許す。出口は SLO の範囲に戻ること。算定の不一致は CTO へ上げる。"
+claims:
+  - id: c1
+    text: "凍結の引き金は、直前 4 週の窓で誤差予算を超えたこと。"
+    quote: "If the service has exceeded its error budget for the preceding four-week window"
+    locator: "Policy"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "凍結中の許す作業は P0 とセキュリティの修正だけ。"
+    quote: "other than P0 issues or security fixes"
+    locator: "Policy"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c3
+    text: "出口の条件は、サービスが SLO の範囲へ戻ること。"
+    quote: "until the service is back within its SLO"
+    locator: "Policy"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c4
+    text: "誤差予算の算定に当事者の不一致があれば、CTO が決める。"
+    quote: "the issue should be escalated to the CTO to make a decision."
+    locator: "Policy"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

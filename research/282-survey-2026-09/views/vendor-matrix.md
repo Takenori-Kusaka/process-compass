@@ -322,9 +322,10 @@
 
 - [SRC-0217] 2026-06-09 [How to unlock true ROI in software development – a deep dive into the latest DORA research](https://cloud.google.com/blog/products/ai-machine-learning/how-to-measure-the-business-value-of-generative-ai) — DORA『ROI of AI-assisted Software Development』報告書(dora.dev の最終更新 2026-04-22、本体は登録
 
-### Google Cloud(1)
+### Google Cloud(2)
 
 - [SRC-1028] 2018 [Good housekeeping for error budgets(Google Cloud CRE)](https://cloud.google.com/blog/products/devops-sre/good-housekeeping-error-budgetscre-life-lessons) — 反射的な凍結は常に適切ではない(検索要約による)。
+- [SRC-1051] unknown [Google Cloud blog: SRE principles in practice for business continuity(DiRT の説明の抜粋のみ)](https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity) — DiRT は、技術・プロセス・人を対象に、実際の事象と架空の事象を定期に調整して起こす演習と説明される(検索結果の抜粋のみ)。予告しない点は二次の記事に拠り、原
 
 ### Google Engineering Practices Documentation(1)
 
@@ -343,7 +344,7 @@
 - [SRC-0045] 2025-08-06 [Jules, our asynchronous coding agent, is now available for everyone.](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-now-available) — Jules の一般公開(ベータ終了)を告げる Google 公式記事。日付は 2025-08-06。前回メモの「Google I/O 2026 で GA」は一次
 - [SRC-0046] 2026-05-20 [100 things we announced at I/O 2026](https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements) — Google I/O 2026(記事日付 2026-05-20)の発表 100 項目。開発者向けは Antigravity 2.0(マルチエージェントのデスクト
 
-### Google(6)
+### Google(9)
 
 - [SRC-0183] 2026-09-02 [Introducing Gemini 3.8 Flash and 3.8 Flash Cyber](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber) — Gemini 3.8 Flash の公式発表。6 週間で 3 回目の Flash リリースと明言しており、モデル世代交代の間隔が数週間単位に縮んでいる。
 - [SRC-0184] 2026-08-13 [Introducing Gemini 3.7 Flash](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash) — Gemini 3.7 Flash の公式発表。コーディング性能を FrontierCode と DeepSWE で示し、SWE-bench を前面に出していない
@@ -351,6 +352,9 @@
 - [SRC-0338] 2026-09-17 [Models   Gemini API - Google AI for Developers](https://ai.google.dev/gemini-api/docs/models) — Gemini API のモデル版の種別(stable / preview / latest / experimental)の定義。latest 別名は新版ごとに
 - [SRC-0764] ? [Speed of Code Reviews(Google Engineering Practices)](https://google.github.io/eng-practices/review/reviewer/speed.html) — Google のレビューの速さの指針。応答は1営業日以内を上限とし、最適化の対象は個人の速さではなくチームの速さとする。SLA の判定の記録や個人の測定には触れ
 - [SRC-1027] 2018 [Example Error Budget Policy(Google SRE Workbook)](https://sre.google/workbook/error-budget-policy/) — 予算超過で重要な修正以外を止める例(検索要約による)。
+- [SRC-1042] 2016 [Google SRE Book: Embracing Risk(誤差予算の節)](https://sre.google/sre-book/embracing-risk/) — 誤差予算は、製品側と SRE が四半期ごとに共同で定める。実測は中立の監視が行い、使い切ればリリースを止める。政治を交渉から除く仕組みとして説明される。
+- [SRC-1043] 2016 [Google SRE Book: Evolving SRE Engagement Model(Production Readiness Review)](https://sre.google/sre-book/evolving-sre-engagement-model/) — 運用の引き受けの前に、SRE が成熟度を確かめる PRR を行う。引き受けは責任の段階的な移転で、開発側は一定期間の支えを続ける。引き受けない選択肢と、文書・相
+- [SRC-1044] 2016 [Google SRE Book: Accelerating SREs to On-Call and Beyond](https://sre.google/sre-book/accelerating-sre-on-call/) — オンコール前の理解の確かめ。メンターが宿題の答えを確かめ、チームによっては最後の試験を置く。影の当番と、逆の影の当番(経験者が見守る)で観察する。試験の予告の有
 
 ### Graphite(3)
 

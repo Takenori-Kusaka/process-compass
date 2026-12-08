@@ -1,0 +1,70 @@
+schemaVersion: 0
+id: SRC-1043
+status: included
+excludeReason: null
+title: "Google SRE Book: Evolving SRE Engagement Model(Production Readiness Review)"
+url: https://sre.google/sre-book/evolving-sre-engagement-model/
+canonicalUrl: https://sre.google/sre-book/evolving-sre-engagement-model/
+ids:
+  arxiv: null
+  doi: null
+publisher: "Google"
+authors: []
+orgType: vendor
+region: us
+lang: en
+sourceType: vendor-official
+published: 2016
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "運用の引き受けの前に、SRE が成熟度を確かめる PRR を行う。引き受けは責任の段階的な移転で、開発側は一定期間の支えを続ける。引き受けない選択肢と、文書・相談の代替が書かれている。"
+claims:
+  - id: c1
+    text: "PRR の目的は、サービスが運用の準備の標準を満たすかの確認である。"
+    quote: "Verify that a service meets accepted standards of production setup and operational readiness."
+    locator: "PRR"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c2
+    text: "引き受けは、責任と所有の段階的な移転で行う。"
+    quote: "a progressive transfer of responsibilities and ownership of various production aspects"
+    locator: "Onboarding"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+  - id: c3
+    text: "SRE が引き受けない場合もあり、開発側に残る。"
+    quote: "Sometimes a service doesn't warrant full-fledged SRE team management."
+    locator: "Engagement"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

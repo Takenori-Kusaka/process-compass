@@ -17,7 +17,7 @@
 ## 集計
 
 <!-- ledger:verification:start -->
-集計(生成日 2026-12-03): verified 670 / partial 172 / unverified 22 / needs-agent 6 / unreachable 1
+集計(生成日 2026-12-08): verified 676 / partial 179 / unverified 22 / needs-agent 6 / unreachable 3
 
 ### 要確認(verified 以外)
 
@@ -159,7 +159,7 @@
 | SRC-0939 | partial | webfetch | 頁の文字化けを要約モデルが復元した旨の注記あり。数値の元記事での照合が未了。調査主体は QA 受託の事業者(自己申告・利害あり)。 | [低品質ソフトウェアは売上減、機会・工数損失に直結 約6割が実感:手戻りをどう防ぐか(ラクスパートナーズ調査)](https://atmarkit.itmedia.co.jp/ait/spv/2605/27/news058.html) |
 | SRC-0940 | partial | webfetch | 要約モデルの抽出。運営者の属性は未確認。 | [リリース判定(atsoho ブログ)](https://atsoho.com/blog/release-decision) |
 | SRC-0941 | partial | webfetch | 二次。IIA の 2020 年版の原典に置き換えるべき。 | [Three lines of defence (Wikipedia)](https://en.wikipedia.org/wiki/Three_lines_of_defence) |
-| SRC-0962 | unreachable | webfetch,websearch | 本文を取得できていない。quote は検索結果の抜粋で、原文との照合は未実施。次の担当は Read でライブラリ版の PDF(3.3 MB)を開くこと。 | [ソフトウェア品質シンポジウム 2024 B1-3 発表資料(スクラムにおける品質保証部門の関与。DXイノベーションセンター 開発・品質管理部 湯川 純・細谷 泰夫)](https://juse.jp/sqip/symposium/2024/timetable/files/B1-3_happyou.pdf) 保存版 https://web.archive.org/web/20250806211737/https://www.juse.jp/sqip/symposium/2024/timetable/files/B1-3_happyou.pdf |
+| SRC-0962 | unreachable | webfetch,websearch | 本文を取得できていない。quote は検索結果の抜粋で、原文との照合は未実施。次の担当は Read でライブラリ版の PDF(3.3 MB)を開くこと。 | [ソフトウェア品質シンポジウム 2024 B1-3 発表資料(スクラムにおける品質保証部門の関与。DXイノベーションセンター 開発・品質管理部 湯川 純・細谷 泰夫)](https://juse.jp/sqip/symposium/2024/timetable/files/B1-3_happyou.pdf) |
 | SRC-0963 | partial | webfetch | WebFetch の要約モデルの抜粋と検索結果の抜粋に基づく。ページに文字化けがあり、筆者名は確認できていない。引用の機械照合は未実施。 | [製造業のアジャイル開発導入における6つのポイント【1】ユーザーが喜ぶものを作る(製造業のためのアジャイル開発入門(2))](https://monoist.itmedia.co.jp/mn/articles/2302/16/news016_2.html) |
 | SRC-0964 | partial | webfetch,websearch | c1 は WebFetch の要約モデルの抜粋。c2 の quote は検索結果の抜粋の一部で、記事の文字化けにより原文照合ができていない。報告書本体を読んで固めること。 | [2019年も検査不正は続くのか――モノづくりのプライドを調査報告書から学べ(MONOist 2019年展望)](https://monoist.itmedia.co.jp/mn/articles/1901/11/news044_3.html) |
 | SRC-0965 | partial | webfetch | WebFetch の要約モデルの抜粋。引用の機械照合は未実施。 | [アジャイル開発における品質管理(NTTデータ DATA INSIGHT 技術トレンド/展望)](https://www.nttdata.com/jp/ja/data-insight/2020/102201/) |
@@ -224,12 +224,23 @@
 | SRC-1032 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Governing agents in GitHub Enterprise(Well-Architected)](https://wellarchitected.github.com/library/governance/recommendations/governing-agents/) |
 | SRC-1033 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [Don't Disturb Me: bot との対話(Wessel ら)](https://arxiv.org/pdf/2103.13950) |
 | SRC-1034 | unverified |  | 開いていない。検索結果の要約だけに基づく。知見の根拠に使えない。調査メモ記載の「開いたか」の区別をそのまま写した | [ITIL 4 Change enablement の解説(AWS Well-Architected)](https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html) |
+| SRC-1035 | partial |  | 2026-12-04 に #469 の確認の担当が、PDF(4.6 MB)を pdftotext で抽出して語の項を読んだ。複写は規格の正規の入手経路(iso.org・IEEE)ではなく NASA の頁に置かれたもの。2017 年版(E)の表紙と各頁の頭書きで版を確かめた。SEVOCAB の公開検索(pascal.computer.org)は検索の窓口の頁だけ取得でき、語の結果は取得できなかった。2022 年の再確認後の版との差は確かめていない。機械の照合(verify)は流していない。 | [ISO/IEC/IEEE 24765:2017 Systems and software engineering — Vocabulary(NASA ソフトウェア工学ハンドブックが](https://swehb.nasa.gov/download/attachments/16450104/c071952_ISO_IEC_IEEE_24765_2017.pdf?api=v2) |
+| SRC-1036 | partial |  | 2026-12-04 に #469 の確認の担当が、VDE のプレビュー PDF(492 行の抽出)を読んだ。要求文・箇条 3 の定義は含まれない。ISO の OBP(iso.org/obp)・iteh・BSI の対応表は取得できなかった(403 または本文なし)。 | [ISO/IEC 20000-1:2018 Information technology — Service management — Part 1(公開プレビュー。目次と序文のみ)](https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec20000-1%7Bed3.0%7Den.pdf) |
+| SRC-1039 | partial |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。 | [情報システム・モデル取引・契約書 第二版(IPA の公開ページ。見出しと文書名のみ)](https://www.ipa.go.jp/digital/model/model20201222.html) |
+| SRC-1045 | partial |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。 | [Critical chain project management(Wikipedia。バッファと fever chart の節)](https://en.wikipedia.org/wiki/Critical_chain_project_management) |
+| SRC-1046 | partial |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。 | [Aircraft maintenance checks(Wikipedia。C チェックと D チェック)](https://en.wikipedia.org/wiki/Aircraft_maintenance_checks) |
+| SRC-1047 | unreachable |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。抜粋のみで本文は未読。 | [METI 資料: 火力発電設備の定期事業者検査と時期変更(検索結果の抜粋のみ)](https://www.meti.go.jp/policy/safety_security/industrial_safety/oshirase/2015/04/270403-5.pdf) |
+| SRC-1049 | partial |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。 | [ISO/IEC/IEEE 12207:2017 の 6.1 合意プロセス(複写の本文。取得と供給)](https://pdfcoffee.com/iso12207-2017-pdf-free.html) |
+| SRC-1050 | partial |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。 | [ISO 9001:2015 7.1.6 組織の知識(二次の解説サイトが引く条文)](https://qms-certification.com/item-7-1-6-organizational-knowledge-of-iso-9001) |
+| SRC-1051 | unreachable |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。抜粋のみで本文は未読。 | [Google Cloud blog: SRE principles in practice for business continuity(DiRT の説明の抜粋のみ)](https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity) |
 
 ### 除外した出典(却下は成果)
 
 | ID | 理由 | 出典 |
 |---|---|---|
 | SRC-0912 | duplicate | [ソフトウェア品質保証の極意(日科技連ソフトウェア品質保証プロフェッショナルの会 編)](https://www.maruzenjunkudo.co.jp/products/9784274232305) |
+| SRC-1040 | duplicate | [The Scrum Guide(2020 年版)](https://scrumguides.org/scrum-guide.html) |
+| SRC-1041 | duplicate | [Google SRE Workbook: Example Error Budget Policy](https://sre.google/workbook/error-budget-policy/) |
 <!-- ledger:verification:end -->
 
 ## Issue と調査メモが引く文献の判定(クラスタ C00a / C00b、2026-09-23)

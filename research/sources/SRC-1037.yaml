@@ -1,0 +1,52 @@
+schemaVersion: 0
+id: SRC-1037
+status: included
+excludeReason: null
+title: "アジャイル開発版 情報システム・モデル取引・契約書(IPA の公開ページ)"
+url: https://www.ipa.go.jp/digital/model/agile20200331.html
+canonicalUrl: https://www.ipa.go.jp/digital/model/agile20200331.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "IPA(経済産業省と共同)"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: 2020-03-31
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-09
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#478 止める期間の外部調査(契約・SRE・整備・理解の確かめ)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "アジャイル開発版モデル契約は、成果物の完成に対価を払う請負ではなく、業務の遂行に対価を払う準委任を前提とする。2025-04 の更新は国際仲裁の解説の追記と文書の差し替えで、止める期間・検収に当たる記述はページに無い。"
+claims:
+  - id: c1
+    text: "アジャイル開発版モデル契約は、成果物の完成に対価を払う請負ではなく、専門家としての業務遂行に対価を払う準委任を前提とする。"
+    quote: "本版は、あらかじめ特定した成果物の完成に対して対価を支払う請負契約ではなく、ベンダ企業が専門家として業務を遂行すること自体に対価を支払う準委任契約を前提としています。"
+    locator: "本文"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [478]
+    stance: context
+verification:
+  status: verified
+  method: []
+  date: 2026-12-09
+  humanChecked: false
+  note: "2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null
