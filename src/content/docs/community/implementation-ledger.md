@@ -26,12 +26,12 @@ sidebar:
 | 第3章 | 82 | 61 | 0 | 21 | **0** |
 | 第4章 | 93 | 72 | 7 | 14 | **0** |
 | 第5章 | 46 | 31 | 0 | 15 | **0** |
-| 第6章 | 69 | 48 | 0 | 21 | **0** |
+| 第6章 | 70 | 49 | 0 | 21 | **0** |
 | 第7章 | 28 | 20 | 0 | 8 | **0** |
 | 第8章 | 62 | 40 | 0 | 22 | **0** |
 | 附属書F | 20 | 14 | 0 | 6 | **0** |
 | 附属書H | 47 | 19 | 0 | 28 | **0** |
-| **計** | 496 | 329 | 7 | 160 | **0** |
+| **計** | 497 | 330 | 7 | 160 | **0** |
 
 未棚卸しの0節は、実行主体を縛る規定があるかを確かめていません。この節の規定は、マークが無くても本台帳に現れません。
 
@@ -44,10 +44,10 @@ sidebar:
 | 検査の手段 | 意味 | 件数 |
 | --- | --- | --- |
 | 機械が確かめる | 必ず同じ答えになる検査。機械が規定の中身を検査し、違反を止めるか件数で出す | 277 |
-| 機械で確かめうる(降りていない) | 決定可能な条件で書けるが、試験を持たない。いま機械が確かめているのではない | 21 |
-| 実在だけ確かめる | 機械が確かめるのは、規則を運ぶ単位(欄・キー・行・ファイル)の有無までである | 142 |
-| AI の判定で確かめうる | 基準が書けて、読んで当てはめる確認。**判定が動いている件数ではない**。置いていない間は、注記の確かめる者が読む。当たるかは別で、測るまでは未測定である | 117 |
-| 人が確かめる | 人にしか決められない規定と、どの区分か決められずに残した規定(下の段落)。確かめる者と時点は注記に書く | 363 |
+| 機械で確かめうる(降りていない) | 決定可能な条件で書けるが、試験を持たない。いま機械が確かめているのではない | 24 |
+| 実在だけ確かめる | 機械が確かめるのは、規則を運ぶ単位(欄・キー・行・ファイル)の有無までである | 144 |
+| AI の判定で確かめうる | 基準が書けて、読んで当てはめる確認。**判定が動いている件数ではない**。置いていない間は、注記の確かめる者が読む。当たるかは別で、測るまでは未測定である | 119 |
+| 人が確かめる | 人にしか決められない規定と、どの区分か決められずに残した規定(下の段落)。確かめる者と時点は注記に書く | 368 |
 
 「機械が確かめる」について検査が確かめるのは、試験(全件の表の試験の列)が違反の入力で検出する場面(落ちる、または件数・一覧・警告に出る)と適合の入力で通る場面の対を別の行の目印で持つこと、必須の集約から結線の不備なく実行されることまでです。試験の中身が規定を正しく確かめていることは示しません。「実在だけ確かめる」は、規則を運ぶ単位(欄・キー・行・ファイル。注記に書く)の実在の確認に限ります。それより粗い単位(節の見出し)の確認は「人が確かめる」です。
 
@@ -66,13 +66,13 @@ sidebar:
 
 ### 降りていない規定
 
-降りていない規定: **71件**
+降りていない規定: **83件**
 
 見直しの年月を過ぎた計画(予定): **0件**(2026-12 の時点。合否に使わない)
 
 件数は、マークを付けた規定についてだけ数えます。件数を、合否にも警戒の条件にも使いません。0 件は、マークを付けた規定がすべて降りていることだけを示します。
 
-降ろし先の種別で、案件から見える状態が違います。降ろし先が「予定」の 17 件は、準拠テンプレートに置き場がまだありません。降ろし先が実在する 54 件は、置き場はありますが、規定の全部または一部が置き場にありません(無い部分は注記で示します)。どちらも、無い部分は**案件からは「規定がない」ものとして扱われます**。
+降ろし先の種別で、案件から見える状態が違います。降ろし先が「予定」の 17 件は、準拠テンプレートに置き場がまだありません。降ろし先が実在する 66 件は、置き場はありますが、規定の全部または一部が置き場にありません(無い部分は注記で示します)。どちらも、無い部分は**案件からは「規定がない」ものとして扱われます**。
 
 計画の「予定」は Issue と見直しの年月を持ちます。「採用者が実装する」は、準拠テンプレートが実装せず、採用者が自ら実装する規定です。規定は課したままです。並びは、採用者が実装するにできない規定 → G-7・G-8・R1 の決定に関わる規定 → その他の順です。
 
@@ -149,6 +149,18 @@ sidebar:
 | IMPL-1111 | 取り込みが本番への反映を直接起動する構成で出荷の前の確認を使うとき、取り込んだ時点で出荷になる変更を、作成を指示した者が内容で判断して取り込む前の承認へ回すこと(内容から言えないときは回す。AI の担い手に判断させない)と、区分の下限の規則にデータの形・外部への送信・秘密情報の扱い・配備の設定のパスを書いていること。準拠テンプレートは、この構成を構文で見分けて形を使わず、すべての変更を取り込む前に読む(IMPL-1071)ため、この条件を実装していない。判断は機械で決まらない。4 種のパスの規則があることの検査は足さない。確かめる者: 採用者の AI維持管理者(この構成で形を使うと決めるとき)と内部監査(観点10 の抜き取り) | G-5 の PR 単位の検査(pr-rules) | 採用者が実装する(ADR-0285) | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
 | IMPL-1113 | 区分を変更の内容で判定し、影響を及ぼさない状態で配備することを理由に下げないこと。区分の草案を書く AI の担い手への常駐の行が準拠テンプレートに無い。区分の正しさは機械で判定しない。確かめる者: R1・R2 の確定者と内部監査の観点10(R3 の記載の抜き取り)。常駐の行は採用者が置く(準拠テンプレートは実装しない。採用者に委ねる理由は、区分の草案を書く AI の担い手への指示は採用者の指示資産に置くもので、見本の CLAUDE.md の書き方に依らず置けるため) | CLAUDE.md の常駐の規則(構成依存部分の外) | 採用者が実装する(ADR-0285) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
 | IMPL-1114 | 7.7 の成果を経営層へ示すこと。示した数字・比べる相手・数え方・示した場を、組織の既にある記録に残す。記録の有無と置き場は採用者の記録の仕組みに依り、準拠テンプレートに降ろし先を新設しない(欠けは記録の欠落として表示する。1.10.2 の既にある扱い)。準拠テンプレートの出荷の証跡の集約が出す述べられる名(IMPL-0308)は、この記録を読まない。名が適合の主張でも、この記録の欠落がある範囲では述べられない。集約は、述べられる名の行の次に「述べられる名は、成果を経営層へ示した記録(第7章 7.7)を読んでいない。採用者が確かめる」の行を、品質レポートと外へ渡す開示に出す(test-edition-end.mjs が確かめる)。示した内容が、良くなった面と悪くなっていないかの面の対・費用を含むか、比べる相手が結果の前に決まっているか、見積りとの差を実現した成果と呼んでいないかは AI の判定で確かめうる(外れるので開示する)。続ける・広げる・絞る・止めるは人が決める。基準: 第7章 7.7 の「成果を経営層へ示す」の 2・4・5。確かめる者: 経営層の決定の場の事務を担う者(決定の記録を残すとき) | 経営層への成果の提示の記録の置き場(予定・採用者)(予定の置き場) | 採用者が実装する(ADR-0286) | [phase4-process-design/exception-escalation](/process-compass/phase4-process-design/exception-escalation/) |
+| IMPL-1115 | 第3章 3.4.3 要求事項10 の、理解の空白の棚卸しの実施の記録(区切り・挙げた範囲・止めた期間の扱いと理由)を D-0 体制図の表5 の下の表へ残すこと。単位: 欄(D-0 の表の列。src/data/template-fields.yaml の両方向の検査が受ける)。名前・日付の列は置かない。準拠テンプレートの D-0 に表が無い間は降りていない | 成果物テンプレート D-0(体制図) | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/deliverable-templates](/process-compass/phase4-process-design/deliverable-templates/) |
+| IMPL-1116 | 要求事項10 の、技術負債台帳の『理解の空白:』の行ごとに影響と判断(返却済、または未返却で受容理由と返却目安)が在ること。欠ければ出荷の証跡の集約の記録の欠落とし、G-7 の状態によらず集約を失敗させる。決定可能な条件: 対象が『理解の空白:』で始まる行の、影響の欄の存在と、状態の値と受容理由・返却目安の存在。確かめる者: 出荷判定者(集約を実装するまでは台帳を読む) | 出荷判定の証跡の集約(保証の開示) | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1117 | 要求事項10 の下限のうち、出荷の範囲に委託の切替・委託先の交代の変化点(D-0 表8)があるとき、その前に棚卸しの記録の行が足されていること。決定可能な条件: 表8 の行の種類の判別と、記録の表の行の存在(表8 の行から種類を判別できなければ manual へ下げる)。確かめる者: 出荷判定者(実装するまでは表8 と記録の表を読む)。適用の終了の前は機械で確かめない(最後の出荷の後に記録されうる) | 出荷判定の証跡の集約(保証の開示) | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1118 | 要求事項10 の、区切りに当たる出荷で、出荷の判定(G-7)が棚卸しの実施の記録と、挙げた行ごとの影響と判断が在ることを確かめ、欠ければ通さないこと。区切りに当たるかはテーラリングの宣言の区切りの定めと照らして決める(機械は決められない)。中身(挙げ漏れ・見立ての妥当さ)は確かめない。確かめる者: G-7 の出荷判定者(判定のとき) | ゲート判定記録のスキルの G-7 の補助ファイル | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1119 | 要求事項10 の、G-7 を省く構成で、G-8 の判定者が基準2 の受容の前に同じ記録が在ることを確かめること。判定者は事業決裁者で出荷したい側でもある(根拠水準マークで開示)。確かめる者: G-8 の判定者(判定のとき) | ゲート判定記録の入口のスキル(/gate) | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1120 | 要求事項10 の、承知の上で出荷する理解の空白を、既存の残存リスクの受容(G-7 基準3 の記録から保証の開示の項目5 へ、G-8 基準2 で層1 の受容の基準と権限の段階に照らして受容)で受けること。新しい席と欄は置かない。確かめる者: G-8 の判定者(基準2 の受容のとき) | ゲート判定記録の入口のスキル(/gate) | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1121 | 要求事項10 の、区切りの定め(運用が続く間に繰り返し来る区切りを少なくとも1つ含む)が第8章のテーラリングの宣言に在ること。単位: 欄(宣言の区切りの定め。降ろし先の登録は実装のときに改める) | process.config.json の standard | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1122 | 要求事項10 の下限のうち、適用の終了(1.10.4)の記録の前に棚卸しを行うこと。最後の出荷の後に記録されうるので、機械は確かめない。確かめる者: 終了の記録を書く者(終了の記録を書くとき。降ろし先は実装のときに終了の記録の所在へ改める) | ゲート判定記録の入口のスキル(/gate) | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1123 | 要求事項10 の、技術負債台帳の影響の欄へ書くリスクの見立てと、挙げた範囲の書き方(対象を『理解の空白: 範囲』と書く)。判定は外れうる。基準: 第3章 3.4.3 要求事項10 の、顧客の指摘や想定外の不具合として何が起きうるかを書く定め。確かめる者: G-7 の出荷判定者(台帳を読むとき) | 技術負債台帳(テンプレ3)の手引き | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1124 | 要求事項10 の、承知の上で出荷した理解の空白のうち、前の区切りより前に記録して未返却のまま持ち越した件数を、保証の開示の項目5 へ出すこと。件数は良否の判定に使わない。決定可能な条件: 台帳の『理解の空白:』の行の状態と記録の日の比較。確かめる者: 出荷判定者(実装するまでは台帳を読む) | 出荷判定の証跡の集約(保証の開示) | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1125 | 要求事項10 の、顧客の指摘として現れた欠陥の原因の変更の欄(またはポストモーテムの原因)に、起因と見た『理解の空白:』の台帳の行の ID を書く書き方。列は足さない。判定は外れうる。基準: 第3章 3.4.3 要求事項10 の、前の区切りの後に確定した欠陥のうち理解の空白に起因すると見たものを次の棚卸しで挙げる定め。確かめる者: 棚卸しをする者(次の区切りのとき) | 欠陥の台帳の様式 | 予定 [#480](https://github.com/Takenori-Kusaka/process-compass/issues/480)(見直し 2027-06) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1126 | 要求事項10 の、定めた区切りに沿って棚卸しを起動する運用。区切りの暦は事業と契約の都合で決まり、標準が値を置けないので、採用者が置く。求めることは、宣言に区切りを書き、その区切りで記録を残すこと。確かめる者: 出荷判定者(区切りに当たる出荷のとき) | PROCESS-PROFILE.md(構成から生成するプロセスの要約) | 採用者が実装する(ADR-0293) | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
 
 ### 全件
 
@@ -195,7 +207,7 @@ sidebar:
 | IMPL-0039 | G-6 を適用する体制で、独立した人の確認を経ておらず G-6 を事後へ移してもいない変更を記録の欠落として扱う。挙動要約を伴わない承認を独立した人の確認に数えない。例外承認は、対象の明示・有効な状態・承認した者と理由と期限の記入がある記録だけを対応づける(条件2 の期限の比較は IMPL-0574 が降ろした)。委任の識別を持つ R3 でない変更を委任の条件に反する変更として扱う。テンプレート担当の実装後に主担当が改める。確かめる者: 出荷判定者(G-7 の判定で、集約の出力と保証の開示を読むとき) | 出荷判定の証跡の集約(保証の開示) | `aggregate-evidence` | 降りている | 人が確かめる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
 | IMPL-0040 | G-7 基準1。受入基準(specs/F-NNN/spec.md の受入基準の表)を参照するテストのファイルの数(計画数)、G-5 の test ジョブが書くテストの実行の記録(evidence/test-results.json。test-results.mjs が書き、ship-evidence が gate-g5 の成果物から取り込む)で通過した数、対応するテストの無い受入基準の数を criteria[1] へ出す(第4章 G-7「基準1・2 の記録」)。件数の十分性は判定しない。実行の記録が無い出荷は消化数を数えない。確かめる者: 出荷判定者(G-7 の判定で、集約の出力と保証の開示を読むとき) | 出荷判定の証跡の集約(保証の開示) | `aggregate-evidence` | 降りている | 人が確かめる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
 | IMPL-0041 | G-7 基準2。欠陥の台帳(docs/defect-ledger.md。重大度・優先度・状態・コア機能)を取り込み、事業ステージ別の欠陥トリアージ基準の区分ごとの未解決の件数を criteria[2] と項目5 へ出す。台帳が無い出荷と読めない台帳を記載の欠落にする(第4章 G-7「基準1・2 の記録」)。出荷の可否は判定しない。確かめる者: 出荷判定者(G-7 の判定で、集約の出力と保証の開示を読むとき) | 出荷判定の証跡の集約(保証の開示) | `aggregate-evidence` | 降りている | 人が確かめる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
-| IMPL-0042 | G-7 基準3。受容した負債の記録漏れを、出荷判定者が PR のチェック項目「受容した妥協・仮実装を技術負債台帳へ記録した」と台帳を突合して判定する。/gate の補助ファイル gates/G-7.md がこの手順を持つ。集約は台帳の有無だけを見る。チェック項目を付けずに受け入れた妥協は検出できない(EV-0304)。負債・未解決の行の対象への PR の記入は課さない(ADR-0159)。基準: 第4章「基準3・6・7・8 の記録」の、変更の記録にある妥協と技術負債台帳を照らす定め。確かめる者: 出荷判定者(G-7 の判定で、PR のチェック項目と台帳を読むとき) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | 降りている | AI の判定で確かめうる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
+| IMPL-0042 | G-7 基準3。受容した負債の記録漏れを、出荷判定者が PR のチェック項目「受容した妥協・仮実装を技術負債台帳へ記録した」と台帳を突合して判定する。/gate の補助ファイル gates/G-7.md がこの手順を持つ。集約は台帳の有無だけを見る。理解の空白の棚卸しの記録の有無(区切りに当たる出荷。第3章 3.4.3 要求事項10)は機械が見て、挙げ漏れと見立ての妥当さは見ない。チェック項目を付けずに受け入れた妥協は検出できない(EV-0304)。負債・未解決の行の対象への PR の記入は課さない(ADR-0159)。基準: 第4章「基準3・6・7・8 の記録」の、変更の記録にある妥協と技術負債台帳を照らす定め。確かめる者: 出荷判定者(G-7 の判定で、PR のチェック項目と台帳を読むとき) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | 降りている | AI の判定で確かめうる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
 | IMPL-0043 | G-7 基準4。運用引き継ぎ文書の3項目(監視項目・障害時連絡先・復旧手順)の完備を出荷判定者が読んで判定する。/gate の補助ファイル gates/G-7.md が、集約の基準4 の行と文書の3項目を読む手順を持つ。機械は完備を判定しない(未記入の検出だけを IMPL-0989 が行う)。基準: 第4章 G-7 基準4 の、監視項目・障害時連絡先・復旧手順の記載。確かめる者: 出荷判定者(G-7 の判定で、docs/handover.md の3項目を読むとき) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | 降りている | AI の判定で確かめうる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
 | IMPL-0044 | G-7 基準6。G-1 の閾値の記録と、AI 品質指標の比率を合否に用いていないことを出荷判定者が確かめる。.claude/skills/gate/gates/G-7.md の判定記録の書き方に置く。集約は判定せず欠落に数えない。基準: 第4章 G-7 基準6 の G-1 の閾値の記録と、「AI 品質指標の扱い」の合否に用いない指標。確かめる者: 当該ゲートの判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | 降りている | AI の判定で確かめうる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
 | IMPL-0045 | G-7 基準7。D-0 表10 の F.2 の回答と CL から適用を読み、F.7 の6項目を出荷判定者が判定する。.claude/skills/gate/gates/G-7.md の判定記録の書き方に置く。記載の欠落の機械の検出は IMPL-1007(ADR-0221)。確かめる者: 当該ゲートの判定者(判定記録を書くとき)。所在を読んだ(実行して確かめていない) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | 降りている | 人が確かめる | — | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
@@ -1074,5 +1086,17 @@ sidebar:
 | IMPL-1112 | 本番に入っている変更を利用者に届くようにする操作(届く先を広げる操作を含む)を変更として扱い、届く変更がすべて人の確認と出荷の承認を経てから行うこと。承認の前提を超える拡大は新しい出荷。届く先を狭める・止める操作は待たせない。操作ごとの区分の確定の記名と判定記録は求めない。委任の変更は、登録時の事前承認と事後の抜き取りの経路で確認を経たものとする。準拠テンプレートの常駐の規則に 1 行を置く。切り替えの仕組みは持たない。確かめは人。決定可能な条件: 操作の時刻より前に、届く変更を範囲に含む G-7・G-8 の判定記録があること(採用者の切り替えの履歴があるときだけ照らせる)。確かめる者: 出荷判定者(切り替えの仕組みを置くとき)と内部監査 | CLAUDE.md の常駐の規則(構成依存部分の外) | `check-process-rules` | 降りている | 人が確かめる | — | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/) |
 | IMPL-1113 | 区分を変更の内容で判定し、影響を及ぼさない状態で配備することを理由に下げないこと。区分の草案を書く AI の担い手への常駐の行が準拠テンプレートに無い。区分の正しさは機械で判定しない。確かめる者: R1・R2 の確定者と内部監査の観点10(R3 の記載の抜き取り)。常駐の行は採用者が置く(準拠テンプレートは実装しない。採用者に委ねる理由は、区分の草案を書く AI の担い手への指示は採用者の指示資産に置くもので、見本の CLAUDE.md の書き方に依らず置けるため) | CLAUDE.md の常駐の規則(構成依存部分の外) | `check-process-rules` | **降りていない** | 人が確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
 | IMPL-1114 | 7.7 の成果を経営層へ示すこと。示した数字・比べる相手・数え方・示した場を、組織の既にある記録に残す。記録の有無と置き場は採用者の記録の仕組みに依り、準拠テンプレートに降ろし先を新設しない(欠けは記録の欠落として表示する。1.10.2 の既にある扱い)。準拠テンプレートの出荷の証跡の集約が出す述べられる名(IMPL-0308)は、この記録を読まない。名が適合の主張でも、この記録の欠落がある範囲では述べられない。集約は、述べられる名の行の次に「述べられる名は、成果を経営層へ示した記録(第7章 7.7)を読んでいない。採用者が確かめる」の行を、品質レポートと外へ渡す開示に出す(test-edition-end.mjs が確かめる)。示した内容が、良くなった面と悪くなっていないかの面の対・費用を含むか、比べる相手が結果の前に決まっているか、見積りとの差を実現した成果と呼んでいないかは AI の判定で確かめうる(外れるので開示する)。続ける・広げる・絞る・止めるは人が決める。基準: 第7章 7.7 の「成果を経営層へ示す」の 2・4・5。確かめる者: 経営層の決定の場の事務を担う者(決定の記録を残すとき) | 経営層への成果の提示の記録の置き場(予定・採用者) | — | **降りていない** | AI の判定で確かめうる | — | [phase4-process-design/exception-escalation](/process-compass/phase4-process-design/exception-escalation/) |
+| IMPL-1115 | 第3章 3.4.3 要求事項10 の、理解の空白の棚卸しの実施の記録(区切り・挙げた範囲・止めた期間の扱いと理由)を D-0 体制図の表5 の下の表へ残すこと。単位: 欄(D-0 の表の列。src/data/template-fields.yaml の両方向の検査が受ける)。名前・日付の列は置かない。準拠テンプレートの D-0 に表が無い間は降りていない | 成果物テンプレート D-0(体制図) | `check-d0` | **降りていない** | 実在だけ確かめる | — | [phase4-process-design/deliverable-templates](/process-compass/phase4-process-design/deliverable-templates/) |
+| IMPL-1116 | 要求事項10 の、技術負債台帳の『理解の空白:』の行ごとに影響と判断(返却済、または未返却で受容理由と返却目安)が在ること。欠ければ出荷の証跡の集約の記録の欠落とし、G-7 の状態によらず集約を失敗させる。決定可能な条件: 対象が『理解の空白:』で始まる行の、影響の欄の存在と、状態の値と受容理由・返却目安の存在。確かめる者: 出荷判定者(集約を実装するまでは台帳を読む) | 出荷判定の証跡の集約(保証の開示) | `aggregate-evidence` | **降りていない** | 機械で確かめうる(降りていない) | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1117 | 要求事項10 の下限のうち、出荷の範囲に委託の切替・委託先の交代の変化点(D-0 表8)があるとき、その前に棚卸しの記録の行が足されていること。決定可能な条件: 表8 の行の種類の判別と、記録の表の行の存在(表8 の行から種類を判別できなければ manual へ下げる)。確かめる者: 出荷判定者(実装するまでは表8 と記録の表を読む)。適用の終了の前は機械で確かめない(最後の出荷の後に記録されうる) | 出荷判定の証跡の集約(保証の開示) | `aggregate-evidence` | **降りていない** | 機械で確かめうる(降りていない) | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1118 | 要求事項10 の、区切りに当たる出荷で、出荷の判定(G-7)が棚卸しの実施の記録と、挙げた行ごとの影響と判断が在ることを確かめ、欠ければ通さないこと。区切りに当たるかはテーラリングの宣言の区切りの定めと照らして決める(機械は決められない)。中身(挙げ漏れ・見立ての妥当さ)は確かめない。確かめる者: G-7 の出荷判定者(判定のとき) | ゲート判定記録のスキルの G-7 の補助ファイル | `aggregate-evidence` | **降りていない** | 人が確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1119 | 要求事項10 の、G-7 を省く構成で、G-8 の判定者が基準2 の受容の前に同じ記録が在ることを確かめること。判定者は事業決裁者で出荷したい側でもある(根拠水準マークで開示)。確かめる者: G-8 の判定者(判定のとき) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | **降りていない** | 人が確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1120 | 要求事項10 の、承知の上で出荷する理解の空白を、既存の残存リスクの受容(G-7 基準3 の記録から保証の開示の項目5 へ、G-8 基準2 で層1 の受容の基準と権限の段階に照らして受容)で受けること。新しい席と欄は置かない。確かめる者: G-8 の判定者(基準2 の受容のとき) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | **降りていない** | 人が確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1121 | 要求事項10 の、区切りの定め(運用が続く間に繰り返し来る区切りを少なくとも1つ含む)が第8章のテーラリングの宣言に在ること。単位: 欄(宣言の区切りの定め。降ろし先の登録は実装のときに改める) | process.config.json の standard | `verify-gate-contract` | **降りていない** | 実在だけ確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1122 | 要求事項10 の下限のうち、適用の終了(1.10.4)の記録の前に棚卸しを行うこと。最後の出荷の後に記録されうるので、機械は確かめない。確かめる者: 終了の記録を書く者(終了の記録を書くとき。降ろし先は実装のときに終了の記録の所在へ改める) | ゲート判定記録の入口のスキル(/gate) | `aggregate-evidence` | **降りていない** | 人が確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1123 | 要求事項10 の、技術負債台帳の影響の欄へ書くリスクの見立てと、挙げた範囲の書き方(対象を『理解の空白: 範囲』と書く)。判定は外れうる。基準: 第3章 3.4.3 要求事項10 の、顧客の指摘や想定外の不具合として何が起きうるかを書く定め。確かめる者: G-7 の出荷判定者(台帳を読むとき) | 技術負債台帳(テンプレ3)の手引き | — | **降りていない** | AI の判定で確かめうる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1124 | 要求事項10 の、承知の上で出荷した理解の空白のうち、前の区切りより前に記録して未返却のまま持ち越した件数を、保証の開示の項目5 へ出すこと。件数は良否の判定に使わない。決定可能な条件: 台帳の『理解の空白:』の行の状態と記録の日の比較。確かめる者: 出荷判定者(実装するまでは台帳を読む) | 出荷判定の証跡の集約(保証の開示) | `aggregate-evidence` | **降りていない** | 機械で確かめうる(降りていない) | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1125 | 要求事項10 の、顧客の指摘として現れた欠陥の原因の変更の欄(またはポストモーテムの原因)に、起因と見た『理解の空白:』の台帳の行の ID を書く書き方。列は足さない。判定は外れうる。基準: 第3章 3.4.3 要求事項10 の、前の区切りの後に確定した欠陥のうち理解の空白に起因すると見たものを次の棚卸しで挙げる定め。確かめる者: 棚卸しをする者(次の区切りのとき) | 欠陥の台帳の様式 | — | **降りていない** | AI の判定で確かめうる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
+| IMPL-1126 | 要求事項10 の、定めた区切りに沿って棚卸しを起動する運用。区切りの暦は事業と契約の都合で決まり、標準が値を置けないので、採用者が置く。求めることは、宣言に区切りを書き、その区切りで記録を残すこと。確かめる者: 出荷判定者(区切りに当たる出荷のとき) | PROCESS-PROFILE.md(構成から生成するプロセスの要約) | — | **降りていない** | 人が確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
 
 <!-- implementation-ledger:end -->

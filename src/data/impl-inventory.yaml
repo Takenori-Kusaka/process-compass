@@ -588,6 +588,12 @@ sections:
       - IMPL-0029
     note: "縮退の3列・有事の決定者の表・層1 の版の行は IMPL-0056、席の責任者・担い手・運用形態・委任の範囲・改訂履歴の欄は IMPL-0029。後継候補の確認の状態の列と責任者本人の確認の表は IMPL-0777"
     issue: 324
+  - key: "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > 理解の空白の棚卸しの記録を書く"
+    status: marked
+    ids:
+      - IMPL-1115
+    note: 表5 の下の「理解の空白の棚卸しの記録」の表は IMPL-1115(降りていない。準拠テンプレートの D-0 に表を置くとき降りる)。要求事項10 の本体は第3章 3.4.3 の IMPL-1116〜1126 が追う
+    issue: 480
   - key: "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > AI を用いない実施の記録を書く"
     status: marked
     ids:
@@ -3734,6 +3740,17 @@ sections:
       - IMPL-0053
       - IMPL-0644
       - IMPL-0645
+      - IMPL-1116
+      - IMPL-1117
+      - IMPL-1118
+      - IMPL-1119
+      - IMPL-1120
+      - IMPL-1121
+      - IMPL-1122
+      - IMPL-1123
+      - IMPL-1124
+      - IMPL-1125
+      - IMPL-1126
     rows:
       要求事項1:
         status: marked
@@ -3775,6 +3792,20 @@ sections:
         status: marked
         ids:
           - IMPL-0644
+      要求事項10:
+        status: marked
+        ids:
+          - IMPL-1116
+          - IMPL-1117
+          - IMPL-1118
+          - IMPL-1119
+          - IMPL-1120
+          - IMPL-1121
+          - IMPL-1122
+          - IMPL-1123
+          - IMPL-1124
+          - IMPL-1125
+          - IMPL-1126
     note: "表の後の段落(任命時の確認の記録が無い責任者の未確認表示、周期を過ぎた確認の失効表示、出荷を止めない)は IMPL-0082。AI を使わない判断の成果物の例の表は説明。AI を使わない作業の頻度を定めないこと、10年後の後継者を予測しないこと、後継の計画書を書かせないことは課さない明記。最低数を満たす手段(採用・配置転換・外部の招へい)の選択は組織の人事の制度で、本標準の対象としない(課さない明記)。1名の体制の表示は IMPL-0645 と IMPL-0053"
     issue: 324
   - key: phase4-process-design/roles-responsibilities#3.5 兼務ルール(許可 / 禁止)
