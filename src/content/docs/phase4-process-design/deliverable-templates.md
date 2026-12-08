@@ -198,7 +198,7 @@ graph LR
 
 人が追記する欄です。構成から生成せず、追記は体制の変化点に数えません(第3章 3.13.2)。
 
-<!-- impl IMPL-1115 target=d0-template state=undelivered check=presence plan=scheduled issue=480 review=2027-06 note="第3章 3.4.3 要求事項10 の、理解の空白の棚卸しの実施の記録(区切り・挙げた範囲・止めた期間の扱いと理由)を D-0 体制図の表5 の下の表へ残すこと。単位: 欄(D-0 の表の列。src/data/template-fields.yaml の両方向の検査が受ける)。名前・日付の列は置かない。準拠テンプレートの D-0 に表が無い間は降りていない" -->
+<!-- impl IMPL-1115 target=d0-template state=delivered check=presence note="第3章 3.4.3 要求事項10 の、理解の空白の棚卸しの実施の記録(区切り・挙げた範囲・止めた期間の扱いと理由)を D-0 体制図の節9 の末の表へ残すこと。単位: 欄(D-0 の表の列。src/data/template-fields.yaml の両方向の検査が受ける)。名前・日付の列は置かない" -->
 
 ### AI を用いない実施の記録を書く(適用: L2 以上を適用する範囲がある場合)
 
