@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-12-09)。審議は重です(受付の時点で、採用者への新しい義務の可否と、保持者の数え方の変更を含むため)。記録は `research/478-deliberation/` にあります。所有者は問い 1 に「A 手引きにとどめる」と回答し、裁定の案を見て実装へ進むことを了承しました。
 
+一部置き換え(→ [ADR-0293](/process-compass/adr/0293-inventory-understanding-gaps-before-shipping-and-decide-without-forcing-pause/) の決定1・3・4。2026-12-09)。決定2・5・6 は引き継がれます。
+
 正本と記録の所在は次のとおりです。
 
 - 調査: `10-internal.md`・`11-external.md`。報告書 `research/cognitive-debt-2026-12/認知負債とF1に学ぶ周期.md`
