@@ -276,7 +276,7 @@ AI生成コードの読解に必要な能力は、モデルの世代交代によ
 
 <!-- impl IMPL-1116 target=evidence-aggregation state=delivered check=machine test=template/scripts/gate/test-aggregate-records.mjs note="要求事項10 の、技術負債台帳の『理解の空白:』の行ごとに見立てと判断(返却済、または未返却で受容理由と返却目安)が在ること。欠ければ出荷の証跡の集約の記録の欠落とし、G-7 の状態によらず集約を失敗させる(comprehensionGapGaps)。見立ては準拠テンプレートの台帳の『顕在化の兆候』の欄で受ける。見立ての妥当さと挙げ漏れは見ない。集約からの実行は test-aggregate-wiring.mjs" -->
 
-<!-- impl IMPL-1117 target=evidence-aggregation state=undelivered check=manual plan=scheduled issue=480 review=2027-06 note="要求事項10 の下限のうち、出荷の範囲に委託の切替・委託先の交代の変化点(D-0 表8)があるとき、その前に棚卸しの記録の行が足されていること。manual へ下げた理由: 準拠テンプレートの変化点の記録(changeLog)の行の種類は任免・緩める・名簿の表記の変更・厳しくする・未達の発生で、委託の切替・委託先の交代を決定可能に判別できる値が無い。確かめる者: 出荷判定者(表8 と記録の表を読む)。適用の終了の前は機械で確かめない(最後の出荷の後に記録されうる)" -->
+<!-- impl IMPL-1117 target=process-change-skill state=delivered check=manual note="要求事項10 の下限のうち、委託への切替・委託先の交代の変化点(D-0 表8)の前に、棚卸しの記録の行が足されていること。機械は確かめない(変化点の記録の行の種類に、委託の切替・委託先の交代を決定可能に判別できる値が無い)。確かめる者: 切替・交代の変更を書く者(軸の変更を書くとき)と出荷判定者(表8 と記録の表を読む)。適用の終了の前は機械で確かめない(最後の出荷の後に記録されうる)。実装の例: template/.claude/skills/process-change/kinds/axis.md の、委託への切替・委託先の交代の変更を書く前に棚卸しの記録を確かめる段(表の行・台帳の ID の実在・『理解の空白:』の行の判断の3点を読む)" -->
 
 <!-- impl IMPL-1118 target=gate-skill-g7 state=delivered check=manual note="要求事項10 の、区切りに当たる出荷で、出荷の判定(G-7)が棚卸しの実施の記録と、挙げた行ごとの影響と判断が在ることを確かめ、欠ければ通さないこと。区切りに当たるかはテーラリングの宣言の区切りの定めと照らして決める(機械は決められない)。中身(挙げ漏れ・見立ての妥当さ)は確かめない。確かめる者: G-7 の出荷判定者(判定のとき)。実装の例: template/.claude/skills/gate/gates/G-7.md の判定記録の書き方(基準3 のうち理解の空白の棚卸し。D-0 節9 の表の行・台帳の ID の実在・『理解の空白:』の行の判断の3点を読む)" -->
 
@@ -284,13 +284,13 @@ AI生成コードの読解に必要な能力は、モデルの世代交代によ
 
 <!-- impl IMPL-1120 target=gate-skill state=delivered check=manual note="要求事項10 の、承知の上で出荷する理解の空白を、既存の残存リスクの受容(G-7 基準3 の記録から保証の開示の項目5 へ、G-8 基準2 で層1 の受容の基準と権限の段階に照らして受容)で受けること。新しい席と欄は置かない。確かめる者: G-8 の判定者(基準2 の受容のとき)。実装の例: template/.claude/skills/gate/gates/G-8.md の残存リスクの受容の項(台帳の『理解の空白:』の未返却の行を残存リスクの1つとして読み、受容した理由と返却の目安を確かめる。新しい席と欄は置かない)" -->
 
-<!-- impl IMPL-1121 target=config-standard state=undelivered check=presence plan=scheduled issue=480 review=2027-06 note="要求事項10 の、区切りの定め(運用が続く間に繰り返し来る区切りを少なくとも1つ含む)が第8章のテーラリングの宣言に在ること。単位: 欄(宣言の区切りの定め。降ろし先の登録は実装のときに改める)。降りていない理由: 準拠テンプレートの構成(process.config.json)と D-0 の表に、区切りを機械が読める値として宣言する欄が無い(D-0 の表の「区切り」の列は自由記述)。区切りに当たる出荷を決定可能に判別できないため、集約で『区切りの出荷に記録が在るか』は実装していない" -->
+<!-- impl IMPL-1121 target=d0-template state=delivered check=manual note="要求事項10 の、区切りの定め(運用が続く間に繰り返し来る区切りを少なくとも1つ含む)が第8章のテーラリングの宣言に在ること。区切りの値は採用者が決める。構成(process.config.json)には機械が読める欄を置かず、機械は確かめない(区切りに当たる出荷を決定可能に判別できない)。確かめる者: 出荷判定者(G-7 で区切りに当たるかを決めるとき、宣言を読む)。実装の例: template/templates/00-d0-governance.md の節9 の『区切りの定め』の表(例の行と、周期の推奨の指針を対で置く)" -->
 
-<!-- impl IMPL-1122 target=process-change-skill state=undelivered check=manual plan=scheduled issue=480 review=2027-06 note="要求事項10 の下限のうち、適用の終了(1.10.4)の記録の前に棚卸しを行うこと。最後の出荷の後に記録されうるので、機械は確かめない。確かめる者: 終了の記録を書く者(終了の記録を書くとき)。降りていない理由: 終了の記録を書く入口は template/.claude/skills/process-change/kinds/end.md で、棚卸しの実施を求める記述が無い(G-7.md・G-8.md の区切りの定めは適用の終了の記録の前に触れるが、終了の記録を書く手順からは確かめない)。降ろし先を process-change-skill へ改めた" -->
+<!-- impl IMPL-1122 target=process-change-skill state=delivered check=manual note="要求事項10 の下限のうち、適用の終了(1.10.4)の記録の前に棚卸しを行うこと。最後の出荷の後に記録されうるので、機械は確かめない。確かめる者: 終了の記録を書く者(終了の記録を書くとき)。実装の例: template/.claude/skills/process-change/kinds/end.md の、終了の記録を書く前に棚卸しの記録(D-0 節9 の表の行・台帳の ID の実在・『理解の空白:』の行の判断)を確かめる段" -->
 
 <!-- impl IMPL-1123 target=debt-ledger-guide state=delivered check=judge note="要求事項10 の、技術負債台帳の『顕在化の兆候』の欄(見立てを書く欄。台帳に『影響』の欄は無い)へ書くリスクの見立てと、挙げた範囲の書き方(対象を『理解の空白: 範囲』と書く)。判定は外れうる。基準: 第3章 3.4.3 要求事項10 の、顧客の指摘や想定外の不具合として何が起きうるかを書く定め。確かめる者: G-7 の出荷判定者(台帳を読むとき)。実装の例: template/.claude/skills/artifact/artifacts/03-debt-ledger.md の手順8 とレビューの観点(『リスクなし』と書かない・観測できる事象で書く)" -->
 
-<!-- impl IMPL-1124 target=evidence-aggregation state=undelivered check=manual plan=scheduled issue=480 review=2027-06 note="要求事項10 の、承知の上で出荷した理解の空白のうち、前の区切りより前に記録して未返却のまま持ち越した件数を、保証の開示の項目5 へ出すこと。件数は良否の判定に使わない。manual へ下げた理由: 準拠テンプレートの台帳の行に記録の日の欄が無く(日付の列を置かない)、区切りの日も D-0 の表に無いので、前の区切りより前を決定可能に定められない。確かめる者: 出荷判定者(台帳の『理解の空白:』の行と D-0 の表を読み、持ち越しを項目5 の残存リスクと併せて見る)" -->
+<!-- impl IMPL-1124 target=gate-skill-g7 state=delivered check=manual note="要求事項10 の、承知の上で出荷した理解の空白のうち、前の区切りより前に記録して未返却のまま持ち越した件数を、保証の開示の項目5 へ出すこと。件数は良否の判定に使わない。機械は数えない(台帳の行に記録の日の欄が無く、前の区切りより前を決定可能に定められない)。確かめる者: 出荷判定者(台帳の『理解の空白:』の行と D-0 の表を読んで数え、判定記録の項目5 に書く)。実装の例: template/.claude/skills/gate/gates/G-7.md の基準3 のうち理解の空白の棚卸しの、持ち越しの件数を項目5 へ示す手順" -->
 
 <!-- impl IMPL-1125 target=defect-ledger-template state=delivered check=judge note="要求事項10 の、顧客の指摘として現れた欠陥の原因の変更の欄(またはポストモーテムの原因)に、起因と見た『理解の空白:』の台帳の行の ID を書く書き方。列は足さない。判定は外れうる。基準: 第3章 3.4.3 要求事項10 の、前の区切りの後に確定した欠陥のうち理解の空白に起因すると見たものを次の棚卸しで挙げる定め。確かめる者: 棚卸しをする者(次の区切りのとき)。実装の例: template/templates/defect-ledger.md の原因の変更の欄の書き方(台帳の行の ID を書く。列は足さない)" -->
 
