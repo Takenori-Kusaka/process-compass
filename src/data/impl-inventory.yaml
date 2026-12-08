@@ -592,7 +592,7 @@ sections:
     status: marked
     ids:
       - IMPL-1115
-    note: 表5 の下の「理解の空白の棚卸しの記録」の表は IMPL-1115(降りていない。準拠テンプレートの D-0 に表を置くとき降りる)。要求事項10 の本体は第3章 3.4.3 の IMPL-1116〜1126 が追う
+    note: 表5 の下の「理解の空白の棚卸しの記録」の表は IMPL-1115。要求事項10 の本体は第3章 3.4.3 の IMPL-1116〜1126 が追う
     issue: 480
   - key: "phase4-process-design/deliverable-templates#テンプレ0: 意思決定・エスカレーション体制図(D-0) > AI を用いない実施の記録を書く"
     status: marked
