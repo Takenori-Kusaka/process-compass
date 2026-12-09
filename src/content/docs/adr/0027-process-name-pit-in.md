@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-08-08)
 
-一部置き換え(→ [ADR-0294](/process-compass/adr/0294-one-line-summary-two-layers-lap-and-checkpoint/) が「一文の説明」を置き換えた。2026-12-09)。通称・正式名称・命名の根拠・使い分けの規則は引き継がれます。
+一部置き換え(→ [ADR-0294](/process-compass/adr/0294-one-line-summary-two-layers-lap-and-checkpoint/)): 一文の説明(2026-12-09)。通称・正式名称・命名の根拠・使い分けの規則は残る。
 
 ## コンテキスト
 
