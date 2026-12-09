@@ -379,7 +379,7 @@ D-0 を判定基準に含めると、体制の不備が投資対効果と相殺�
 
 会社の決まりや道具の当て方は、[会社の決まりと AI の道具の当て方](/process-compass/phase5-implementation/company-rules-and-tools/)参照。
 
-交代の無い時期の確かめと、その記録の数え方は、[第3章 3.4.3](/process-compass/phase4-process-design/roles-responsibilities/) 要求事項8 参照。
+交代の無い時期の確かめと、その記録の数え方は、[第3章 3.4.3](/process-compass/phase4-process-design/roles-responsibilities/) 要求事項8 参照。区切りでの理解の空白の棚卸しは、同 要求事項10 参照。
 
 ## 2.10 スコープの確約と進捗の統制
 
