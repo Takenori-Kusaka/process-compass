@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-12-09)。[ADR-0292](/process-compass/adr/0292-restore-understanding-in-guide-not-obligation-holder-record-not-tied-to-handover/) の決定1・3・4 を置き換える(一部置き換え)。決定2・5・6 は引き継ぐ。審議は重です(採用者への新しい義務と、出荷を止める条件を含むため)。記録は `research/480-deliberation/` にあります。
 
+一部置き換え(→ [ADR-0294](/process-compass/adr/0294-one-line-summary-two-layers-lap-and-checkpoint/)): 決定7 のうち「画像と一文の要約は変えない」の部分(2026-12-09)。理解の空白の定義と、第1章 1.0 の説明の段落と図を置く決定は残る。
+
 正本と記録の所在は次のとおりです。
 
 - 受付: `00-intake.md`(所有者の決定 4 点)。調査: `10-internal.md`
