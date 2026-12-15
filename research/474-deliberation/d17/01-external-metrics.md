@@ -131,7 +131,7 @@
 | DX Core 4(Introducing the DX Core 4) | DX | 2025 | https://getdx.com/news/introducing-the-dx-core-4/ | ベンダー | 検索要約のみ | 4 次元の枠組み | SRC-1011 |
 | Velocity(XpVelocity) | Martin Fowler | (年不明) | https://martinfowler.com/bliki/XpVelocity.html | 個人の記事 | 開いた | velocity は較正の道具、チーム比較は愚か | SRC-1012 |
 | Don't Compare Team Velocities | Mountain Goat Software(Cohn) | 頁の更新 2026-07-29 | https://www.mountaingoatsoftware.com/agile/agile-leadership/dont-compare-team-velocities | 実務者 | 開いた | 目標化と順位づけの戒め。執筆者・公開日は頁から不明 | SRC-1013 |
-| Yes, you can measure software developer productivity | McKinsey | 2023 | https://www.mckinsey.com/capabilities/software-engineering(正確な URL は検索結果の mckinsey.com 頁) | コンサル | 検索要約のみ | 機会に注目した指標を DORA・SPACE に足す提案 | 未登録(URL 未確認・不正確) |
+| Yes, you can measure software developer productivity | McKinsey | 2023 | https://www.mckinsey.com/capabilities/software-engineering (正確な URL は検索結果の mckinsey.com 頁) | コンサル | 検索要約のみ | 機会に注目した指標を DORA・SPACE に足す提案 | 未登録(URL 未確認・不正確) |
 | Measuring developer productivity(Part 1) | Beck, Orosz(Pragmatic Engineer) | 2023 | https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity | 意見 | 開いた | McKinsey は出力・労力に偏り、行動を歪める | SRC-1014 |
 | AI Assistant Code Quality 2025 Research | GitClear | 2025 | https://www.gitclear.com/ai_assistant_code_quality_2025_research | ベンダー | 開いた | 2.1 億行、クローン増・移動減、定義と帰属が不明 | SRC-1015 |
 | How much does AI impact development speed? | Paradis ら(Google) | 2024 | https://arxiv.org/abs/2410.12944 | 論文(RCT) | 検索要約のみ | 96 人、約 21% 減、信頼区間は広い | SRC-0479 (既存) |

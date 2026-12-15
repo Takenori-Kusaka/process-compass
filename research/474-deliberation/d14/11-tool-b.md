@@ -6,7 +6,7 @@
 ## 文書の所在(取得した範囲)
 
 - トップ: https://inspect.aisi.org.uk/
-- 採点: https://inspect.aisi.org.uk/scorers.html(モデル採点は別頁 model-graded.html に委ねる。そちらは読んでいない)
+- 採点: https://inspect.aisi.org.uk/scorers.html (モデル採点は別頁 model-graded.html に委ねる。そちらは読んでいない)
 - ツールの承認: https://inspect.aisi.org.uk/approval.html
 - 目次に挙がる節: Tasks・Datasets・Solvers・Scorers、Standard/Custom Scorers、Model Grading、Scoring Metrics、Agents、Tool Approval、Sandboxing、Eval Sets、Handling Errors、Setting Limits、Log Files、Scanners、Approvers、Hooks
 
