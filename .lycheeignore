@@ -168,7 +168,7 @@ https://github\.com/hokuto-fg/loan-approval
 # 同上。deloitte.wsj.com は curl でも 401(自動の取得の拒否)を返す。記事は人が読める。URL を指定して除外する
 ^https://deloitte\.wsj\.com/cfo/coso-releases-generative-ai-internal-control-guidance-e007beea
 
-# 2026-12-16 の棚卸し(#479)。検査と同じ UA の curl で確かめ直し、404・402 が続いたもの。調査メモには取得時の記録として残す。保存版(web.archive.org)がある 4 URL(cs.ubc.ca・juse.jp・usatoday・fda の 2 頁)は、調査メモの元の URL の直後へ併記した。旧 URL は `^` 始まりで除外する。保存版が無い mlit・designgurus・gosh.nhs.uk・fda.gov/media/73141 は、保存版を探したが無かった。github.blog の changelog は、同じ記事が news-insights の URL で 200 を返す(仮の版の URL だけが消えた)
+# 2026-12-16 の棚卸し(#479)。検査と同じ UA の curl で確かめ直し、404・402 が続いたもの。調査メモには取得時の記録として残す。保存版(web.archive.org)がある 5 URL(cs.ubc.ca・juse.jp・usatoday・fda の 2 頁)は、調査メモの元の URL の直後へ併記した。旧 URL は `^` 始まりで除外する。保存版が無い mlit・designgurus・gosh.nhs.uk・fda.gov/media/73141 は、保存版を探したが無かった。github.blog の changelog は、同じ記事が news-insights の URL で 200 を返す(仮の版の URL だけが消えた)
 ^https://www\.cs\.ubc\.ca/~rtholmes/papers/emse_2022_chowdhury_preprint\.pdf
 ^https://www\.juse\.jp/sqip/symposium/detail/day1$
 ^https://github\.blog/changelog/2026/04/27/github-copilot-is-moving-to-usage-based-billing/
