@@ -53,7 +53,7 @@
 - 発行者: FDA。21 CFR 812.2。取得先: https://www.law.cornell.edu/cfr/text/21/812.2
   - 抜き書き: 「(1) An investigation of a device other than a significant risk device, if the device is not a banned device and the sponsor: ... (ii) Obtains IRB approval of the investigation after presenting the reviewing IRB with a brief explanation of why the device is not a significant risk device, and maintains such approval; (iii) Ensures that each investigator ... obtains from each subject ... informed consent in accordance with part 50 ...; (iv) Complies with the requirements of § 812.46 with respect to monitoring investigations; (v) Maintains the records ... and makes the reports ...」(812.2(b)(1))
   - 抜き書き(免除): 「A device undergoing consumer preference testing, testing of a modification, or testing of a combination of two or more devices in commercial distribution, if the testing is not for the purpose of determining safety or effectiveness and does not put subjects at risk.」(812.2(c)(4))
-- 補足(二次。WebSearch の要約で FDA の IDE の頁が根拠): 重大リスクは FDA の IDE 承認と IRB 承認、非重大リスクは IRB だけ。危険度の最初の判断は依頼者が行い、IRB が見直し、割れたら FDA が最終判断する。URL: https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process (本文は今回開いていない)
+- 補足(二次。WebSearch の要約で FDA の IDE の頁が根拠): 重大リスクは FDA の IDE 承認と IRB 承認、非重大リスクは IRB だけ。危険度の最初の判断は依頼者が行い、IRB が見直し、割れたら FDA が最終判断する。URL: https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process (保存版: http://web.archive.org/web/20261012170513/https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process )(本文は今回開いていない)
 - 含意: **「軽い方」でも、依頼者の自己判断だけで終わらせず、別の機関(IRB)が「軽い」の判定を承認する構造**。免除は「被験者を危険にさらさない」場合に限る
 - 確かさ: 条文は一次で高。ただし医療機器が対象で、本標準の対象(一般のソフトウェア+ハードウェア)へそのまま移せるかは別
 
