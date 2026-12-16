@@ -165,3 +165,6 @@ files:
   - path: scripts/gate/post-hoc-confirmation.mjs
     reason: library
     why: 事後の確認の記録の月ごとの件数の導出(判定と集約が同じ値を読む共通の部品)。規定は IMPL-0597・IMPL-1069 が追う
+  - path: scripts/gate/usage.mjs
+    reason: library
+    why: 利用者が直接呼ぶ scripts/gate の検査スクリプト 22 本が使う、--help と知らない引数の扱い。規定を実装しない部品
