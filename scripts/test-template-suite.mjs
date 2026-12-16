@@ -5,7 +5,7 @@
 //
 // 試験の一覧は、テンプレートの gate-g5.yml のジョブ contract の手順と共有する。別の一覧を持たない。
 // 一覧を2か所に持つと、片方へ足した試験が他方で流れない。gate-g5.yml を一覧の正本とし、次の手順を試験として読む:
-//   - run がちょうど `node scripts/gate/<名>.mjs`(引数なし)で、if を持たない手順
+//   - run がちょうど `node scripts/gate/<名>.mjs`(引数なし)で、if を持たない手順、または if が SELFTEST_IF(PR での絞り込み。親は絞らず全部流す)だけの手順
 // 確かめること:
 //   1. 一覧の試験がすべて通る(どれかが落ちれば終了コード 1)
 //   2. テンプレートの scripts/gate/test-*.mjs は、一覧(上の手順)に入るか、除外の表 NOT_TESTS に理由とともに載る
@@ -31,9 +31,10 @@ if (missing.length) {
 
 const wfText = fs.readFileSync(path.join(TPL, WF), 'utf8');
 const wf = YAML.parse(wfText);
+const SELFTEST_IF = "steps.scope.outputs.selftest == 'true'";
 const STEP = /^node (scripts\/gate\/[\w-]+\.mjs)$/;
 const list = (wf.jobs?.contract?.steps ?? [])
-  .filter((s) => s && typeof s.run === 'string' && !('if' in s) && STEP.test(s.run.trim()))
+  .filter((s) => s && typeof s.run === 'string' && (!('if' in s) || String(s.if).trim() === SELFTEST_IF) && STEP.test(s.run.trim()))
   .map((s) => STEP.exec(s.run.trim())[1]);
 if (!list.length) {
   console.error(`テンプレートの試験: ${WF} のジョブ contract に試験の手順が見つかりません。一覧の読み方を確かめてください`);
