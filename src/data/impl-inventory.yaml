@@ -1819,6 +1819,7 @@ sections:
     status: marked
     ids:
       - IMPL-0143
+      - IMPL-1129
     note: 外した検査・止めていた場面・外した後に止めるもの・受け入れた者の記録と、AI の名義を受け付けないことは IMPL-0143。外部の道具の却下の理由を本標準の記録の語と対応づけないことは課さない明記(EV-0258)
     issue: 324
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > リスク区分の下限の照合
