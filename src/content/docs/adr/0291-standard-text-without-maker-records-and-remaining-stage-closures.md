@@ -9,6 +9,8 @@ sidebar:
 
 採用(2026-12-04)。審議は軽です(束 D20 のまとまり A・C・C-4。新しい義務を足さず、安全の定めを変えないため)。記録は `research/474-deliberation/d20/` にあります。安全重要度の判定者の氏名の欄(まとまり B)は [ADR-0290](/process-compass/adr/0290-safety-criticality-judge-name-field-removed-judge-derived-from-decider-seat/) が扱い、本 ADR は重ねません。
 
+一部置き換え(→ [ADR-0295](/process-compass/adr/0295-template-drops-launch-order-check/)): 決定3 のうち、立ち上げの順序の検査(C1)を保つ部分。実装の例は日付の前後を比べなくなった(2026-12-16)。
+
 正本と記録の所在は次のとおりです。
 
 - まとまり A(#468): 指示 `10-a-brief.md`。章ごとの判定表 `20-a1`〜`20-a8`。突合 `25-a-reconcile-1`〜`5`(1 巡目)・`28-a-reconcile-round2.md`(2 巡目)。裁定 `26-a-ruling.md`。直し `27-a-fix-1`〜`6`・`29-a-fix-round2.md`

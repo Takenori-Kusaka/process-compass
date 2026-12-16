@@ -323,7 +323,7 @@ graph LR
 
 <!-- impl IMPL-0883 target=g1-check state=delivered check=machine test=template/scripts/gate/test-project-id.mjs note="案件の登録。S0 の開始時に案件を登録して案件IDを付与し、案件登録記録を残すこと(手順1)。降ろし先は scripts/gate/check-g1.mjs で、構成の projectId で引いた案件の記録 context/projects/案件ID.md が実在することを確かめる。ファイルの不在は G-1 の前では失敗にし、G-1 を通過済みの既存の案件では注意にとどめる(遡って失敗させない)。企画書と案件 ID の照合は、企画書に frontmatter の project_id を書いたときだけ行い、構成の projectId と違えば通過済みでも失敗にする。標準の様式(テンプレ6)は案件 ID の欄を持たず、様式どおりの企画書では照合は走らない(別の案件の企画書を置いても、この検査は気づかない)。確かめるのはファイルの実在と、書いた値の一致だけで、記録の内容は確かめない。専用の様式は置かず、context/projects/README.md の項目を使う(決定の記録: ADR-0222 決定6、照合を書いたときに限る部分は ADR-0289 決定3)" -->
 
-<!-- impl IMPL-0884 target=gate-entry-workflow state=delivered check=machine test=template/scripts/gate/test-brief-estimates.mjs note="G-1 の審議の前に、D-0 の承認、安全重要度の判定の記録、安全リスクアセスメント、企画書をそろえること。実装の例は、日付の前後を確かめない(本節は順序を定めない。scripts/gate/check-g1.mjs は順序を比べず、試験は逆順でも順序で止めないことを確かめる)。D-0 の承認の確認は IMPL-0679、安全リスクアセスメント表の承認は IMPL-0453 が追う。案件の登録(組織の台帳)はリポジトリの外で確かめない。gate-entry.yml の実行は実物の GitHub で確かめていない。確かめる者: G-1 の判定者(決定の記録: ADR-0289 決定1・決定2、ADR-0291 決定3)" -->
+<!-- impl IMPL-0884 target=gate-entry-workflow state=delivered check=machine test=template/scripts/gate/test-brief-estimates.mjs note="G-1 の審議の前に、D-0 の承認、安全重要度の判定の記録、安全リスクアセスメント、企画書をそろえること。機械が確かめるのは企画書の実在で、無ければ G-1 の入口が失敗する。実装の例は、日付の前後を確かめない(本節は順序を定めない。scripts/gate/check-g1.mjs は順序を比べない)。D-0 の承認の確認は IMPL-0679、安全重要度の判定の記録は IMPL-0449、安全リスクアセスメント表の承認は IMPL-0453 が追う。案件の登録(組織の台帳)はリポジトリの外で確かめない。gate-entry.yml の実行は実物の GitHub で確かめていない。確かめる者: G-1 の判定者(決定の記録: ADR-0289 決定1・決定2、ADR-0295)" -->
 
 ### D-0 を前提条件とする理由
 
