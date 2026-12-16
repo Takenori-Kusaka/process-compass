@@ -438,6 +438,9 @@ test('テンプレートの試験の手順の || true・if:・continue-on-error 
   assert.equal(templateTestWired(jobs, eff, 'template/scripts/gate/test-d.mjs'), null, 'continue-on-error: false は不備でない');
   assert.equal(templateTestWired(jobs, eff, 'template/scripts/gate/test-e.mjs'), null);
   assert.equal(stepDefect(body, 10), null, '次の手順の if: を拾わない');
+  const scoped = ['      - if: steps.scope.outputs.selftest == \'true\'', '        run: node scripts/gate/test-g.mjs', '      - if: github.event_name == \'push\'', '        run: node scripts/gate/test-h.mjs'];
+  assert.equal(stepDefect(scoped, 1), null, '自己試験の絞りの if: は不備にしない');
+  assert.match(stepDefect(scoped, 3), /if:/, '絞り以外の if: は不備のまま');
   const twice = new Map([['contract', '      - run: node scripts/gate/test-f.mjs || true\n      - run: node scripts/gate/test-f.mjs\n']]);
   assert.equal(templateTestWired(twice, eff, 'template/scripts/gate/test-f.mjs'), null, '不備の無い実行が1つあれば足りる');
 });

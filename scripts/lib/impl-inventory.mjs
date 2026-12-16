@@ -557,7 +557,9 @@ export function stepDefect(lines, i) {
   let end = start + 1;
   while (end < lines.length && !(lines[end].trim() && indentOf(lines[end]) <= stepIndent)) end++;
   const step = lines.slice(start, end);
-  if (step.some((l) => /^\s*(?:-\s+)?if\s*:/.test(l))) return '手順に if: があり、条件によって実行されない';
+  // 自己試験を走らせる変更の絞り(scripts/gate/self-test-scope.mjs の判定の出力)だけは、手順の if: に使ってよい。
+  // 絞りの外の条件は不備のまま。絞りで飛ばす範囲は、準拠テンプレートの案内と実装マークの note に出す(K-03)
+  if (step.some((l) => /^\s*(?:-\s+)?if\s*:/.test(l) && !/^\s*(?:-\s+)?if\s*:\s*steps\.scope\.outputs\.selftest\s*==\s*'true'\s*$/.test(l))) return '手順に if: があり、条件によって実行されない';
   if (step.some((l) => /^\s*(?:-\s+)?continue-on-error\s*:\s*(?!false\b)\S/.test(l))) return '手順に continue-on-error があり、失敗が通る';
   return null;
 }

@@ -454,6 +454,12 @@ targets:
     path: .github/workflows/gate-g5.yml
     description: PR を契機に、契約検査を含む G-5 の検査を実行するワークフロー。既定ブランチへの push では gate-g5-push.yml から workflow_call で呼ばれる。必須ステータスチェックの名前は gate-g5(Issue #293・#362)
 
+  - id: self-test-scope
+    name: 自己試験を走らせる変更の判定(self-test-scope.mjs と self-test-paths.json)
+    kind: template-file
+    path: scripts/gate/self-test-scope.mjs
+    description: 実装の例。gate-g5.yml の契約検査のジョブの中のテンプレート自身の試験(自己試験)を、PR では更新の取り込みと、試験が読むファイル(試験のソースから洗い出して self-test-paths.json に置く)への変更でだけ走らせる。PR でない契機は常に走る。毎回走らせるのは構成の selfTest.run で選ぶ。絞りはステップの if で行い、契機の paths では絞らない(push-trigger が形を照らす)。本標準は求めない
+
   - id: gate-g5-push-workflow
     name: 既定ブランチへの push の G-5 のワークフロー(gate-g5-push.yml)
     kind: template-file

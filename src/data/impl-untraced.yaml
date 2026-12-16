@@ -171,3 +171,6 @@ files:
   - path: scripts/gate/usage.mjs
     reason: library
     why: 利用者が直接呼ぶ scripts/gate の検査スクリプト 22 本が使う、--help と知らない引数の扱い。規定を実装しない部品
+  - path: scripts/gate/self-test-paths.json
+    reason: library
+    why: self-test-scope.mjs(降ろし先 self-test-scope)が読む、自己試験が読むファイルの集合。試験のソースから洗い出して書く(--write)。本標準は求めない
