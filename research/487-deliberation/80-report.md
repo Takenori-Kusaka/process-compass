@@ -28,3 +28,9 @@
 
 - 担当 3: 起案と反対の委員(Sonnet 2)・独立の突合 1 巡(Opus 1)
 - 計測(`token-usage.cjs`): out=0.06M、cw=0.3M、cr=3M、calls=52、avgctx=53k(本スレッドを除く)
+
+## 回帰(push の前に 1 回)
+
+- WSL(Ubuntu-24.04、Linux ファイルシステム上の LF の写し、core.autocrlf=false)、node v26.13.1、`GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_SYSTEM=/dev/null`、`npm ci`、template 1997d6c(submodule の参照と一致)
+- 本体 6c7d7c82 で実行。その後のコミットは research/ の報告と消費の記録だけ
+- `npm run check` 0、`TZ=UTC npm run check` 0、`npm run build` 0
