@@ -161,7 +161,7 @@ AI協調ループは、機能単位で次の4工程を反復します。
 
 <!-- impl IMPL-0880 target=pr-checks state=delivered check=manual note="1周期の実装量を、独立レビューが単独で完結できる大きさに収めること。構成の task の基準値(既定 400行・15ファイル)を超えた PR で、G-5(pr-rules)が区分の下限を R2 へ上げる。超過は失敗にならず、読み切れない変更は G-6 の確認で差し戻す。実装の例では、超過を `size:over` として記録し、区分の下限を R2 へ上げる。読み切れない変更は差し戻して分け直す。 確かめる者: 独立レビューの担当者(G-6 で読み切れるかを確かめるとき)。所在を読んだ(実行して確かめていない)" -->
 
-<!-- impl IMPL-0881 target=rulesets state=delivered check=manual note="受入基準を満たさない実装は次工程へ進めず、ループ内で差し戻すこと。ルールセット(.github/rulesets/checks-only.json ほか)が gate-g5・gate-g5-base を必須チェックにし、失敗した PR は既定ブランチへマージできない。G-5 の基準を満たすかは各検査が判定する。 確かめる者: 独立レビューの担当者(マージの前)。所在を読んだ(実行して確かめていない)" -->
+<!-- impl IMPL-0881 target=rulesets state=delivered check=manual note="受入基準を満たさない実装は次工程へ進めず、ループ内で差し戻すこと。ルールセット(.github/rulesets/team.json ほか。1〜2名の既定の checks-only.json は必須チェックを置かず、PR を必須にする checks-only-pr.json を選んだときに限る)が gate-g5・gate-g5-base を必須チェックにし、失敗した PR は既定ブランチへマージできない。G-5 の基準を満たすかは各検査が判定する。 確かめる者: 独立レビューの担当者(マージの前)。所在を読んだ(実行して確かめていない)" -->
 
 ### 判断記録の範囲
 

@@ -90,7 +90,11 @@ files:
   - path: .github/rulesets/checks-only.json
     reason: variant
     of: rulesets
-    why: 独立レビュー(G-6)を使わない構成のルールセット(必須チェックだけ)。構成に応じて team.json の代わりに適用する変種
+    why: 独立レビュー(G-6)を使わない構成のルールセット(強制 push と削除の禁止だけ。直接の push を許す)。構成に応じて team.json の代わりに適用する変種
+  - path: .github/rulesets/checks-only-pr.json
+    reason: variant
+    of: rulesets
+    why: 独立レビュー(G-6)を使わない構成で PR を必須にするルールセット(必須チェックと PR の規則。承認数 0)。checks-only.json の代わりに、適用の開始の前に選ぶ変種
   - path: .github/rulesets/regulated.json
     reason: variant
     of: rulesets
