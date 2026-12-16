@@ -1791,6 +1791,7 @@ sections:
       - IMPL-0457
       - IMPL-0458
       - IMPL-0460
+      - IMPL-1127
     note: 基底から読む判定の承認の照合は IMPL-0456、出荷の証跡の集約の照合は IMPL-0457、env-check の3値は IMPL-0458、別のアカウントの承認・コード所有者・フォークに依る部分(降りていない)は IMPL-0460
     issue: 371
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-5 自動検証 CI(機械判定・即時) > 是正の起動
@@ -2116,6 +2117,7 @@ sections:
     ids:
       - IMPL-0238
       - IMPL-0485
+      - IMPL-1128
     issue: 316
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > 基準1・2 の記録
     status: none
