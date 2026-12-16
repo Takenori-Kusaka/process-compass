@@ -239,7 +239,7 @@ targets:
     kind: template-file
     path: scripts/gate/claude-md-resident.json
     checker: check-process-rules
-    description: 準拠テンプレートの CLAUDE.md が常駐させる規則の一覧(節と、規則ごとの識別子・核の文言)。check-process-rules が、案件の CLAUDE.md に各節の見出しと本文があり、規則ごとの核の文言が同じ節の行に含まれることを、正規化して照合する(#314 / ADR-0084 決定2)。案件が行の前後へ書き足すこと・並べ替えることは妨げない。一覧の作り直しは追加だけで、規則を除くのは強制層の縮小(state:needs-platform)。既存のリポジトリへ持ち込んだときに、常駐の規則を欠いたまま検査が通る経路を塞ぐ(#306、ADR-0068)
+    description: 準拠テンプレートの CLAUDE.md が常駐させる規則の一覧(節と、規則ごとの識別子・階層・核の文言)。check-process-rules が、案件の CLAUDE.md に各節の見出しと本文があることと、`[機械]` の印を持たない標準の下限の規則の核の文言が同じ節の行に含まれることを、正規化して照合する(ADR-0084 決定2 を ADR-0296 が一部置き換えた)。`[機械]` の行とテンプレートの運用の規則の核は、構成の claudeMd.residentCheck が all のときだけ照らす。omit の項目は理由(reason)だけを求める。案件が行の前後へ書き足すこと・並べ替えることは妨げない。一覧の作り直しは追加だけで、規則を除くのは強制層の縮小(state:needs-platform)。既存のリポジトリへ持ち込んだときに、常駐の規則を欠いたまま検査が通る経路を塞ぐ(#306、ADR-0068)
 
   - id: adoption-trial
     name: 導入前の検証のコマンド

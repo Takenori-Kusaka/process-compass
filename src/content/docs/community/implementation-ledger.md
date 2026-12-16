@@ -59,10 +59,10 @@ sidebar:
 
 | 区分 | 件数 |
 | --- | --- |
-| 走査したファイル(スキルと CLAUDE.md の生成区間の外) | 64 |
+| 走査したファイル(スキルと CLAUDE.md の生成区間の外) | 63 |
 | 印を求める要求・禁止の文 | 61 |
-| 範囲の外: 太字の否定を含む行 | 187 |
-| 範囲の外: 平叙の否定で終わる行 | 547 |
+| 範囲の外: 太字の否定を含む行 | 183 |
+| 範囲の外: 平叙の否定で終わる行 | 538 |
 
 ### 降りていない規定
 
@@ -491,7 +491,7 @@ sidebar:
 | IMPL-0399 | 要求事項1〜3。注意の喚起の出力を判定・承認・遮断・完了・ラベル・区分の確定と下限の規則に使わず、厳しくする向きにだけ働かせ、出ないことを確認の省略・区分の引き下げの根拠にしない。準拠テンプレートは注意を出す部品を同梱しない。確かめる者: 採用者の AI維持管理者(部品を置くとき、部品か設定を変えるとき) | 推定による注意の喚起の部品(採用者) | — | **降りていない** | 人が確かめる | — | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/) |
 | IMPL-0400 | 要求事項4〜6。推定のモデル・サービスを AI 実行基盤として正規の経路で接続し、3.12.3 で導入し、依存先の一覧へ載せる。基準を見本に当てて決めるときは、評価の正解を人が決める。基準の値は組織が定める者が決め、AI の版が替わったら確かめ直し、自動で変えない。基準を決める前でも、厳しくする向きにだけ試しに使える。ただし基準は値の型の外で、推定のモデルは 3.12.3 の導入を経る(要求事項6)。緩めの 5 点は EV-0460 が開示する。確かめる者: 採用者の AI運用担当者(導入の記名承認のとき) | 推定による注意の喚起の部品(採用者) | — | **降りていない** | 人が確かめる | — | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/) |
 | IMPL-0401 | 要求事項7・8。組織の管理外へ送る構成の有効化と送信先・送る項目の変更を取り消せない操作の上流の操作とし、事業決裁者が範囲と期限を定めて記名で決める。送信先の許可を強制層のネットワークの許可に置き、送出の検査を接続経路の上に置く。担い手が有効化しないことは CLAUDE.md の (c)(IMPL-0251)が運ぶ。確かめる者: 採用者の事業決裁者(有効化を決めるとき)と AI維持管理者(送信先の許可を変えるとき) | 推定による注意の喚起の部品(採用者) | — | **降りていない** | 人が確かめる | — | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/) |
-| IMPL-0403 | 要求事項1 の一部。準拠テンプレートが案内する道具(graft)の、組織の管理外への送信を既定で止める。構成の生成(generate-profile.mjs)が、.claude/settings.json の env に DO_NOT_TRACK=1 を置き(採用者が値を変えた場合は残す)、ソース・パス・シンボルを LLM の提供者へ送るコマンド(build --deep・blast --name)を deny に置く。ステージと guard.enabled に依らない。0.12.1 の日次の更新確認(npm レジストリ)は止められず、ネットワークの既定の拒否(IMPL-0506・IMPL-0507)で扱う。test-init-g5.mjs が生成後の値を確かめる。確かめる者: AI維持管理者(道具の版を上げるとき)(#425) | エージェントの権限設定 | — | 降りている | 人が確かめる | — | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/) |
+| IMPL-0403 | 要求事項1 の一部。道具の利用統計の送信を既定で止める。構成の生成(generate-profile.mjs)が、.claude/settings.json の env に DO_NOT_TRACK=1 を置く(採用者が値を変えた場合は残す)。ソース・パス・シンボルを LLM の提供者へ送る道具(graft)は、準拠テンプレートの同梱から外したため、その道具のコマンドの拒否は置かない。日次の更新確認など道具の通信は、ネットワークの既定の拒否(IMPL-0506・IMPL-0507)で扱う。test-init-g5.mjs が生成後の値を確かめる。確かめる者: AI維持管理者(#425) | エージェントの権限設定 | — | 降りている | 人が確かめる | — | [phase4-process-design/human-ai-boundary](/process-compass/phase4-process-design/human-ai-boundary/) |
 | IMPL-0404 | 評価の正解・採点の基準を AI が確定しない。草案は草案と明記し、確定した正解として記録へ書かない。AI どうしの一致を正解に数えない。モデルの出力を正解へ写さない。準拠テンプレートの CLAUDE.md「判断の確定と委任」の箇条と常駐の規則に置く(単位: 行) | CLAUDE.md の常駐の規則(構成依存部分の外) | `check-process-rules` | 降りている | 実在だけ確かめる | — | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
 | IMPL-0405 | 3.12.3 の、新しいモデルを使う前に試し、AI運用担当者が記名で決め、決めた日と理由を残すこと。出荷の証跡の集約(org-assurance.mjs が model-adoption.mjs で読む)が、docs/model-adoption.json の導入の記録の試した材料の所在・試した日・現行モデルとの差分・AI運用担当者の席の責任者の記名による承認(AI の名義を数えない。承認の日が試した日より後)・決めた理由・AI に採点させたときの人の採点と比べた結果か比べていないことの記述を確かめ、依存先の一覧の『導入の承認』に承認あり・承認なし・導入の記録なしを出す。導入の記録の無い構成は欠落にしない。差分の中身と試し方の十分性は確かめない。比べていない旨の記述が有っても失敗にしない(記述の有無だけ) | 出荷判定の証跡の集約(保証の開示) | `aggregate-evidence` | 降りている | 機械が確かめる | `template/scripts/gate/test-model-adoption.mjs` | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/) |
 | IMPL-0413 | PR の時点の検査(check-pr.mjs が material-attribution.mjs で読む)が、例外承認の台帳の行と停止の解除の記録を、名前の一致だけでは数えない。(A) 対象の PR の上の記名者本人のレビュー(宣言行「例外承認: 行の ID」「停止の解除: 解除」。書き手が名簿の人で AI・bot でなく、PR の作成者と異なり、レビューの対象のコミットが PR の先頭(PR_HEAD_SHA)と一致し、解除はラベルの後で層1 の項目4 の権限者、例外は行の承認した者で作成を指示した者でない)か、(B) 記録を最後に変えたコミットの PR の作成者・承認者に記名者のアカウントがあること(記名者が作成者なら記名者以外の人の承認。名簿に記名者以外の人がいなければ自己申告として受け付ける。PR を経ないコミットは署名の検証と author)をホスティングの記録で確かめる。(A) で裏づけた台帳の行は PR の中で足してよい。レビューの本文を書き手以外が編集したもの(GraphQL の editor)と、編集の記録を読めないものは数えない。(B) の承認は取り込んだ先頭のコミットに対するもので名簿の人のものに限り、記名者が作成者の PR は記名者以外のコミットを含めば数えない。PR を経ないコミットは committer・author とも記名者の署名つきに限る。ラベルの履歴を読めなければ解除のレビューを数えない。限界: 作成を指示した者の照合は PR 本文の欄(判定される側が書く)に依る。editor が直近の編集者だけを示すかは確かめていない(EV-0220)。名簿の照合はログイン名(変わらない識別子は #430)(#380) | G-5 の PR 単位の検査(pr-rules) | — | 降りている | 機械が確かめる | `template/scripts/gate/test-check-pr.mjs` | [phase4-process-design/gate-criteria](/process-compass/phase4-process-design/gate-criteria/) |
