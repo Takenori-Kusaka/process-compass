@@ -122,6 +122,9 @@ files:
   - path: scripts/gate/evidence-manifest.mjs
     reason: library
     why: 出荷の証跡のワークフロー(降ろし先 ship-evidence-workflow)が呼ぶ、証跡の一式の digest の一覧の作成と検査、ワークフローの経路の静的な確認。規定は第4章「判定が指す記録の保管」の IMPL-0522 で追う(process-compass #333 / ADR-0135)
+  - path: scripts/gate/ship-records.mjs
+    reason: library
+    why: 出荷の集約(降ろし先 evidence-aggregation)と /pit の次の一手(next.mjs)が共有する、出荷の前に要る周辺の記録の置き場と求める条件の定義。何が欠落かの判定は集約が持ち、規定は第4章の出荷の証跡の IMPL で追う
   - path: scripts/gate/unrun-streak.mjs
     reason: library
     why: 出荷の証跡の集約(降ろし先 evidence-aggregation)が使う、未実施・未測定の継続期間の計算(項目4 の検査ごと・項目6 の層ごと)。規定は第4章 G-5「構成で選んだ未実施」の IMPL-0993 で追う(process-compass #330)
