@@ -142,7 +142,7 @@ graph LR
 | ワークフローの `uses:` のダイジェスト(コミットの識別子)固定、`graphify-update.yml` の `uv tool install graphifyy` の版固定 | 規定がない(区分: 本標準は定めていない。本リポジトリも課さないと決めた) | 固定しない。`uses:` はタグ(`@v7` など)で指定し、`graphifyy` は版を固定しない | `graphify-update.yml` のジョブ `update-graph` は `contents: write` を持つ(最上位は `contents: read`)。`file_pattern` は自動コミットの対象を限るだけで、侵害された依存が書ける範囲を限らない。上流が侵害されると、`main` へ書き込まれうる危険を、ソロ期の保守者が受け入れる(範囲の小ささで抑えることはしない)。依存の更新の追随に掛かる保守の手間も、ソロ期には負わない。`dist/standard` への影響は、上の「結線の検査」が現れ方を確かめる |
 | `dist/standard` の `VERSION.md` に、人が読める版(通し番号・生成元のコミットの日付)を足すこと | 規定がない(区分: 規定に従った結果)。採用者が自組織の QMS 文書に付ける版は、採用者が定める([QMS 文書管理との対応](/process-compass/phase5-implementation/qms-document-control/))。第1章 1.10.3 は、発行した版と作業中の版を分ける | 足さない。`VERSION.md` の版は、第1章 1.10.3 の版の表記(`EDITION_LABEL`)とコミットの識別子に限る。発行した版は「第N版」と発行日で示され、作業中の版には通し番号を振らない | 人が読める版は、発行した版の「第N版」と発行日として既にある。作業中の版へ別の通し番号を足すと、発行していない状態に版らしい名を与え、1.10.3 が分けた「発行した版」と「作業中の版」の区別を弱める |
 
-- 準拠テンプレートの `checks-only.json` が `strict_required_status_checks_policy: false` である理由は、テンプレート側の設定の論点である。本リポジトリの運営では決めない。pit-in-template の Issue #44(solo ルールセットの新設)へコメントで足し、そこで扱う
+- 準拠テンプレートの `checks-only-pr.json` が `strict_required_status_checks_policy: false` である理由は、テンプレート側の設定の論点である。本リポジトリの運営では決めない。pit-in-template の Issue #44(solo ルールセットの新設)へコメントで足し、そこで扱う
 - 上の 3 点は、採用者への規定を弱めない。採用者は本標準の規定に従う
 - 見直しの条件: コントリビューターが現れ、PR フローへ移行するとき。このとき 1 点目と 2 点目を改めて決める
 
