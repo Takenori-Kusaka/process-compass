@@ -139,13 +139,7 @@ graph LR
 - 停止の後に再開するときと、途中の作業を別の会話へ渡すときは、同じ会話に指示を重ねず、新しい会話で始めることを推奨する。渡すのは、分かったこと・試して駄目だった方法・決めた理由・残る問いのまとめである。まとめを、受入基準の代わりにしない。止める条件と、人が再開を決めることは、3.12.10 のまま変わらない
 
 :::caution[暫定 EV-0487 / 見直し 2027-06]
-**対象**: 仕様を介さない依頼に書くこと(E.3)、直す前に調べること(E.4)、不具合の直し方と会話の替え方(E.7)。同じときに足し、頁にマークの無い次の推奨も、同じ水準に置く。
-- [Git 戦略](/process-compass/phase5-implementation/git-strategy/): 置き場と共有、出荷の知らせ
-- [CI/CD ゲート構成](/process-compass/phase5-implementation/ci-gates/): 権限と秘密、ライセンスの義務
-- [附属書B](/process-compass/phase4-process-design/ears-guide/): 質問のさせ方。[附属書C](/process-compass/phase4-process-design/review-guide/): AI のレビューへ渡す観点、パス2 の足した箇条
-- [会社の決まりの手引き](/process-compass/phase5-implementation/company-rules-and-tools/): 出典の見どころ
-- [こんなときどうする](/process-compass/phase6-operation/what-to-do-when/): 入力した直後の手順。[運用作業一覧](/process-compass/phase6-operation/operations-catalog/): 月次の権限の確認。[インシデント対応](/process-compass/phase6-operation/incident-response/): 知らせの分担
-
+**対象**: 仕様を介さない依頼に書くこと(E.3)、直す前に調べること(E.4)、不具合の直し方と会話の替え方(E.7)。同じときに足した短い推奨も含む。Git 戦略(置き場と共有・出荷の知らせ)。CI/CD ゲート構成(権限と秘密・ライセンスの義務)。附属書B(質問のさせ方)。附属書C(AI へ渡す観点・パス2 の足した箇条)。会社の決まりの手引き(出典の見どころ)。「こんなときどうする」(入力した直後の手順)。運用作業一覧(月次の権限の確認)。インシデント対応(知らせの分担)。
 **根拠の水準**: E0(なし)。
 **差し替え条件**: 採用者の記録で、推奨を使ったタスクと使わなかったタスクの、やり直しの件数の比較。
 
