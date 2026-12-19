@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1054
+status: included
+excludeReason: null
+title: "生成AIと秘密情報の入力"
+url: https://storialaw.jp?p=13047
+canonicalUrl: https://storialaw.jp?p=13047
+ids:
+  arxiv: null
+  doi: null
+publisher: "STORIA法律事務所"
+authors: []
+orgType: consultancy
+region: jp
+lang: ja
+sourceType: corp-techblog
+published: unknown
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-19
+access: open
+readLevel: snippet
+foundBy:
+  cluster: TH12
+  query: "#489 問5 顧客の返事が無いときの既定の案(秘密保持契約と生成 AI への入力)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "生成 AI への秘密情報の入力は、原則として開示に当たるとの前提が穏当とする。委託先への開示を認める条項があり提供者が同程度の守秘義務を負えば例外に当たりうる。条項が無くても黙示の承諾を認定できる場合があるが、漏えいで多額の損害が生じうる情報は除くのが望ましいとする。"
+claims:
+  - id: c1
+    text: "入力は原則として開示に当たるとの前提に立つのが穏当とする。"
+    quote: "生成AIサービスへの秘密情報の入力は、原則として「開示」に該当するとの前提に立っておくことが穏当であると考えます。"
+    locator: "秘密情報－第三者への開示禁止 ①"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [489, 490]
+    stance: supports
+  - id: c2
+    text: "条項が無くても、要素を総合して黙示の承諾を認定できる場合があるとする。"
+    quote: "クラウドストレージサービスへの保存と実質的に変わらないものと評価できる場合には、黙示の承諾があると認定できる場合があると考えます。"
+    locator: "②⑶ 委託先への開示を許容する条項がない場合"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [489, 490]
+    stance: contradicts
+verification:
+  status: partial
+  method: []
+  date: 2026-12-19
+  humanChecked: false
+  note: "取得の道具が返した抜粋だけを読んだ。黙示の承諾を認定する要素の一覧は、抜粋に含まれず読めていない。"
+  mech: null
+  agent: null
+volatility: fast
+reviewBy: null

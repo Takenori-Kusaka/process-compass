@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1053
+status: included
+excludeReason: null
+title: "NDAに基づき開示された秘密情報の生成AIへの入力"
+url: https://partners.logit.jp/news/2026-05-19-nda-generative-ai
+canonicalUrl: https://partners.logit.jp/news/2026-05-19-nda-generative-ai
+ids:
+  arxiv: null
+  doi: null
+publisher: "Logit Partners"
+authors: []
+orgType: consultancy
+region: jp
+lang: ja
+sourceType: corp-techblog
+published: 2026-05-19
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-19
+access: open
+readLevel: snippet
+foundBy:
+  cluster: TH12
+  query: "#489 問5 顧客の返事が無いときの既定の案(秘密保持契約と生成 AI への入力)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "秘密保持契約で預かった情報を生成 AI へ入れてよいかの解説。学習に使われるサービスへは控え、使われないサービスでも、業務委託先への開示を認める条項が無ければ、先に相手方の承諾を得るべきとする。"
+claims:
+  - id: c1
+    text: "条項が無ければ、入力の前に、情報とサービスを特定して相手方の承諾を得るべきとする。"
+    quote: "そのような条項がなければ、入力の前に、入力する情報と利用するサービスを特定して相手方の承諾を得るべきです。"
+    locator: "秘密保持契約上の論点"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [489, 490]
+    stance: supports
+  - id: c2
+    text: "条項が無くても入力は許されるとする立場もあるが、確立した解釈ではないとする。"
+    quote: "もっとも、確立した解釈ではないため、2つ目の考え方に沿って業務委託先への開示を認める条項を根拠にし、条項がなければ承諾を得ておくほうが安全です。"
+    locator: "サーバへの送信は開示か"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [489, 490]
+    stance: context
+verification:
+  status: partial
+  method: []
+  date: 2026-12-19
+  humanChecked: false
+  note: "取得の道具が返した抜粋だけを読んだ。本文の全体は読んでいない。"
+  mech: null
+  agent: null
+volatility: fast
+reviewBy: null

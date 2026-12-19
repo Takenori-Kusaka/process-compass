@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-件数: 890(included 887、excluded 3)。生成日 2026-12-19。
+件数: 892(included 889、excluded 3)。生成日 2026-12-19。
 
 読み方: ID で `research/sources/SRC-NNNN.yaml` を開くと主張(claims)と検証結果がある。テーマ・Issue から引くときは調査スナップショットの `by-issue.md` / `questions.md` を先に見る。
 
@@ -898,4 +898,6 @@
 | SRC-1050 | unknown | individual | global/en | partial | TH12 | 7.1.6 は、プロセスの運用と適合に要る知識を定め、維持し、必要な範囲で使えるようにすることを求める。変化への対処では、現在の知識を考え、追加の知識をどう得る | [ISO 9001:2015 7.1.6 組織の知識(二次の解説サイトが引く条文)](https://qms-certification.com/item-7-1-6-organizational-knowledge-of-iso-9001) |
 | SRC-1051 | unknown | vendor-official | us/en | unreachable | TH12 | DiRT は、技術・プロセス・人を対象に、実際の事象と架空の事象を定期に調整して起こす演習と説明される(検索結果の抜粋のみ)。予告しない点は二次の記事に拠り、原 | [Google Cloud blog: SRE principles in practice for business continuity(DiRT の説明の抜粋のみ)](https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity) |
 | SRC-1052 | 2026-12-17 | public-agency | jp/ja | verified | TH01 TH12 | 政府情報システムの開発で AI ツールを使うときの実践の指針。参考(Informative)文書で、統一基準群・DS-100・DS-310・DS-920 を上位 | [DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ―](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) |
+| SRC-1053 | 2026-05-19 | corp-techblog | jp/ja | partial | TH12 | 秘密保持契約で預かった情報を生成 AI へ入れてよいかの解説。学習に使われるサービスへは控え、使われないサービスでも、業務委託先への開示を認める条項が無ければ、 | [NDAに基づき開示された秘密情報の生成AIへの入力](https://partners.logit.jp/news/2026-05-19-nda-generative-ai) |
+| SRC-1054 | unknown | corp-techblog | jp/ja | partial | TH12 | 生成 AI への秘密情報の入力は、原則として開示に当たるとの前提が穏当とする。委託先への開示を認める条項があり提供者が同程度の守秘義務を負えば例外に当たりうる。 | [生成AIと秘密情報の入力](https://storialaw.jp?p=13047) |
 
