@@ -184,7 +184,7 @@ graph TD
 | 開発 | RAG・学習データ経由で秘密が出力へ混入する | カネ・モノ | 文脈オーナー | [コンテキスト基盤](/process-compass/phase5-implementation/context-base/)の格納方針 |
 | 開発 | モデル提供者の仕様変更・提供終了・値上げ | モノ・カネ・時間 | AI 運用担当者 | [計算資源の戦略](/process-compass/phase5-implementation/compute-strategy/) |
 | 提供 | 生成した内容が知的財産権を侵害する | カネ・モノ | 事業決裁者 | [知財潔白性の検査](/process-compass/phase4-process-design/gate-criteria/)(証跡であって保証ではない) |
-| 提供 | 偏りのある出力による信用の毀損 | カネ・モノ | 価値責任者 | 受け止めなし(偏りの確かめ方を扱うページが無い) |
+| 提供 | 偏りのある出力による信用の毀損 | カネ・モノ | 価値責任者 | 受け止めは部分的([統合検証](/process-compass/phase5-implementation/nonfunctional-verify/)「使える人と、偏り」の確かめ方の手引きだけ。合格の水準は、本標準が定めない。[第1章 1.2](/process-compass/phase4-process-design/overview/)) |
 | 提供 | 自社サービスが偽情報の生成に悪用される | カネ・モノ・時間 | 事業決裁者 | 受け止めなし(提供機能の設計課題として扱う) |
 | 提供 | 生成AI 機能の誤作動時の責任の所在が不明 | 時間・カネ | 事業決裁者 | [5章 役割境界](/process-compass/phase4-process-design/human-ai-boundary/)、[第3章 3.8.4 決定は技術的正しさの承認ではない](/process-compass/phase4-process-design/roles-responsibilities/) |
 | 事業戦略 | 活用しないことによる相対的な生産性の低下 | カネ・時間 | 事業決裁者 | [イネーブルメント計画](/process-compass/phase5-implementation/enablement/) |
