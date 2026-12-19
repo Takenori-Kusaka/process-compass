@@ -233,8 +233,8 @@
 | SRC-1049 | partial |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。 | [ISO/IEC/IEEE 12207:2017 の 6.1 合意プロセス(複写の本文。取得と供給)](https://pdfcoffee.com/iso12207-2017-pdf-free.html) |
 | SRC-1050 | partial |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。 | [ISO 9001:2015 7.1.6 組織の知識(二次の解説サイトが引く条文)](https://qms-certification.com/item-7-1-6-organizational-knowledge-of-iso-9001) |
 | SRC-1051 | unreachable |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。抜粋のみで本文は未読。 | [Google Cloud blog: SRE principles in practice for business continuity(DiRT の説明の抜粋のみ)](https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity) |
-| SRC-1053 | partial |  | 取得の道具が返した抜粋だけを読んだ。本文の全体は読んでいない。 | [NDAに基づき開示された秘密情報の生成AIへの入力](https://partners.logit.jp/news/2026-05-19-nda-generative-ai) |
-| SRC-1054 | partial |  | 取得の道具が返した抜粋だけを読んだ。黙示の承諾を認定する要素の一覧は、抜粋に含まれず読めていない。 | [生成AIと秘密情報の入力](https://storialaw.jp?p=13047) |
+| SRC-1053 | partial |  | 2026-12-19 に取得した本文の全体を読み、引用文はそこから写した。 | [NDAに基づき開示された秘密情報の生成AIへの入力](https://partners.logit.jp/news/2026-05-19-nda-generative-ai) |
+| SRC-1054 | partial |  | 2026-12-19 に取得した本文の全体を読み、引用文はそこから写した。日付は同じサイトの一覧の表示による。 | [生成AIと秘密情報の入力](https://storialaw.jp?p=13047) |
 
 ### 除外した出典(却下は成果)
 

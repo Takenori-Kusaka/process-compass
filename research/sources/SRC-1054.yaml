@@ -14,13 +14,13 @@ orgType: consultancy
 region: jp
 lang: ja
 sourceType: corp-techblog
-published: unknown
-publishedBasis: unknown
+published: 2026-04-10
+publishedBasis: page
 version: null
 updated: null
 accessed: 2026-12-19
 access: open
-readLevel: snippet
+readLevel: full
 foundBy:
   cluster: TH12
   query: "#489 問5 顧客の返事が無いときの既定の案(秘密保持契約と生成 AI への入力)"
@@ -54,7 +54,7 @@ verification:
   method: []
   date: 2026-12-19
   humanChecked: false
-  note: "取得の道具が返した抜粋だけを読んだ。黙示の承諾を認定する要素の一覧は、抜粋に含まれず読めていない。"
+  note: "2026-12-19 に取得した本文の全体を読み、引用文はそこから写した。日付は同じサイトの一覧の表示による。"
   mech: null
   agent: null
 volatility: fast
