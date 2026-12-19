@@ -10,11 +10,11 @@
 | TA-4・TA-5 | P5/ai-environment「渡す情報を絞る」(マイナンバー・特に配慮を要する個人情報を足した。M2-11) |
 | TA-7 | P5/ai-environment「終わるときに片付ける」 |
 | TA-8・TA-9・TA-10・TC-38 | P5/ai-environment「委託先が AI を使うとき」(責任と費用を先に決めることを足した。M2-9) |
-| TA-11・TC-40 | P6/what-to-do-when「入れてはいけない情報を AI に入れたとき」と表の 3 行 |
+| TA-11・TC-40 | P6/what-to-do-when「入れてはいけない情報を AI に入れたとき」と表の 3 行。TC-40 の注記の「見本の障害の手引きからも引く」は入れていない(入力の誤りは障害の手順の対象でない) |
 | TA-12・TC-41 | P6/operations-catalog 月次「アクセス・権限の確認」 |
 | TA-13 | P6/operations-catalog「出荷の後の脆弱性の確かめ方」(E3) |
 | TA-14・TA-15 | P5/git-strategy「置き場と、外への共有」 |
-| TA-16・TA-17・TC-25・TC-26・TC-27 | P5/test-effectiveness「テストを作らせるときに渡すもの」(TA-17 の既存の動きは「既にあるコードを変えるとき」。TC-25 に業務を知る人の確認を足した。M2-11) |
+| TA-16・TA-17・TC-25・TC-26・TC-27 | P5/test-effectiveness「テストを作らせるときに渡すもの」(TA-17 の既存の動きは「既にあるコードを変えるとき」。TC-25 に業務を知る人の確認を足した。M2-11。TA-16 の「期待値を人が確かめる」は、誤ると影響の大きいものに限った。全件では確認が形だけになるため) |
 | TA-18・TC-28 | P5/test-effectiveness「テストのデータ」 |
 | TA-19 | P5/nonfunctional-verify「専門家による脆弱性診断」 |
 | TA-20・TC-33 | P5/nonfunctional-verify「使える人と、偏り」。第1章 1.2 |

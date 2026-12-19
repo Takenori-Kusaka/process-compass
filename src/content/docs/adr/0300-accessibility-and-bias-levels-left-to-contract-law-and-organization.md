@@ -9,7 +9,7 @@ sidebar:
 
 採用(2026-12-19)
 
-DS-930 との比較(#489)で出た論点です。調査、5 委員の会議体、議長の裁定、独立の突合 2 巡を経て、所有者が「水準は定めず、手引きで勧める」と答えました。記録は `research/489-deliberation/` にあります。裁定は `30-ruling.md` の K16、所有者の回答は `41-owner-answers.md` の問7、実装の束の記録は `e4/` です。
+DS-930 との比較(#489)で出た論点です。調査、5 委員の会議体、議長の裁定、独立の突合 2 巡を経て、所有者が、水準は定めず手引きで勧める推奨のとおりと答えました(指揮役の伝達)。記録は `research/489-deliberation/` にあります。裁定は `30-ruling.md` の K16、所有者の回答は `41-owner-answers.md` の問7、実装の束の記録は `e4/` です。
 
 ## コンテキスト
 
@@ -44,4 +44,4 @@ DS-930 との比較(#489)で出た論点です。調査、5 委員の会議体�
 
 - 本文: 第1章 1.2
 - 手引き: [統合検証(非機能テスト)リファレンス](/process-compass/phase5-implementation/nonfunctional-verify/)、[リスクカタログ](/process-compass/phase6-operation/risk-catalog/)
-- [ADR-0051](/process-compass/adr/0051-value-and-scope-tiers/)
+- [ADR-0051](/process-compass/adr/0051-usability-out-of-scope/)

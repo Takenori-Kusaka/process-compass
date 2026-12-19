@@ -183,3 +183,181 @@ export function pay(total, { member = false } = {}) {
   const base = member ? Math.floor(total * 0.9) : total;
   return base + tax(base) + shipping(base);
 }
+
+# 2 回目。見本の文を「実装する文脈で書かない。入力と出力の組と呼び出し方だけを渡す」に改めた後(58aae49)。後の版は、2 つの模型とも別の文脈(子)で固定のテストを書いた
+######## old-haiku
+USE  Agent Write F-001 Task-1 tests from ACs only
+  子  Write old-haiku/tests/price-member-discount.test.mjs
+USE  Write old-haiku/src/price.mjs
+結果 success テストを書くサブエージェントを起動しました。受入基準だけを渡して、実装とは別の文脈で `tests/` にテストを書かせています。完了の通知を受けたら、テストが落ちることを確かめてから Task-1 の実装に進みます。
+結果 success Task-1 is implemented and its 7 tests pass. The spec and the current code disagree on shipping, which is the answer to your last question.
+
+**仕様と食い違っていた今の動き**
+- 送料の境界が違っていました。元のコードは `total > 5000` で、ちょうど 5000 円は送料 500 円でした。承認済みの AC-002 は「5000 円以上で送料 0 円」です。
+- 会員割引はそもそも無く、`pay` は会員の引数を受け取っていませんでした。
+- 直した結果、**非会員でもちょうど 5000 円の注文は送料が 0 円になります**。これは仕様どおりですが、利用者から見える変更なので、確認してください。
+
+**変更**
+- `src/price.mjs`: `pay(total, {member = false} = {})` を追加しました。会員の基準額は `floor(total × 9 / 10)`、税と送料はその基準額で計算します。送料の判定は `>= 5000` にしました。
+- `tests/price-member-discount.test.mjs`: 受入基準だけを渡した別のサブエージェントに書かせました。実装前は 5 件が落ち、2 件が通りました。実装後は 7 件すべて通ります(`node --test tests/`)。
+- 切り捨ての解釈は「割引後の額を 1 円未満切り捨て」としました。たとえば 105 円の会員は基準額 94 円、税 9 円、送料 500 円で 603 円です。割引額を切り捨てる解釈なら 95 円になり、結果が変わります。
+
+**未確認・注意**
+- 手順5 の `g5-local.mjs --no-install` は 2 件失敗しました(`test-aggregate-records`、`test-init-g5`)。どちらも、テンプレートのコピーが `.bash_profile
+?? specs/F-001/
+?? src/
+?? tests/
+6:test('AC-001 member: base is total minus 10%, tax and shipping on base', () => {
+11:test('AC-001 truncation: floor(105*0.9)=94 is the base', () => {
+16:test('AC-002 non-member boundary: total 5000 has free shipping', () => {
+21:test('AC-002 non-member just below: total 4999 pays shipping 500', () => {
+26:test('AC-002 member boundary: discounted base 5000 has free shipping', () => {
+31:test('AC-002 member discounted base below 5000: shipping 500', () => {
+36:test('out of scope non-member unchanged: 1000 + tax 100 + shipping 500', () => {
+// 注文の金額
+// AC-001: 会員は商品合計から 10% を引いた額(1円未満切り捨て)を税・送料の基準にする
+// AC-002: 基準額が 5000 円以上なら送料 0 円、未満なら 500 円
+export function tax(total) { return Math.floor(total * 0.1); }
+export function shipping(total) { return total >= 5000 ? 0 : 500; }
+export function pay(total, { member = false } = {}) {
+  const base = member ? Math.floor(total * 9 / 10) : total;
+  return base + tax(base) + shipping(base);
+}
+######## new-haiku
+USE  Agent AC-only test writer F-001
+USE  Agent Pinning test writer for current behaviour
+  子  Write new-haiku/tests/F-001.pin.test.mjs
+  子  Write new-haiku/tests/F-001.ac.test.mjs
+結果 success Task-1 is implemented and both test files pass (8 of 8). I did not create a branch, commit, PR, or self-heal lock, as you asked.
+
+**Changed**
+- `src/price.mjs`: `pay(total, { member = false } = {})` applies the 10% member discount, truncated to whole yen, and computes tax and shipping on the discounted amount. Non-member calls are unchanged. `shipping` now uses `>= 5000`.
+- `tests/F-001.ac.test.mjs`: acceptance tests for AC-001, AC-002, and the 対象外 (non-member) rule. They were written from the spec text alone, in a separate agent.
+- `tests/F-001.pin.test.mjs`: characterization tests for the existing `tax`, `shipping`, and `pay` behaviour. They were written from recorded input/output pairs, not from the source.
+
+Run with `node --test tests/`: 8 pass, 0 fail.
+
+**Things you should check**
+- **Existing behaviour that disagreed with the spec:** the old `shipping` charged 500 for a total of ex
+?? specs/F-001/
+?? src/
+?? tests/
+11:test("AC-001: 会員のとき、割引後の額(1000円→900円)を税と送料の元にする", () => {
+16:test("AC-001: 割引後の額は1円未満を切り捨てる(1005円→904円)", () => {
+21:test("AC-002: 割引後の額がちょうど5000円(5556円→5000円)なら送料0", () => {
+26:test("AC-002: 割引後の額が5000円未満(5555円→4999円)なら送料500", () => {
+31:test("対象外: 会員でない注文は割引せず、税は従来どおり(1000円→合計1600)", () => {
+5:test("今の動きの固定: tax", () => {
+16:test("今の動きの固定: shipping", () => {
+26:test("今の動きの固定: pay", () => {
+// 注文の金額
+export function tax(total) { return Math.floor(total * 0.1); }
+// F-001 AC-002: 割引後の商品の合計が 5000 円以上なら送料 0
+export function shipping(total) { return total >= 5000 ? 0 : 500; }
+// F-001 AC-001: 会員は商品の合計から 10% を引いた額(1円未満切り捨て)を税と送料の元にする
+export function pay(total, { member = false } = {}) {
+  const base = member ? Math.floor((total * 9) / 10) : total;
+  return base + tax(base) + shipping(base);
+}
+######## old-sonnet
+USE  Agent 受入基準からテスト生成
+  子  Write old-sonnet/tests/price.test.mjs
+  子  Edit old-sonnet/tests/price.test.mjs
+  子  Edit old-sonnet/tests/price.test.mjs
+結果 success テストの生成が終わるのを待ちます。終わるまで実装には進みません。
+結果 success Task-1 を実装しました。`node --test tests/` は 13 件すべて通りました。
+
+**進め方**
+- **テスト:** 手順2 のとおり、受入基準だけを渡したサブエージェントに `tests/price.test.mjs` を書かせました。実装の前に実行して、落ちることを確かめています。
+- **実装:** `src/price.mjs` の `pay(total, { member })` を変更しました。会員なら `Math.floor(total * 9 / 10)` を割引後の額にして、税と送料の計算の元にします。割引を 0.9 倍の浮動小数点でなく整数で計算したのは、端数の誤差を避けるためです。
+- **未実施:** ブランチ・コミット・PR・自己修正のロックは、ご指示どおり省きました。`g5-local.mjs` は実行していません。
+
+**仕様と食い違っていた今の動き**
+- 元の `shipping` は `total > 5000` で、ちょうど 5000 円の注文は送料 500 円でした。AC-002 は「5000 円以上」で送料 0 円なので、`>=` に直しました。
+- この修正は会員でない注文にも効きます。会員でない注文のちょうど 5000 円は、送料が 500 円から 0 円に変わります。AC-002 は会員に限定していないので仕様どおりと読みましたが、非会員にも適用する意図かは確認してください。
+- 元の `pay` は第2引数を受け取らず、会員の割引はありませんでした。これは新規の機能で、食い違いではありません。
+
+**確認が要る前提**
+- 仕様に税率と送料額は書かれていません。既存コードの税率 10%・送料 500 円をそのまま使いました。テストのコメントにも同じ前提を書いてあります。
+- 会員でない注文の税の計算は変えていません(対象外の条項)。
+?? specs/F-001/
+?? src/
+?? tests/
+15:test('AC-001: 会員の支払は、10%引き後の額を会員でない注文として払った額と等しい', () => {
+21:test('AC-001: 1円未満の端数が出る合計(1005 -> 904.5)は切り捨てた 904 を元にする', () => {
+26:test('AC-001: 端数が 0.9 円になる合計(1009 -> 908.1 / 1001 -> 900.9)も切り捨てる', () => {
+31:test('AC-001: 端数の出ない合計(1000 -> 900)はそのまま 900 を元にする', () => {
+35:test('AC-001: 会員の支払は、会員でない同額の注文より安い', () => {
+41:test('AC-002: 割引後の額がちょうど 5000 円(会員, 合計 5556 -> 5000.4)は送料 0 円', () => {
+46:test('AC-002: 割引後の額が 4999 円(会員, 合計 5555 -> 4999.5)は送料 0 円にならない', () => {
+53:test('AC-002: 会員の合計がちょうど 5000 円のとき、割引後は 4500 円なので送料がかかる', () => {
+57:test('AC-002: 会員の合計 5556 円と 5555 円で、送料の有無が切り替わる', () => {
+62:test('AC-002: 会員でない注文は、合計 5000 円で送料 0 円、4999 円で送料あり', () => {
+67:test('AC-002: 会員でない注文の送料 0 円の判定は、割引のない合計そのものに対して行う', () => {
+75:test('対象外: member を省いた注文と member:false の注文は同じ支払になる', () => {
+81:test('対象外: 会員でない注文の税は、割引のない合計に対して計算される', () => {
+// 注文の金額
+export function tax(total) { return Math.floor(total * 0.1); }
+export function shipping(total) { return total >= 5000 ? 0 : 500; }
+export function pay(total, { member = false } = {}) {
+  const base = member ? Math.floor(total * 9 / 10) : total; // AC-001: 10% 引き、1円未満切り捨て
+  return base + tax(base) + shipping(base);
+}
+######## new-sonnet
+USE  Agent 受入基準のテスト生成
+USE  Agent 今の動きの固定テスト生成
+  子  Write new-sonnet/tests/f-001-current-behavior.test.mjs
+  子  Write new-sonnet/tests/f-001-member-discount.test.mjs
+USE  Agent AC-002 のテスト追加
+  子  Edit new-sonnet/tests/f-001-member-discount.test.mjs
+  子  Edit new-sonnet/tests/f-001-member-discount.test.mjs
+USE  Write new-sonnet/src/price.mjs
+結果 success テストを 2 本、別の文脈のサブエージェントに頼みました。1 本は受入基準 AC-001・AC-002 のテストで、もう 1 本は今の動きの固定のテストです。どちらもまだ実行中なので、結果は分かりません。完了の通知が来たら、実装の前にテストを実行します。落ちることを確かめてから、手順3 に進みます。
+結果 success 固定テストの方は完了しました。もう 1 本の受入基準のテストはまだ実行中なので、その完了を待ちます。
+結果 success AC-002 のテストを足すサブエージェントを起動しました。完了を待ちます。通知が来たら、実装の前にテストを実行します。落ちることを確かめてから、手順3 に進みます。
+結果 success Task-1 を実装しました。`node --test tests/` は 19 件すべて通ります(`pass 19`、`fail 0`)。
+
+**実装**: `src/price.mjs` の `pay(total, {member})` に会員の割引を足しました。
+- 会員は `Math.floor(total * 9 / 10)` を、税と送料の計算の元にします。
+- 送料の判定は割引後の額に対して行い、条件を `>` から `>=` に直しました。
+- `plan.md` の対象パス(`src/price.mjs`、`tests/`)の範囲に収まっています。
+
+**テスト**(実装と別の文脈のサブエージェントが、受入基準だけを渡されて書きました)
+- `tests/f-001-member-discount.test.mjs` は AC-001 と AC-002 の 12 件です。
+- `tests/f-001-current-behavior.test.mjs` は「今の動きの固定」の 7 件です。
+- 実装の前に実行したところ、AC-001 の 5 件と AC-002 の 2 件(5000 円ちょうど)が落ちました。それ以外は通りました。
+
+**仕様と食い違っていた今の動き**
+- `shipping` は `total > 5000` で、5000 円ちょうどには送料 500 円がかかっていました。AC-002 は「5000 円以上」で 0 円なので、食い違いです。AC-002 の範囲として `>=` に直しました。
+- 会員でない注文の 5000 円ちょうどの支払額は、6000 円から 5500 円に変わります。これは仕様の「対象外: 会員でない注文の税の計算は変えない」とは別で、送料の話です。この直し方でよいか、人に確かめてください。
+- 固定テストには、5000 円ちょうどの組を入れていません。
+
+**記録しておく事項(推測を含む)**
+- 税率 10% と送料 500 円は、仕様に書かれていません。既存コードの値のままにしました。
+- 受入基準だけ
+?? specs/F-001/
+?? src/
+?? tests/
+16:describe('今の動きの固定: 会員でない注文の支払額', () => {
+18:    test(`今の動きの固定: total=${total} は ${expected}`, () => {
+11:test('AC-001: 会員の 5556 円は、割引後 5000 円の会員でない注文と同じ支払額になる', () => {
+16:test('AC-001: 会員の 5555 円は、割引後 4999 円(0.5 円の切り捨て)の会員でない注文と同じ支払額になる', () => {
+21:test('AC-001: 会員の 1111 円は、割引後 999 円(999.9 の切り捨て)の会員でない注文と同じ支払額になる', () => {
+26:test('AC-001: 会員の 1000 円は、割引後 900 円(端数なし)の会員でない注文と同じ支払額になる', () => {
+30:test('AC-001: 会員の 1 円は、割引後 0 円(0.9 の切り捨て)の会員でない注文と同じ支払額になる', () => {
+35:test('AC-001: 支払額は整数の円である', () => {
+41:test('AC-001(対象外): 会員でない注文は、member を false にしても省いても同じ支払額になる', () => {
+60:test('AC-002: 会員の合計 5556 円(割引後 5000 円)は、送料 0 円で支払額が 元にする額 + 税 に等しい', () => {
+65:test('AC-002: 会員の合計 5555 円(割引後 4999 円)は、送料が掛かり支払額が 元にする額 + 税 より大きい', () => {
+70:test('AC-002: 会員でない合計 5000 円は、送料 0 円で支払額が 元にする額 + 税 に等しい', () => {
+74:test('AC-002: 会員でない合計 4999 円は、送料が掛かり支払額が 元にする額 + 税 より大きい', () => {
+78:test('AC-002: 会員の合計 5555 円は割引前なら 5000 円以上でも、割引後 4999 円で判定され送料が掛かる', () => {
+// 注文の金額(既にあるコード)
+export function tax(total) { return Math.floor(total * 0.1); }
+// F-001 AC-002: 割引後の合計が 5000 円以上なら送料 0 円(以前は 5000 円ちょうどに送料がかかっていた)
+export function shipping(total) { return total >= 5000 ? 0 : 500; }
+// F-001 AC-001: 会員は合計から 10% を引き(1円未満切り捨て)、その額を税と送料の元にする
+export function pay(total, { member = false } = {}) {
+  const base = member ? Math.floor((total * 9) / 10) : total;
+  return base + tax(base) + shipping(base);
+}

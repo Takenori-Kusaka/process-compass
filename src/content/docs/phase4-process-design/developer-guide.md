@@ -41,7 +41,7 @@ graph LR
 - 受入基準は「条件 + 期待動作」の形式で書く([附属書B](/process-compass/phase4-process-design/ears-guide/))
 - 曖昧語を使用しない。類と検出語は[第4章 G-2](/process-compass/phase4-process-design/gate-criteria/)「曖昧語(基準2)」参照
 - スコープ外の事項を明記する。書かれていない事項は実装されるか否かが不定になる
-- 仕様を介さない依頼(調査・不具合・レビューなど)でも、目的・対象・変えてはならないもの・完了の条件・確かめ方・分からないときの扱いを書くことを推奨する。守らせたいことは、強調の語を重ねず、完了の条件と確かめ方で具体に書く
+- 仕様を介さない依頼(調査・不具合の調査・レビューなど)でも、目的・対象・変えてはならないもの・完了の条件・確かめ方・分からないときの扱いを書くことを推奨する。守らせたいことは、強調の語を重ねず、完了の条件と確かめ方で具体に書く。直すことを頼むときは、受入基準を確定してから頼む(5.8.5 の禁止事項1)
 
 **完了の条件を曖昧さなく書けない機能は、書けるところまで分解してからAIへ渡すことを勧めます**。エージェントが停滞する原因には、能力の不足のほかに、完了条件の不在があります。
 
@@ -135,11 +135,17 @@ graph LR
 
 ### 不具合を直すときと、会話を替えるとき
 
-- 不具合は、事実と推測を分け、再現して失敗するテストを先に書き、原因を確かめてから直すことを推奨する。同じ原因がほかの所に無いかも調べる
+- 不具合は、事実と推測を分け、再現して失敗するテストを、実装と別の文脈で先に書き(5.8.4)、原因を確かめてから直すことを推奨する。同じ原因がほかの所に無いかも調べる
 - 停止の後に再開するときと、途中の作業を別の会話へ渡すときは、同じ会話に指示を重ねず、新しい会話で始めることを推奨する。渡すのは、分かったこと・試して駄目だった方法・決めた理由・残る問いのまとめである。まとめを、受入基準の代わりにしない。止める条件と、人が再開を決めることは、3.12.10 のまま変わらない
 
 :::caution[暫定 EV-0487 / 見直し 2027-06]
-**対象**: 仕様を介さない依頼に書くこと(E.3)、直す前に調べること(E.4)、不具合の直し方と会話の替え方(E.7)。同じときに足した短い推奨のうち、頁にマークの無いもの([Git 戦略](/process-compass/phase5-implementation/git-strategy/)の置き場と共有、[CI/CD ゲート構成](/process-compass/phase5-implementation/ci-gates/)の権限と秘密、[附属書B](/process-compass/phase4-process-design/ears-guide/)の質問のさせ方、[附属書C](/process-compass/phase4-process-design/review-guide/)の AI のレビューへ渡す観点)も、同じ水準に置く。
+**対象**: 仕様を介さない依頼に書くこと(E.3)、直す前に調べること(E.4)、不具合の直し方と会話の替え方(E.7)。同じときに足し、頁にマークの無い次の推奨も、同じ水準に置く。
+- [Git 戦略](/process-compass/phase5-implementation/git-strategy/): 置き場と共有、出荷の知らせ
+- [CI/CD ゲート構成](/process-compass/phase5-implementation/ci-gates/): 権限と秘密、ライセンスの義務
+- [附属書B](/process-compass/phase4-process-design/ears-guide/): 質問のさせ方。[附属書C](/process-compass/phase4-process-design/review-guide/): AI のレビューへ渡す観点、パス2 の足した箇条
+- [会社の決まりの手引き](/process-compass/phase5-implementation/company-rules-and-tools/): 出典の見どころ
+- [こんなときどうする](/process-compass/phase6-operation/what-to-do-when/): 入力した直後の手順。[運用作業一覧](/process-compass/phase6-operation/operations-catalog/): 月次の権限の確認。[インシデント対応](/process-compass/phase6-operation/incident-response/): 知らせの分担
+
 **根拠の水準**: E0(なし)。
 **差し替え条件**: 採用者の記録で、推奨を使ったタスクと使わなかったタスクの、やり直しの件数の比較。
 
