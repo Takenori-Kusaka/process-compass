@@ -81,6 +81,6 @@ for (const f of ['a', 'b', 'c', 'd']) {
     out.push(`| ${q[1]} | ${q[2]} | ${REL[q[3]]} | ${t(q[4])} | ${t(q[5]) || '—'} |`);
   }
 }
-for (const [p, n] of Object.entries({ A: 96, B: 94, C: 110, D: 89, E: 6 })) for (let i = 1; i <= n; i++) { const k = `${p}-${String(i).padStart(2, '0')}`; if (!seen.has(k)) errors.push(`漏れ: ${k}`); }
+for (const [p, n] of Object.entries({ A: 96, B: 94, C: 110, D: 89, E: 19 })) for (let i = 1; i <= n; i++) { const k = `${p}-${String(i).padStart(2, '0')}`; if (!seen.has(k)) errors.push(`漏れ: ${k}`); }
 console.log(out.join('\n').trim());
 if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
