@@ -144,18 +144,18 @@ AI に担わせてよいのは、**識別子を欠いたテストの候補を提
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: 変更範囲に限定した変異試験
         run: npx stryker run --mutate "$(git diff --name-only origin/main...HEAD | grep '\.js$' | tr '\n' ',')"
       - name: 生存した変異の一覧を保存
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: mutation-${{ github.event.pull_request.number }}
           path: reports/mutation/
   traceability:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: 受入基準とテストの突合
         run: node scripts/check-traceability.mjs --spec "specs/**/*.md" --tests "tests/**/*.spec.js"
 ```

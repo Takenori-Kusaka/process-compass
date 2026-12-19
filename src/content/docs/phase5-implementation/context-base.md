@@ -157,7 +157,7 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with: { fetch-depth: 0 }
       - name: 乖離の集計(落とさない。台帳を更新するだけ)
         run: node scripts/context-drift.mjs --out context/audit/drift.md

@@ -145,10 +145,10 @@ CI での生成は、[G-5 のパイプライン](/process-compass/phase5-impleme
     needs: [test, static-analysis]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: レビューパッケージの生成(導出のみ・要約を含めない)
         run: node scripts/review-package.mjs --pr "${{ github.event.pull_request.number }}" --out review-package.md
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: review-package-${{ github.event.pull_request.number }}
           path: review-package.md
