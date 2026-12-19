@@ -48,7 +48,7 @@
 | C-82 | 取り込む(手引き) | phase4-process-design/developer-guide.md E.3 | TC-20 |
 | C-83 | 取り込む(手引き) | phase4-process-design/developer-guide.md E.7 | TC-23 |
 | C-84 | 取り込む(手引き) | phase5-implementation/ai-environment.md「権限設計」 | TC-1 |
-| C-86 | 既にある | phase4-process-design/review-guide.md:54-55・103-104、phase4-process-design/gate-criteria.md:1400 | G-6 で人が、受入基準ごとのテストと境界値・異常を見る。R1 は人がテストの十分性を判定する(5.8.4)。委任で G-6 を事後へ移した R3 は抜き取りだけになる |
+| C-86 | 既にある | phase4-process-design/review-guide.md:54-55・103-104、phase4-process-design/gate-criteria.md:1400 | G-6 で人が、受入基準ごとのテストと境界値・異常を見る。R1 は人がテストの十分性を判定する(5.8.4)。委任で G-6 を事後へ移した R3 は抜き取りだけになる。S0・1〜2 名・S1 のコア機能の外は、G-6 の省略や軽減があり掛からない(2 巡目) |
 | C-87 | 取り込む(手引き) | phase4-process-design/developer-guide.md E.7 | TC-23 |
 | C-89 | 取り込む(手引き) | phase5-implementation/company-rules-and-tools.md「企画」の見どころ | TC-37 |
 | C-90 | 取り込む(手引き) | phase5-implementation/company-rules-and-tools.md「企画」の見どころ | TC-37 |
@@ -68,7 +68,7 @@
 | D-02 | 取り込む(手引き) | phase5-implementation/ai-environment.md「権限設計」 | TC-1 |
 | D-04 | 取り込む(見本) | template/.claude/settings.json・template/scripts/init/(K1) | TC-46 |
 | D-06 | 取り込む(本文) | phase4-process-design/human-ai-boundary.md 5.8.6(K2) | TC-43 |
-| D-07 | 課さない | phase4-process-design/gate-criteria.md:1843、ADR-0297、裁定 K2 と「見本に入れないもの」 | 3 名以上の構成は止めている。1〜2 名で人と認証情報を共有する構成では、AI の push だけを見分けて止められず、禁じると書くと、止まっていないものを止まったと読ませる。push で配備が起きる構成は K2 が受ける。AI の push を人の push と分けて判断した点は、新しい決定 |
+| D-07 | 課さない | 所有者の決定(1〜2 名は PR を任意とする)、phase4-process-design/gate-criteria.md:1843、ADR-0297 | 3 名以上の構成は止めている。1〜2 名で AI の push だけを禁じると、大半の変更で PR が必須に戻る。取り込みの後に必ず走る G-5 と、push が配備を起こす構成への K2 で受ける。技術では宛先で拒否できるので、止めたいチームが足せることを手引きに書く。新しい決定(2 巡目で理由を改めた) |
 | D-10 | 取り込む(手引き) | phase5-implementation/ai-environment.md「権限設計」 | TC-3 |
 | D-11 | 取り込む(手引き) | phase5-implementation/ai-environment.md「権限設計」 | TC-2 |
 | D-14 | 取り込む(本文) | phase4-process-design/human-ai-boundary.md 5.8.6(K2) | TC-43 |
@@ -236,3 +236,7 @@
 | 計 | 56 | 61 | 117 |
 
 入れる文は 48(取り込む(手引き) 41、取り込む(本文) 3、取り込む(見本) 4)。行の過不足と重なりは、表を作るスクリプトで突き合わせ、0 件だった。
+
+## 2 巡目の突合の後
+
+D-69 は、入れる文が一部しか受けていないので、公開の表では「一部対応する」とする(B-51 も同じ)。
