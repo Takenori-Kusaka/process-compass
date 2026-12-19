@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-件数: 893(included 890、excluded 3)。生成日 2026-12-19。
+件数: 896(included 893、excluded 3)。生成日 2026-12-19。
 
 読み方: ID で `research/sources/SRC-NNNN.yaml` を開くと主張(claims)と検証結果がある。テーマ・Issue から引くときは調査スナップショットの `by-issue.md` / `questions.md` を先に見る。
 
@@ -901,4 +901,7 @@
 | SRC-1053 | 2026-05-19 | corp-techblog | jp/ja | partial | TH12 | 秘密保持契約で預かった情報を生成 AI へ入れてよいかの解説。学習に使われるサービスへは控え、使われないサービスでも、業務委託先への開示を認める条項が無ければ、 | [NDAに基づき開示された秘密情報の生成AIへの入力](https://partners.logit.jp/news/2026-05-19-nda-generative-ai) |
 | SRC-1054 | 2026-04-10 | corp-techblog | jp/ja | partial | TH12 | 生成 AI への秘密情報の入力は、原則として開示に当たるとの前提が穏当とする。委託先への開示を認める条項があり提供者が同程度の守秘義務を負えば例外に当たりうる。 | [生成AIと秘密情報の入力](https://storialaw.jp?p=13047) |
 | SRC-1055 | 2025-02-18 | public-agency | jp/ja | partial | TH12 | AI サービスの契約で確かめる点の一覧。秘密保持義務を負う情報の入力は、契約の内容によっては契約違反になるおそれがあるとする。入力が学習に使われない場合でも、入 | [AIの利用・開発に関する契約チェックリスト](https://www.meti.go.jp/policy/mono_info_service/connected_industries/sharing_and_utilization/20250218003-a.pdf) |
+| SRC-1056 | 2026-10 | public-agency | jp/ja | partial | TH12 | 本人の同意の得方の問答を含む。一定期間回答が無いことだけで、一律に同意を得たとはできないとする。 | [「個人情報の保護に関する法律についてのガイドライン」に関するQ&A](https://www.ppc.go.jp/files/pdf/261030_appi_qa.pdf) |
+| SRC-1057 | 2020-12 | public-agency | jp/ja | partial | TH12 | 受託開発の契約書のひな型(掲載頁は SRC-0637)。検収は期間内に異議が無ければ合格とみなす。契約の変更は書面の変更契約だけで行い、未確定事項は双方が記名押 | [情報システム・モデル取引・契約書〈第二版〉 契約書ひな型](https://www.ipa.go.jp/digital/model/ug65p90000001ljh-att/000087508.docx) |
+| SRC-1058 | ? | community | global/en | partial | TH12 | 異議が無ければ進める方式(lazy consensus)を宣言で使えるとする一方、リリースは PMC の3名以上の賛成の投票で決めるとする。 | [Apache Voting Process](https://www.apache.org/foundation/voting.html) |
 

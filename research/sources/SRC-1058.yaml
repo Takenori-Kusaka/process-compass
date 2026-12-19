@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1058
+status: included
+excludeReason: null
+title: "Apache Voting Process"
+url: https://www.apache.org/foundation/voting.html
+canonicalUrl: https://apache.org/foundation/voting.html
+ids:
+  arxiv: null
+  doi: null
+publisher: "The Apache Software Foundation"
+authors: []
+orgType: community
+region: global
+lang: en
+sourceType: community
+published: null
+publishedBasis: unknown
+version: null
+updated: null
+accessed: 2026-12-19
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#490 顧客の返事が無いときの扱い"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "異議が無ければ進める方式(lazy consensus)を宣言で使えるとする一方、リリースは PMC の3名以上の賛成の投票で決めるとする。"
+claims:
+  - id: c1
+    text: "宣言が無ければ、コードの変更には賛成が3票要る。"
+    quote: "Unless the proposer declares that the vote is using lazy consensus, three +1 votes are required for a code-modification proposal to pass."
+    locator: "Implications of Voting の節"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [490]
+    stance: supports
+  - id: c2
+    text: "リリースは、PMC の3名以上が賛成の票を入れて決める。"
+    quote: "at least three PMC members must vote affirmatively for release"
+    locator: "Votes on package releases"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [490]
+    stance: supports
+verification:
+  status: partial
+  method: []
+  date: 2026-12-19
+  humanChecked: false
+  note: "頁の本文を取得し、引用文はそこから写した(行の折り返しの空白を除いた)。頁に日付は無い。"
+  mech: null
+  agent: null
+volatility: slow
+reviewBy: null

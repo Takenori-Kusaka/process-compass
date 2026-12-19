@@ -17,7 +17,7 @@
 ## 集計
 
 <!-- ledger:verification:start -->
-集計(生成日 2026-12-19): verified 677 / partial 182 / unverified 22 / needs-agent 6 / unreachable 3
+集計(生成日 2026-12-19): verified 677 / partial 185 / unverified 22 / needs-agent 6 / unreachable 3
 
 ### 要確認(verified 以外)
 
@@ -236,6 +236,9 @@
 | SRC-1053 | partial |  | 2026-12-19 に取得した本文の全体を読み、引用文はそこから写した。 | [NDAに基づき開示された秘密情報の生成AIへの入力](https://partners.logit.jp/news/2026-05-19-nda-generative-ai) |
 | SRC-1054 | partial |  | 2026-12-19 に取得した本文の全体を読み、引用文はそこから写した。日付は同じサイトの一覧の表示による。 | [生成AIと秘密情報の入力](https://storialaw.jp?p=13047) |
 | SRC-1055 | partial |  | 直接の取得は拒まれた(403)。検索の道具が抜き出した本文のうち、4.2.1・4.2.3・注10 を読み、引用文はそこから写した(行の折り返しの空白を除いた)。ほかの節は読んでいない。 | [AIの利用・開発に関する契約チェックリスト](https://www.meti.go.jp/policy/mono_info_service/connected_industries/sharing_and_utilization/20250218003-a.pdf) |
+| SRC-1056 | partial |  | PDF の該当の問答だけを読み、引用文はそこから写した(行の折り返しの空白を除いた)。 | [「個人情報の保護に関する法律についてのガイドライン」に関するQ&A](https://www.ppc.go.jp/files/pdf/261030_appi_qa.pdf) |
+| SRC-1057 | partial |  | ひな型の本文のうち、第28条・第33条・第36条とみなし規定の条を読み、引用文はそこから写した(行の折り返しの空白を除いた)。「することよってのみ」は原文のまま。 | [情報システム・モデル取引・契約書〈第二版〉 契約書ひな型](https://www.ipa.go.jp/digital/model/ug65p90000001ljh-att/000087508.docx) |
+| SRC-1058 | partial |  | 頁の本文を取得し、引用文はそこから写した(行の折り返しの空白を除いた)。頁に日付は無い。 | [Apache Voting Process](https://www.apache.org/foundation/voting.html) |
 
 ### 除外した出典(却下は成果)
 

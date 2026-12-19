@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-region=jp のカード 192件を組織種別ごとに並べる。
+region=jp のカード 194件を組織種別ごとに並べる。
 
 ## enterprise(34)
 
@@ -83,7 +83,7 @@ region=jp のカード 192件を組織種別ごとに並べる。
 | SRC-0096 | 2026-05-19 | SOMPO Digital Lab 開発チームブログ | SOMPO Digital Lab の QA エンジニアが、Claude Code を PM/SE/PG/QA のエージェントに分業させ、人は PM エージェントにだけ指示する構成にしたら開発が安定し | TH01 TH06 TH03 | [【QAエンジニアの開発貢献を考える】Claude Codeに「PM/SE/PG/QA」を分業させたら開発が安定した話 〜QAエンジニアが行き着いたエージェント責務分離〜](https://tech.sompo.io/entry/2026/05/19/144219) |
 | SRC-0253 | 2026-04-24 | 一般社団法人日本情報システム・ユーザー協会(JUAS) | 上場企業層のIT部門長を対象とする定点調査(957社、2025年9〜10月)。コード系生成AIの導入が+11.9pt伸びた一方、システム開発のQCDは10年傾向で悪化・横ばいでスキル不足が顕著化。 | TH11 TH12 | [企業IT動向調査報告書 2026(2025年度調査)](https://juas.or.jp/cms/media/2026/04/JUAS_IT2026.pdf) |
 
-## government(45)
+## government(47)
 
 | ID | 公開日 | 発表元 | 要約 | テーマ | 出典 |
 |---|---|---|---|---|---|
@@ -132,6 +132,8 @@ region=jp のカード 192件を組織種別ごとに並べる。
 | SRC-1047 | 2015-04 | 経済産業省 | 検索結果の抜粋だけを見た。火力設備のボイラーとタービンは、電気事業法第 55 条により、開放点検等を伴う定期事業者検査を義務づけられる。使用頻度の低い設備には時期の変更の承認の道がある。本文は読んでお | TH12 | [METI 資料: 火力発電設備の定期事業者検査と時期変更(検索結果の抜粋のみ)](https://www.meti.go.jp/policy/safety_security/industrial_safety/oshirase/2015/04/270403-5.pdf) |
 | SRC-1052 | 2026-12-17 | デジタル庁 戦略・組織グループ | 政府情報システムの開発で AI ツールを使うときの実践の指針。参考(Informative)文書で、統一基準群・DS-100・DS-310・DS-920 を上位規範とする。入力の可否、外部委託、利用の | TH01 TH12 | [DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ―](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) |
 | SRC-1055 | 2025-02-18 | 経済産業省 | AI サービスの契約で確かめる点の一覧。秘密保持義務を負う情報の入力は、契約の内容によっては契約違反になるおそれがあるとする。入力が学習に使われない場合でも、入れる情報は慎重に判断するとする。 | TH12 | [AIの利用・開発に関する契約チェックリスト](https://www.meti.go.jp/policy/mono_info_service/connected_industries/sharing_and_utilization/20250218003-a.pdf) |
+| SRC-1056 | 2026-10 | 個人情報保護委員会 | 本人の同意の得方の問答を含む。一定期間回答が無いことだけで、一律に同意を得たとはできないとする。 | TH12 | [「個人情報の保護に関する法律についてのガイドライン」に関するQ&A](https://www.ppc.go.jp/files/pdf/261030_appi_qa.pdf) |
+| SRC-1057 | 2020-12 | 独立行政法人情報処理推進機構(IPA)・経済産業省 | 受託開発の契約書のひな型(掲載頁は SRC-0637)。検収は期間内に異議が無ければ合格とみなす。契約の変更は書面の変更契約だけで行い、未確定事項は双方が記名押印した書面で扱う。 | TH12 | [情報システム・モデル取引・契約書〈第二版〉 契約書ひな型](https://www.ipa.go.jp/digital/model/ug65p90000001ljh-att/000087508.docx) |
 
 ## standards-body(8)
 

@@ -638,6 +638,12 @@ targets:
     path: scripts/gate/license-allowlist.mjs
     description: 第4章 G-5「許可リストが判定を妨げた場合の救済」の、暫定の許可の期限と期限超過の失効。構成の ci.provisionalLicenses(license・expires・approvedBy・reason)を、effectiveAllowedLicenses が期限の日までだけ許可リストに入れる(adapter.mjs だけが呼ぶ)。期限を過ぎた許可は入らず基準5 が再び止める。欠けた行は設定の検査が拒否する。許可を出した者の資格は確かめない。test-adapter.mjs が試験する。恒久の追加の所管は process-change-skill が運ぶ(ADR-0222)
 
+  - id: customer-question-skill
+    name: 顧客に決めてもらう事項を聞くスキル(/customer-question)
+    kind: template-file
+    path: .claude/skills/customer-question/SKILL.md
+    description: 顧客に決めてもらう事項を、その時点の実務を調べた案を示して聞く文の作り方。観点、調べ方、返事が無いときに進めるものと待つものの分け方、文の型を置く。送るのと、返事が無いまま進めると決めるのは人(第3章 3.15)
+
   - id: adr-write-skill
     name: 判断記録を書くスキル(/adr-write)
     kind: template-file

@@ -1,0 +1,52 @@
+schemaVersion: 0
+id: SRC-1056
+status: included
+excludeReason: null
+title: "「個人情報の保護に関する法律についてのガイドライン」に関するQ&A"
+url: https://www.ppc.go.jp/files/pdf/261030_appi_qa.pdf
+canonicalUrl: https://ppc.go.jp/files/pdf/261030_appi_qa.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "個人情報保護委員会"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: 2026-10
+publishedBasis: pdf
+version: "令和8年10月更新"
+updated: null
+accessed: 2026-12-19
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#490 顧客の返事が無いときの扱い"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "本人の同意の得方の問答を含む。一定期間回答が無いことだけで、一律に同意を得たとはできないとする。"
+claims:
+  - id: c1
+    text: "一定期間回答が無いことだけで、一律に本人の同意を得たものとすることはできない。"
+    quote: "一定期間回答がなかったことのみをもって、一律に本人の同意を得たものとすることはできません"
+    locator: "Q1-60"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [490]
+    stance: supports
+verification:
+  status: partial
+  method: []
+  date: 2026-12-19
+  humanChecked: false
+  note: "PDF の該当の問答だけを読み、引用文はそこから写した(行の折り返しの空白を除いた)。"
+  mech: null
+  agent: null
+volatility: medium
+reviewBy: null

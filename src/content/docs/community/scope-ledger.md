@@ -49,6 +49,7 @@ sidebar:
 | 入力の分離 | 確認側の担い手に AI を置く場合 | その他 | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#入力の分離適用-確認側の担い手に-ai-を置く場合) |
 | 人と AI の担い手の名義 | AI の担い手がホスティングを操作する構成 | その他 | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#人と-ai-の担い手の名義適用-ai-の担い手がホスティングを操作する構成) |
 | B-3 設計審査会 | S2 スケール、または安全・法規制の対象となる機能 | 機能ごと | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#b-3-設計審査会適用-s2-スケールまたは安全法規制の対象となる機能) |
+| 3.15 顧客に決めてもらうとき | 顧客が決める事項 | その他 | [phase4-process-design/roles-responsibilities](/process-compass/phase4-process-design/roles-responsibilities/#315-顧客に決めてもらうとき適用-顧客が決める事項) |
 | 外部の確認者を高リスクの変更へ集中させる | チーム規模 1〜2名 | その他 | [phase4-process-design/tailoring-guide](/process-compass/phase4-process-design/tailoring-guide/#外部の確認者を高リスクの変更へ集中させる適用-チーム規模-12名) |
 | 事後監査の手続 | 委任を適用した R3 の変更と、AI のレビューで取り込む行の変更。体制の規模によらない | 変更ごと | [phase4-process-design/tailoring-guide](/process-compass/phase4-process-design/tailoring-guide/#事後監査の手続適用-委任を適用した-r3-の変更とai-のレビューで取り込む行の変更体制の規模によらない) |
 | 人が触る場所 | 安全重要度 CL0・標準品質以上・確認者を置ける体制。規制業を除く | 案件ごと | [phase4-process-design/tailoring-guide](/process-compass/phase4-process-design/tailoring-guide/#人が触る場所適用-安全重要度-cl0標準品質以上確認者を置ける体制規制業を除く) |
