@@ -1,0 +1,180 @@
+schemaVersion: 0
+id: SRC-1052
+status: included
+excludeReason: null
+title: "DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ―"
+url: https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf
+canonicalUrl: https://digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "デジタル庁 戦略・組織グループ"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: 2026-12-17
+publishedBasis: pdf
+version: "1.0(2026-12-17 初版公開。改定履歴は初版のみ)"
+updated: null
+accessed: 2026-12-19
+access: open
+readLevel: full
+localFile:
+  path: research/sources/files/DS-930_20261217_ai-driven-development-guidebook.pdf
+  sha256: 999ffae59b7b918417d931d934dda665d29e7154fc5709e18e11437300641e32
+  bytes: 2977876
+  license: "公共データ利用規約(第1.0版)(PDL1.0)。CC BY 4.0 と互換"
+  licenseUrl: https://www.digital.go.jp/copyright-policy
+  licenseChecked: 2026-12-19
+  attribution: "出典:「DS-930 AI駆動開発実践ガイドブック」(デジタル庁)(https://www.digital.go.jp/resources/standard_guidelines)"
+  thirdParty: "画像は表紙の背景(1 頁)と流れ図(29 頁)の 2 点で、第三者の権利の表示は無い。本文の製品名・サービス名は各社の商標で、短い引用の範囲にとどまる。権利の処理を明示した記載は無いので、切り出して使うときは改めて確かめる"
+foundBy:
+  cluster: TH12
+  query: "#489 DS-930 と本標準の比較評価"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH01, TH12]
+events:
+  - date: 2026-12-17
+    label: "デジタル庁が DS-930(AI駆動開発実践ガイドブック)初版を公表"
+summary: "政府情報システムの開発で AI ツールを使うときの実践の指針。参考(Informative)文書で、統一基準群・DS-100・DS-310・DS-920 を上位規範とする。入力の可否、外部委託、利用の記録、品質保証、エージェントの権限の制限、設定例、プロンプト例、チェックリストを含む。"
+claims:
+  - id: c1
+    text: "DS-930 は参考(Informative)文書で、上位規範を前提とし、適用可否は各機関が判断する。"
+    quote: "本書は、デジタル社会推進標準ガイドライン群（デジタル庁）の体系に位置付けられる Informative（参考）文書として実践上の考え方及び参考例を示すものである。"
+    locator: "PDF 7 頁。1.1.2(印字 2 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c2
+    text: "そのまま適用するのではなく、各組織の規模・技術・業務に合わせて解釈して使う。"
+    quote: "本書に記載の内容をそのまま適用するのではなく、各組織の規模・技術スタック・業務特性を踏まえて解釈及び活用すること。"
+    locator: "PDF 11 頁。1.1.6(印字 6 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c3
+    text: "基本原則だけを言い切りの形で示し、それ以外は推奨または例とする。"
+    quote: "それ以外は本書の推奨又は例であり、「〜することが望ましい」等の形で示す。"
+    locator: "PDF 12 頁。1.1.6(印字 7 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c4
+    text: "AI が読める範囲の情報は、AI に入力し得る情報として扱う。"
+    quote: "AI が読める範囲にある情報は、AI に入力し得る情報として扱う。"
+    locator: "PDF 20 頁。1.3.2 ⑥(印字 15 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c5
+    text: "受託者が AI を使っても契約上の責任は軽減されず、そのことを調達仕様書・契約に明記する。"
+    quote: "AI の誤出力・サービスの停止・仕様の変更等を理由に責任を免れることはできない。"
+    locator: "PDF 22 頁。1.4.1 ①(印字 17 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c6
+    text: "確定させたテストケースは、実装を担う AI に変更させない。"
+    quote: "確定させたテストケースは、実装を担う AI に変更させない。"
+    locator: "PDF 35 頁。1.6.3 ①(印字 30 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c7
+    text: "実装を動かした結果を、テストの期待結果にしない。"
+    quote: "実装を動かした結果を期待結果とすることは、仕様の誤りを見逃すおそれがあるため行わない。"
+    locator: "PDF 36 頁。1.6.3 ①(印字 31 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c8
+    text: "作る手段と確かめる手段を分け、実装とは独立した検証の仕組みを設けることを基本とする。"
+    quote: "作る手段と確かめる手段を分け、実装とは独立した検証の仕組みを設けることが基本となる。"
+    locator: "PDF 36 頁。1.6.3 ②(印字 31 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c9
+    text: "生成 AI による評価だけを品質ゲートの通過条件にしないことが望ましい。"
+    quote: "AI による評価のみをもって品質ゲートの通過条件としないことが望ましい。"
+    locator: "PDF 36 頁。1.6.3 ②(印字 31 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c10
+    text: "テストで確かめられない事項は、担当者が内容を説明できることを確認の条件とする。"
+    quote: "担当者が内容を説明できることを確認の条件とする。"
+    locator: "PDF 37 頁。1.6.3 ③(印字 32 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c11
+    text: "影響の大きい操作の制限は、AI への指示や設定ファイルに頼らず、AI 自身が解除できない技術的な措置で行う。"
+    quote: "示・設定ファイルに頼らず、サンドボックス・ネットワーク制御・権限設定等、AI 自身が解除できない技術的な措置"
+    locator: "PDF 68 頁。2.3.1 ②(印字 63 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c12
+    text: "エージェントに本番 DB・シークレット・インフラ設定ファイルへの書き込み権限を与えない。"
+    quote: "本番 DB・シークレット・インフラ設定ファイルへの書き込み権限をエージェントに付与しない"
+    locator: "PDF 67 頁。2.3.1 ②(印字 62 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c13
+    text: "本番環境の認証情報・データを、開発環境とエージェントから参照できないようにする。"
+    quote: "本番環境の認証情報・データを、開発環境及びエージェントから参照できないようにする"
+    locator: "PDF 68 頁。2.3.1 ②(印字 63 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+  - id: c14
+    text: "フックは補助的な対策であり、主な対策は本番の認証情報を参照できないようにすることとする。"
+    quote: "フックは補助的な対策である。"
+    locator: "PDF 73 頁。2.3.2 ③(印字 68 頁)"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [489]
+    stance: context
+verification:
+  status: verified
+  method: [mech-fetch]
+  date: 2026-12-19
+  humanChecked: false
+  note: "デジタル庁のサイトから取得した PDF の抽出テキストと、引用文の一致を機械で確かめた(空白と改行を除いて照合)。evidenceKind の normative は文書が定めることの意で、DS-930 自体は参考文書であり、効果の証拠ではない。"
+  mech: null
+  agent: null
+volatility: fast
+reviewBy: 2027-06
