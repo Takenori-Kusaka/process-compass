@@ -60,7 +60,7 @@ E3(自律)へ進むほど、[Git 戦略](/process-compass/phase5-implementation/
 ```
 
 - **秘密情報(.env 等)は deny で読み取り自体を禁止**する。指示ファイルに「読むな」と書くだけでは統制にならない
-- **PowerShell の道具を使う端末では、Bash と同じ拒否を PowerShell にも書く**。`Bash(...)` の規則とフックの照合子 `Bash` は、PowerShell の道具に掛からない
+- **PowerShell の道具を使う端末では、Bash と同じ拒否を PowerShell にも書く**。`Bash(...)` の規則とフックの照合子 `Bash` は、PowerShell の道具に掛からない。使わない端末では、環境変数 `CLAUDE_CODE_USE_POWERSHELL_TOOL=0` で道具を切る形もある
 - フックで「保存のたびに検査」を強制すると、AIの生成物が規約違反のまま進むことを防げる(本サイトでは textlint を全編集にフックし、実際にAIの執筆ミスを何度もその場で止めている)
 
 ### 管理用の設定で下支えする(推奨)
