@@ -80,6 +80,7 @@ graph LR
 | [コンピューティング戦略](/process-compass/phase5-implementation/compute-strategy/) | CI リソースの確保と多段検査 | G-5 の運用コスト |
 | [コンテキスト基盤](/process-compass/phase5-implementation/context-base/) | 恒久層・案件層の配置、CODEOWNERS、書き戻し | 文脈品質の維持 |
 | [会社の決まりと AI の道具の当て方](/process-compass/phase5-implementation/company-rules-and-tools/) | 会社の決まりや AI の道具が合うかを見る手引き | 会議・担当の交代・導入の手順・AI の評価 |
+| [DS-930 との対応表(参考)](/process-compass/phase5-implementation/ds-930-map/) | デジタル庁の指針の項目ごとに、本標準の所を引く表 | 政府の案件・指針との突き合わせ |
 
 ## 設定作業の順序
 
