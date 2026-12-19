@@ -40,6 +40,15 @@ claims:
     rqs: []
     issues: [490]
     stance: supports
+  - id: c4
+    text: "外部設計書も、点検期間内に異議が無ければ承認したものとみなす。"
+    quote: "外部設計書の点検期間内に甲が書面で具体的な理由を明示して異議を述べない場合には、甲は外部設計書の点検期間の満了をもって、外部設計書を承認したものとみなされる。"
+    locator: "(外部設計書の承認及び確定)2項"
+    quant: null
+    evidenceKind: normative
+    rqs: []
+    issues: [490]
+    stance: supports
   - id: c2
     text: "契約の内容の変更は、書面の変更契約だけで行う。"
     quote: "書面により変更契約を締結することよってのみこれを行うことができる。"
