@@ -102,7 +102,7 @@ graph TD
 | リリース | データ移行の失敗による不整合 | モノ・カネ | 技術判断者 | [G-7 出荷判定](/process-compass/phase4-process-design/gate-criteria/)の復旧手順の確認 |
 | 継続運用 | 計算資源の設定の誤りによる費用の超過 | カネ | AI 運用担当者 | [計算資源の戦略](/process-compass/phase5-implementation/compute-strategy/) |
 | 継続運用 | 監視の不足による検知の遅れ | モノ・時間 | 技術判断者 | [運用作業カタログ](/process-compass/phase6-operation/operations-catalog/)の日次作業 |
-| 継続運用 | 脆弱性の修正を適用しないまま放置する | モノ・カネ | 技術判断者 | 起きた後の備えは[開発避難訓練](/process-compass/phase6-operation/incident-drill/)の類型B。出荷の後に定期に確かめる作業は、受け止めなし(運用作業カタログに項目が無い) |
+| 継続運用 | 脆弱性の修正を適用しないまま放置する | モノ・カネ | 技術判断者 | 起きた後の備えは[開発避難訓練](/process-compass/phase6-operation/incident-drill/)の類型B。出荷の後に公表された脆弱性は、だれが何をきっかけに確かめるかを出荷のときに決め([第4章 G-7 基準4](/process-compass/phase4-process-design/gate-criteria/))、[運用作業カタログ](/process-compass/phase6-operation/operations-catalog/)の作業で確かめる。「確かめない」と決めた案件では、引き継ぎ文書の表示だけが残る |
 
 ### 経営・意思決定
 
@@ -177,7 +177,7 @@ graph TD
 
 | 利用シーン | 具体例 | 影響先 | リスクオーナー | 本標準の受け止め |
 | --- | --- | --- | --- | --- |
-| 社内利用 | 指示に機密・顧客の情報を入力し外部へ出す | カネ・モノ | AI 運用担当者 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/)の境界設定 |
+| 社内利用 | 指示に機密・顧客の情報を入力し外部へ出す | カネ・モノ | AI 運用担当者 | 入力してよい情報を使い始める前に決める([第3章 3.12.8](/process-compass/phase4-process-design/roles-responsibilities/) 要求事項6)、[AI 実行環境](/process-compass/phase5-implementation/ai-environment/)の境界設定 |
 | 社内利用 | 生成コードの誤りと脆弱性に気づかず本番へ反映する | モノ・時間 | 開発者(検証者) | [第5章 5.8.1 未検証の入力として扱う](/process-compass/phase4-process-design/human-ai-boundary/)、独立レビュー |
 | 社内利用 | 誤った情報を事実として判断に使う | カネ・時間 | 価値責任者 | [レビューパッケージ](/process-compass/phase5-implementation/review-package/)(結論でなく手がかりを渡す) |
 | 社内利用 | エージェントの自律的な操作による事故 | モノ・カネ | AI 運用担当者 | [自律レベルの規定](/process-compass/phase4-process-design/human-ai-boundary/)、[実行の追跡](/process-compass/phase5-implementation/agent-trace-control/) |
