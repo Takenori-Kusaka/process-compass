@@ -26,6 +26,8 @@ graph LR
 
 GitHub Actions での骨格例:
 
+CI の部品(`uses:`)は、版の札ではなくコミットの識別子で固定することを推奨します。札は後から別の中身へ付け替えられ、判定を動かす部品が気付かないうちに変わりうるためです。行末に版を注記し、更新は依存の更新の提案(Dependabot など)で受けます。例の識別子は 2026-12-19 時点の値です。
+
 ```yaml
 name: gate-g5
 on: [pull_request]
@@ -33,14 +35,14 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - run: npm ci && npm test -- --coverage
       - name: カバレッジ判定(企画時に記録した範囲。既定は変更で加えた・変えたコード。80%は目安・組織で調整)
         run: npx coverage-check --threshold 80 --base origin/main  # 測る範囲は構成(ci.coverageScope)が持つ
   static-analysis:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: 静的解析・脆弱性(Critical/High は 0 件で失敗させる)
         run: |
           npx eslint . --max-warnings 0
@@ -48,19 +50,19 @@ jobs:
   spec-lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: 機能仕様の曖昧語検査(禁止語リスト)
         run: npx textlint "specs/**/*.md"
   context-format:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: 文脈ファイルの形式検査(G-5 基準6。リポジトリ内の参照切れ)
         run: node scripts/check-context-refs.mjs
   ip-clearance:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: 依存関係のライセンス検査(合否条件・G-5 基準5)
         run: |
           npx license-checker --production --summary
@@ -70,14 +72,14 @@ jobs:
       - name: 類似の検知(記録のみ・合否条件にしない)
         continue-on-error: true
         run: node scripts/similarity-scan.mjs --out evidence/ip/similarity.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: ip-clearance-${{ github.event.pull_request.number }}
           path: evidence/ip/
   secret-scan:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
       - name: 秘匿情報の混入検査(G-5 基準7・検出で失敗させる)
@@ -85,7 +87,7 @@ jobs:
   dependency-diff:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: 依存の追加・更新を PR へ機械出力(G-5 基準8)
         run: node scripts/dependency-diff.mjs --base origin/main --comment
   gate-g5:
@@ -224,7 +226,7 @@ jobs:
   d0-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: D-0 の存在・承認・有効期限を検査
         run: node scripts/governance/check-d0.mjs
 ```
@@ -313,10 +315,10 @@ jobs:
   aggregate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: エビデンス集約(前タグからの差分に対して)
         run: node scripts/aggregate-evidence.mjs --from "$(git describe --tags --abbrev=0 HEAD^)" --to "$GITHUB_REF_NAME"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: ship-evidence-${{ github.ref_name }}
           path: evidence/

@@ -87,7 +87,7 @@ sidebar:
 | --- | --- | --- | --- |
 | 生成されたコードの挙動を説明できない | 取り込まない。説明できるまで差し戻す | 開発者(検証者) | [第5章 5.8.1 未検証の入力として扱う](/process-compass/phase4-process-design/human-ai-boundary/) |
 | 機密の情報を指示に入力してしまった | 事象として即時に報告する。入力の取り消しを待たない | AI 運用担当者 | [AI 実行環境](/process-compass/phase5-implementation/ai-environment/) |
-| エージェントが想定外の操作をした | 実行の記録から範囲を確定する。権限を先に絞る | AI 運用担当者 | [エージェント実行の追跡](/process-compass/phase5-implementation/agent-trace-control/) |
+| エージェントが想定外の操作をした | 権限を先に絞る。次に範囲を確定する。実行の記録があれば使い、無ければ変更の差分と拒否の記録から確定する | AI 運用担当者 | [エージェント実行の追跡](/process-compass/phase5-implementation/agent-trace-control/) |
 | AI の要約を信じて判断してしまった | 判断の前提を記録し、一次資料と突き合わせる | 価値責任者 | [レビューパッケージ](/process-compass/phase5-implementation/review-package/) |
 | AI が同じ誤りを繰り返す | 個別に直さず、恒久層のコンテキストへ書き戻す | 文脈オーナー | [コンテキスト基盤](/process-compass/phase5-implementation/context-base/) |
 | 生成物の権利関係が不安 | 証跡を残す。**証跡は保証ではない**ことを前提に判断する | 事業決裁者 | [知財潔白性の検査](/process-compass/phase4-process-design/gate-criteria/) |
