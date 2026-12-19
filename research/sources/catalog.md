@@ -2,7 +2,7 @@
 
 > 自動生成(`node scripts/research-ledger.mjs index`)。手で編集しない。注記は notes マーカーの内側にだけ書く。
 
-件数: 892(included 889、excluded 3)。生成日 2026-12-19。
+件数: 893(included 890、excluded 3)。生成日 2026-12-19。
 
 読み方: ID で `research/sources/SRC-NNNN.yaml` を開くと主張(claims)と検証結果がある。テーマ・Issue から引くときは調査スナップショットの `by-issue.md` / `questions.md` を先に見る。
 
@@ -900,4 +900,5 @@
 | SRC-1052 | 2026-12-17 | public-agency | jp/ja | verified | TH01 TH12 | 政府情報システムの開発で AI ツールを使うときの実践の指針。参考(Informative)文書で、統一基準群・DS-100・DS-310・DS-920 を上位 | [DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ―](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) |
 | SRC-1053 | 2026-05-19 | corp-techblog | jp/ja | partial | TH12 | 秘密保持契約で預かった情報を生成 AI へ入れてよいかの解説。学習に使われるサービスへは控え、使われないサービスでも、業務委託先への開示を認める条項が無ければ、 | [NDAに基づき開示された秘密情報の生成AIへの入力](https://partners.logit.jp/news/2026-05-19-nda-generative-ai) |
 | SRC-1054 | 2026-04-10 | corp-techblog | jp/ja | partial | TH12 | 生成 AI への秘密情報の入力は、原則として開示に当たるとの前提が穏当とする。委託先への開示を認める条項があり提供者が同程度の守秘義務を負えば例外に当たりうる。 | [生成AIと秘密情報の入力](https://storialaw.jp?p=13047) |
+| SRC-1055 | 2025-02-18 | public-agency | jp/ja | partial | TH12 | AI サービスの契約で確かめる点の一覧。秘密保持義務を負う情報の入力は、契約の内容によっては契約違反になるおそれがあるとする。入力が学習に使われない場合でも、入 | [AIの利用・開発に関する契約チェックリスト](https://www.meti.go.jp/policy/mono_info_service/connected_industries/sharing_and_utilization/20250218003-a.pdf) |
 

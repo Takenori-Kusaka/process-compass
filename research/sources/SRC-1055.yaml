@@ -1,0 +1,61 @@
+schemaVersion: 0
+id: SRC-1055
+status: included
+excludeReason: null
+title: "AIの利用・開発に関する契約チェックリスト"
+url: https://www.meti.go.jp/policy/mono_info_service/connected_industries/sharing_and_utilization/20250218003-a.pdf
+canonicalUrl: https://www.meti.go.jp/policy/mono_info_service/connected_industries/sharing_and_utilization/20250218003-a.pdf
+ids:
+  arxiv: null
+  doi: null
+publisher: "経済産業省"
+authors: []
+orgType: government
+region: jp
+lang: ja
+sourceType: public-agency
+published: 2025-02-18
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-19
+access: open
+readLevel: section
+foundBy:
+  cluster: TH12
+  query: "#489 束 E3 入力してよい情報の既定の案(秘密保持義務と AI への入力)"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH12]
+events: []
+summary: "AI サービスの契約で確かめる点の一覧。秘密保持義務を負う情報の入力は、契約の内容によっては契約違反になるおそれがあるとする。入力が学習に使われない場合でも、入れる情報は慎重に判断するとする。"
+claims:
+  - id: c1
+    text: "秘密保持契約に例外の定めが無い場合、入力の提供が契約違反になりうるとする。"
+    quote: "秘密保持契約等においてこのような例外規定が存在しない場合には、インプットの提供が契約違反を構成し得る点に留意が必要である。"
+    locator: "4.2.1 注10"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [489, 490]
+    stance: supports
+  - id: c2
+    text: "学習に使われると除去が難しいため、不必要な情報を入力に含めないことを基本とする。"
+    quote: "不必要な情報を可能な限りインプットに含めないことが基本的な対応方針であり"
+    locator: "4.2.1"
+    quant: null
+    evidenceKind: expert-opinion
+    rqs: []
+    issues: [489, 490]
+    stance: supports
+verification:
+  status: partial
+  method: []
+  date: 2026-12-19
+  humanChecked: false
+  note: "直接の取得は拒まれた(403)。検索の道具が抜き出した本文のうち、4.2.1・4.2.3・注10 を読み、引用文はそこから写した(行の折り返しの空白を除いた)。ほかの節は読んでいない。"
+  mech: null
+  agent: null
+volatility: medium
+reviewBy: null

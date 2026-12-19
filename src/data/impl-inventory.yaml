@@ -2141,7 +2141,7 @@ sections:
       - IMPL-0989
     location:
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日)
-    note: 基準4 の完備を出荷判定者が判定することは IMPL-0043(基準の表の所在)、機械の未記入の検出は IMPL-0989。記入が在ることは完備を意味しない旨と限界の箇条書きは、IMPL-0989 の note が追う(#355 束1)
+    note: 基準4 の完備を出荷判定者が判定することは IMPL-0043(基準の表の所在)、機械の未記入の検出は IMPL-0989。出荷の後に公表された脆弱性の確かめ方も、同じ2つが追う(部品の一覧を求めないことは課さない明記)。記入が在ることは完備を意味しない旨と限界の箇条書きは、IMPL-0989 の note が追う(#355 束1)
     issue: 355
   - key: phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > 壊してはならない品質条件の突合
     status: marked
@@ -4543,6 +4543,8 @@ sections:
     ids:
       - IMPL-0716
       - IMPL-0717
+      - IMPL-1132
+      - IMPL-1133
     rows:
       要求事項1:
         status: none
@@ -4572,6 +4574,11 @@ sections:
         reason: 統制の変更を猶予期間を置いて通知する規定は、3.12.9 の IMPL-0718 の note(猶予期間・昇格の予定日の通知)で引ける
         location:
           - phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制の更新の反映
+      要求事項6:
+        status: marked
+        ids:
+          - IMPL-1132
+          - IMPL-1133
     issue: 324
   - key: phase4-process-design/roles-responsibilities#3.12 AI運用担当者と全社統制の接続 > 3.12.9 統制の更新の反映
     status: marked
@@ -5404,6 +5411,7 @@ sections:
       - IMPL-0345
       - IMPL-1015
       - IMPL-1016
+      - IMPL-1134
     location:
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-7 出荷判定(QA・3営業日) > 保証の主張の成立判定
     note: 省略した構成の出荷が保証の主張の成立条件3・4 を満たさないことと、独立した人の確認を経ていない変更の件数の出力は G-7 の IMPL-0113 が追う

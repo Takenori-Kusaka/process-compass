@@ -560,6 +560,8 @@ forms:
         template: 監視
       - standard: '## 復旧手順'
         template: 切り戻し
+      - standard: 出荷の後に公表された脆弱性を確かめる者と、確かめるきっかけ
+        template: 出荷の後に公表された脆弱性を確かめる者と、確かめるきっかけ
       - standard: '## 障害時の連絡先・体制'
         template: 障害時の連絡先
       - standard: エスカレーション順序

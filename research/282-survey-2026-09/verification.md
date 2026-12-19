@@ -17,7 +17,7 @@
 ## 集計
 
 <!-- ledger:verification:start -->
-集計(生成日 2026-12-19): verified 677 / partial 181 / unverified 22 / needs-agent 6 / unreachable 3
+集計(生成日 2026-12-19): verified 677 / partial 182 / unverified 22 / needs-agent 6 / unreachable 3
 
 ### 要確認(verified 以外)
 
@@ -235,6 +235,7 @@
 | SRC-1051 | unreachable |  | 2026-12-09 に #478 の外部調査の担当が読んだ。引用文は取得した本文または抜粋からの転記。抜粋のみで本文は未読。 | [Google Cloud blog: SRE principles in practice for business continuity(DiRT の説明の抜粋のみ)](https://cloud.google.com/blog/products/management-tools/sre-principles-in-practice-for-business-continuity) |
 | SRC-1053 | partial |  | 2026-12-19 に取得した本文の全体を読み、引用文はそこから写した。 | [NDAに基づき開示された秘密情報の生成AIへの入力](https://partners.logit.jp/news/2026-05-19-nda-generative-ai) |
 | SRC-1054 | partial |  | 2026-12-19 に取得した本文の全体を読み、引用文はそこから写した。日付は同じサイトの一覧の表示による。 | [生成AIと秘密情報の入力](https://storialaw.jp?p=13047) |
+| SRC-1055 | partial |  | 直接の取得は拒まれた(403)。検索の道具が抜き出した本文のうち、4.2.1・4.2.3・注10 を読み、引用文はそこから写した(行の折り返しの空白を除いた)。ほかの節は読んでいない。 | [AIの利用・開発に関する契約チェックリスト](https://www.meti.go.jp/policy/mono_info_service/connected_industries/sharing_and_utilization/20250218003-a.pdf) |
 
 ### 除外した出典(却下は成果)
 
