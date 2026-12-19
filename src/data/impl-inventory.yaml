@@ -3044,6 +3044,7 @@ sections:
       - IMPL-0209
       - IMPL-0333
       - IMPL-0464
+      - IMPL-1130
     rows:
       要求事項1:
         status: marked
@@ -3090,6 +3091,10 @@ sections:
         status: marked
         ids:
           - IMPL-0205
+      要求事項11:
+        status: marked
+        ids:
+          - IMPL-1130
     issue: 316
     note: 附属書E E.6 とフェーズ5 のエージェントの操作の統制(手引き)から本文へ上げた節(#316 / ADR-0086 R-4)
   - key: phase4-process-design/human-ai-boundary#5.8 AI が生成した成果物の統制 > 5.8.7 推定による注意の喚起
@@ -3537,6 +3542,7 @@ sections:
       - IMPL-1004
       - IMPL-1030
       - IMPL-1005
+      - IMPL-1131
     note: 一覧は各条項の記録と表示の規定の所在を示す。主張を妨げることは 1.10.2 の IMPL-0308 で追う。記録から決まる離脱(保持者・層1 の記名者・禁止の組の同じ専用アカウント)を名が数える点は IMPL-0521(delivered。ADR-0147)。認証情報の残りは IMPL-1004(undelivered。#446)、解けない記録と氏名の表記の確認は IMPL-1005(delivered。出荷判定者が確かめる)
     issue: 352
   - key: phase4-process-design/overview#1.10 適用の開始と適合の主張 > 1.10.3 本標準の版
