@@ -63,7 +63,7 @@
 
 - 1 回目(本体 392cafba、見本 4b5d963): WSL・Node 26 の 4 つの写しで `npm run check` の 30 段を流し、29 段が通過した。落ちた 1 段は `test:template-suite` の `test-env-check.mjs` で、段 A で足した案内文の記号が文字列を途中で閉じていた不具合(実装の担当が Windows で該当の場面を省いていて見逃した)。見本 73aafc6 で直した
 - 2 回目(本体 3472aa27、見本 73aafc6): 30 段すべて通過。`test:template-suite` と `test:regress` は TZ=UTC でも通過(`raw/regress-out-2.txt`)
-- CI と `impl:issues` は push の後に確かめる(下に追記)
+- push: template `d780625..73aafc6`、本体 `4151b08a..bb1fe650`。CI: 本体 bb1fe650 の CI・impl-plan-issues、template 73aafc6 の gate-g5-push はいずれも緑。`impl:issues` 0 件
 
 ## 消費(token-usage.cjs。担当 17。本スレッドを除く)
 
