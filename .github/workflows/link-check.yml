@@ -26,7 +26,8 @@ jobs:
       # 検査の対象: 公開ページ(src/content/docs/)と README.md だけ。research/ の調査メモは対象にしない。
       #   調査メモの外部リンクは取得時の記録で、切れても書き換えない。直さないものを週ごとに起票させると、
       #   棚卸しの作業だけが生まれ、公開ページの切れの知らせが埋もれる(Issue #493 の裁定。
-      #   research/493-deliberation/00-intake.md)。出典の消失は、出典台帳の取得日の記録と、根拠水準の見直しで扱う
+      #   research/493-deliberation/00-intake.md)。調査メモの出典の消失は、週次では検出しないと決めた。
+      #   要るときは出典台帳の検証(node scripts/research-ledger.mjs verify)を手動で流す
       #
       # --base-url: 公開ページは公開サイトの内部リンク(/process-compass/...)を含む。
       #   これは外部リンク検査の対象外(内部リンクは npm run check のビルド時検証が担う)。
