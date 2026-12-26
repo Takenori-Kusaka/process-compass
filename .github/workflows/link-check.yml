@@ -21,9 +21,14 @@ jobs:
       # 403 は bot 判定(scrum.org・medium・官公庁 PDF 等)の誤検知が大半、
       # 301/302/307/308 はリダイレクトで到達可能なため許容する(本当の消失は 404 で検出できる)。
       # 405 は HEAD/GET を拒否する構成(dash.harvard.edu 等)で、資源自体は存在する。
-      # 消失済みの出典 URL は .lycheeignore で個別に除外する
+      # 公開ページで誤検出が続く URL は .lycheeignore で個別に除外する
       #
-      # --base-url: research/ 配下は公開サイトの内部リンク(/process-compass/...)を含む。
+      # 検査の対象: 公開ページ(src/content/docs/)と README.md だけ。research/ の調査メモは対象にしない。
+      #   調査メモの外部リンクは取得時の記録で、切れても書き換えない。直さないものを週ごとに起票させると、
+      #   棚卸しの作業だけが生まれ、公開ページの切れの知らせが埋もれる(Issue #493 の裁定。
+      #   research/493-deliberation/00-intake.md)。出典の消失は、出典台帳の取得日の記録と、根拠水準の見直しで扱う
+      #
+      # --base-url: 公開ページは公開サイトの内部リンク(/process-compass/...)を含む。
       #   これは外部リンク検査の対象外(内部リンクは npm run check のビルド時検証が担う)。
       #   base を公開サイトのホストへ固定し、直下の --exclude で一括除外する
       # --user-agent: 既定の UA を bot と判定して切断するサイト(techtarget・tricentis 等)への対策
@@ -46,7 +51,7 @@ jobs:
             --header 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
             --exclude-path node_modules
             --exclude 'https://takenori-kusaka\.github\.io/.*'
-            'src/content/docs/**/*.md' 'src/content/docs/**/*.mdx' 'README.md' 'research/**/*.md'
+            'src/content/docs/**/*.md' 'src/content/docs/**/*.mdx' 'README.md'
           fail: false
       # 起票の条件を「4xx で拒否された URL があること」に絞る。
       # 接続失敗・タイムアウト・HTTP/2 のプロトコルエラーは、実行環境から到達できないだけで
