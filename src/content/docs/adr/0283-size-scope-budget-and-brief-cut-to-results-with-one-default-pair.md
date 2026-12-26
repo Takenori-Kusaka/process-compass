@@ -43,6 +43,8 @@ sidebar:
 
 [ADR-0217](/process-compass/adr/0217-b20-exception-use-display-and-record-checks/) のうち、引いた欄(予算の区分、続ける回数)を読む記録の検査は、対象を失います。
 
+補われた(→ [ADR-0304](/process-compass/adr/0304-performer-merge-verbatim-answer-copy-and-no-size-threshold/) の決定4)。規模の基準値を置かないことを、置き換えに含めました。
+
 ## コンテキスト
 
 - [#474](https://github.com/Takenori-Kusaka/process-compass/issues/474) は、標準が会社の仕事まで決めていないかを問うた。束 D13 の洗い出しで、8 か所が見つかり、前半の 6 か所は [ADR-0282](/process-compass/adr/0282-company-rules-left-to-each-company-with-guide-and-six-provisions-cut/) で引いた。本 ADR は、残りの 4 か所を扱う

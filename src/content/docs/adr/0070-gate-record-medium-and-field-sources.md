@@ -27,6 +27,8 @@ sidebar:
 
 一部置き換え(→ [ADR-0281](/process-compass/adr/0281-means-removed-results-kept-and-21-provisions-dropped/) の決定1・決定2): 決定10 のうち、承認までの時間と差分量の比を抽出の条件に加える部分を引きました。決定2・決定5 の「機械が出す欄」「機械が取り出し」と、決定10 の 8 文字は、決定1 で補いました(2026-12-02)。
 
+補われた(→ [ADR-0304](/process-compass/adr/0304-performer-merge-verbatim-answer-copy-and-no-size-threshold/) の決定2)。判定者本人の回答の逐語の写しは AI 転記に数えないと、禁じる範囲を明らかにしました。原則は変えていません。
+
 ## コンテキスト
 
 [#321](https://github.com/Takenori-Kusaka/process-compass/issues/321) は、ゲート判定記録の成立手続を問いました。起票者の訴えは「帳票の手間で統制するのではなく、強制層でマージを止めるべき。帳票の記入を AI に任せられないのは非効率」でした。指摘をそのまま条項にせず、調査・会議体・突合の順で扱いました。記録は `research/phase4-standard/` にあります。
