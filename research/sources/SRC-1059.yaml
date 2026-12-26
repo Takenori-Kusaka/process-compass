@@ -1,0 +1,52 @@
+schemaVersion: 0
+id: SRC-1059
+status: included
+excludeReason: null
+title: "pull_request_target blocked by default December 2"
+url: https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/
+canonicalUrl: https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/
+ids:
+  arxiv: null
+  doi: null
+publisher: "GitHub"
+authors: []
+orgType: vendor
+region: global
+lang: en
+sourceType: vendor-official
+published: 2026-11-02
+publishedBasis: page
+version: null
+updated: null
+accessed: 2026-12-26
+access: open
+readLevel: section
+foundBy:
+  cluster: TH10
+  query: "#499 pull_request_target の既定の遮断"
+derivedFrom: []
+derivedFromUrl: []
+selfReported: false
+themes: [TH10]
+events: []
+summary: "2026-12-02 から、公開リポジトリの pull_request_target を GitHub Actions が既定で遮断する。私用・内部のリポジトリは対象外。Actions のイベントのポリシーで明示して許せば動く。"
+claims:
+  - id: c1
+    text: "2026-12-02 から、すべての公開リポジトリで pull_request_target の事象を既定で遮断する。"
+    quote: "Starting December 2, 2026, GitHub Actions will block pull_request_target events by default in all public repositories"
+    locator: "本文の冒頭"
+    quant: null
+    evidenceKind: vendor-guidance
+    rqs: []
+    issues: [499]
+    stance: supports
+verification:
+  status: partial
+  method: []
+  date: 2026-12-26
+  humanChecked: false
+  note: "頁の本文を取得し、引用文はそこから写した。run の結論(startup_failure)と PR のチェックへの表示は頁に書かれておらず、採用者の観測(#499)に依る。"
+  mech: null
+  agent: null
+volatility: fast
+reviewBy: 2027-06
