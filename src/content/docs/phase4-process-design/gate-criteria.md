@@ -858,7 +858,7 @@ flowchart LR
   D -- いいえ --> F["未実施(構成のアダプタの外)<br/>G-5 は基準1 未充足で失敗"]
 ```
 
-除外の一覧は、製品でないパスを突き合わせから外すためだけに置きます。除外したパスは、基準3 の製品のコードにも数えません。
+除外の一覧は、製品でないパスを示すためだけに置きます。除外したパスは突き合わせから外し、基準3 の製品のコードにも数えません。
 
 - 区分は「製品でない」だけ。製品のスタックを除外する区分を置かない
 - 単位はパス(ファイルかディレクトリ)。スタックの単位では除外しない
@@ -873,7 +873,7 @@ flowchart LR
 
 <!-- impl IMPL-0476 target=stack-coverage state=delivered check=machine test=template/scripts/gate/test-stack-coverage.mjs note="G-5 基準1・2・3・5 の対象を製品のすべてのスタックとし、宣言していないスタックの製品のコードがある変更を通さないこと。準拠テンプレートの契約検査(verify-gate-contract.mjs が stack-coverage.mjs を呼ぶ。PR ごと・既定ブランチへの push ごと)が、追跡しているファイルのうち製品のコードの候補(強制層・文書・依存の置き場を除く)のスタックを、目印のファイルと拡張子の集計で検出し、宣言(言語のアダプタのスタック × projectDir、または adapters/none.json の stacks のスタック × 作業の場所)と除外の一覧に入らなければ失敗させる。表示はゲートの単位で「G-5 基準1 未充足」、検査の単位で「未実施(構成のアダプタの外)」。宣言は人が書き、検出で埋めない。旧い構成(アダプタ1つ)は値を変えずに宣言として読み、猶予を置かない。知る言語は node・python・go・rust・java・ruby・php・dotnet・swift の9つで、それ以外の言語(シェル・C/C++ など)は検出しない。Jupyter のノートブック(.ipynb)と、文書の置き場の外の拡張子の無いスクリプト(shebang)も検出しない(EV-0240)。依存・生成物の置き場の名のディレクトリ(dist・build・target・vendor・coverage など)は、どの階層にあっても数えない(src/build/ のような製品の下の同名のディレクトリも数えない)。手書きの要素(none の stacks)で宣言したスタックは、coverage-check.mjs が要素ごとの集計ファイル(coverageSummary)を読み、要素ごとに基準値と比べる。集計ファイルの無い要素は基準3 の未実施として失敗させる(突合 X3-1)。手書きのコマンドが宣言したスタックを実際に走らせるかは確かめない。手書きの要素の lint・audit・licenses の空のコマンドは、ほかのアダプタと同じく未実施を記録して通す(IMPL-0992 の範囲)。test-init-g5.mjs も初期化した構成で確かめる(#363)" -->
 
-<!-- impl IMPL-0477 target=stack-coverage state=delivered check=machine test=template/scripts/gate/test-stack-coverage.mjs note="除外の一覧(.github/stack-exclusions.json)の各行に、パス(ファイルかディレクトリ。ワイルドカード・直下の全体・直下の外を受けない)・区分 non-product(製品でない。これだけの閉じた区分)・理由・人の記名を要すること。記名は nameProblems で確かめ、AI を示す語の名義、担い手の識別(performer)と同じ文字列、名簿(people[])にない名前を受け付けない。名簿が未記入の間は受け付けない(除外は緩める向きの決定。突合 X3-2)。宣言した作業の場所を覆う除外を受けない(製品のスタックは除外できない)。受けなかった行は突き合わせに使わない。除外は秘匿情報の検査(secretScan。基準7)に効かない(adapter.mjs の secretScan は一覧を読まず直下から全体を検査する)。除外したパスの件数と、当たらない除外を契約検査の注記に出す。除外したパスの下を製品のコードが参照していないかは確かめない(#363)。カバレッジ(基準3。coverage-check.mjs)も同じ受け付けた行だけを使って製品のコードから外し(宣言した作業の場所の中は外さない)、一覧に不備があれば何も外さない" -->
+<!-- impl IMPL-0477 target=stack-coverage state=delivered check=machine test=template/scripts/gate/test-stack-coverage.mjs note="除外の一覧(.github/stack-exclusions.json)の各行に、パス(ファイルかディレクトリ。ワイルドカード・直下の全体・直下の外を受けない)・区分 non-product(製品でない。これだけの閉じた区分)・理由・人の記名を要すること。記名は nameProblems で確かめ、AI を示す語の名義、担い手の識別(performer)と同じ文字列、名簿(people[])にない名前を受け付けない。名簿が未記入の間は受け付けない(除外は緩める向きの決定。突合 X3-2)。宣言した作業の場所を覆う除外を受けない(製品のスタックは除外できない)。受けなかった行は突き合わせに使わない。除外は秘匿情報の検査(secretScan。基準7)に効かない(adapter.mjs の secretScan は一覧を読まず直下から全体を検査する)。除外したパスの件数と、当たらない除外を契約検査の注記に出す。除外したパスの下を製品のコードが参照していないかは確かめない(#363)。カバレッジ(基準3。coverage-check.mjs)も同じ受け付けた行だけを使って製品のコードから外し(宣言したスタックのファイルは、作業の場所の中なら外さない。スタックを判別できないファイル(.vue・.sh など)は、作業の場所の中でも除外の下なら外す)、一覧に不備があれば何も外さない。カバレッジの側の試験は test-coverage-scope.mjs(test= には含めない)" -->
 
 <!-- impl IMPL-0478 target=pr-checks state=delivered check=machine test=template/scripts/gate/test-check-pr.mjs note="除外の一覧(.github/stack-exclusions.json)を、製品のコードと同じ PR で変えると G-5(pr-rules)を失敗させる。check-pr.mjs の閾値・除外設定のファイル(THRESHOLD_FILES)に入れ、基底の構成が設定済みなら、基底に無い一覧を新しく置く変更も初回の設定として外さない。統制の設定の変更の承認の範囲(controlTouchedOf・controlTouchedBetween)に入り、AI維持管理者が本人のアカウントで出す承認のレビュー(IMPL-0455 ほか。gate-g5-base)と統制の設定の陰性の確認を要する(#363)" -->
 
