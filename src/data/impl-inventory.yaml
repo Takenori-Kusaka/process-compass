@@ -1561,6 +1561,8 @@ sections:
     status: marked
     ids:
       - IMPL-0125
+      - IMPL-1140
+      - IMPL-1141
     location:
       - phase4-process-design/gate-criteria#各ゲートの判定チェックリスト > G-6 独立レビュー(独立レビュア・応答1営業日 / 判定2営業日) > 承認レビューを判定記録とする条件
     note: "受け皿の限定(レビューの本文と様式の2つ、PR 本文と Issue のコメントを受け皿にしない)は、G-6 の承認レビューの条件(IMPL-0126・IMPL-0127)の節で追う。#321 との統合で、統合の作業者(AI)が #321 のマークから暫定に区分した。人の棚卸しで確かめ直す"
@@ -3987,6 +3989,8 @@ sections:
       - IMPL-0422
       - IMPL-0428
       - IMPL-0429
+      - IMPL-1138
+      - IMPL-1139
     rows:
       要求事項1:
         status: marked
@@ -4008,6 +4012,8 @@ sections:
         ids:
           - IMPL-0418
           - IMPL-0419
+          - IMPL-1138
+          - IMPL-1139
       要求事項5:
         status: marked
         ids:

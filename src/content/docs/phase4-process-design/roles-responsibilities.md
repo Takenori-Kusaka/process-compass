@@ -722,14 +722,33 @@ D-0 の版が変わるたびに、参照先が今の版と一致しているこ�
 | 1 | 担い手ごとに、名義を構成で申告する。値は「専用」「共有」のいずれかとする。申告の無い担い手は「未申告」とし、その席の責任者と名義を共有するものとして扱う |
 | 2 | 「共有」は、担い手の実行環境から使える認証情報で、名簿の人のアカウントとして、変更の承認・レビュー・記録用ブランチへの push のいずれかを作れる構成とする。誰のアカウントかを、人の名簿の識別子で書く。実行環境の設定で拒否していても、「共有」として申告する |
 | 3 | 「専用」は、2 に当たらない構成とする。担い手が操作に使うアカウントがある場合は、ホスティングが与える変わらない識別子とログイン名で書く。担い手のアカウントを、人の名簿に書いてはならない |
-| 4 | 「共有」と「未申告」の担い手には、その認証情報による次の操作を、実行時に拒否する設定を置く。変更の承認とレビュー(状態を問わない)、変更のマージ、記録用ブランチへの push、ブランチ保護の変更、認証情報そのものの読み出し。**この設定を、名義の分離として扱ってはならない**。担い手が書いたプログラムから認証情報を使う経路を、設定は塞がないためである |
+| 4 | 「共有」と「未申告」の担い手には、その認証情報による次の操作を、実行時に拒否する設定を置く。変更の承認とレビュー(状態を問わない)、記録用ブランチへの push、ブランチ保護の変更、認証情報そのものの読み出し。変更のマージも、人が構成で許した場合を除き、同じく拒否する(許す場合の条件は表の後)。**この設定を、名義の分離として扱ってはならない**。担い手が書いたプログラムから認証情報を使う経路を、設定は塞がないためである |
 | 5 | 申告は、確かめられる範囲で、担い手の実行環境が実際に使うアカウント(ホスティングが認証するもの)を名簿の人のアカウントと照合して確かめる。申告した者の自己確認で代えない。確かめた日時と結果を残す。照合で名簿の人に当たった担い手を、「専用」として扱ってはならない |
 | 6 | 「共有」と「未申告」の構成で崩れる統制の扱いは、[第4章 G-6](/process-compass/phase4-process-design/gate-criteria/)と「判定記録を基底ブランチへ入れる操作」による。この構成は、列挙に無い離脱として記録する([第1章 1.10.2](/process-compass/phase4-process-design/overview/)) |
 
-**本標準は、専用の名義を課しません**。課さないと決めた理由は3つです。人の認証情報を担い手と共有することを禁じる明文の規範が、調べた範囲に無いこと(2026-11 時点)。禁じても機械で確かめる手段が申告と実行環境での照合に限られ、禁止が申告の義務に縮むこと。崩れる統制を統制ごとに特定でき、数え方と開示で扱えることです。崩れるのは承認・記名を出す側の共有です。作成の側の共有では、作成者の承認をブランチ保護が止め、作成を指示した者の既定値も作成者を含むため、統制は安全側に倒れます。
+「共有」と「未申告」の担い手がマージを行ってよいかは、案件の構成で人が決めて記録します。決めていない構成では、要求事項4 の拒否の設定を置きます。行わせると決めた構成でも、「共有」と「未申告」の担い手は、次のマージを行ってはなりません。
 
-<!-- impl IMPL-0418 target=guard-bash-hook state=delivered check=machine test=template/scripts/gate/test-guard-bash.mjs note="要求事項4 の実行時の拒否(抑止の層)。PreToolUse(Bash)のフック .claude/hooks/guard-bash.mjs が、gh pr review・gh pr merge、書き込みの形の gh api(-X・--method が GET 以外、-f・-F・--input による POST、GraphQL の mutation とファイルから渡す問い合わせ)、記録用ブランチ records への git push、認証情報の読み出し(gh auth token、--show-token、GH_TOKEN・GITHUB_TOKEN の展開、printenv)、curl などによる GitHub の API への書き込みを、guard.enabled に依らず拒否し、.claude/denied.log に残す。区画は ; & && || | ( ) { } と $( で分け、bash -c・eval の中も見る。止めないもの: 担い手が書いたプログラム・スクリプトからの呼び出し、変数の展開や命令の組み立てによる回避、ブランチ保護の変更(Web の画面と API。API の書き込みは上の gh api の規則に当たる)。名義の申告の有無に依らず掛ける。既存の settings.json を持ち込む採用者へは TEMPLATE_HOOKS の併合で登録を足す(登録の欠けを契約の不備にしない)(#429)" -->
-<!-- impl IMPL-0419 target=agent-settings state=delivered check=presence note="要求事項4 の権限設定。generate-profile.mjs の standardReview が gh pr review・gh auth token と、前方一致で表せる書き込みの形の gh api(-X・--method の POST・PUT・PATCH・DELETE)をステージと guard.enabled に依らず拒否し、雛形の settings.json は gh api graphql を確認つき(ask)に置き、Bash のフックを登録する。拒否は抑止であり分離ではない(#429)(単位: ファイル)" -->
+1. 取り込む前に要る人の行為(判定記録、運用形態が協働の変更の確定、R1 の決定と例外承認、統制の設定([第1章 1.4](/process-compass/phase4-process-design/overview/))を変える変更の承認)が、取り込みの前に記録されていない変更のマージ。本人の回答の写しで受けた記録([第4章](/process-compass/phase4-process-design/gate-criteria/))も、記録に数える。準備物に書いた AI のレビューで取り込む行([第8章](/process-compass/phase4-process-design/tailoring-guide/))と、登録した委任の経路([第5章 5.5.4](/process-compass/phase4-process-design/human-ai-boundary/))に当たる変更は、それぞれの定めによる
+2. 必須の検査を通っていない変更のマージと、ブランチの保護を迂回するマージ
+3. 取り込みが取り消せない操作に当たる構成のマージ([第5章 5.5.1](/process-compass/phase4-process-design/human-ai-boundary/))
+
+マージは承認ではありません。担い手のマージを、人の確認・確定の証拠に数えてはなりません。担い手の運用形態と、人が確定する時点は変わりません。統制の設定を変える変更で人の手に残すのは、設定のファイルの書き換えです。承認とマージを、人の操作で重ねて求めません。
+
+<!-- impl IMPL-1138 target=guard-bash-hook state=undelivered check=manual plan=scheduled issue=495 review=2027-03 note="担い手のマージを許す構成でも、取り込む前に要る人の行為(判定記録・協働の確定・R1 の決定と例外承認)が先に記録にない変更(統制の設定を変える変更の承認を含む)と、取り込みが取り消せない操作に当たる構成のマージを行わないこと。準備物の行と登録した委任の経路は各定めによる。準拠テンプレートは、許す経路を持たず、担い手のマージを常に拒否する。確かめる者: 当該の変更の確定者(確定のとき)と内部監査" -->
+<!-- impl IMPL-1139 target=guard-bash-hook state=undelivered check=machine plan=scheduled issue=495 review=2027-03 note="担い手のマージを人が構成で許した場合に限り通し、ブランチの保護を迂回するマージ(指定に値を付けた書き方を含む)は拒否し、統制の設定を変える変更は承認の記録(写しを含む)があるときに限り通すこと。決定可能な条件: 構成の許可の値の一致、マージの命令の迂回の指定の有無、変更のファイルが統制の設定のパスに当たるかの一致と、当たる場合の承認の記録の存在。確かめる者: AI維持管理者(許可を構成に立てるときと、マージの扱いを改めるとき)" -->
+
+:::caution[暫定 EV-0490 / 見直し 2027-03]
+**対象**: 人が構成で許した場合に、認証情報を共有する担い手へマージを行わせることと、その条件。
+**根拠の水準**: E0(なし)。
+**差し替え条件**: 担い手がマージした変更のうち、取り込む前に要る人の行為の欠けが後で見つかった件数。
+
+マージは、判定の成立にも帰属の裏づけにも数えません。一方で、マージの前に人が差分を見る機会は、この定めで失われえます。その影響は測っていません。条件1 と条件3 を機械で閉じる手段を、本標準は定めていません。担い手が記録の不足や構成の性質を見誤れば、マージされます。
+:::
+
+**本標準は、専用の名義を課しません**。課さないと決めた理由は3つです。人の認証情報を担い手と共有することを禁じる明文の規範が、調べた範囲に無いこと(2026-11 時点)。禁じても機械で確かめる手段が申告と実行環境での照合に限られ、禁止が申告の義務に縮むこと。崩れる統制を統制ごとに特定でき、数え方と開示で扱えることです。崩れるのは承認・記名を出す側の共有です。変更のマージは判定の成立にも帰属の裏づけにも数えないため、無条件の拒否の一覧に入れません。作成の側の共有では、作成者の承認をブランチ保護が止め、作成を指示した者の既定値も作成者を含むため、統制は安全側に倒れます。
+
+<!-- impl IMPL-0418 target=guard-bash-hook state=delivered check=machine test=template/scripts/gate/test-guard-bash.mjs note="要求事項4 の実行時の拒否(抑止の層)。PreToolUse(Bash)のフック .claude/hooks/guard-bash.mjs が、gh pr review・gh pr merge、書き込みの形の gh api(-X・--method が GET 以外、-f・-F・--input による POST、GraphQL の mutation とファイルから渡す問い合わせ)、記録用ブランチ records への git push、認証情報の読み出し(gh auth token、--show-token、GH_TOKEN・GITHUB_TOKEN の展開、printenv)、curl などによる GitHub の API への書き込みを、guard.enabled に依らず拒否し、.claude/denied.log に残す。区画は ; & && || | ( ) { } と $( で分け、bash -c・eval の中も見る。止めないもの: 担い手が書いたプログラム・スクリプトからの呼び出し、変数の展開や命令の組み立てによる回避、ブランチ保護の変更(Web の画面と API。API の書き込みは上の gh api の規則に当たる)。名義の申告の有無に依らず掛ける。本文は人が構成で許した場合の担い手のマージを認めるが、このフックは許す経路を持たず常に拒否する(許す経路は IMPL-1139)。既存の settings.json を持ち込む採用者へは TEMPLATE_HOOKS の併合で登録を足す(登録の欠けを契約の不備にしない)(#429)" -->
+<!-- impl IMPL-0419 target=agent-settings state=delivered check=presence note="要求事項4 の権限設定。generate-profile.mjs の standardReview が gh pr review・gh auth token と、前方一致で表せる書き込みの形の gh api(-X・--method の POST・PUT・PATCH・DELETE)をステージと guard.enabled に依らず拒否し、雛形の settings.json は gh api graphql を確認つき(ask)に置き、Bash のフックを登録する。拒否は抑止であり分離ではない(#429)。雛形の settings.json は gh pr merge を常に拒否し、人が構成で許す場合に外す経路は持たない(IMPL-1139)(単位: ファイル)" -->
 <!-- impl IMPL-0420 target=config-seats state=delivered check=machine test=template/scripts/gate/test-performer-account.mjs note="要求事項1〜3 と 6。構成の seats[].performerAccount に名義(dedicated は account{login,id}、shared は person に名簿の id、無記入は未申告)を書き、契約検査が kind の値、id が正の整数、dedicated のアカウントが名簿の人の login・id と重ならないこと、shared の person が名簿に実在することを確かめる。未申告の担い手の席は、その席の責任者と名義を共有するものとして扱う。述べられる名(IMPL-0430)は、担い手を宣言した席で専用でないものと、共有を明示した席を離脱に数える。担い手の識別(performerKey)には名義を入れない。限界: 初期化の「自分たちのアカウント」の回答は名簿が空の時点のため person を書けず、person の無い shared を受け付けて席の責任者と共有するものとして扱う(契約検査の注記で記入を促す)。同じ専用アカウントを複数の席に書く構成は拒否しないenv-check の照合(--seat を付けたもの)で名簿の人に当たった席は、申告が専用でもその人と名義を共有する席として扱い、照合が確認済みでない専用の申告は述べられる名で「名義の照合が無い」離脱に数える。(#430)" -->
 <!-- impl IMPL-0422 target=d0-template state=delivered check=presence note="要求事項1〜3 の記録の欄。D-0 の様式の表5-2 に列「アカウントの数値の識別子」、表7 に列「担い手の名義(専用 / 共有 / 未申告)」を置き、生成区間(IMPL-0301)が構成の people[].accounts の id と seats[].performerAccount から埋める。#430 より前の生成区間も一致として受け付け、/pit が再生成を勧める(#430)(単位: 欄)" -->
 <!-- impl IMPL-0428 target=profile-generator state=delivered check=machine test=template/scripts/gate/test-init-g5.mjs note="要求事項1。/process-init が全規模で担い手の名義(AI 専用のアカウント・アプリ / 自分たちのアカウント / まだ決めていない)を問い、回答から人確定に限らない席の seats[].performerAccount を生成し、PROCESS-PROFILE.md に名義と、共有・未申告なら列挙に無い離脱を出す。専用のアカウントの login と変わらない識別子は人が書く(#430)" -->
