@@ -38,7 +38,8 @@
 
 ## 回帰
 
-- 試験と scripts は変えていない(ワークフローの検査対象だけで、どの試験もこのファイルを読まない)。回帰の全量は流していない。`npm run check` を push の前に流した
+- 試験と scripts は変えていない(ワークフローの検査対象だけで、どの試験もこのファイルを読まない)。回帰の全量(`test:regress`)は流していない
+- `npm run check` を Windows の作業ツリーで流した。`test:template-suite` までの段はすべて通った。`test:template-suite` の中の `test-g5-aggregate.mjs` だけが 6/62 で落ちた。準拠テンプレートの写しが CRLF で取り出されていたためで(`core.autocrlf=true`。ワークフローの YAML を行で書き換える試験)、この束は template を変えていない。続く `test:regress` と `build` のうち、`build` は別に流して通った(451 頁)。全体の通過は CI(Linux・LF)の `npm run check` で確かめる
 - `check-provisions.mjs` が突合の X-1(附属書E を「による」で引いた)を落とすことを、突合が実行で見つけた
 
 ## 消費
