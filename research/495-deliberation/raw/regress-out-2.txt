@@ -1,0 +1,7 @@
+v26.13.1
+段 30 / 実行 30
+done
+utc test:template-suite 0 674s
+utc test:regress 0 338s
+utc-done
+mpass/.git/worktrees/e2

@@ -1,0 +1,7 @@
+v26.13.1
+段 30 / 実行 30
+test:template-suite 1 832s
+done
+utc test:template-suite 1 696s
+utc test:regress 0 409s
+utc-done
