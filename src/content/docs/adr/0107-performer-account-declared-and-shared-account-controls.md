@@ -14,6 +14,8 @@ sidebar:
 | [ADR-0035](/process-compass/adr/0035-separation-by-execution-context/)(実行主体の文脈の分離) | 補う。席どうしの認証情報の分離とは別に、席の中の人と担い手の名義を扱う |
 | [ADR-0106](/process-compass/adr/0106-material-records-attributed-before-effect/) 決定3(効力を持つ記録の帰属) | 補う。名義を共有する記名者の操作だけでは帰属に数えず、名義を共有していない人の帰属の確認を要する |
 
+一部置き換え(→ [ADR-0304](/process-compass/adr/0304-performer-merge-verbatim-answer-copy-and-no-size-threshold/) の決定1)。置き換えられるのは、決定5 のうち、共有と未申告の担い手のマージを拒否する部分です。
+
 ## コンテキスト
 
 [#429](https://github.com/Takenori-Kusaka/process-compass/issues/429) は、#380 の会議体で議題の外とした H-7 の後継です。調査(`research/429-deliberation/survey-429-*.md`)と、起案・現場・品質監査・規格・弁護の 5 委員の会議体を経ました。
